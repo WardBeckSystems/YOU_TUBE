@@ -1,0 +1,33 @@
+{
+ "beats": {},
+ "shots": {
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - System.jpg": {
+   "keys": [
+    [
+     0,
+     0.538,
+     0.65,
+     0.546
+    ],
+    [
+     0.35,
+     0.65,
+     0.489,
+     1.704
+    ],
+    [
+     1,
+     0.532,
+     0.49,
+     1.113
+    ]
+   ]
+  }
+ },
+ "order": {},
+ "add": [],
+ "recent": [
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - Inst Man p9.jpg",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - System.jpg"
+ ]
+}

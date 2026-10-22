@@ -1,0 +1,42 @@
+{
+ "duration": [
+  927.933,
+  927.933
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "ADVERTISEMENTS/PRESS/1967 - AD - broadcaster 1971 - 001.jpg",
+   "n": 9,
+   "label": "'A Sound Idea', Broadcaster, 1971",
+   "fields": {
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg",
+   "n": 14,
+   "label": "1972 ad: intercom systems and control consoles",
+   "fields": {
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "15:27.9 → 15:27.9; 0 added, 0 removed, 2 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-20 21:20:19",
+ "stamp": "20261020-212019"
+}

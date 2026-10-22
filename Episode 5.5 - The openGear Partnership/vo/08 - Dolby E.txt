@@ -1,0 +1,1 @@
+Surround sound arrived in television packed into Dolby E and AC-3. The D6207A decodes both, with sample rate conversion, and its T6305A rear module pulls out the metadata that travels with them.

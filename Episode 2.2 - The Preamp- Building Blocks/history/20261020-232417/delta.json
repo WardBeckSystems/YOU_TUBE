@@ -1,0 +1,1666 @@
+{
+ "duration": [
+  775.4,
+  1118.167
+ ],
+ "added": [
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M124/1968 - M124 - 124-09-001 - MIN BEND RAD UNLESS SPECIEIED.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "M124: from the drawing to the module",
+   "start": 22.0
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg",
+   "n": 5,
+   "beat": 1,
+   "kind": "triple",
+   "label": "M124",
+   "start": 33.0
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0181.jpg",
+   "n": 9,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M124 · Img_0181 · 1968|1",
+   "start": 70.2
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0184.jpg",
+   "n": 10,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M124 · Img_0184 · 1968|1",
+   "start": 78.2
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441/1971 - 441-02-004 - M441C INPUT MODULE SCHEMATIC - DRN MRW - ISS 2.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg",
+   "n": 19,
+   "beat": 4,
+   "kind": "xfade",
+   "label": "M441: from the drawing to the module",
+   "start": 194.4
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0279.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0282.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0283.jpg",
+   "n": 21,
+   "beat": 4,
+   "kind": "triple",
+   "label": "M441",
+   "start": 213.4
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 001.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 002.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 003.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 004.jpg",
+   "n": 22,
+   "beat": 4,
+   "kind": "triple",
+   "label": "M441M",
+   "start": 224.4
+  },
+  {
+   "id": "triple:Consoles/1970-1979/73050 - T1202/1973 - 73050 - IMG_5483.jpg | Consoles/1970-1979/73050 - T1202/1973 - 73050 - IMG_5486.jpg",
+   "n": 25,
+   "beat": 5,
+   "kind": "triple",
+   "label": "73050 - T1202",
+   "start": 269.567
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - 441-02-013 schematic M441M.pdf | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - promo - m441m pre-amp - 003.jpg",
+   "n": 26,
+   "beat": 5,
+   "kind": "xfade",
+   "label": "M441M: from the drawing to the module",
+   "start": 280.567
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - REV 12 Input Module Schematic.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+   "n": 29,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M460A: from the drawing to the module",
+   "start": 317.0
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg",
+   "n": 31,
+   "beat": 6,
+   "kind": "triple",
+   "label": "M460A",
+   "start": 340.0
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg",
+   "n": 32,
+   "beat": 6,
+   "kind": "triple",
+   "label": "M460A",
+   "start": 351.0
+  },
+  {
+   "id": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 017.jpg",
+   "n": 33,
+   "beat": 6,
+   "kind": "pic",
+   "label": "Brochure: WBS 74071 multitrack recording console",
+   "start": 362.0
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg",
+   "n": 36,
+   "beat": 7,
+   "kind": "triple",
+   "label": "M460A",
+   "start": 431.433
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 006.jpg",
+   "n": 38,
+   "beat": 7,
+   "kind": "triple",
+   "label": "M462",
+   "start": 453.433
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 007.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 008.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 009.jpg",
+   "n": 41,
+   "beat": 8,
+   "kind": "triple",
+   "label": "M462",
+   "start": 483.433
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg",
+   "n": 43,
+   "beat": 8,
+   "kind": "triple",
+   "label": "M460A",
+   "start": 502.433
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 007.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 008.jpg",
+   "n": 48,
+   "beat": 9,
+   "kind": "triple",
+   "label": "M462B",
+   "start": 575.6
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 009.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 010.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 011.jpg",
+   "n": 49,
+   "beat": 9,
+   "kind": "triple",
+   "label": "M462B",
+   "start": 586.6
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P20 - Component Layout (2).jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 009.jpg",
+   "n": 52,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "M470A: from the drawing to the module",
+   "start": 624.867
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 012.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 013.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 014.jpg",
+   "n": 56,
+   "beat": 10,
+   "kind": "triple",
+   "label": "M470A",
+   "start": 662.867
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 019.jpg",
+   "n": 57,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M470A · module · m470a input module 019 · 1977|10",
+   "start": 673.867
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4082.jpg",
+   "n": 58,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M460A · Img_4082 · 1976|9",
+   "start": 681.867
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 015.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 016.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 017.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 018.jpg",
+   "n": 63,
+   "beat": 11,
+   "kind": "triple",
+   "label": "M470A",
+   "start": 735.6
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_001.jpg",
+   "n": 64,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Ward-Beck ad: \"Architects of Audio!\", KPIX San Francisco",
+   "start": 746.6
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490/1978 - M490 - 490-02-025 - MIC INPUT MODULE SCHEMATIC CUT.jpg",
+   "n": 70,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M490 · 490-02-025 · Mic Input Module Schematic Cut · 1978|11",
+   "start": 813.633
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3421 (2).jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3422 (2).jpg",
+   "n": 80,
+   "beat": 14,
+   "kind": "triple",
+   "label": "M520A",
+   "start": 923.367
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3423 (2).jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3426 (2).jpg",
+   "n": 81,
+   "beat": 14,
+   "kind": "triple",
+   "label": "M520A",
+   "start": 934.367
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - significant audio.jpg",
+   "n": 82,
+   "beat": 14,
+   "kind": "pic",
+   "label": "Ward-Beck ad: \"Significant Audio!\", KGO-TV San Francisco",
+   "start": 945.367
+  },
+  {
+   "id": "triple:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-2.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-3.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-4.jpg",
+   "n": 86,
+   "beat": 15,
+   "kind": "triple",
+   "label": "M522",
+   "start": 1000.2
+  },
+  {
+   "id": "triple:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-5.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-6.jpg",
+   "n": 87,
+   "beat": 15,
+   "kind": "triple",
+   "label": "M522",
+   "start": 1011.2
+  },
+  {
+   "id": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+   "n": 89,
+   "beat": 16,
+   "kind": "pic",
+   "label": "Mobile audio console, WBS model 76042, 1976|9",
+   "start": 1051.0
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460/19xx - 460-02-028 - INPUT MODULE SCHEMATIC (SHEET 1 OF 2) - ISS 1 (2).jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 2.jpg",
+   "n": 90,
+   "beat": 16,
+   "kind": "xfade",
+   "label": "M460: from the drawing to the module",
+   "start": 1073.167
+  },
+  {
+   "id": "Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg",
+   "n": 92,
+   "beat": 16,
+   "kind": "pic",
+   "label": "Dual M460A in an RTO rack, 2020|53",
+   "start": 1092.167
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 3.jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 4.jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 5.jpg",
+   "n": 93,
+   "beat": 16,
+   "kind": "triple",
+   "label": "M460",
+   "start": 1100.167
+  }
+ ],
+ "removed": [
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "M124: from the drawing to the module"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - wbsps - promo - m124 audio amp - front.jpg",
+   "n": 5,
+   "beat": 1,
+   "kind": "pic",
+   "label": "M124 audio amplifier promo sheet"
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0173.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg",
+   "n": 6,
+   "beat": 1,
+   "kind": "triple",
+   "label": "M124"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+   "n": 10,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M124 · 124-09-001 · Connector Wiring · Drn C.S. O'Connell · Iss 1 · 1968|1"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL.jpg",
+   "n": 11,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M124 · 124-09-001 · Connector Wiring · Drn C.S. O'Connell · 1968|1"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - 124-06-001 - COMPONENT LAYOUT AMPLIFIER.jpg",
+   "n": 12,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M124 · 124-06-001 · Component Layout Amplifier · 1968|1"
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0175.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg",
+   "n": 13,
+   "beat": 2,
+   "kind": "triple",
+   "label": "M124"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
+   "n": 20,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M600 · 00-02-012 · Audio Amplifier Typical System Wiring Schematic · 1970|3"
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M600/Ward Beck Systems M600 b.jpg | Modules/AMPLIFIERS/M600/wbsps - promo - m600 - 002.jpg | Modules/AMPLIFIERS/M600/19xx - M600 - M600 (2).jpg",
+   "n": 21,
+   "beat": 3,
+   "kind": "triple",
+   "label": "M600"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441/1970 - 441-02-002 - M441A INPUT MODULE SCHEMATIC - DRN DJG.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg",
+   "n": 24,
+   "beat": 4,
+   "kind": "xfade",
+   "label": "M441: from the drawing to the module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - 181-02-001.jpg",
+   "n": 26,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Board 181, the preamplifier"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M441/1971 - 441-02-004 - M441C INPUT MODULE SCHEMATIC - DRN MRW - ISS 2.jpg",
+   "n": 27,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M441 · 441-02-004 · M441C Input Module Schematic · Drn Mrw · Iss 2 · 1971|4"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0279.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0280.jpg",
+   "n": 28,
+   "beat": 4,
+   "kind": "triple",
+   "label": "M441"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - 441-02-013 schematic M441M.pdf | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 001.jpg",
+   "n": 31,
+   "beat": 5,
+   "kind": "xfade",
+   "label": "M441M: from the drawing to the module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m pre-amp - back.jpg",
+   "n": 32,
+   "beat": 5,
+   "kind": "pic",
+   "label": "M441M, rear"
+  },
+  {
+   "id": "Consoles/1970-1979/73050 - T1202/1973 - 73050 - IMG_5483.jpg",
+   "n": 33,
+   "beat": 5,
+   "kind": "pic",
+   "label": "73050 · Img_5483 · 1973|6"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - REV 12 Input Module Schematic.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+   "n": 36,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M460A: from the drawing to the module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - P030 - 4-110 - 1-1.jpg",
+   "n": 37,
+   "beat": 6,
+   "kind": "pic",
+   "label": "'designed to be used as an internal component of the M460 and M461'"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460/1976 - 460-01-003 - INPUT MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 2.jpg",
+   "n": 38,
+   "beat": 6,
+   "kind": "pic",
+   "label": "M460 · 460-01-003 · Input Module Functional Diagram · Drn Dnm · Iss 2 · 1976|9"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 1.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg",
+   "n": 39,
+   "beat": 6,
+   "kind": "triple",
+   "label": "M460 · M460A"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - P022 - 8-109-2-1.jpg",
+   "n": 43,
+   "beat": 7,
+   "kind": "pic",
+   "label": "8-109 parts list: PN3569, PN3645, 2N2102, 2N4037"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - P019 - 8-109-1-1.jpg",
+   "n": 44,
+   "beat": 7,
+   "kind": "pic",
+   "label": "'utilized as an internal component within various WBS series of audio console mo"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg",
+   "n": 45,
+   "beat": 7,
+   "kind": "triple",
+   "label": "M460A"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - 562 - P004 - 2-1.jpg",
+   "n": 49,
+   "beat": 8,
+   "kind": "pic",
+   "label": "M462 circuit description: the same words"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - 4-126-06-001 - FIMISH EQUALIZER FILTER.jpg",
+   "n": 50,
+   "beat": 8,
+   "kind": "pic",
+   "label": "4-126 equalizer filter component assembly, July 1974|7"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM - ISS 5.jpg",
+   "n": 51,
+   "beat": 8,
+   "kind": "pic",
+   "label": "M462 · 462-02-003 · M462B Equalizer Schematic · Drn Dm · Iss 5 · 1974|7"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg",
+   "n": 53,
+   "beat": 8,
+   "kind": "triple",
+   "label": "M460A · M462"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - 562 - P002 - 1-1.jpg",
+   "n": 58,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M462/M562: 'The electrical and mechanical parameters of both modules are identic"
+  },
+  {
+   "id": "Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg",
+   "n": 59,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M462B · 462-02-003 · Equai Izer Module Schematic · 1974|7"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 004.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 004.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg",
+   "n": 60,
+   "beat": 9,
+   "kind": "triple",
+   "label": "M462A · M462B"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P19 - Schematic.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 009.jpg",
+   "n": 63,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "M470A: from the drawing to the module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 009.jpg",
+   "n": 67,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M470A · module · m470a input module 009 · 1977|10"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 010.jpg",
+   "n": 68,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M470A · module · m470a input module 010 · 1977|10"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 4-136-06-002 - MOTHERBOARD LAYOUT GCALE.jpg",
+   "n": 69,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M460A · 4-136-06-002 · Motherboard Layout Gcale · 1976|9"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - P6 - Front Panel.jpg",
+   "n": 70,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M462 · P6 · Front Panel · 1974|7"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+   "n": 71,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M460A · Img_4066 · 1976|9"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg+",
+   "n": 73,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M470A circuit description, May 1977|10"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P19 - Schematic.jpg+",
+   "n": 76,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M470A schematic"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 012.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 013.jpg",
+   "n": 78,
+   "beat": 11,
+   "kind": "triple",
+   "label": "M470A"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - 020 - PCB layout.jpg",
+   "n": 84,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M490A · 020 · PCB layout · 1978|11"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490/1978 - 490-04-011 - M490C LINE INPUT MODULE FRONT PANEL - DRN GEB - ENG GEB.jpg",
+   "n": 85,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M490 · 490-04-011 · M490C Line Input Module Front Panel · Drn Geb · Eng Geb · 19"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M520/1983 - 520-03-006 - SERIES SWITCH MOUNTING BRACKET - DRN BD - ENG MRW - ISS 1.jpg",
+   "n": 95,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M520 · 520-03-006 · Series Switch Mounting Bracket · Drn Bd · Eng Mrw · Iss 1 · "
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3420.jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3421 (2).jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3422 (2).jpg",
+   "n": 96,
+   "beat": 14,
+   "kind": "triple",
+   "label": "M520A"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M521A/1982 - M521A - B 14-075-02-001 - SA14-075 - STEREO PREAMPLIFIER ASSEMBLY - SCHEMATIC.jpg",
+   "n": 97,
+   "beat": 14,
+   "kind": "pic",
+   "label": "SA14-075 stereo preamplifier assembly"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - to M522 b.jpg",
+   "n": 100,
+   "beat": 15,
+   "kind": "pic",
+   "label": "'1) Remove the 8-109A output amplifier board.'"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - to M522 c.jpg",
+   "n": 101,
+   "beat": 15,
+   "kind": "pic",
+   "label": "M462 · to M522 c · 1974|7"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 005.jpg",
+   "n": 102,
+   "beat": 15,
+   "kind": "triple",
+   "label": "M462"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460/19xx - 460-02-028 - INPUT MODULE SCHEMATIC (SHEET 1 OF 2) - ISS 1 (2).jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 1.jpg",
+   "n": 106,
+   "beat": 16,
+   "kind": "xfade",
+   "label": "M460: from the drawing to the module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+   "n": 107,
+   "beat": 16,
+   "kind": "pic",
+   "label": "M460A input module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 2.jpg",
+   "n": 108,
+   "beat": 16,
+   "kind": "pic",
+   "label": "M460 · Racked · 2 · 1976|9"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 4-110-06-001 - PRE-AMPIHP FILTER GCALE COMPONENT LAYOUT.jpg",
+   "n": 109,
+   "beat": 16,
+   "kind": "pic",
+   "label": "M460A · 4-110-06-001 · Pre-Ampihp Filter Gcale Component Layout · 1976|9"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 2.jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 5.jpg",
+   "n": 110,
+   "beat": 16,
+   "kind": "triple",
+   "label": "M460"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:The Preamp: Building Blocks",
+   "n": 1,
+   "label": "The Preamp: Building Blocks",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "card:One card",
+   "n": 2,
+   "label": "One card",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+   "n": 3,
+   "label": "M124 spec sheet, 45 Munham Gate, 1968|1: 'An entire console system ... may be de",
+   "fields": {
+    "move": [
+     "sweep",
+     "pull"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:The M124: one card, any job",
+   "n": 6,
+   "label": "The M124: one card, any job",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - used as mic input.png",
+   "n": 7,
+   "label": "M124 strapped as a microphone input, +48 V",
+   "fields": {
+    "move": [
+     "reveal",
+     "pan_r"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - used as line input.png",
+   "n": 8,
+   "label": "The same card strapped as a line input",
+   "fields": {
+    "dur": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "PHOTOS/Drawings/1968 - 60-5 - INPUT TRANSFORMER TYPE 60-5 - CKD R. Bell - ISS 2.png",
+   "n": 11,
+   "label": "60-5 input transformer, 1968|1",
+   "fields": {
+    "move": [
+     "pan_r",
+     "settle_out"
+    ],
+    "dur": [
+     15.5,
+     29.47
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The transistors that stayed",
+   "n": 12,
+   "label": "The transistors that stayed",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - WARD-BECK M124 parts 1.jpg",
+   "n": 13,
+   "label": "M124 parts list: 2N4401, 2N3569, 2N3645, 2N2102, 2N4037",
+   "fields": {
+    "move": [
+     "push",
+     "settle_top"
+    ],
+    "dur": [
+     8.33,
+     10.1
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+   "n": 14,
+   "label": "M600: from the drawing to the module",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M600/1970 - M600 - 122-06-012 - AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg",
+   "n": 15,
+   "label": "SA122 amplifier assembly, M600, 1970|3",
+   "fields": {
+    "move": [
+     "sweep",
+     "tilt_d"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M600/1970 - M600 - Ward Beck Systems M600.jpg",
+   "n": 16,
+   "label": "M600 universal amplifier",
+   "fields": {
+    "dur": [
+     6.0,
+     23.63
+    ]
+   }
+  },
+  {
+   "id": "card:The M441: a whole channel on a card",
+   "n": 17,
+   "label": "The M441: a whole channel on a card",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M441/1970 - 441-02-002 - M441A INPUT MODULE SCHEMATIC - DRN DJG.jpg",
+   "n": 18,
+   "label": "M441A input module schematic, drawn DJG, November 1970|3",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m pre-amp - front.jpg",
+   "n": 20,
+   "label": "M441M channel amplifier",
+   "fields": {
+    "move": [
+     "push",
+     "settle_top"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Job 73050: old and new in one desk",
+   "n": 23,
+   "label": "Job 73050: old and new in one desk",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1970-1979/73050 - T1202/1973 - 73050-02-001 - AUDIO CONSOLE INPUT & OUTPUT SCHEMATIC - DRN PC - ISS 1.jpeg",
+   "n": 24,
+   "label": "Job 73050, T1202 input and output schematic: M441M in, M124 out, 1973|6",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "card:The 460: three boards and a motherboard",
+   "n": 27,
+   "label": "The 460: three boards and a motherboard",
+   "fields": {
+    "dur": [
+     3.87,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM.jpg",
+   "n": 28,
+   "label": "M460M input module functional diagram, 1974|7",
+   "fields": {
+    "move": [
+     "lift",
+     "pan_r"
+    ],
+    "dur": [
+     6.0,
+     8.0
+    ],
+    "keys": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460M/1974 - 4-110-02-001 - 4-110 PRE-AMP HP FILTER SCHEMATIC - DRN DM.jpg",
+   "n": 30,
+   "label": "4-110 preamp / high-pass filter schematic, 8 March 1974|7",
+   "fields": {
+    "dur": [
+     17.8,
+     12.0
+    ],
+    "cue": [
+     44,
+     8
+    ]
+   }
+  },
+  {
+   "id": "card:The 8-109: one amplifier everywhere",
+   "n": 34,
+   "label": "The 8-109: one amplifier everywhere",
+   "fields": {
+    "dur": [
+     35.27,
+     49.7
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 8-109-06-001 - BOOSTER AMPLIFIER.jpg",
+   "n": 35,
+   "label": "8-109 booster amplifier, drawn GEB, engineer MRW",
+   "fields": {
+    "move": [
+     "pan_l",
+     "reveal_b"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462/1974 - M462 - P6 - Front Panel.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg",
+   "n": 37,
+   "label": "M462: from the drawing to the module",
+   "fields": {
+    "dur": [
+     6.73,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "card:Same filters: the M460 and the M462",
+   "n": 39,
+   "label": "Same filters: the M460 and the M462",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/FILTERS/M462/19xx - M462 - DOC - what a module looks like.jpg",
+   "n": 40,
+   "label": "M462 front panel",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - P007 - 2-1.jpg",
+   "n": 42,
+   "label": "M460M circuit description: '... derived from the outputs of the 4-126 filter net",
+   "fields": {
+    "move": [
+     "push",
+     "scroll"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:One filter board, many modules",
+   "n": 44,
+   "label": "One filter board, many modules",
+   "fields": {
+    "dur": [
+     11.23,
+     15.8
+    ]
+   }
+  },
+  {
+   "id": "Modules/FILTERS/M462B/M462B - P34 - Component Layout.jpg",
+   "n": 45,
+   "label": "M462B equalizer component layout, 4-111 (OCR once read the model as 'M4626')",
+   "fields": {
+    "move": [
+     "sweep",
+     "reveal"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 003.jpg",
+   "n": 46,
+   "label": "M462B: from the drawing to the module",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/FILTERS/M462B/1974 - M462B - P39 - EQ Filter Layout.jpg",
+   "n": 47,
+   "label": "4-112 four-band filter board, M462B",
+   "fields": {
+    "move": [
+     "pan_r",
+     "pan_l"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the M470A",
+   "n": 50,
+   "label": "Inside the M470A",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg",
+   "n": 51,
+   "label": "M470A circuit description, page 2-1",
+   "fields": {
+    "dur": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P19 - Schematic.jpg",
+   "n": 53,
+   "label": "M470A schematic",
+   "fields": {
+    "move": [
+     "dive",
+     "settle_up"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Front.jpg",
+   "n": 54,
+   "label": "The M470A module",
+   "fields": {
+    "move": [
+     "push",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 010.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 011.jpg",
+   "n": 55,
+   "label": "M470A",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "card:The 470: the same recipe on one board",
+   "n": 59,
+   "label": "The 470: the same recipe on one board",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Side 3.jpg",
+   "n": 60,
+   "label": "M470A input modules, one board each",
+   "fields": {
+    "move": [
+     "pan_l",
+     "sweep_up"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M470/19xx - M470 - DOC - RTO Racks Information Sheet.jpg | Modules/INPUT-PRE-AMPS/M470/19xx - M470 - AD - wbsps - ad - l3242.jpg",
+   "n": 61,
+   "label": "M470: from the drawing to the module",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 003.jpg",
+   "n": 62,
+   "label": "M470A · module · m470a input module 003 · 1977|10",
+   "fields": {
+    "move": [
+     "push",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The 490: the fader moves onto the card",
+   "n": 65,
+   "label": "The 490: the fader moves onto the card",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-001 - M490A MIC INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg",
+   "n": 66,
+   "label": "M490A mic input functional diagram, drawn and engineered GEB, 1978|11",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M490A/WBS M490A - Schematic(1).jpg | Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 002.jpg",
+   "n": 67,
+   "label": "M490A: from the drawing to the module",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 001.jpg",
+   "n": 68,
+   "label": "M490A with its slide attenuator on the card",
+   "fields": {
+    "dur": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - 007.jpg",
+   "n": 69,
+   "label": "M490A circuit description: two series-connected insert points",
+   "fields": {
+    "move": [
+     "sweep_up",
+     "settle_out"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The iron: the 60 family",
+   "n": 71,
+   "label": "The iron: the 60 family",
+   "fields": {
+    "dur": [
+     7.33,
+     10.27
+    ]
+   }
+  },
+  {
+   "id": "PHOTOS/Drawings/1983 - B 60-11 - 60-11 INPUT TRANSFORMER - DRN GEB - ENG GEB - ISS 2.png",
+   "n": 72,
+   "label": "60-11 input transformer, issue 2, 1983|16",
+   "fields": {
+    "move": [
+     "dive_b",
+     "settle_in"
+    ],
+    "dur": [
+     7.37,
+     10.27
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "PHOTOS/Drawings/1968 - 60-9 - 60-9 INPUT TRANSFORMER - ISS 2.png",
+   "n": 73,
+   "label": "60-9 input transformer (M441M)",
+   "fields": {
+    "move": [
+     "pan_l",
+     "settle_out"
+    ],
+    "dur": [
+     8.33,
+     11.9
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "PHOTOS/Drawings/1990 - B 60-12 - 60-12 INPUT TRANSFORMER - DRN GEB - ENG GEB - ISS 2.png",
+   "n": 74,
+   "label": "60-12 input transformer, issue 2, 1990|23",
+   "fields": {
+    "move": [
+     "dive_b",
+     "settle_up"
+    ],
+    "dur": [
+     8.37,
+     11.87
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "PHOTOS/Drawings/1975 - B 9315 - 60-4 INPUT TRANSFORMER - DRN D. McFarlane - ISS 1.jpg",
+   "n": 75,
+   "label": "B 9315 · 60-4 Input Transformer · drawn by D. McFarlane · Iss 1 · 1975|8",
+   "fields": {
+    "move": [
+     "dive",
+     "reveal"
+    ],
+    "dur": [
+     8.33,
+     11.9
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The 500s: subassemblies come back",
+   "n": 76,
+   "label": "The 500s: subassemblies come back",
+   "fields": {
+    "dur": [
+     7.1,
+     10.27
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg",
+   "n": 77,
+   "label": "SA14-081 preamplifier assembly, M520",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M520A/19xx - M520A - DOC - IMG_3381.jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3420 (2).jpg",
+   "n": 78,
+   "label": "M520A: from the drawing to the module",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - M520A_Page_14.jpg",
+   "n": 79,
+   "label": "M520A circuit description: the SA14-081 subassembly, 1988|21",
+   "fields": {
+    "move": [
+     "push",
+     "settle_out"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:An hour on the bench: M462A to M522",
+   "n": 83,
+   "label": "An hour on the bench: M462A to M522",
+   "fields": {
+    "dur": [
+     7.93,
+     11.97
+    ]
+   }
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+   "n": 84,
+   "label": "'Converting an M462A equalizer to an M522'",
+   "fields": {
+    "dur": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M522/19xx - M522 - DOC - 522-04-001 - FRONT PANEL LAYOU.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-1.jpg",
+   "n": 85,
+   "label": "M522: from the drawing to the module",
+   "fields": {
+    "dur": [
+     14.9,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "card:Close: the recipe",
+   "n": 88,
+   "label": "Close: the recipe",
+   "fields": {
+    "dur": [
+     29.43,
+     22.17
+    ]
+   }
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 1.jpg",
+   "n": 91,
+   "label": "Four M460 input modules, racked",
+   "fields": {
+    "move": [
+     "push",
+     "settle_out"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 94,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Side 3.jpg",
+   "label": "M470A input modules, one board each",
+   "was": 38,
+   "now": 37
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M470/19xx - M470 - DOC - RTO Racks Information Sheet.jpg | Modules/INPUT-PRE-AMPS/M470/19xx - M470 - AD - wbsps - ad - l3242.jpg",
+   "label": "M470: from the drawing to the module",
+   "was": 37,
+   "now": 38
+  }
+ ],
+ "beats": [
+  {
+   "n": 3,
+   "title": "The transistors that stayed",
+   "was": "Read the M124 parts list and four transistor types do most of the work: the 2N3569, the 2N3645, the 2N2102 and the 2N4037. Two years later the M600 universal amplifier was built around its own amplifier assembly, and the same types appear on it again. The M600 went the other way on the output: a 60-4 transformer in, a 70-3 transformer out, and gain from 50 to 70 decibels set by one resistor. Episode 1 looked inside it. What matters here is that by 1970 Ward-Beck had an amplifier it trusted, and it kept that recipe.",
+   "now": "Read the M124 parts list and four transistor types do most of the work: the 2N3569, the 2N3645, the 2N2102 and the 2N4037. Two years later the M600 universal amplifier was built around its own amplifier assembly, and the same types appear on it again. The M600 went the other way on the output: a 60-4 transformer in, a 70-3 transformer out, and gain from 50 to 70 decibels set by one resistor. What matters here is that by 1970 Ward-Beck had an amplifier it trusted, and it kept that recipe."
+  },
+  {
+   "n": 7,
+   "title": "The 8-109: one amplifier everywhere",
+   "was": "The 8-109 is a small plug-in amplifier with an actively balanced output good for plus 30. It came in lettered versions, A through G, the gain changed by a few parts. Look at its parts list: 2N3569, 2N3645, 2N2102, 2N4037. The M124's transistors, six years later. Gerry Bell drew it. The archive finds it in the M460, M461 and M462, the M463 submasters, the M464 filter, the M465, the M466 and M467 dynamics cards, the M471, and the M497 masters. Episode 2.3 opens up the dynamics cards. They carry the same booster.",
+   "now": "The 8-109 is a small plug-in amplifier with an actively balanced output good for plus 30. It came in lettered versions, A through G, the gain changed by a few parts. Look at its parts list: 2N3569, 2N3645, 2N2102, 2N4037. The M124's transistors, six years later. Gerry Bell drew it. The archive finds it in the M460, M461 and M462, the M463 submasters, the M464 filter, the M465, the M466 and M467 dynamics cards, the M471, and the M497 masters. The dynamics cards carry the same booster."
+  },
+  {
+   "n": 8,
+   "title": "Same filters: the M460 and the M462",
+   "was": "In 1974 Ward-Beck also sold the M462, an equalizer in its own short module. Open its manual next to the M460M manual and the circuit descriptions match almost word for word. The preamp output feeds 'the first of four cascaded summing amplifiers', which mix the signal with correction signals 'derived from the outputs of the 4-126 filter networks.' Same board, same drawing number. Same bands: highs from 1.6 to 25 kilohertz, lows from 25 to 400 hertz, 15 decibels either way. Same 8-109 on the output. The M462 is the M460's equalizer, unplugged from the channel. Episode 2.1 explains how the filters work.",
+   "now": "In 1974 Ward-Beck also sold the M462, an equalizer in its own short module. Open its manual next to the M460M manual and the circuit descriptions match almost word for word. The preamp output feeds 'the first of four cascaded summing amplifiers', which mix the signal with correction signals 'derived from the outputs of the 4-126 filter networks.' Same board, same drawing number. Same bands: highs from 1.6 to 25 kilohertz, lows from 25 to 400 hertz, 15 decibels either way. Same 8-109 on the output. The M462 is the M460's equalizer, unplugged from the channel."
+  },
+  {
+   "n": 16,
+   "title": "Close: the recipe",
+   "was": "Put the drawings in a row and the recipe barely moves in twenty years. A Ward-Beck transformer. A preamp with about 30 decibels of range. A 12 decibel per octave high-pass. An insert for an equalizer that might live on the channel or in the module above it. A fader. A 15 decibel booster to win back the fader's loss. An actively balanced output. The switching went solid state, but you can still pull an M460 from a 1976 desk, put it in a wooden box, and use it again. Next: Episode 2.3, and what Ward-Beck did to the signal after the preamp.",
+   "now": "Put the drawings in a row and the recipe barely moves in twenty years. A Ward-Beck transformer. A preamp with about 30 decibels of range. A 12 decibel per octave high-pass. An insert for an equalizer that might live on the channel or in the module above it. A fader. A 15 decibel booster to win back the fader's loss. An actively balanced output. The switching went solid state, but you can still pull an M460 from a 1976 desk, put it in a wooden box, and use it again. Or rack two M460As side by side behind a new front panel."
+  }
+ ],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 005.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 006.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 007.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 009.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "M462A"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460B/1976 - M460B - 010.jpg | Modules/INPUT-PRE-AMPS/M460B/1976 - M460B - 011.jpg",
+    "beat": 2,
+    "start": 47.2,
+    "label": "M460B"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 010.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 011.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 012.jpg | Modules/FILTERS/M462A/1974 - M462A - 3 BAND PROGRAM EQUALIZER.jpg",
+    "beat": 2,
+    "start": 86.2,
+    "label": "M462A"
+   },
+   {
+    "id": "broll:Consoles/1970-1979/73050 - T1202/1973 - 73050 - IMG_5488.jpg | Consoles/1970-1979/73050 - T1202/1973 - 73050 - IMG_5492.jpg | Consoles/1970-1979/73050 - T1202/1973 - 73050 - IMG_5495.jpg",
+    "beat": 3,
+    "start": 115.667,
+    "label": "73050 - T1202"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-7.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600.jpg",
+    "beat": 4,
+    "start": 175.4,
+    "label": "M522"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - schematic3_assembled.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - promo - m441m pre-amp - 004.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - 181-06-003.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - 182-06-001 - MIMBEND RAD UNLESS SPECIEIED.jpg",
+    "beat": 5,
+    "start": 250.567,
+    "label": "M441M"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-04-028 - INPUT MODULE FRONT PANEL (2).jpg | Modules/INPUT-PRE-AMPS/M460M/1974 - 4-110-06-001 - 4-110 PRE-AMP HP FILTER COMPONENT LAYOUT - DRN DM.jpg",
+    "beat": 6,
+    "start": 302.0,
+    "label": "M460M"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 14-054-02-001 - SOUND REINFORCEMENT AMPLIFIER SCHEMATIC (2).jpg | Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 14-054-06-001 - SOUND REINFORCEMENT AMPLIFIER COMPONENT LAYOUT (2).jpg | Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 4-110-06-001 - FOR SCHEMATIC SEE (2).jpg | Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 4-126-02-001 - EQUALIZER FILTER ECALE AMPLIFIER SCHEMATIC.jpg",
+    "beat": 6,
+    "start": 351.0,
+    "label": "M460M"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM - ISS 5.jpg | Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM.jpg | Modules/FILTERS/M462/1974 - M462 - 4-111-06-001 - COHPONENT SIDE FOR SCHEMATIC SEE.jpg",
+    "beat": 7,
+    "start": 373.733,
+    "label": "M462"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462/1976 - 462-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN GEB - ISS 2 (2).jpg | Modules/FILTERS/M462/1976 - 462-01-003 - M462B EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN GEB - ISS 2 (2).jpg",
+    "beat": 8,
+    "start": 464.433,
+    "label": "M462"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462B/1974 - M462B - 8-109-02-002 - OUTPUT AMPLIFIER SCHEMATIC.jpg | Modules/FILTERS/M462B/1974 - M462B - P37 - Output Amp Layout.jpg | Modules/FILTERS/M462B/1974 - M462B - P38 - EQ Filer Schematic.jpg",
+    "beat": 9,
+    "start": 532.8,
+    "label": "M462B"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 4-110-06-001 - PRE-AMPIHP FILTER GCALE COMPONENT LAYOUT.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 4-136-06-002 - MOTHERBOARD LAYOUT GCALE.jpg",
+    "beat": 10,
+    "start": 609.867,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M600/1970 - M600 - 600-02-011 - AUDIO AMPLIFIER OUTPUT STRAPPING SCHEMATIC.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - 800-02-010 - AUDIO AMPLIFIER SCHEMATIC.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - Ward Beck Systems M600 b.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - module - m600 - back.jpg",
+    "beat": 10,
+    "start": 651.867,
+    "label": "M600"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470/1977 - 470-01-001 - INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG RKB - ISS 3.jpg | Modules/INPUT-PRE-AMPS/M470/1977 - 470-01-002 - M470A INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG RKB - ISS 3.jpg | Modules/INPUT-PRE-AMPS/M470/1977 - 470-03-100 - INPUT MODULE EXTRUSION - DRN GEB - ISS 6.jpg",
+    "beat": 11,
+    "start": 701.6,
+    "label": "M470"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M490/1978 - 490-04-011 - M490C LINE INPUT MODULE FRONT PANEL - DRN GEB - ENG GEB.jpg | Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-001 - MIC INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg",
+    "beat": 11,
+    "start": 746.6,
+    "label": "M490"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-002 - M490B MIC INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg | Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-003 - M490C LINE INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3 (2).jpg | Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-005 - M490E STEREO INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg",
+    "beat": 12,
+    "start": 767.633,
+    "label": "M490"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - module - m600 - front.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 004.jpg | Modules/AMPLIFIERS/M600/1975 - 600-02-001 - AUDIO AMPLIFIER SCHEMATIC - DRN DM - ISS 14.jpg | Modules/AMPLIFIERS/M600/1975 - 600-02-006 - EXTERNAL CONNECTIONS - DRN DM - ISS 1.jpg",
+    "beat": 12,
+    "start": 813.633,
+    "label": "M600"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M520/1983 - 520-03-006 - SERIES SWITCH MOUNTING BRACKET - DRN BD - ENG MRW - ISS 1.jpg | Modules/INPUT-PRE-AMPS/M520/1983 - 520-03-007 - SERIES LICON SWITCH BRACKET - DRN BD - ENG MRW - ISS 2.jpg",
+    "beat": 13,
+    "start": 825.9,
+    "label": "M520"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M520/1984 - 520-03-005 - SERIES MOUNTING ANGLE for P.C.B - DRN BD - ENG MRW - ISS 2.jpg | Modules/INPUT-PRE-AMPS/M520/1985 - 520-03-012 - CHANNEL ON MTG. BRKT - DRN BD - ENG MRW - ISS 1.jpg | Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-06-001 - PREAMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg | Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 520-01-001 - MONO INPUT MODULE FUNCTIONAL (2).jpg",
+    "beat": 14,
+    "start": 882.1,
+    "label": "M520"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M522/19xx - 522-01-001 - EQUALIZER MODULE FUNCTIONAL - ISS 1.jpg | Modules/FILTERS/M522/19xx - 522-01-002 - EQUALIZER MODULE FUNCTIONAL - ISS 1.jpg | Modules/FILTERS/M522/19xx - 522-02-001 - EQUALIZER MODULE SCHEMATIC - ISS 3.jpg",
+    "beat": 14,
+    "start": 934.367,
+    "label": "M522"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460/1976 - 460-01-003 - INPUT MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 2.jpg | Modules/INPUT-PRE-AMPS/M460/1980 - 460-01-010 - INPUT MODULE FUNCTIONAL DIAGRAM - DRN VINCE - ISS 1.jpg",
+    "beat": 15,
+    "start": 969.233,
+    "label": "M460"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460/1985 - 460-03-032 - SWITCH MTG. SPLINT BRKT - DRN DRG - ENG PA - ISS 2.jpg | Modules/INPUT-PRE-AMPS/M460/19xx - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM - ISS 1.jpg | Modules/INPUT-PRE-AMPS/M460/19xx - 460-02-028 - INPUT MODULE SCHEMATIC (SHEET 2 OF 2) - ISS 1 (2).jpg",
+    "beat": 16,
+    "start": 1028.833,
+    "label": "M460"
+   }
+  ],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "12:55.4 → 18:38.2; 35 added, 52 removed, 59 changed, 2 moved, 4 chapters rewritten, V2 22 changes",
+ "at": "2026-10-20 23:24:17",
+ "stamp": "20261020-232417"
+}

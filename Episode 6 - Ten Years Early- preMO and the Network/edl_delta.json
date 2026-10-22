@@ -1,0 +1,209 @@
+{
+ "duration": [
+  828.4,
+  828.4
+ ],
+ "added": [
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+   "n": 5,
+   "beat": 1,
+   "kind": "pic",
+   "label": "preMO-A1 · Running on the bench, September 2021 · 2021|54",
+   "start": 32.267
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - console bay and AMS8 banner - IMG_5542.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "pic",
+   "label": "The Ward-Beck shop: the AMS8 banner over the console bay",
+   "start": 109.267
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - flat files under the AMS8 banner - IMG_5564.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "pic",
+   "label": "The drawing files under the AMS8 banner",
+   "start": 125.267
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg+",
+   "n": 19,
+   "beat": 4,
+   "kind": "pic",
+   "label": "preMO-A1 on the network · 2021|54",
+   "start": 233.4
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - demo room - IMG_5755.jpg",
+   "n": 42,
+   "beat": 11,
+   "kind": "pic",
+   "label": "The Ward-Beck demo room",
+   "start": 690.1
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - demo room 2 - IMG_5757.jpg",
+   "n": 43,
+   "beat": 11,
+   "kind": "pic",
+   "label": "The demo room: racks, monitors and a turntable",
+   "start": 716.367
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - assembly benches - IMG_5595.jpg",
+   "n": 45,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The assembly benches",
+   "start": 752.667
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - assembly benches 2 - IMG_5615.jpg",
+   "n": 46,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The assembly benches",
+   "start": 762.7
+  },
+  {
+   "id": "PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - visitors on the shop floor - IMG_5761.jpg",
+   "n": 47,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Visitors on the shop floor",
+   "start": 772.7
+  },
+  {
+   "id": "PHOTOS/Photos/20xx - PHOTO - Console wrapped in a moving blanket - IMG_1900.jpg",
+   "n": 48,
+   "beat": 12,
+   "kind": "pic",
+   "label": "A Ward-Beck console, wrapped for the move",
+   "start": 782.7
+  },
+  {
+   "id": "PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg",
+   "n": 49,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The archive, on a Ward-Beck box · 2022|55",
+   "start": 792.7
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "id": "DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+   "n": 3,
+   "label": "NAB 2017 rack: AMS2 and PoE switch",
+   "fields": {
+    "dur": [
+     12.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "n": 4,
+   "label": "preMO-A1",
+   "fields": {
+    "dur": [
+     18.83,
+     10.27
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The first network products",
+   "n": 9,
+   "label": "The first network products",
+   "fields": {
+    "dur": [
+     12.67,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "n": 11,
+   "label": "32ME-N information sheet",
+   "fields": {
+    "dur": [
+     19.67,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:PreMO-A1: the microphone on the network",
+   "n": 17,
+   "label": "PreMO-A1: the microphone on the network",
+   "fields": {
+    "dur": [
+     35.0,
+     23.33
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "n": 18,
+   "label": "preMO-A1 information sheet",
+   "fields": {
+    "dur": [
+     35.03,
+     23.37
+    ]
+   }
+  },
+  {
+   "id": "card:Ten years early",
+   "n": 41,
+   "label": "Ten years early",
+   "fields": {
+    "dur": [
+     78.87,
+     26.3
+    ]
+   }
+  },
+  {
+   "id": "card:Legacy: built like tanks",
+   "n": 44,
+   "label": "Legacy: built like tanks",
+   "fields": {
+    "dur": [
+     60.07,
+     10.0
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "13:48.4 → 13:48.4; 11 added, 0 removed, 8 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-21 00:40:52",
+ "stamp": "20261021-004052"
+}

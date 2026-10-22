@@ -1,0 +1,55 @@
+{
+ "duration": [
+  938.167,
+  938.167
+ ],
+ "added": [
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_016 - crop.jpg",
+   "n": 51,
+   "beat": 8,
+   "kind": "pic",
+   "label": "The WBS R2200 radio console",
+   "start": 492.767
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "id": "card:The R-series",
+   "n": 50,
+   "label": "The R-series",
+   "fields": {
+    "dur": [
+     10.63,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/Models/R1400/19xx - 1400-04-003 - RADIO CONSOLE DESK CUTOUT DETAIL - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 52,
+   "label": "R1400 radio console desk cut-out, drawn by Gerry E. Bell",
+   "fields": {
+    "dur": [
+     12.53,
+     8.17
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "15:38.2 → 15:38.2; 1 added, 0 removed, 2 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-20 23:25:33",
+ "stamp": "20261020-232533"
+}

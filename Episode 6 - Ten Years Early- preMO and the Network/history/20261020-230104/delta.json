@@ -1,0 +1,130 @@
+{
+ "duration": [
+  784.733,
+  813.433
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "card:PreMO-A1: the microphone on the network",
+   "n": 14,
+   "label": "PreMO-A1: the microphone on the network",
+   "fields": {
+    "dur": [
+     35.0,
+     31.6
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "n": 15,
+   "label": "preMO-A1 information sheet",
+   "fields": {
+    "dur": [
+     35.03,
+     31.6
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the preMO-A1",
+   "n": 16,
+   "label": "Inside the preMO-A1",
+   "fields": {
+    "dur": [
+     87.83,
+     87.93
+    ]
+   }
+  },
+  {
+   "id": "card:Why the preamp belongs at the microphone",
+   "n": 17,
+   "label": "Why the preamp belongs at the microphone",
+   "fields": {
+    "dur": [
+     59.0,
+     51.07
+    ]
+   }
+  },
+  {
+   "id": "card:From turret to touch switch",
+   "n": 22,
+   "label": "From turret to touch switch",
+   "fields": {
+    "dur": [
+     8.93,
+     8.83
+    ]
+   }
+  },
+  {
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "n": 35,
+   "label": "RTO-144, rev 10",
+   "fields": {
+    "dur": [
+     8.0,
+     24.1
+    ]
+   }
+  },
+  {
+   "id": "card:Ten years early",
+   "n": 36,
+   "label": "Ten years early",
+   "fields": {
+    "dur": [
+     62.0,
+     78.87
+    ]
+   }
+  },
+  {
+   "id": "card:Legacy: built like tanks",
+   "n": 37,
+   "label": "Legacy: built like tanks",
+   "fields": {
+    "dur": [
+     49.53,
+     60.07
+    ]
+   }
+  },
+  {
+   "id": "card:End card",
+   "n": 38,
+   "label": "End card",
+   "fields": {
+    "dur": [
+     12.77,
+     12.83
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 39,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     12.73,
+     12.83
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "13:04.7 → 13:33.4; 0 added, 0 removed, 10 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-20 23:01:04",
+ "stamp": "20261020-230104"
+}

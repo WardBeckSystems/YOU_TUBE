@@ -1,0 +1,1 @@
+Four pairs need four names you can say across a room. On the QTP patchbay drawing they are sun, sky, grass and earth, each with a top and a bottom, a plus and a minus. Orange, blue, green and brown: the colours of the cable's own pairs, so an engineer can trace a signal without a pinout card.

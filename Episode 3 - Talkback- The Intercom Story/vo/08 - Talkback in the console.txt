@@ -1,0 +1,1 @@
+Intercom moved into the consoles too. The M494 remote line talkback module has controls for air, assign, line and talk. The M529 communication module put talkback inside the ST consoles of the eighties.

@@ -1,0 +1,633 @@
+TITLE: Episode 2.3 - The Needle That Falls
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:09:26 01:00:00:00 01:00:09:26
+* FROM CLIP NAME: 001-9514491db05e6dd8.mp4
+* COMMENT: The Needle That Falls
+
+002  AX       V     C        00:00:09:26 00:00:09:26 01:00:09:26 01:00:09:26
+002  AX       V     D    060 00:00:00:00 00:00:09:27 01:00:09:26 01:00:19:23
+* FROM CLIP NAME: 001-9514491db05e6dd8.mp4
+* TO CLIP NAME: 002-06a782e77e4ad840.mp4
+* COMMENT: The needle that falls
+
+003  AX       V     C        00:00:09:27 00:00:09:27 01:00:19:23 01:00:19:23
+003  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:19:23 01:00:23:23
+* FROM CLIP NAME: 002-06a782e77e4ad840.mp4
+* TO CLIP NAME: 003-3b038b21943729b8.mp4
+* COMMENT: M466 compressor-limiter and M467 noise gate and meter, side by side, 1976|9
+
+004  AX       V     C        00:00:04:00 00:00:04:00 01:00:23:23 01:00:23:23
+004  AX       V     D    060 00:00:00:00 00:00:05:15 01:00:23:23 01:00:29:08
+* FROM CLIP NAME: 003-3b038b21943729b8.mp4
+* TO CLIP NAME: 004-47bb24cbca136525.mp4
+* COMMENT: M466: from the drawing to the module
+
+005  AX       V     C        00:00:05:15 00:00:05:15 01:00:29:08 01:00:29:08
+005  AX       V     D    060 00:00:00:00 00:00:06:00 01:00:29:08 01:00:35:08
+* FROM CLIP NAME: 004-47bb24cbca136525.mp4
+* TO CLIP NAME: 005-8be0c07279913bdf.mp4
+* COMMENT: M466 · 466-02-003 · Compressor Meter Module Schematic · Drn Geb · Iss 1 · 1976|9
+
+006  AX       V     C        00:00:06:00 00:00:06:00 01:00:35:08 01:00:35:08
+006  AX       V     D    060 00:00:00:00 00:00:05:15 01:00:35:08 01:00:40:23
+* FROM CLIP NAME: 005-8be0c07279913bdf.mp4
+* TO CLIP NAME: 006-858b13487e0ce077.mp4
+* COMMENT: M466 · M467
+
+007  AX       V     C        00:00:05:15 00:00:05:15 01:00:40:23 01:00:40:23
+007  AX       V     D    060 00:00:00:00 00:00:09:19 01:00:40:23 01:00:50:12
+* FROM CLIP NAME: 006-858b13487e0ce077.mp4
+* TO CLIP NAME: 007-ba75c4109f5bcd38.mp4
+* COMMENT: Why broadcasters squeeze
+
+008  AX       V     C        00:00:09:19 00:00:09:19 01:00:50:12 01:00:50:12
+008  AX       V     D    060 00:00:00:00 00:00:09:18 01:00:50:12 01:01:00:00
+* FROM CLIP NAME: 007-ba75c4109f5bcd38.mp4
+* TO CLIP NAME: 008-4d3c972d7603df7c.mp4
+* COMMENT: M466 · 466-02-003 · M466M Compressor Meter Module Schematic · Drn Geb · Iss 1 · 1976|9
+
+009  AX       V     C        00:00:09:18 00:00:09:18 01:01:00:00 01:01:00:00
+009  AX       V     D    060 00:00:00:00 00:00:09:19 01:01:00:00 01:01:09:19
+* FROM CLIP NAME: 008-4d3c972d7603df7c.mp4
+* TO CLIP NAME: 009-fce515208069a339.mp4
+* COMMENT: M467 · module · m467 noise gate and meter module 004 · 1976|9
+
+010  AX       V     C        00:00:09:19 00:00:09:19 01:01:09:19 01:01:09:19
+010  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:09:19 01:01:13:19
+* FROM CLIP NAME: 009-fce515208069a339.mp4
+* TO CLIP NAME: 010-a886b7a22609717c.mp4
+* COMMENT: M406 manual, 1968|1: 'The object of a compressor is to reduce the dynamic range…'
+
+011  AX       V     C        00:00:04:00 00:00:04:00 01:01:13:19 01:01:13:19
+011  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:13:19 01:01:17:19
+* FROM CLIP NAME: 010-a886b7a22609717c.mp4
+* TO CLIP NAME: 011-10835e22472f6dc3.mp4
+* COMMENT: M406 · P2 · 1968|1
+
+012  AX       V     C        00:00:04:00 00:00:04:00 01:01:17:19 01:01:17:19
+012  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:17:19 01:01:21:19
+* FROM CLIP NAME: 011-10835e22472f6dc3.mp4
+* TO CLIP NAME: 012-b547e8087a006e9c.mp4
+* COMMENT: M406 · P3 · 1968|1
+
+013  AX       V     C        00:00:04:00 00:00:04:00 01:01:21:19 01:01:21:19
+013  AX       V     D    060 00:00:00:00 00:00:03:15 01:01:21:19 01:01:25:04
+* FROM CLIP NAME: 012-b547e8087a006e9c.mp4
+* TO CLIP NAME: 013-d32dce451bac58f2.mp4
+* COMMENT: 1968: the M406 at CFTO
+
+014  AX       V     C        00:00:03:15 00:00:03:15 01:01:25:04 01:01:25:04
+014  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:25:04 01:01:29:04
+* FROM CLIP NAME: 013-d32dce451bac58f2.mp4
+* TO CLIP NAME: 014-58939900a1d567a2.mp4
+* COMMENT: M406 manual, 1968|1: 'Property of CFTO-TV Eng. Dept. Do not remove'
+
+015  AX       V     C        00:00:04:00 00:00:04:00 01:01:29:04 01:01:29:04
+015  AX       V     D    060 00:00:00:00 00:00:06:00 01:01:29:04 01:01:35:04
+* FROM CLIP NAME: 014-58939900a1d567a2.mp4
+* TO CLIP NAME: 015-7f1ac5edb06c4a50.mp4
+* COMMENT: B 406-02-001, M406 compressor schematic, July 1968|1
+
+016  AX       V     C        00:00:06:00 00:00:06:00 01:01:35:04 01:01:35:04
+016  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:35:04 01:01:39:04
+* FROM CLIP NAME: 015-7f1ac5edb06c4a50.mp4
+* TO CLIP NAME: 016-eda24cf9643d4b72.mp4
+* COMMENT: M406 · 406-09-001 · Compressor Package Outline · Drn C.S. O'Connell · 1968|1
+
+017  AX       V     C        00:00:04:00 00:00:04:00 01:01:39:04 01:01:39:04
+017  AX       V     D    060 00:00:00:00 00:00:17:23 01:01:39:04 01:01:56:27
+* FROM CLIP NAME: 016-eda24cf9643d4b72.mp4
+* TO CLIP NAME: 017-a8e143c39ab9a173.mp4
+* COMMENT: 1972|5 ad: CFTO-TV and CHAN-TV console 'with comprehensive equalizer, compressor'
+
+018  AX       V     C        00:00:17:23 00:00:17:23 01:01:56:27 01:01:56:27
+018  AX       V     D    060 00:00:00:00 00:00:20:04 01:01:56:27 01:02:17:01
+* FROM CLIP NAME: 017-a8e143c39ab9a173.mp4
+* TO CLIP NAME: 018-6251009e95647955.mp4
+* COMMENT: A compressor the size of a fader
+
+019  AX       V     C        00:00:20:04 00:00:20:04 01:02:17:01 01:02:17:01
+019  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:17:01 01:02:21:01
+* FROM CLIP NAME: 018-6251009e95647955.mp4
+* TO CLIP NAME: 019-a2acde5f2993ab07.mp4
+* COMMENT: Rodger Beck, 'A Unique Compressor Limiter', page 6: the conclusion
+
+020  AX       V     C        00:00:04:00 00:00:04:00 01:02:21:01 01:02:21:01
+020  AX       V     D    060 00:00:00:00 00:00:05:15 01:02:21:01 01:02:26:16
+* FROM CLIP NAME: 019-a2acde5f2993ab07.mp4
+* TO CLIP NAME: 020-359471198bb69539.mp4
+* COMMENT: M406B: from the drawing to the module
+
+021  AX       V     C        00:00:05:15 00:00:05:15 01:02:26:16 01:02:26:16
+021  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:26:16 01:02:30:16
+* FROM CLIP NAME: 020-359471198bb69539.mp4
+* TO CLIP NAME: 021-38117bca7dd1b36e.mp4
+* COMMENT: Four M406B compressors in a frame
+
+022  AX       V     C        00:00:04:00 00:00:04:00 01:02:30:16 01:02:30:16
+022  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:30:16 01:02:34:16
+* FROM CLIP NAME: 021-38117bca7dd1b36e.mp4
+* TO CLIP NAME: 022-92f4b10499f54a59.mp4
+* COMMENT: M406B · B 406-02--13 · Compressor Schematic Ceiling Control Modified · Iss 2 · 1968|1
+
+023  AX       V     C        00:00:04:00 00:00:04:00 01:02:34:16 01:02:34:16
+023  AX       V     D    060 00:00:00:00 00:00:05:15 01:02:34:16 01:02:40:01
+* FROM CLIP NAME: 022-92f4b10499f54a59.mp4
+* TO CLIP NAME: 023-8ff0aec69ca2aed5.mp4
+* COMMENT: M406B
+
+024  AX       V     C        00:00:05:15 00:00:05:15 01:02:40:01 01:02:40:01
+024  AX       V     D    060 00:00:00:00 00:00:08:18 01:02:40:01 01:02:48:19
+* FROM CLIP NAME: 023-8ff0aec69ca2aed5.mp4
+* TO CLIP NAME: 024-e0edcf32bcc42b72.mp4
+* COMMENT: Threshold, ratio, attack and release
+
+025  AX       V     C        00:00:08:18 00:00:08:18 01:02:48:19 01:02:48:19
+025  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:48:19 01:02:52:19
+* FROM CLIP NAME: 024-e0edcf32bcc42b72.mp4
+* TO CLIP NAME: 025-d704f3d6908fd7a6.mp4
+* COMMENT: M406B technical data, 1969|2: ratios, 25 dB range, attack and recovery
+
+026  AX       V     C        00:00:04:00 00:00:04:00 01:02:52:19 01:02:52:19
+026  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:52:19 01:02:56:19
+* FROM CLIP NAME: 025-d704f3d6908fd7a6.mp4
+* TO CLIP NAME: 026-8a4a2fd1d4505d75.mp4
+* COMMENT: M406 operating procedure: set up 'about a point of reference up the slope of compression'
+
+027  AX       V     C        00:00:04:00 00:00:04:00 01:02:56:19 01:02:56:19
+027  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:56:19 01:03:00:19
+* FROM CLIP NAME: 026-8a4a2fd1d4505d75.mp4
+* TO CLIP NAME: 027-e043bc01f6f7b66f.mp4
+* COMMENT: M406B · P3 · 1969|2
+
+028  AX       V     C        00:00:04:00 00:00:04:00 01:03:00:19 01:03:00:19
+028  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:00:19 01:03:04:19
+* FROM CLIP NAME: 027-e043bc01f6f7b66f.mp4
+* TO CLIP NAME: 028-396656f2ca786dde.mp4
+* COMMENT: M406B · P6 · 1969|2
+
+029  AX       V     C        00:00:04:00 00:00:04:00 01:03:04:19 01:03:04:19
+029  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:04:19 01:03:08:19
+* FROM CLIP NAME: 028-396656f2ca786dde.mp4
+* TO CLIP NAME: 029-f1a07d8e46d99c69.mp4
+* COMMENT: M406B · P7 · 1969|2
+
+030  AX       V     C        00:00:04:00 00:00:04:00 01:03:08:19 01:03:08:19
+030  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:08:19 01:03:12:19
+* FROM CLIP NAME: 029-f1a07d8e46d99c69.mp4
+* TO CLIP NAME: 030-6dcbf43685d363af.mp4
+* COMMENT: M406B · P8 · 1969|2
+
+031  AX       V     C        00:00:04:00 00:00:04:00 01:03:12:19 01:03:12:19
+031  AX       V     D    060 00:00:00:00 00:00:05:15 01:03:12:19 01:03:18:04
+* FROM CLIP NAME: 030-6dcbf43685d363af.mp4
+* TO CLIP NAME: 031-93fc274f0a554821.mp4
+* COMMENT: M406B
+
+032  AX       V     C        00:00:05:15 00:00:05:15 01:03:18:04 01:03:18:04
+032  AX       V     D    060 00:00:00:00 00:00:07:29 01:03:18:04 01:03:26:03
+* FROM CLIP NAME: 031-93fc274f0a554821.mp4
+* TO CLIP NAME: 032-6eb2e5caed4642e4.mp4
+* COMMENT: M406B · Schematic Ceiling Control Modified · 1969|2
+
+033  AX       V     C        00:00:07:29 00:00:07:29 01:03:26:03 01:03:26:03
+033  AX       V     D    060 00:00:00:00 00:00:11:26 01:03:26:03 01:03:37:29
+* FROM CLIP NAME: 032-6eb2e5caed4642e4.mp4
+* TO CLIP NAME: 033-4bfbaad95f851ea0.mp4
+* COMMENT: The first de-esser
+
+034  AX       V     C        00:00:11:26 00:00:11:26 01:03:37:29 01:03:37:29
+034  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:37:29 01:03:41:29
+* FROM CLIP NAME: 033-4bfbaad95f851ea0.mp4
+* TO CLIP NAME: 034-9a013199cb9be3af.mp4
+* COMMENT: M406B operation: the DE-ESS control, 0 to 8 dB
+
+035  AX       V     C        00:00:04:00 00:00:04:00 01:03:41:29 01:03:41:29
+035  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:41:29 01:03:45:29
+* FROM CLIP NAME: 034-9a013199cb9be3af.mp4
+* TO CLIP NAME: 035-7a0c3ec330f7469c.mp4
+* COMMENT: M406 comp/lim/de-esser, a technician's redrawn schematic (W-B406), showing the de-ess switch
+
+036  AX       V     C        00:00:04:00 00:00:04:00 01:03:45:29 01:03:45:29
+036  AX       V     D    060 00:00:00:00 00:00:06:00 01:03:45:29 01:03:51:29
+* FROM CLIP NAME: 035-7a0c3ec330f7469c.mp4
+* TO CLIP NAME: 036-b1ea34769ec42b57.mp4
+* COMMENT: M406 · 406-02-010 · M406B Compressor Schematic · Drn Djg · Iss 5 · 1969|2
+
+037  AX       V     C        00:00:06:00 00:00:06:00 01:03:51:29 01:03:51:29
+037  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:51:29 01:03:55:29
+* FROM CLIP NAME: 036-b1ea34769ec42b57.mp4
+* TO CLIP NAME: 037-09f0518e338c61d7.mp4
+* COMMENT: M406B · WBSps.ca · Part 1 · 1969|2
+
+038  AX       V     C        00:00:04:00 00:00:04:00 01:03:55:29 01:03:55:29
+038  AX       V     D    060 00:00:00:00 00:00:06:00 01:03:55:29 01:04:01:29
+* FROM CLIP NAME: 037-09f0518e338c61d7.mp4
+* TO CLIP NAME: 038-936e2607cb7077e0.mp4
+* COMMENT: M406 · 406-02-013 · M406B Compressor Schematic Ceiling Control Modified · Drn Djg · Iss 2 · 1969|2
+
+039  AX       V     C        00:00:06:00 00:00:06:00 01:04:01:29 01:04:01:29
+039  AX       V     D    060 00:00:00:00 00:00:04:15 01:04:01:29 01:04:06:14
+* FROM CLIP NAME: 038-936e2607cb7077e0.mp4
+* TO CLIP NAME: 039-b4fcdde9ddea7773.mp4
+* COMMENT: Gain reduction you can see
+
+040  AX       V     C        00:00:04:15 00:00:04:15 01:04:06:14 01:04:06:14
+040  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:06:14 01:04:10:14
+* FROM CLIP NAME: 039-b4fcdde9ddea7773.mp4
+* TO CLIP NAME: 040-a0ea5bbb2af2cb1b.mp4
+* COMMENT: US price schedule, 1 May 1975|8: M406B $435, 'Edgewise gain reduction meter for M406B' $50
+
+041  AX       V     C        00:00:04:00 00:00:04:00 01:04:10:14 01:04:10:14
+041  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:10:14 01:04:14:14
+* FROM CLIP NAME: 040-a0ea5bbb2af2cb1b.mp4
+* TO CLIP NAME: 041-fd29737f5e2877e1.mp4
+* COMMENT: M406 · Sel Recovery Meter Cal · 1969|2
+
+042  AX       V     C        00:00:04:00 00:00:04:00 01:04:14:14 01:04:14:14
+042  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:14:14 01:04:18:14
+* FROM CLIP NAME: 041-fd29737f5e2877e1.mp4
+* TO CLIP NAME: 042-1ec91340e877c971.mp4
+* COMMENT: M406B · Schematic and layout · 1969|2
+
+043  AX       V     C        00:00:04:00 00:00:04:00 01:04:18:14 01:04:18:14
+043  AX       V     D    060 00:00:00:00 00:00:05:23 01:04:18:14 01:04:24:07
+* FROM CLIP NAME: 042-1ec91340e877c971.mp4
+* TO CLIP NAME: 043-dbe5206b669bfcc1.mp4
+* COMMENT: M466M · module · m466m meter 002 · 1976|9
+
+044  AX       V     C        00:00:05:23 00:00:05:23 01:04:24:07 01:04:24:07
+044  AX       V     D    060 00:00:00:00 00:00:08:27 01:04:24:07 01:04:33:04
+* FROM CLIP NAME: 043-dbe5206b669bfcc1.mp4
+* TO CLIP NAME: 044-644b9195288b3abf.mp4
+* COMMENT: M466 · 8-109-06-005 · Out Put Amplifier Component Layout · 1976|9
+
+045  AX       V     C        00:00:08:27 00:00:08:27 01:04:33:04 01:04:33:04
+045  AX       V     D    060 00:00:00:00 00:00:08:26 01:04:33:04 01:04:42:00
+* FROM CLIP NAME: 044-644b9195288b3abf.mp4
+* TO CLIP NAME: 045-d3cf98e2c4d701ce.mp4
+* COMMENT: M467 · module · m467 noise gate and meter module 005 · 1976|9
+
+046  AX       V     C        00:00:08:26 00:00:08:26 01:04:42:00 01:04:42:00
+046  AX       V     D    060 00:00:00:00 00:00:05:08 01:04:42:00 01:04:47:08
+* FROM CLIP NAME: 045-d3cf98e2c4d701ce.mp4
+* TO CLIP NAME: 046-013e9e429374fd8a.mp4
+* COMMENT: 1976: the M466
+
+047  AX       V     C        00:00:05:08 00:00:05:08 01:04:47:08 01:04:47:08
+047  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:47:08 01:04:51:08
+* FROM CLIP NAME: 046-013e9e429374fd8a.mp4
+* TO CLIP NAME: 047-48555bb266ee5f86.mp4
+* COMMENT: 466-04-002, M466 front panel, redrawn 10/1977|10
+
+048  AX       V     C        00:00:04:00 00:00:04:00 01:04:51:08 01:04:51:08
+048  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:51:08 01:04:55:08
+* FROM CLIP NAME: 047-48555bb266ee5f86.mp4
+* TO CLIP NAME: 048-7e8a1515a44ab32e.mp4
+* COMMENT: A pair of M466 compressor-limiters
+
+049  AX       V     C        00:00:04:00 00:00:04:00 01:04:55:08 01:04:55:08
+049  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:55:08 01:04:59:08
+* FROM CLIP NAME: 048-7e8a1515a44ab32e.mp4
+* TO CLIP NAME: 049-1afabfd9efb2cb2e.mp4
+* COMMENT: M466 · Img_4630 · 1976|9
+
+050  AX       V     C        00:00:04:00 00:00:04:00 01:04:59:08 01:04:59:08
+050  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:59:08 01:05:03:08
+* FROM CLIP NAME: 049-1afabfd9efb2cb2e.mp4
+* TO CLIP NAME: 050-fdadeddecdc1bb32.mp4
+* COMMENT: M466 · module · m466 compressor 006 · 1976|9
+
+051  AX       V     C        00:00:04:00 00:00:04:00 01:05:03:08 01:05:03:08
+051  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:03:08 01:05:07:08
+* FROM CLIP NAME: 050-fdadeddecdc1bb32.mp4
+* TO CLIP NAME: 051-74eb97261504e5a2.mp4
+* COMMENT: M466 · module · m466 compressor 007 · 1976|9
+
+052  AX       V     C        00:00:04:00 00:00:04:00 01:05:07:08 01:05:07:08
+052  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:07:08 01:05:11:08
+* FROM CLIP NAME: 051-74eb97261504e5a2.mp4
+* TO CLIP NAME: 052-91593242d7147ca0.mp4
+* COMMENT: M466 · module · m466 compressor 008 · 1976|9
+
+053  AX       V     C        00:00:04:00 00:00:04:00 01:05:11:08 01:05:11:08
+053  AX       V     D    060 00:00:00:00 00:00:16:19 01:05:11:08 01:05:27:27
+* FROM CLIP NAME: 052-91593242d7147ca0.mp4
+* TO CLIP NAME: 053-a7b5ec7aa6c10a2d.mp4
+* COMMENT: M466
+
+054  AX       V     C        00:00:16:19 00:00:16:19 01:05:27:27 01:05:27:27
+054  AX       V     D    060 00:00:00:00 00:00:03:15 01:05:27:27 01:05:31:12
+* FROM CLIP NAME: 053-a7b5ec7aa6c10a2d.mp4
+* TO CLIP NAME: 054-f93802dfc1e0fdad.mp4
+* COMMENT: How the M466 turns the gain down
+
+055  AX       V     C        00:00:03:15 00:00:03:15 01:05:31:12 01:05:31:12
+055  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:31:12 01:05:35:12
+* FROM CLIP NAME: 054-f93802dfc1e0fdad.mp4
+* TO CLIP NAME: 055-315a61bd62db88ff.mp4
+* COMMENT: M466 compressor transfer characteristics: four slopes, make-up gain up to +16
+
+056  AX       V     C        00:00:04:00 00:00:04:00 01:05:35:12 01:05:35:12
+056  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:35:12 01:05:39:12
+* FROM CLIP NAME: 055-315a61bd62db88ff.mp4
+* TO CLIP NAME: 056-bd713a752aeef655.mp4
+* COMMENT: M466 · 6-106-06-001 · 6-106 Compressor Control Amplifier Component Layout · Drn Mrw · Iss 5 · 1976|9
+
+057  AX       V     C        00:00:04:00 00:00:04:00 01:05:39:12 01:05:39:12
+057  AX       V     D    060 00:00:00:00 00:00:06:00 01:05:39:12 01:05:45:12
+* FROM CLIP NAME: 056-bd713a752aeef655.mp4
+* TO CLIP NAME: 057-4ca5b5d7ec15f5ae.mp4
+* COMMENT: M466 · 6-106-02-001 · Compressor Control Amplifier Schematic · 1976|9
+
+058  AX       V     C        00:00:06:00 00:00:06:00 01:05:45:12 01:05:45:12
+058  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:45:12 01:05:49:12
+* FROM CLIP NAME: 057-4ca5b5d7ec15f5ae.mp4
+* TO CLIP NAME: 058-617e66a23a22d83a.mp4
+* COMMENT: M466 · 6-106-06-001 · Fimish Compressor Control Amplifier Component Layout · 1976|9
+
+059  AX       V     C        00:00:04:00 00:00:04:00 01:05:49:12 01:05:49:12
+059  AX       V     D    060 00:00:00:00 00:00:06:00 01:05:49:12 01:05:55:12
+* FROM CLIP NAME: 058-617e66a23a22d83a.mp4
+* TO CLIP NAME: 059-25b71761971197d8.mp4
+* COMMENT: M466 · 466-01-001 · M466C Limiter · Compressor Module Functional Diagram · Drn Db · Eng Rkb · Iss 2 · 1977|10
+
+060  AX       V     C        00:00:06:00 00:00:06:00 01:05:55:12 01:05:55:12
+060  AX       V     D    060 00:00:00:00 00:00:05:15 01:05:55:12 01:06:00:27
+* FROM CLIP NAME: 059-25b71761971197d8.mp4
+* TO CLIP NAME: 060-ca6280e560d871ae.mp4
+* COMMENT: M466
+
+061  AX       V     C        00:00:05:15 00:00:05:15 01:06:00:27 01:06:00:27
+061  AX       V     D    060 00:00:00:00 00:00:14:24 01:06:00:27 01:06:15:21
+* FROM CLIP NAME: 060-ca6280e560d871ae.mp4
+* TO CLIP NAME: 061-86b7d4f47de5ed08.mp4
+* COMMENT: B 6-106-02-001, compressor control amplifier schematic, July 1976|9
+
+062  AX       V     C        00:00:14:24 00:00:14:24 01:06:15:21 01:06:15:21
+062  AX       V     D    060 00:00:00:00 00:00:03:15 01:06:15:21 01:06:19:06
+* FROM CLIP NAME: 061-86b7d4f47de5ed08.mp4
+* TO CLIP NAME: 062-5b2ddee723339954.mp4
+* COMMENT: De-essing, the M466 way
+
+063  AX       V     C        00:00:03:15 00:00:03:15 01:06:19:06 01:06:19:06
+063  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:19:06 01:06:23:06
+* FROM CLIP NAME: 062-5b2ddee723339954.mp4
+* TO CLIP NAME: 063-629ad5cd93f7747c.mp4
+* COMMENT: M466 circuit description: 'DE-ESS Control'
+
+064  AX       V     C        00:00:04:00 00:00:04:00 01:06:23:06 01:06:23:06
+064  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:23:06 01:06:27:06
+* FROM CLIP NAME: 063-629ad5cd93f7747c.mp4
+* TO CLIP NAME: 064-b7bd2bed3f0b7972.mp4
+* COMMENT: M466 operating instructions: sibilance 'predominant in the 1 kHz to 6 kHz range'
+
+065  AX       V     C        00:00:04:00 00:00:04:00 01:06:27:06 01:06:27:06
+065  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:27:06 01:06:31:06
+* FROM CLIP NAME: 064-b7bd2bed3f0b7972.mp4
+* TO CLIP NAME: 065-83c0b6c7cd1ab28a.mp4
+* COMMENT: M466 · P07 · 2-1 · 1976|9
+
+066  AX       V     C        00:00:04:00 00:00:04:00 01:06:31:06 01:06:31:06
+066  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:31:06 01:06:35:06
+* FROM CLIP NAME: 065-83c0b6c7cd1ab28a.mp4
+* TO CLIP NAME: 066-d51d27a56cac500e.mp4
+* COMMENT: M466 · P09 · 2-3 · 1976|9
+
+067  AX       V     C        00:00:04:00 00:00:04:00 01:06:35:06 01:06:35:06
+067  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:35:06 01:06:39:06
+* FROM CLIP NAME: 066-d51d27a56cac500e.mp4
+* TO CLIP NAME: 067-986aab7fc9cdd4c2.mp4
+* COMMENT: M466 · P11 · 3-2 · 1976|9
+
+068  AX       V     C        00:00:04:00 00:00:04:00 01:06:39:06 01:06:39:06
+068  AX       V     D    060 00:00:00:00 00:00:15:13 01:06:39:06 01:06:54:19
+* FROM CLIP NAME: 067-986aab7fc9cdd4c2.mp4
+* TO CLIP NAME: 068-59a6661153cd50c9.mp4
+* COMMENT: M466
+
+069  AX       V     C        00:00:15:13 00:00:15:13 01:06:54:19 01:06:54:19
+069  AX       V     D    060 00:00:00:00 00:00:03:15 01:06:54:19 01:06:58:04
+* FROM CLIP NAME: 068-59a6661153cd50c9.mp4
+* TO CLIP NAME: 069-c7624f342e341df7.mp4
+* COMMENT: The vertical meter
+
+070  AX       V     C        00:00:03:15 00:00:03:15 01:06:58:04 01:06:58:04
+070  AX       V     D    060 00:00:00:00 00:00:05:15 01:06:58:04 01:07:03:19
+* FROM CLIP NAME: 069-c7624f342e341df7.mp4
+* TO CLIP NAME: 070-59942c6a6c52efe7.mp4
+* COMMENT: M466M: from the drawing to the module
+
+071  AX       V     C        00:00:05:15 00:00:05:15 01:07:03:19 01:07:03:19
+071  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:03:19 01:07:07:19
+* FROM CLIP NAME: 070-59942c6a6c52efe7.mp4
+* TO CLIP NAME: 071-dacc46f4651721a2.mp4
+* COMMENT: M466M compressor meter module, 1976|9
+
+072  AX       V     C        00:00:04:00 00:00:04:00 01:07:07:19 01:07:07:19
+072  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:07:19 01:07:11:19
+* FROM CLIP NAME: 071-dacc46f4651721a2.mp4
+* TO CLIP NAME: 072-c8e89e588ffd9ca4.mp4
+* COMMENT: '…a 0 VU reading on an external VU meter (approx. 0.6 V)'
+
+073  AX       V     C        00:00:04:00 00:00:04:00 01:07:11:19 01:07:11:19
+073  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:11:19 01:07:15:19
+* FROM CLIP NAME: 072-c8e89e588ffd9ca4.mp4
+* TO CLIP NAME: 073-c174bc9752e4f4d9.mp4
+* COMMENT: M466M · Bus Stereo Tie Nqie For Component Layout See · 1976|9
+
+074  AX       V     C        00:00:04:00 00:00:04:00 01:07:15:19 01:07:15:19
+074  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:15:19 01:07:19:19
+* FROM CLIP NAME: 073-c174bc9752e4f4d9.mp4
+* TO CLIP NAME: 074-9cf60c89c03d6fe5.mp4
+* COMMENT: M466M · Component Layout · 1976|9
+
+075  AX       V     C        00:00:04:00 00:00:04:00 01:07:19:19 01:07:19:19
+075  AX       V     D    060 00:00:00:00 00:00:05:15 01:07:19:19 01:07:25:04
+* FROM CLIP NAME: 074-9cf60c89c03d6fe5.mp4
+* TO CLIP NAME: 075-370522bdd146456a.mp4
+* COMMENT: M466 · M466M · M467
+
+076  AX       V     C        00:00:05:15 00:00:05:15 01:07:25:04 01:07:25:04
+076  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:25:04 01:07:29:04
+* FROM CLIP NAME: 075-370522bdd146456a.mp4
+* TO CLIP NAME: 076-0abb1b940cf8c624.mp4
+* COMMENT: The M467's edgewise meter resting at 0 VU beside an M466
+
+077  AX       V     C        00:00:04:00 00:00:04:00 01:07:29:04 01:07:29:04
+077  AX       V     D    060 00:00:00:00 00:00:19:19 01:07:29:04 01:07:48:23
+* FROM CLIP NAME: 076-0abb1b940cf8c624.mp4
+* TO CLIP NAME: 077-d1eddf8ffa39dc78.mp4
+* COMMENT: M467 · module · m467 noise gate and meter module 003 · 1976|9
+
+078  AX       V     C        00:00:19:19 00:00:19:19 01:07:48:23 01:07:48:23
+078  AX       V     D    060 00:00:00:00 00:00:03:15 01:07:48:23 01:07:52:08
+* FROM CLIP NAME: 077-d1eddf8ffa39dc78.mp4
+* TO CLIP NAME: 078-c6680770eb0c0032.mp4
+* COMMENT: The gate beside the meter
+
+079  AX       V     C        00:00:03:15 00:00:03:15 01:07:52:08 01:07:52:08
+079  AX       V     D    060 00:00:00:00 00:00:05:15 01:07:52:08 01:07:57:23
+* FROM CLIP NAME: 078-c6680770eb0c0032.mp4
+* TO CLIP NAME: 079-1ee0bd9510f9baa6.mp4
+* COMMENT: M467: from the drawing to the module
+
+080  AX       V     C        00:00:05:15 00:00:05:15 01:07:57:23 01:07:57:23
+080  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:57:23 01:08:01:23
+* FROM CLIP NAME: 079-1ee0bd9510f9baa6.mp4
+* TO CLIP NAME: 080-e21018cfabe54fbe.mp4
+* COMMENT: M467: meter, comp tie, attenuation, threshold, release
+
+081  AX       V     C        00:00:04:00 00:00:04:00 01:08:01:23 01:08:01:23
+081  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:01:23 01:08:07:23
+* FROM CLIP NAME: 080-e21018cfabe54fbe.mp4
+* TO CLIP NAME: 081-d8227a226bfa6f81.mp4
+* COMMENT: M467 · 467-01-001 · Rzla Functional Diagram · 1976|9
+
+082  AX       V     C        00:00:06:00 00:00:06:00 01:08:07:23 01:08:07:23
+082  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:07:23 01:08:13:23
+* FROM CLIP NAME: 081-d8227a226bfa6f81.mp4
+* TO CLIP NAME: 082-057cc00e7b14fc7e.mp4
+* COMMENT: M467 · 467-02-001 · Noisegate & Meter Module Schematic · Drn Af · Iss 7 · 1977|10
+
+083  AX       V     C        00:00:06:00 00:00:06:00 01:08:13:23 01:08:13:23
+083  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:13:23 01:08:19:23
+* FROM CLIP NAME: 082-057cc00e7b14fc7e.mp4
+* TO CLIP NAME: 083-76d2961551abca93.mp4
+* COMMENT: M467 · 467-02-001 · Unles Otherwst Stid All Reldtott' · 1976|9
+
+084  AX       V     C        00:00:06:00 00:00:06:00 01:08:19:23 01:08:19:23
+084  AX       V     D    060 00:00:00:00 00:00:05:15 01:08:19:23 01:08:25:08
+* FROM CLIP NAME: 083-76d2961551abca93.mp4
+* TO CLIP NAME: 084-16119ff784b8e9bf.mp4
+* COMMENT: M467
+
+085  AX       V     C        00:00:05:15 00:00:05:15 01:08:25:08 01:08:25:08
+085  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:25:08 01:08:31:08
+* FROM CLIP NAME: 084-16119ff784b8e9bf.mp4
+* TO CLIP NAME: 085-8e7b00013573ecb2.mp4
+* COMMENT: B 467-01-001, noise gate and meter module functional diagram, Dec 1976|9
+
+086  AX       V     C        00:00:06:00 00:00:06:00 01:08:31:08 01:08:31:08
+086  AX       V     D    060 00:00:00:00 00:00:03:15 01:08:31:08 01:08:34:23
+* FROM CLIP NAME: 085-8e7b00013573ecb2.mp4
+* TO CLIP NAME: 086-80051b2f6fd4f1e3.mp4
+* COMMENT: Who used them
+
+087  AX       V     C        00:00:03:15 00:00:03:15 01:08:34:23 01:08:34:23
+087  AX       V     D    060 00:00:00:00 00:00:04:00 01:08:34:23 01:08:38:23
+* FROM CLIP NAME: 086-80051b2f6fd4f1e3.mp4
+* TO CLIP NAME: 087-70c73c2c3ed2e03e.mp4
+* COMMENT: ST series brochure, 1985|18: 'M466 Monaural Limiter/Compressor/De-esser'
+
+088  AX       V     C        00:00:04:00 00:00:04:00 01:08:38:23 01:08:38:23
+088  AX       V     D    060 00:00:00:00 00:00:06:18 01:08:38:23 01:08:45:11
+* FROM CLIP NAME: 087-70c73c2c3ed2e03e.mp4
+* TO CLIP NAME: 088-47881c4c4f1444a1.mp4
+* COMMENT: M466
+
+089  AX       V     C        00:00:06:18 00:00:06:18 01:08:45:11 01:08:45:11
+089  AX       V     D    060 00:00:00:00 00:00:16:18 01:08:45:11 01:09:01:29
+* FROM CLIP NAME: 088-47881c4c4f1444a1.mp4
+* TO CLIP NAME: 089-505c7a4c42d9e9e5.mp4
+* COMMENT: L3242 audio console specification: optional M466 and M467
+
+090  AX       V     C        00:00:16:18 00:00:16:18 01:09:01:29 01:09:01:29
+090  AX       V     D    060 00:00:00:00 00:00:16:18 01:09:01:29 01:09:18:17
+* FROM CLIP NAME: 089-505c7a4c42d9e9e5.mp4
+* TO CLIP NAME: 090-407c9aed781e780c.mp4
+* COMMENT: 76045 · 452-02-001 · Swti Component Noie For Schematic See · 1976|9
+
+091  AX       V     C        00:00:16:18 00:00:16:18 01:09:18:17 01:09:18:17
+091  AX       V     D    060 00:00:00:00 00:00:06:00 01:09:18:17 01:09:24:17
+* FROM CLIP NAME: 090-407c9aed781e780c.mp4
+* TO CLIP NAME: 091-a8daf68d3cf320da.mp4
+* COMMENT: Job 93021, TTC evaluation package, 1993|26
+
+092  AX       V     C        00:00:06:00 00:00:06:00 01:09:24:17 01:09:24:17
+092  AX       V     D    060 00:00:00:00 00:00:09:28 01:09:24:17 01:09:34:15
+* FROM CLIP NAME: 091-a8daf68d3cf320da.mp4
+* TO CLIP NAME: 092-f62f393fa37a0272.mp4
+* COMMENT: The 500-series twins: M566 and M567
+
+093  AX       V     C        00:00:09:28 00:00:09:28 01:09:34:15 01:09:34:15
+093  AX       V     D    060 00:00:00:00 00:00:04:00 01:09:34:15 01:09:38:15
+* FROM CLIP NAME: 092-f62f393fa37a0272.mp4
+* TO CLIP NAME: 093-8e64b5c87a4647a3.mp4
+* COMMENT: M467/M567 noise gate and meter module manual, issue 1, Sept 1985|18
+
+094  AX       V     C        00:00:04:00 00:00:04:00 01:09:38:15 01:09:38:15
+094  AX       V     D    060 00:00:00:00 00:00:04:00 01:09:38:15 01:09:42:15
+* FROM CLIP NAME: 093-8e64b5c87a4647a3.mp4
+* TO CLIP NAME: 094-3bb66dbe838a2f4c.mp4
+* COMMENT: M467 · 567 · P002 · 1-1 · 1976|9
+
+095  AX       V     C        00:00:04:00 00:00:04:00 01:09:42:15 01:09:42:15
+095  AX       V     D    060 00:00:00:00 00:00:20:04 01:09:42:15 01:10:02:19
+* FROM CLIP NAME: 094-3bb66dbe838a2f4c.mp4
+* TO CLIP NAME: 095-2ddb9d95b1c2eb27.mp4
+* COMMENT: M467 · 567 · P003 · 1-2 · 1976|9
+
+096  AX       V     C        00:00:20:04 00:00:20:04 01:10:02:19 01:10:02:19
+096  AX       V     D    060 00:00:00:00 00:00:06:00 01:10:02:19 01:10:08:19
+* FROM CLIP NAME: 095-2ddb9d95b1c2eb27.mp4
+* TO CLIP NAME: 096-daf622dc790e9bcd.mp4
+* COMMENT: BIG CFTO TV done · 3642-02-009 · Essing Out Processing Dule Module · 1988|21
+
+097  AX       V     C        00:00:06:00 00:00:06:00 01:10:08:19 01:10:08:19
+097  AX       V     D    060 00:00:00:00 00:00:05:17 01:10:08:19 01:10:14:06
+* FROM CLIP NAME: 096-daf622dc790e9bcd.mp4
+* TO CLIP NAME: 097-19349a82da9b093b.mp4
+* COMMENT: 'Processing modules may be M562 EQ, M564 HP/LP filter, M566 lim/comp., M566M meter, M567 noisegate', 1988|21
+
+098  AX       V     C        00:00:05:17 00:00:05:17 01:10:14:06 01:10:14:06
+098  AX       V     D    060 00:00:00:00 00:00:07:27 01:10:14:06 01:10:22:03
+* FROM CLIP NAME: 097-19349a82da9b093b.mp4
+* TO CLIP NAME: 098-bd08d1800529871b.mp4
+* COMMENT: Close: the sound of control
+
+099  AX       V     C        00:00:07:27 00:00:07:27 01:10:22:03 01:10:22:03
+099  AX       V     D    060 00:00:00:00 00:00:07:26 01:10:22:03 01:10:29:29
+* FROM CLIP NAME: 098-bd08d1800529871b.mp4
+* TO CLIP NAME: 099-e424ab3e66ee0def.mp4
+* COMMENT: M466M · module · m466m meter 003 · 1976|9
+
+100  AX       V     C        00:00:07:26 00:00:07:26 01:10:29:29 01:10:29:29
+100  AX       V     D    060 00:00:00:00 00:00:08:21 01:10:29:29 01:10:38:20
+* FROM CLIP NAME: 099-e424ab3e66ee0def.mp4
+* TO CLIP NAME: 100-8374e20606eb81d3.mp4
+* COMMENT: Rodger Beck, 'A Unique Compressor Limiter', page 5: the chopper technique
+
+101  AX       V     C        00:00:08:21 00:00:08:21 01:10:38:20 01:10:38:20
+101  AX       V     D    060 00:00:00:00 00:00:04:00 01:10:38:20 01:10:42:20
+* FROM CLIP NAME: 100-8374e20606eb81d3.mp4
+* TO CLIP NAME: 101-dfd107c1db909cc9.mp4
+* COMMENT: M8207 audio compressor/limiter data sheet, 1995|28
+
+102  AX       V     C        00:00:04:00 00:00:04:00 01:10:42:20 01:10:42:20
+102  AX       V     D    060 00:00:00:00 00:00:04:00 01:10:42:20 01:10:46:20
+* FROM CLIP NAME: 101-dfd107c1db909cc9.mp4
+* TO CLIP NAME: 102-351957af21cfca35.mp4
+* COMMENT: M8207 · audio compressor · limiter 002 · 1995|28
+
+103  AX       V     C        00:00:04:00 00:00:04:00 01:10:46:20 01:10:46:20
+103  AX       V     D    060 00:00:00:00 00:00:04:00 01:10:46:20 01:10:50:20
+* FROM CLIP NAME: 102-351957af21cfca35.mp4
+* TO CLIP NAME: 103-a9861dba240a5d9d.mp4
+* COMMENT: M8207 · audio compressor · limiter 003 · 1995|28
+
+104  AX       V     C        00:00:04:00 00:00:04:00 01:10:50:20 01:10:50:20
+104  AX       V     D    060 00:00:00:00 00:00:04:00 01:10:50:20 01:10:54:20
+* FROM CLIP NAME: 103-a9861dba240a5d9d.mp4
+* TO CLIP NAME: 104-330fac62628c58ff.mp4
+* COMMENT: M466 · Mimisa Compressor-Limiter Component Layout · 1976|9
+
+105  AX       V     C        00:00:04:00 00:00:04:00 01:10:54:20 01:10:54:20
+105  AX       V     D    060 00:00:00:00 00:00:03:15 01:10:54:20 01:10:58:05
+* FROM CLIP NAME: 104-330fac62628c58ff.mp4
+* TO CLIP NAME: 105-9c157c61be69c6ed.mp4
+* COMMENT: Anthony Peter Kuzub
+
+106  AX       A     C        00:00:00:00 00:10:58:05 01:00:00:00 01:10:58:05
+* FROM CLIP NAME: voice.wav

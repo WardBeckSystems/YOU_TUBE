@@ -1,0 +1,769 @@
+{
+ "duration": [
+  927.933,
+  930.933
+ ],
+ "added": [
+  {
+   "id": "triple:ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg | ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg",
+   "n": 5,
+   "beat": 2,
+   "kind": "triple",
+   "label": "PRESS",
+   "start": 30.733
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg | ADVERTISEMENTS/19xx - AD - Renaissance.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 141.033
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
+   "n": 18,
+   "beat": 4,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 160.6
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg",
+   "n": 24,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M124: from the drawing to the module",
+   "start": 226.967
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402A/1968 - M402A - 144-06-002 - MIN BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg",
+   "n": 27,
+   "beat": 7,
+   "kind": "xfade",
+   "label": "M402A: from the drawing to the module",
+   "start": 254.733
+  },
+  {
+   "id": "triple:Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg | Modules/DYNAMICS/M406B/Ward Beck Systems M406B 2.jpg",
+   "n": 42,
+   "beat": 9,
+   "kind": "triple",
+   "label": "M406B",
+   "start": 405.233
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg | Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3291.jpg | Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3292.jpg | Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg",
+   "n": 48,
+   "beat": 10,
+   "kind": "triple",
+   "label": "M612",
+   "start": 470.4
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3301.jpg",
+   "n": 55,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M612 · Img_3301 · 1977|10",
+   "start": 532.4
+  },
+  {
+   "id": "xfade:Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg | Modules/POWER/M648/1970 - M648 - IMG_0900.jpg",
+   "n": 59,
+   "beat": 12,
+   "kind": "xfade",
+   "label": "M648: from the drawing to the module",
+   "start": 570.0
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
+   "n": 69,
+   "beat": 14,
+   "kind": "triple",
+   "label": "NAB photos",
+   "start": 703.233
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+   "n": 70,
+   "beat": 14,
+   "kind": "triple",
+   "label": "NAB photos",
+   "start": 719.533
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3305.jpg",
+   "n": 72,
+   "beat": 15,
+   "kind": "pic",
+   "label": "M612 · Img_3305 · 1977|10",
+   "start": 744.667
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3302.jpg",
+   "n": 81,
+   "beat": 15,
+   "kind": "pic",
+   "label": "M612 · Img_3302 · 1977|10",
+   "start": 821.5
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3303.jpg",
+   "n": 83,
+   "beat": 15,
+   "kind": "pic",
+   "label": "M612 · Img_3303 · 1977|10",
+   "start": 837.5
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4400.jpg",
+   "n": 84,
+   "beat": 15,
+   "kind": "pic",
+   "label": "1967-1969 · Img_4400 · 1967|0",
+   "start": 845.6
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4401.jpg",
+   "n": 86,
+   "beat": 15,
+   "kind": "pic",
+   "label": "1967-1969 · Img_4401 · 1967|0",
+   "start": 885.3
+  }
+ ],
+ "removed": [
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "M612 · Img_3290 · 1977|10"
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Canadian Electronics 1972 · 002 · 1971|4"
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Canadian Electronics 1972 · 001 · 1972|5"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3291.jpg",
+   "n": 18,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M612 · Img_3291 · 1977|10"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3292.jpg",
+   "n": 19,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M612 · Img_3292 · 1977|10"
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+   "n": 24,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M124: from the drawing to the module"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg | Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "n": 27,
+   "beat": 7,
+   "kind": "xfade",
+   "label": "M402A: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg | Modules/FILTERS/M402A/wbsps - module - m402a eq - 002.jpg | Modules/FILTERS/M402A/wbsps - promo - m402a eq - 002.jpg",
+   "n": 32,
+   "beat": 8,
+   "kind": "triple",
+   "label": "M402A"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg",
+   "n": 33,
+   "beat": 8,
+   "kind": "pic",
+   "label": "M612 · Img_3293 · 1977|10"
+  },
+  {
+   "id": "triple:Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg | Modules/DYNAMICS/M406B/Ward Beck Systems M406B 2.jpg | Modules/DYNAMICS/M406B/wbsps - module - m406b comp - back(1).jpg",
+   "n": 42,
+   "beat": 9,
+   "kind": "triple",
+   "label": "M406B"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3295.jpg",
+   "n": 44,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M612 · Img_3295 · 1977|10"
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M600/Ward Beck Systems M600 b.jpg | Modules/AMPLIFIERS/M605/wbsps - promo - m605 da - 002.jpg | Modules/AMPLIFIERS/M600/wbsps - promo - m600 - 002.jpg",
+   "n": 48,
+   "beat": 10,
+   "kind": "triple",
+   "label": "M600 · M605"
+  },
+  {
+   "id": "xfade:Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg | Modules/POWER/M648/1970 - M648 - IMG_0899.jpg",
+   "n": 59,
+   "beat": 12,
+   "kind": "xfade",
+   "label": "M648: from the drawing to the module"
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1969 - AD - broadcaster 1971 - 002.jpg+",
+   "n": 68,
+   "beat": 14,
+   "kind": "pic",
+   "label": "Broadcaster 1971: CBC, NFB and Ampex contracts"
+  },
+  {
+   "id": "ADVERTISEMENTS/wbsps - promo - brochure 003 - M1026/19xx - AD - wbsps - promo - brochure 003 - 002.jpg",
+   "n": 70,
+   "beat": 14,
+   "kind": "pic",
+   "label": "NFB Theatre 3 re-recording console brochure"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3299.jpg",
+   "n": 84,
+   "beat": 15,
+   "kind": "pic",
+   "label": "M612 · Img_3299 · 1977|10"
+  }
+ ],
+ "changed": [
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
+   "n": 3,
+   "label": "M612 · Img_3294 · 1977|10",
+   "fields": {
+    "beat": [
+     8,
+     1
+    ],
+    "src": [
+     "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
+     "Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg"
+    ],
+    "move": [
+     "pan_r",
+     "settle_in"
+    ],
+    "dur": [
+     15.07,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1971 - AD - broadcaster 1971 - 003.jpg",
+   "n": 13,
+   "label": "broadcaster 1971 · 003 · 1971|4",
+   "fields": {
+    "beat": [
+     2,
+     4
+    ],
+    "cue": [
+     null,
+     6
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
+   "n": 17,
+   "label": "Canadian Electronics 1972 · Ad · 1972|5",
+   "fields": {
+    "dur": [
+     11.5,
+     8.57
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3296.jpg",
+   "n": 19,
+   "label": "M612 · Img_3296 · 1977|10",
+   "fields": {
+    "beat": [
+     11,
+     4
+    ],
+    "dur": [
+     8.0,
+     13.43
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3297.jpg",
+   "n": 33,
+   "label": "M612 · Img_3297 · 1977|10",
+   "fields": {
+    "beat": [
+     11,
+     8
+    ],
+    "dur": [
+     13.4,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4394.jpg",
+   "n": 34,
+   "label": "1967-1969 · Img_4394 · 1967|0",
+   "fields": {
+    "beat": [
+     9,
+     8
+    ],
+    "dur": [
+     8.0,
+     10.97
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3298.jpg",
+   "n": 35,
+   "label": "M612 · Img_3298 · 1977|10",
+   "fields": {
+    "beat": [
+     15,
+     8
+    ],
+    "dur": [
+     8.0,
+     15.1
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4395.jpg",
+   "n": 43,
+   "label": "1967-1969 · Img_4395 · 1967|0",
+   "fields": {
+    "beat": [
+     11,
+     9
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4396.jpg",
+   "n": 44,
+   "label": "1967-1969 · Img_4396 · 1967|0",
+   "fields": {
+    "beat": [
+     11,
+     9
+    ],
+    "dur": [
+     8.0,
+     9.37
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3300.jpg",
+   "n": 53,
+   "label": "M612 · Img_3300 · 1977|10",
+   "fields": {
+    "beat": [
+     15,
+     11
+    ],
+    "dur": [
+     8.83,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
+   "n": 54,
+   "label": "1967-1969 · Img_4397 · 1967|0",
+   "fields": {
+    "beat": [
+     15,
+     11
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4398.jpg",
+   "n": 56,
+   "label": "1967-1969 · Img_4398 · 1967|0",
+   "fields": {
+    "beat": [
+     15,
+     11
+    ],
+    "dur": [
+     8.1,
+     13.4
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The clients",
+   "n": 67,
+   "label": "The clients",
+   "fields": {
+    "dur": [
+     8.13,
+     15.63
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg",
+   "n": 68,
+   "label": "Job 71050, WWL-TV New Orleans",
+   "fields": {
+    "dur": [
+     21.23,
+     16.3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4399.jpg",
+   "n": 82,
+   "label": "1967-1969 · Img_4399 · 1967|0",
+   "fields": {
+    "dur": [
+     19.87,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
+   "label": "M612 · Img_3294 · 1977|10",
+   "was": 26,
+   "now": 3
+  },
+  {
+   "id": "card:The bench",
+   "label": "The bench",
+   "was": 3,
+   "now": 4
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1971 - AD - broadcaster 1971 - 003.jpg",
+   "label": "broadcaster 1971 · 003 · 1971|4",
+   "was": 4,
+   "now": 12
+  },
+  {
+   "id": "ADVERTISEMENTS/PRESS/1971 - AD - broadcaster 1971 - Cover.jpg",
+   "label": "broadcaster 1971 · Cover · 1971|4",
+   "was": 12,
+   "now": 13
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3296.jpg",
+   "label": "M612 · Img_3296 · 1977|10",
+   "was": 42,
+   "now": 16
+  },
+  {
+   "id": "card:The first desks",
+   "label": "The first desks",
+   "was": 15,
+   "now": 17
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3297.jpg",
+   "label": "M612 · Img_3297 · 1977|10",
+   "was": 44,
+   "now": 28
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4394.jpg",
+   "label": "1967-1969 · Img_4394 · 1967|0",
+   "was": 33,
+   "now": 29
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3298.jpg",
+   "label": "M612 · Img_3298 · 1977|10",
+   "was": 67,
+   "now": 30
+  },
+  {
+   "id": "card:Inside the M406B",
+   "label": "Inside the M406B",
+   "was": 27,
+   "now": 31
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4395.jpg",
+   "label": "1967-1969 · Img_4395 · 1967|0",
+   "was": 41,
+   "now": 37
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4396.jpg",
+   "label": "1967-1969 · Img_4396 · 1967|0",
+   "was": 43,
+   "now": 38
+  },
+  {
+   "id": "card:The 600 series: amplifiers for the whole plant",
+   "label": "The 600 series: amplifiers for the whole plant",
+   "was": 34,
+   "now": 39
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3300.jpg",
+   "label": "M612 · Img_3300 · 1977|10",
+   "was": 57,
+   "now": 46
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
+   "label": "1967-1969 · Img_4397 · 1967|0",
+   "was": 66,
+   "now": 47
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4398.jpg",
+   "label": "1967-1969 · Img_4398 · 1967|0",
+   "was": 68,
+   "now": 48
+  },
+  {
+   "id": "card:Power supplies",
+   "label": "Power supplies",
+   "was": 45,
+   "now": 49
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-01.png",
+   "label": "CHCH-TV proposal, Ward-Beck Systems Ltd.",
+   "was": 58,
+   "now": 61
+  },
+  {
+   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4399.jpg",
+   "label": "1967-1969 · Img_4399 · 1967|0",
+   "was": 70,
+   "now": 69
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M612/1981 - 612-02-001 - DISTRIBUTION AMPLIFIER SCHEMATIC - DRN P. Mahoney - ISS 18 (2).jpg",
+   "label": "M612 · 612-02-001 · Distribution Amplifier Schematic · drawn by P. Mahoney · Iss",
+   "was": 69,
+   "now": 70
+  }
+ ],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4402.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4404.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4405.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "1967-1969"
+   },
+   {
+    "id": "broll:Modules/POWER/M648/1970 - M648 - IMG_0901.jpg | Modules/POWER/M648/1970 - M648 - IMG_0903.jpg | Modules/POWER/M648/1970 - M648 - IMG_0905.jpg | Modules/POWER/M648/1970 - M648 - IMG_0906.jpg",
+    "beat": 2,
+    "start": 23.733,
+    "label": "M648"
+   },
+   {
+    "id": "broll:Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4406.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4407.jpg",
+    "beat": 3,
+    "start": 61.733,
+    "label": "1967-1969"
+   },
+   {
+    "id": "broll:Modules/POWER/M648/1970 - M648 - IMG_0908.jpg | Modules/POWER/M648/1970 - M648 - IMG_0911.jpg | Modules/POWER/M648/1970 - M648 - IMG_0912.jpg | Modules/POWER/M648/1970 - M648 - IMG_0924.jpg",
+    "beat": 4,
+    "start": 102.033,
+    "label": "M648"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
+    "beat": 4,
+    "start": 141.033,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0181.jpg",
+    "beat": 5,
+    "start": 187.467,
+    "label": "M124"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M666/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg | Modules/AMPLIFIERS/M666/19xx - M666 - 001.jpg | Modules/AMPLIFIERS/M666/19xx - M666 - file.jpg",
+    "beat": 6,
+    "start": 208.967,
+    "label": "M666"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0261.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0262.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0263.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0265.jpg",
+    "beat": 7,
+    "start": 239.567,
+    "label": "M413"
+   },
+   {
+    "id": "broll:Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply 001.jpg | Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply.jpg",
+    "beat": 8,
+    "start": 278.167,
+    "label": "M128"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0266.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0267.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0268.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0269.jpg",
+    "beat": 8,
+    "start": 321.167,
+    "label": "M413"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M404A/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg | Modules/FILTERS/M404A/Archived - wbsps - promo - m404a hplp filter - back.jpg | Modules/FILTERS/M404A/Ward Beck Systems M404A 2(1).jpg",
+    "beat": 9,
+    "start": 355.233,
+    "label": "M404A"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0271.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0272.jpg",
+    "beat": 9,
+    "start": 397.233,
+    "label": "M413"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M610/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg | Modules/AMPLIFIERS/M610/wbsps - promo - m610 10w amp - 002.jpg | Modules/AMPLIFIERS/M610/19xx - M610 - 002.jpg",
+    "beat": 10,
+    "start": 433.6,
+    "label": "M610"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0273.jpg | Modules/MONITORING/M413/1969 - M413 - wbsps - module - m413 - talk back module.jpg",
+    "beat": 11,
+    "start": 481.4,
+    "label": "M413"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M621/1970 - M621 - wbsps - module - m621 power amplifier (2).jpg | Modules/AMPLIFIERS/M621/1970 - M621 - wbsps - promo - m621 monitor amp - 003.jpg",
+    "beat": 11,
+    "start": 524.4,
+    "label": "M621"
+   },
+   {
+    "id": "broll:Modules/POWER/M628/19xx - M628 - Lamp Power Supply.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4408.jpg | Modules/AMPLIFIERS/M606/19xx - M606 - wbsps - promo - m606 monitor amp - 003.jpg",
+    "beat": 12,
+    "start": 553.8,
+    "label": "1967-1969 · M606 · M628"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "beat": 13,
+    "start": 590.8,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
+    "beat": 13,
+    "start": 643.7,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg",
+    "beat": 14,
+    "start": 671.3,
+    "label": "NAB photos"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 001.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 002.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 003.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 004.jpg",
+    "beat": 15,
+    "start": 735.833,
+    "label": "wbsps - promo - brochure 001"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 005.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 006.jpg",
+    "beat": 15,
+    "start": 777.5,
+    "label": "wbsps - promo - brochure 001"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL - ISS 1.jpg | Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - 124-06-001 - COMPONENT LAYOUT AMPLIFIER.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - 124-06-001 - ICOMPONENT LAYOUT AMPLIFIER.jpg",
+    "beat": 15,
+    "start": 821.5,
+    "label": "M124"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 1.jpg | Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 2.jpg | Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 3.jpg",
+    "beat": 15,
+    "start": 885.3,
+    "label": "M402A"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg",
+    "beat": 16,
+    "start": 905.167,
+    "label": "ADVERTISEMENTS"
+   }
+  ],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "15:27.9 → 15:30.9; 16 added, 16 removed, 15 changed, 20 moved, 0 chapters rewritten, V2 24 changes",
+ "at": "2026-10-20 23:13:00",
+ "stamp": "20261020-231300"
+}

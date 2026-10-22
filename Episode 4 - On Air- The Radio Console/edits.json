@@ -1,0 +1,380 @@
+{
+ "beats": {},
+ "shots": {
+  "card:'Stands alone'": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - AD - Renaissance.jpg": {
+   "keys": [
+    [
+     0.002,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.54,
+     0.86,
+     1
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 002.jpg": {
+   "keys": [
+    [
+     0,
+     0.3,
+     0.176,
+     1.244
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.647
+    ]
+   ]
+  },
+  "card:A radio console is an intercom that mutes to a bus": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     3.829
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 490-06-025 - STEREO INPUT MODULE COMPONENT LAYOUT.jpg": {
+   "keys": [
+    [
+     0,
+     0.808,
+     0.806,
+     2.975
+    ],
+    [
+     0.3,
+     0.712,
+     0.442,
+     2.975
+    ],
+    [
+     1,
+     0.177,
+     0.114,
+     2.975
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-001 - INPUT CHANNELS 1 TO 3 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.434,
+     0.476,
+     0.601
+    ],
+    [
+     0.3,
+     0.251,
+     0.167,
+     4.17
+    ],
+    [
+     1,
+     0.476,
+     0.202,
+     3.862
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-01-001 - CHIN RADIO R1400 RADIO CONSOLE AUDIO FUNCTIONAL - DRN GEB - ENG GEB - ISS 2.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     0.35,
+     0.559,
+     0.152,
+     1.077
+    ],
+    [
+     1,
+     0.508,
+     0.198,
+     0.903
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-002 - INPUT CHANNELS 4 AND 5 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.226,
+     0.671,
+     2.355
+    ],
+    [
+     1,
+     0.46,
+     0.5,
+     0.54
+    ]
+   ]
+  },
+  "Consoles/1990-1999/R2K/1994 - R2K - ConsoleManual2.pdf": {
+   "keys": [
+    [
+     0,
+     -0.514,
+     -3.553,
+     0.681
+    ],
+    [
+     1,
+     -0.191,
+     0.08,
+     1
+    ]
+   ]
+  },
+  "card:One Button, Four Jobs": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714
+    ],
+    [
+     1,
+     0.487,
+     0.297,
+     1.71
+    ]
+   ]
+  },
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg": {
+   "keys": [
+    [
+     0,
+     0.63,
+     0.799,
+     1.035
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     1.035
+    ],
+    [
+     1,
+     0.277,
+     0.368,
+     0.378
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-003 - INPUT CHANNELS 6 TO 14 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.306,
+     0.384,
+     3.887
+    ],
+    [
+     1,
+     0.249,
+     0.77,
+     3.887
+    ]
+   ]
+  },
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 906-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg": {
+   "keys": [
+    [
+     0,
+     0.795,
+     0.803,
+     3.633
+    ],
+    [
+     1,
+     0.454,
+     0.342,
+     1.15
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-004 - STEREO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.754,
+     0.787,
+     4.302
+    ],
+    [
+     1,
+     0.387,
+     0.345,
+     1.838
+    ]
+   ]
+  },
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg": {
+   "keys": [
+    [
+     0,
+     0.811,
+     0.718,
+     3.759
+    ],
+    [
+     0.35,
+     0.569,
+     0.232,
+     1.239
+    ],
+    [
+     1,
+     0.412,
+     0.267,
+     1.478
+    ]
+   ]
+  },
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-005 - MONO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.754,
+     0.801,
+     3.887
+    ],
+    [
+     1,
+     0.415,
+     0.422,
+     1
+    ]
+   ]
+  },
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg": {
+   "keys": [
+    [
+     0,
+     0.956,
+     0.937,
+     2.619
+    ],
+    [
+     0.3,
+     0.775,
+     0.479,
+     2.619
+    ],
+    [
+     1,
+     0.475,
+     0.254,
+     1.061
+    ]
+   ]
+  },
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - MIOSNW CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg": {
+   "keys": [
+    [
+     0,
+     0.495,
+     0.255,
+     3.205
+    ],
+    [
+     0.35,
+     0.26,
+     0.318,
+     2.878
+    ],
+    [
+     1,
+     0.526,
+     0.478,
+     0.906
+    ]
+   ]
+  },
+  "card:The mute bus": {
+   "keys": [
+    [
+     0,
+     0.756,
+     0.469,
+     5.714
+    ],
+    [
+     1,
+     0.592,
+     0.45,
+     5.689
+    ]
+   ]
+  }
+ },
+ "order": {},
+ "add": [
+  {
+   "beat": "The R-series",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_016 - crop.jpg",
+   "caption": "The WBS R2200 radio console"
+  }
+ ],
+ "recent": [
+  "card:The mute bus",
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - MIOSNW CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg",
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-005 - MONO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-004 - STEREO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 906-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-003 - INPUT CHANNELS 6 TO 14 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+  "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg",
+  "card:One Button, Four Jobs",
+  "Consoles/1990-1999/R2K/1994 - R2K - ConsoleManual2.pdf",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-002 - INPUT CHANNELS 4 AND 5 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-01-001 - CHIN RADIO R1400 RADIO CONSOLE AUDIO FUNCTIONAL - DRN GEB - ENG GEB - ISS 2.jpg",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-001 - INPUT CHANNELS 1 TO 3 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+  "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 490-06-025 - STEREO INPUT MODULE COMPONENT LAYOUT.jpg",
+  "card:A radio console is an intercom that mutes to a bus",
+  "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 002.jpg",
+  "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
+  "card:'Stands alone'"
+ ]
+}

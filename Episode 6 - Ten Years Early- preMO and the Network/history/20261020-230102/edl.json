@@ -1,0 +1,10531 @@
+{
+ "fps": 30,
+ "duration": 569.7,
+ "voice": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/voice.wav",
+ "dissolve": 2.0,
+ "fade": 1.5,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: mic in, multicast out",
+   "text": "A plywood rack on a workbench in Toronto, being laid out for NAB in 2017. At the top, an AMS2 monitor. At the bottom, a ten-port Cisco switch that powers the gear down the same cables that carry its audio. And beside it, a black box about the size of a paperback, with one knob, a small screen and one network jack: the preMO-A1. Its information sheet sums it up in four words. \u00abMicrophone in, multicast out.\u00bb",
+   "start": 0.0,
+   "dur": 30.966666666666665,
+   "voice": 28.478,
+   "words": [
+    {
+     "w": "A",
+     "t": 0.6
+    },
+    {
+     "w": "plywood",
+     "t": 0.739
+    },
+    {
+     "w": "rack",
+     "t": 1.296
+    },
+    {
+     "w": "on",
+     "t": 1.644
+    },
+    {
+     "w": "a",
+     "t": 1.853
+    },
+    {
+     "w": "workbench",
+     "t": 1.993
+    },
+    {
+     "w": "in",
+     "t": 2.689
+    },
+    {
+     "w": "Toronto",
+     "t": 2.898
+    },
+    {
+     "w": "being",
+     "t": 3.524
+    },
+    {
+     "w": "laid",
+     "t": 3.942
+    },
+    {
+     "w": "out",
+     "t": 4.29
+    },
+    {
+     "w": "for",
+     "t": 4.569
+    },
+    {
+     "w": "NAB",
+     "t": 4.847
+    },
+    {
+     "w": "in",
+     "t": 5.126
+    },
+    {
+     "w": "2017",
+     "t": 5.335
+    },
+    {
+     "w": "At",
+     "t": 5.752
+    },
+    {
+     "w": "the",
+     "t": 5.961
+    },
+    {
+     "w": "top",
+     "t": 6.24
+    },
+    {
+     "w": "an",
+     "t": 6.588
+    },
+    {
+     "w": "AMS2",
+     "t": 6.797
+    },
+    {
+     "w": "monitor",
+     "t": 7.145
+    },
+    {
+     "w": "At",
+     "t": 7.772
+    },
+    {
+     "w": "the",
+     "t": 7.981
+    },
+    {
+     "w": "bottom",
+     "t": 8.259
+    },
+    {
+     "w": "a",
+     "t": 8.816
+    },
+    {
+     "w": "ten-port",
+     "t": 8.955
+    },
+    {
+     "w": "Cisco",
+     "t": 9.582
+    },
+    {
+     "w": "switch",
+     "t": 10.0
+    },
+    {
+     "w": "that",
+     "t": 10.487
+    },
+    {
+     "w": "powers",
+     "t": 10.835
+    },
+    {
+     "w": "the",
+     "t": 11.323
+    },
+    {
+     "w": "gear",
+     "t": 11.601
+    },
+    {
+     "w": "down",
+     "t": 11.949
+    },
+    {
+     "w": "the",
+     "t": 12.297
+    },
+    {
+     "w": "same",
+     "t": 12.576
+    },
+    {
+     "w": "cables",
+     "t": 12.924
+    },
+    {
+     "w": "that",
+     "t": 13.411
+    },
+    {
+     "w": "carry",
+     "t": 13.76
+    },
+    {
+     "w": "its",
+     "t": 14.177
+    },
+    {
+     "w": "audio",
+     "t": 14.456
+    },
+    {
+     "w": "And",
+     "t": 14.943
+    },
+    {
+     "w": "beside",
+     "t": 15.222
+    },
+    {
+     "w": "it",
+     "t": 15.709
+    },
+    {
+     "w": "a",
+     "t": 15.988
+    },
+    {
+     "w": "black",
+     "t": 16.127
+    },
+    {
+     "w": "box",
+     "t": 16.545
+    },
+    {
+     "w": "about",
+     "t": 16.823
+    },
+    {
+     "w": "the",
+     "t": 17.241
+    },
+    {
+     "w": "size",
+     "t": 17.52
+    },
+    {
+     "w": "of",
+     "t": 17.868
+    },
+    {
+     "w": "a",
+     "t": 18.077
+    },
+    {
+     "w": "paperback",
+     "t": 18.216
+    },
+    {
+     "w": "with",
+     "t": 18.982
+    },
+    {
+     "w": "one",
+     "t": 19.33
+    },
+    {
+     "w": "knob",
+     "t": 19.608
+    },
+    {
+     "w": "a",
+     "t": 20.026
+    },
+    {
+     "w": "small",
+     "t": 20.165
+    },
+    {
+     "w": "screen",
+     "t": 20.583
+    },
+    {
+     "w": "and",
+     "t": 21.071
+    },
+    {
+     "w": "one",
+     "t": 21.349
+    },
+    {
+     "w": "network",
+     "t": 21.628
+    },
+    {
+     "w": "jack",
+     "t": 22.185
+    },
+    {
+     "w": "the",
+     "t": 22.602
+    },
+    {
+     "w": "preMO-A1",
+     "t": 22.881
+    },
+    {
+     "w": "Its",
+     "t": 23.577
+    },
+    {
+     "w": "information",
+     "t": 23.856
+    },
+    {
+     "w": "sheet",
+     "t": 24.691
+    },
+    {
+     "w": "sums",
+     "t": 25.109
+    },
+    {
+     "w": "it",
+     "t": 25.457
+    },
+    {
+     "w": "up",
+     "t": 25.666
+    },
+    {
+     "w": "in",
+     "t": 25.875
+    },
+    {
+     "w": "four",
+     "t": 26.084
+    },
+    {
+     "w": "words",
+     "t": 26.432
+    },
+    {
+     "w": "Microphone",
+     "t": 26.989
+    },
+    {
+     "w": "in",
+     "t": 27.755
+    },
+    {
+     "w": "multicast",
+     "t": 28.033
+    },
+    {
+     "w": "out",
+     "t": 28.73
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "On the network: RAVENNA and AES67",
+   "text": "For fifty years, audio in a broadcast plant travelled on copper: one balanced pair per signal, through jackfields, transformers and distribution amplifiers. Every one of those was Ward-Beck's business. In 2013 the Audio Engineering Society published AES67, a common way to send audio as packets over ordinary Ethernet, drawing on systems like RAVENNA that were already running. One cable can carry hundreds of channels, and any device on the network can listen to any other. The CBC Montreal intercom in 1971 was a matrix of wires. This is the same problem, solved with a switch.",
+   "start": 30.967,
+   "dur": 39.166666666666664,
+   "voice": 37.58,
+   "words": [
+    {
+     "w": "For",
+     "t": 0.6
+    },
+    {
+     "w": "fifty",
+     "t": 0.86
+    },
+    {
+     "w": "years",
+     "t": 1.249
+    },
+    {
+     "w": "audio",
+     "t": 1.703
+    },
+    {
+     "w": "in",
+     "t": 2.093
+    },
+    {
+     "w": "a",
+     "t": 2.288
+    },
+    {
+     "w": "broadcast",
+     "t": 2.417
+    },
+    {
+     "w": "plant",
+     "t": 3.066
+    },
+    {
+     "w": "travelled",
+     "t": 3.456
+    },
+    {
+     "w": "on",
+     "t": 4.105
+    },
+    {
+     "w": "copper",
+     "t": 4.3
+    },
+    {
+     "w": "one",
+     "t": 4.819
+    },
+    {
+     "w": "balanced",
+     "t": 5.078
+    },
+    {
+     "w": "pair",
+     "t": 5.663
+    },
+    {
+     "w": "per",
+     "t": 5.987
+    },
+    {
+     "w": "signal",
+     "t": 6.247
+    },
+    {
+     "w": "through",
+     "t": 6.766
+    },
+    {
+     "w": "jackfields",
+     "t": 7.285
+    },
+    {
+     "w": "transformers",
+     "t": 8.064
+    },
+    {
+     "w": "and",
+     "t": 8.908
+    },
+    {
+     "w": "distribution",
+     "t": 9.167
+    },
+    {
+     "w": "amplifiers",
+     "t": 10.011
+    },
+    {
+     "w": "Every",
+     "t": 10.79
+    },
+    {
+     "w": "one",
+     "t": 11.18
+    },
+    {
+     "w": "of",
+     "t": 11.439
+    },
+    {
+     "w": "those",
+     "t": 11.634
+    },
+    {
+     "w": "was",
+     "t": 12.023
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 12.283
+    },
+    {
+     "w": "business",
+     "t": 13.062
+    },
+    {
+     "w": "In",
+     "t": 13.711
+    },
+    {
+     "w": "2013",
+     "t": 13.906
+    },
+    {
+     "w": "the",
+     "t": 14.23
+    },
+    {
+     "w": "Audio",
+     "t": 14.49
+    },
+    {
+     "w": "Engineering",
+     "t": 14.879
+    },
+    {
+     "w": "Society",
+     "t": 15.658
+    },
+    {
+     "w": "published",
+     "t": 16.177
+    },
+    {
+     "w": "AES67",
+     "t": 16.826
+    },
+    {
+     "w": "a",
+     "t": 17.281
+    },
+    {
+     "w": "common",
+     "t": 17.41
+    },
+    {
+     "w": "way",
+     "t": 17.865
+    },
+    {
+     "w": "to",
+     "t": 18.124
+    },
+    {
+     "w": "send",
+     "t": 18.319
+    },
+    {
+     "w": "audio",
+     "t": 18.644
+    },
+    {
+     "w": "as",
+     "t": 19.033
+    },
+    {
+     "w": "packets",
+     "t": 19.228
+    },
+    {
+     "w": "over",
+     "t": 19.747
+    },
+    {
+     "w": "ordinary",
+     "t": 20.071
+    },
+    {
+     "w": "Ethernet",
+     "t": 20.656
+    },
+    {
+     "w": "drawing",
+     "t": 21.305
+    },
+    {
+     "w": "on",
+     "t": 21.824
+    },
+    {
+     "w": "systems",
+     "t": 22.019
+    },
+    {
+     "w": "like",
+     "t": 22.538
+    },
+    {
+     "w": "RAVENNA",
+     "t": 22.862
+    },
+    {
+     "w": "that",
+     "t": 23.382
+    },
+    {
+     "w": "were",
+     "t": 23.706
+    },
+    {
+     "w": "already",
+     "t": 24.031
+    },
+    {
+     "w": "running",
+     "t": 24.55
+    },
+    {
+     "w": "One",
+     "t": 25.134
+    },
+    {
+     "w": "cable",
+     "t": 25.394
+    },
+    {
+     "w": "can",
+     "t": 25.783
+    },
+    {
+     "w": "carry",
+     "t": 26.043
+    },
+    {
+     "w": "hundreds",
+     "t": 26.432
+    },
+    {
+     "w": "of",
+     "t": 27.016
+    },
+    {
+     "w": "channels",
+     "t": 27.211
+    },
+    {
+     "w": "and",
+     "t": 27.86
+    },
+    {
+     "w": "any",
+     "t": 28.12
+    },
+    {
+     "w": "device",
+     "t": 28.379
+    },
+    {
+     "w": "on",
+     "t": 28.834
+    },
+    {
+     "w": "the",
+     "t": 29.028
+    },
+    {
+     "w": "network",
+     "t": 29.288
+    },
+    {
+     "w": "can",
+     "t": 29.807
+    },
+    {
+     "w": "listen",
+     "t": 30.067
+    },
+    {
+     "w": "to",
+     "t": 30.521
+    },
+    {
+     "w": "any",
+     "t": 30.716
+    },
+    {
+     "w": "other",
+     "t": 30.976
+    },
+    {
+     "w": "The",
+     "t": 31.43
+    },
+    {
+     "w": "CBC",
+     "t": 31.689
+    },
+    {
+     "w": "Montreal",
+     "t": 31.949
+    },
+    {
+     "w": "intercom",
+     "t": 32.533
+    },
+    {
+     "w": "in",
+     "t": 33.117
+    },
+    {
+     "w": "1971",
+     "t": 33.312
+    },
+    {
+     "w": "was",
+     "t": 33.637
+    },
+    {
+     "w": "a",
+     "t": 33.896
+    },
+    {
+     "w": "matrix",
+     "t": 34.026
+    },
+    {
+     "w": "of",
+     "t": 34.48
+    },
+    {
+     "w": "wires",
+     "t": 34.675
+    },
+    {
+     "w": "This",
+     "t": 35.129
+    },
+    {
+     "w": "is",
+     "t": 35.454
+    },
+    {
+     "w": "the",
+     "t": 35.649
+    },
+    {
+     "w": "same",
+     "t": 35.908
+    },
+    {
+     "w": "problem",
+     "t": 36.233
+    },
+    {
+     "w": "solved",
+     "t": 36.817
+    },
+    {
+     "w": "with",
+     "t": 37.271
+    },
+    {
+     "w": "a",
+     "t": 37.596
+    },
+    {
+     "w": "switch",
+     "t": 37.726
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The first network products",
+   "text": "Ward-Beck's first answer was to do on the network what it had always done on copper: convert, meter and listen. The 32ME-N, from 2014, takes 16 AES signals onto an AES67 network and brings 16 back, with a meter on every one of the 32 channels. The sheet calls it \u00aba bi-directional AES67 converter on steroids\u00bb. The AMS8-1AN, the same year, pulls eight signals off the network to a row of LED meters and a built-in speaker, so you can see and hear them. The AMS2-N, in 2016, is a one-rack-unit monitor speaker that listens to RAVENNA streams as easily as an AES input. Its headline reads \u00abThis monitor rocks! Hear your networked audio\u00bb. The MLC8-N mixes eight analog or AES sources, sets their levels, and delivers the mix to the network.",
+   "start": 70.133,
+   "dur": 55.4,
+   "voice": 51.937,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 0.6
+    },
+    {
+     "w": "first",
+     "t": 1.446
+    },
+    {
+     "w": "answer",
+     "t": 1.868
+    },
+    {
+     "w": "was",
+     "t": 2.362
+    },
+    {
+     "w": "to",
+     "t": 2.644
+    },
+    {
+     "w": "do",
+     "t": 2.855
+    },
+    {
+     "w": "on",
+     "t": 3.066
+    },
+    {
+     "w": "the",
+     "t": 3.278
+    },
+    {
+     "w": "network",
+     "t": 3.56
+    },
+    {
+     "w": "what",
+     "t": 4.124
+    },
+    {
+     "w": "it",
+     "t": 4.476
+    },
+    {
+     "w": "had",
+     "t": 4.687
+    },
+    {
+     "w": "always",
+     "t": 4.969
+    },
+    {
+     "w": "done",
+     "t": 5.462
+    },
+    {
+     "w": "on",
+     "t": 5.815
+    },
+    {
+     "w": "copper",
+     "t": 6.026
+    },
+    {
+     "w": "convert",
+     "t": 6.59
+    },
+    {
+     "w": "meter",
+     "t": 7.224
+    },
+    {
+     "w": "and",
+     "t": 7.647
+    },
+    {
+     "w": "listen",
+     "t": 7.929
+    },
+    {
+     "w": "The",
+     "t": 8.493
+    },
+    {
+     "w": "32ME-N",
+     "t": 8.775
+    },
+    {
+     "w": "from",
+     "t": 9.338
+    },
+    {
+     "w": "2014",
+     "t": 9.691
+    },
+    {
+     "w": "takes",
+     "t": 10.113
+    },
+    {
+     "w": "16",
+     "t": 10.536
+    },
+    {
+     "w": "AES",
+     "t": 10.748
+    },
+    {
+     "w": "signals",
+     "t": 11.03
+    },
+    {
+     "w": "onto",
+     "t": 11.593
+    },
+    {
+     "w": "an",
+     "t": 11.946
+    },
+    {
+     "w": "AES67",
+     "t": 12.157
+    },
+    {
+     "w": "network",
+     "t": 12.58
+    },
+    {
+     "w": "and",
+     "t": 13.144
+    },
+    {
+     "w": "brings",
+     "t": 13.426
+    },
+    {
+     "w": "16",
+     "t": 13.919
+    },
+    {
+     "w": "back",
+     "t": 14.13
+    },
+    {
+     "w": "with",
+     "t": 14.553
+    },
+    {
+     "w": "a",
+     "t": 14.905
+    },
+    {
+     "w": "meter",
+     "t": 15.046
+    },
+    {
+     "w": "on",
+     "t": 15.469
+    },
+    {
+     "w": "every",
+     "t": 15.681
+    },
+    {
+     "w": "one",
+     "t": 16.103
+    },
+    {
+     "w": "of",
+     "t": 16.385
+    },
+    {
+     "w": "the",
+     "t": 16.597
+    },
+    {
+     "w": "32",
+     "t": 16.879
+    },
+    {
+     "w": "channels",
+     "t": 17.09
+    },
+    {
+     "w": "The",
+     "t": 17.795
+    },
+    {
+     "w": "sheet",
+     "t": 18.077
+    },
+    {
+     "w": "calls",
+     "t": 18.499
+    },
+    {
+     "w": "it",
+     "t": 18.922
+    },
+    {
+     "w": "a",
+     "t": 19.204
+    },
+    {
+     "w": "bi-directional",
+     "t": 19.345
+    },
+    {
+     "w": "AES67",
+     "t": 20.402
+    },
+    {
+     "w": "converter",
+     "t": 20.825
+    },
+    {
+     "w": "on",
+     "t": 21.53
+    },
+    {
+     "w": "steroids",
+     "t": 21.741
+    },
+    {
+     "w": "The",
+     "t": 22.516
+    },
+    {
+     "w": "AMS8-1AN",
+     "t": 22.798
+    },
+    {
+     "w": "the",
+     "t": 23.503
+    },
+    {
+     "w": "same",
+     "t": 23.785
+    },
+    {
+     "w": "year",
+     "t": 24.137
+    },
+    {
+     "w": "pulls",
+     "t": 24.56
+    },
+    {
+     "w": "eight",
+     "t": 24.983
+    },
+    {
+     "w": "signals",
+     "t": 25.406
+    },
+    {
+     "w": "off",
+     "t": 25.969
+    },
+    {
+     "w": "the",
+     "t": 26.251
+    },
+    {
+     "w": "network",
+     "t": 26.533
+    },
+    {
+     "w": "to",
+     "t": 27.097
+    },
+    {
+     "w": "a",
+     "t": 27.308
+    },
+    {
+     "w": "row",
+     "t": 27.449
+    },
+    {
+     "w": "of",
+     "t": 27.731
+    },
+    {
+     "w": "LED",
+     "t": 27.942
+    },
+    {
+     "w": "meters",
+     "t": 28.224
+    },
+    {
+     "w": "and",
+     "t": 28.718
+    },
+    {
+     "w": "a",
+     "t": 29.0
+    },
+    {
+     "w": "built-in",
+     "t": 29.14
+    },
+    {
+     "w": "speaker",
+     "t": 29.775
+    },
+    {
+     "w": "so",
+     "t": 30.409
+    },
+    {
+     "w": "you",
+     "t": 30.62
+    },
+    {
+     "w": "can",
+     "t": 30.902
+    },
+    {
+     "w": "see",
+     "t": 31.184
+    },
+    {
+     "w": "and",
+     "t": 31.466
+    },
+    {
+     "w": "hear",
+     "t": 31.748
+    },
+    {
+     "w": "them",
+     "t": 32.1
+    },
+    {
+     "w": "The",
+     "t": 32.523
+    },
+    {
+     "w": "AMS2-N",
+     "t": 32.805
+    },
+    {
+     "w": "in",
+     "t": 33.369
+    },
+    {
+     "w": "2016",
+     "t": 33.58
+    },
+    {
+     "w": "is",
+     "t": 34.003
+    },
+    {
+     "w": "a",
+     "t": 34.214
+    },
+    {
+     "w": "one-rack-unit",
+     "t": 34.355
+    },
+    {
+     "w": "monitor",
+     "t": 35.342
+    },
+    {
+     "w": "speaker",
+     "t": 35.906
+    },
+    {
+     "w": "that",
+     "t": 36.469
+    },
+    {
+     "w": "listens",
+     "t": 36.822
+    },
+    {
+     "w": "to",
+     "t": 37.385
+    },
+    {
+     "w": "RAVENNA",
+     "t": 37.597
+    },
+    {
+     "w": "streams",
+     "t": 38.161
+    },
+    {
+     "w": "as",
+     "t": 38.724
+    },
+    {
+     "w": "easily",
+     "t": 38.936
+    },
+    {
+     "w": "as",
+     "t": 39.429
+    },
+    {
+     "w": "an",
+     "t": 39.641
+    },
+    {
+     "w": "AES",
+     "t": 39.852
+    },
+    {
+     "w": "input",
+     "t": 40.134
+    },
+    {
+     "w": "Its",
+     "t": 40.627
+    },
+    {
+     "w": "headline",
+     "t": 40.909
+    },
+    {
+     "w": "reads",
+     "t": 41.543
+    },
+    {
+     "w": "This",
+     "t": 42.037
+    },
+    {
+     "w": "monitor",
+     "t": 42.389
+    },
+    {
+     "w": "rocks",
+     "t": 42.953
+    },
+    {
+     "w": "Hear",
+     "t": 43.446
+    },
+    {
+     "w": "your",
+     "t": 43.798
+    },
+    {
+     "w": "networked",
+     "t": 44.151
+    },
+    {
+     "w": "audio",
+     "t": 44.855
+    },
+    {
+     "w": "The",
+     "t": 45.419
+    },
+    {
+     "w": "MLC8-N",
+     "t": 45.701
+    },
+    {
+     "w": "mixes",
+     "t": 46.194
+    },
+    {
+     "w": "eight",
+     "t": 46.617
+    },
+    {
+     "w": "analog",
+     "t": 47.04
+    },
+    {
+     "w": "or",
+     "t": 47.533
+    },
+    {
+     "w": "AES",
+     "t": 47.745
+    },
+    {
+     "w": "sources",
+     "t": 48.027
+    },
+    {
+     "w": "sets",
+     "t": 48.661
+    },
+    {
+     "w": "their",
+     "t": 49.013
+    },
+    {
+     "w": "levels",
+     "t": 49.436
+    },
+    {
+     "w": "and",
+     "t": 50.0
+    },
+    {
+     "w": "delivers",
+     "t": 50.282
+    },
+    {
+     "w": "the",
+     "t": 50.916
+    },
+    {
+     "w": "mix",
+     "t": 51.198
+    },
+    {
+     "w": "to",
+     "t": 51.48
+    },
+    {
+     "w": "the",
+     "t": 51.691
+    },
+    {
+     "w": "network",
+     "t": 51.973
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "preMO-A1: the microphone on the network",
+   "text": "Then they went to the start of the chain. \u00abThe dream of networked microphones made reality\u00bb, says the preMO-A1 sheet. \u00abCombining 50 years of pre-amplifier and format conversion experience, the preMO-A1 is the convergence of analog audio, digital conversion, and IP based networking.\u00bb It's a microphone preamp, an analog-to-digital converter, an AES67 stream builder and a network interface in one aluminium box, designed, the sheet says, with input from trailblazers of broadcast system engineering. You plug a microphone into the XLR, and an Ethernet cable into the back. That one cable carries the audio out and the power in. No snake, no stage box, no copper pair back to the control room.",
+   "start": 125.533,
+   "dur": 47.833333333333336,
+   "voice": 46.233,
+   "words": [
+    {
+     "w": "Then",
+     "t": 0.6
+    },
+    {
+     "w": "they",
+     "t": 0.934
+    },
+    {
+     "w": "went",
+     "t": 1.268
+    },
+    {
+     "w": "to",
+     "t": 1.602
+    },
+    {
+     "w": "the",
+     "t": 1.803
+    },
+    {
+     "w": "start",
+     "t": 2.07
+    },
+    {
+     "w": "of",
+     "t": 2.471
+    },
+    {
+     "w": "the",
+     "t": 2.671
+    },
+    {
+     "w": "chain",
+     "t": 2.938
+    },
+    {
+     "w": "The",
+     "t": 3.473
+    },
+    {
+     "w": "dream",
+     "t": 3.74
+    },
+    {
+     "w": "of",
+     "t": 4.141
+    },
+    {
+     "w": "networked",
+     "t": 4.341
+    },
+    {
+     "w": "microphones",
+     "t": 5.009
+    },
+    {
+     "w": "made",
+     "t": 5.811
+    },
+    {
+     "w": "reality",
+     "t": 6.145
+    },
+    {
+     "w": "says",
+     "t": 6.813
+    },
+    {
+     "w": "the",
+     "t": 7.147
+    },
+    {
+     "w": "preMO-A1",
+     "t": 7.415
+    },
+    {
+     "w": "sheet",
+     "t": 8.016
+    },
+    {
+     "w": "Combining",
+     "t": 8.55
+    },
+    {
+     "w": "50",
+     "t": 9.219
+    },
+    {
+     "w": "years",
+     "t": 9.419
+    },
+    {
+     "w": "of",
+     "t": 9.82
+    },
+    {
+     "w": "pre-amplifier",
+     "t": 10.02
+    },
+    {
+     "w": "and",
+     "t": 10.956
+    },
+    {
+     "w": "format",
+     "t": 11.223
+    },
+    {
+     "w": "conversion",
+     "t": 11.691
+    },
+    {
+     "w": "experience",
+     "t": 12.425
+    },
+    {
+     "w": "the",
+     "t": 13.227
+    },
+    {
+     "w": "preMO-A1",
+     "t": 13.494
+    },
+    {
+     "w": "is",
+     "t": 14.096
+    },
+    {
+     "w": "the",
+     "t": 14.296
+    },
+    {
+     "w": "convergence",
+     "t": 14.563
+    },
+    {
+     "w": "of",
+     "t": 15.365
+    },
+    {
+     "w": "analog",
+     "t": 15.566
+    },
+    {
+     "w": "audio",
+     "t": 16.033
+    },
+    {
+     "w": "digital",
+     "t": 16.501
+    },
+    {
+     "w": "conversion",
+     "t": 17.035
+    },
+    {
+     "w": "and",
+     "t": 17.837
+    },
+    {
+     "w": "IP",
+     "t": 18.104
+    },
+    {
+     "w": "based",
+     "t": 18.305
+    },
+    {
+     "w": "networking",
+     "t": 18.706
+    },
+    {
+     "w": "It",
+     "t": 19.574
+    },
+    {
+     "w": "a",
+     "t": 19.908
+    },
+    {
+     "w": "microphone",
+     "t": 20.042
+    },
+    {
+     "w": "preamp",
+     "t": 20.777
+    },
+    {
+     "w": "an",
+     "t": 21.311
+    },
+    {
+     "w": "analog-to-digital",
+     "t": 21.512
+    },
+    {
+     "w": "converter",
+     "t": 22.714
+    },
+    {
+     "w": "an",
+     "t": 23.449
+    },
+    {
+     "w": "AES67",
+     "t": 23.65
+    },
+    {
+     "w": "stream",
+     "t": 24.05
+    },
+    {
+     "w": "builder",
+     "t": 24.518
+    },
+    {
+     "w": "and",
+     "t": 25.053
+    },
+    {
+     "w": "a",
+     "t": 25.32
+    },
+    {
+     "w": "network",
+     "t": 25.453
+    },
+    {
+     "w": "interface",
+     "t": 25.988
+    },
+    {
+     "w": "in",
+     "t": 26.656
+    },
+    {
+     "w": "one",
+     "t": 26.856
+    },
+    {
+     "w": "aluminium",
+     "t": 27.124
+    },
+    {
+     "w": "box",
+     "t": 27.792
+    },
+    {
+     "w": "designed",
+     "t": 28.126
+    },
+    {
+     "w": "the",
+     "t": 28.794
+    },
+    {
+     "w": "sheet",
+     "t": 29.061
+    },
+    {
+     "w": "says",
+     "t": 29.462
+    },
+    {
+     "w": "with",
+     "t": 29.863
+    },
+    {
+     "w": "input",
+     "t": 30.197
+    },
+    {
+     "w": "from",
+     "t": 30.598
+    },
+    {
+     "w": "trailblazers",
+     "t": 30.932
+    },
+    {
+     "w": "of",
+     "t": 31.8
+    },
+    {
+     "w": "broadcast",
+     "t": 32.001
+    },
+    {
+     "w": "system",
+     "t": 32.669
+    },
+    {
+     "w": "engineering",
+     "t": 33.137
+    },
+    {
+     "w": "You",
+     "t": 34.005
+    },
+    {
+     "w": "plug",
+     "t": 34.272
+    },
+    {
+     "w": "a",
+     "t": 34.606
+    },
+    {
+     "w": "microphone",
+     "t": 34.74
+    },
+    {
+     "w": "into",
+     "t": 35.475
+    },
+    {
+     "w": "the",
+     "t": 35.809
+    },
+    {
+     "w": "XLR",
+     "t": 36.076
+    },
+    {
+     "w": "and",
+     "t": 36.41
+    },
+    {
+     "w": "an",
+     "t": 36.678
+    },
+    {
+     "w": "Ethernet",
+     "t": 36.878
+    },
+    {
+     "w": "cable",
+     "t": 37.479
+    },
+    {
+     "w": "into",
+     "t": 37.88
+    },
+    {
+     "w": "the",
+     "t": 38.214
+    },
+    {
+     "w": "back",
+     "t": 38.481
+    },
+    {
+     "w": "That",
+     "t": 38.882
+    },
+    {
+     "w": "one",
+     "t": 39.216
+    },
+    {
+     "w": "cable",
+     "t": 39.484
+    },
+    {
+     "w": "carries",
+     "t": 39.884
+    },
+    {
+     "w": "the",
+     "t": 40.419
+    },
+    {
+     "w": "audio",
+     "t": 40.686
+    },
+    {
+     "w": "out",
+     "t": 41.087
+    },
+    {
+     "w": "and",
+     "t": 41.354
+    },
+    {
+     "w": "the",
+     "t": 41.622
+    },
+    {
+     "w": "power",
+     "t": 41.889
+    },
+    {
+     "w": "in",
+     "t": 42.29
+    },
+    {
+     "w": "No",
+     "t": 42.557
+    },
+    {
+     "w": "snake",
+     "t": 42.757
+    },
+    {
+     "w": "no",
+     "t": 43.225
+    },
+    {
+     "w": "stage",
+     "t": 43.425
+    },
+    {
+     "w": "box",
+     "t": 43.826
+    },
+    {
+     "w": "no",
+     "t": 44.16
+    },
+    {
+     "w": "copper",
+     "t": 44.361
+    },
+    {
+     "w": "pair",
+     "t": 44.828
+    },
+    {
+     "w": "back",
+     "t": 45.162
+    },
+    {
+     "w": "to",
+     "t": 45.497
+    },
+    {
+     "w": "the",
+     "t": 45.697
+    },
+    {
+     "w": "control",
+     "t": 45.964
+    },
+    {
+     "w": "room",
+     "t": 46.499
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Inside the preMO-A1",
+   "text": "The input is a combo jack that takes a microphone or a line, from minus 60 to plus 10 dBm, with 48-volt phantom power for condenser mics. The preamplifier is CMOS controlled, with up to 63 dB of gain set from the knob or remotely. It converts at 48 or 96 kilohertz, 24 bits, and the sheet claims more than 110 dB of dynamic range, credited to an analog-to-digital channel summation technique. The stream leaves through a standard RJ45 jack with low latency. A web page handles everything the old consoles did with jumpers and drawings: status, synchronization, the media clock, the network transport, the session description and who's connected to what. It runs from Power over Ethernet or a small adapter, and the case is built for the twenty-four-seven life of a broadcast plant. Later firmware added NMOS discovery and SMPTE ST 2110-30, so the rest of the plant could find it on its own.",
+   "start": 173.367,
+   "dur": 63.43333333333333,
+   "voice": 61.823,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.6
+    },
+    {
+     "w": "input",
+     "t": 0.878
+    },
+    {
+     "w": "is",
+     "t": 1.295
+    },
+    {
+     "w": "a",
+     "t": 1.503
+    },
+    {
+     "w": "combo",
+     "t": 1.642
+    },
+    {
+     "w": "jack",
+     "t": 2.059
+    },
+    {
+     "w": "that",
+     "t": 2.406
+    },
+    {
+     "w": "takes",
+     "t": 2.753
+    },
+    {
+     "w": "a",
+     "t": 3.17
+    },
+    {
+     "w": "microphone",
+     "t": 3.309
+    },
+    {
+     "w": "or",
+     "t": 4.073
+    },
+    {
+     "w": "a",
+     "t": 4.282
+    },
+    {
+     "w": "line",
+     "t": 4.421
+    },
+    {
+     "w": "from",
+     "t": 4.837
+    },
+    {
+     "w": "minus",
+     "t": 5.185
+    },
+    {
+     "w": "60",
+     "t": 5.601
+    },
+    {
+     "w": "to",
+     "t": 5.81
+    },
+    {
+     "w": "plus",
+     "t": 6.018
+    },
+    {
+     "w": "10",
+     "t": 6.366
+    },
+    {
+     "w": "dBm",
+     "t": 6.574
+    },
+    {
+     "w": "with",
+     "t": 6.921
+    },
+    {
+     "w": "48-volt",
+     "t": 7.269
+    },
+    {
+     "w": "phantom",
+     "t": 7.824
+    },
+    {
+     "w": "power",
+     "t": 8.38
+    },
+    {
+     "w": "for",
+     "t": 8.797
+    },
+    {
+     "w": "condenser",
+     "t": 9.075
+    },
+    {
+     "w": "mics",
+     "t": 9.769
+    },
+    {
+     "w": "The",
+     "t": 10.186
+    },
+    {
+     "w": "preamplifier",
+     "t": 10.464
+    },
+    {
+     "w": "is",
+     "t": 11.367
+    },
+    {
+     "w": "CMOS",
+     "t": 11.575
+    },
+    {
+     "w": "controlled",
+     "t": 11.923
+    },
+    {
+     "w": "with",
+     "t": 12.756
+    },
+    {
+     "w": "up",
+     "t": 13.104
+    },
+    {
+     "w": "to",
+     "t": 13.312
+    },
+    {
+     "w": "63",
+     "t": 13.52
+    },
+    {
+     "w": "dB",
+     "t": 13.729
+    },
+    {
+     "w": "of",
+     "t": 13.937
+    },
+    {
+     "w": "gain",
+     "t": 14.146
+    },
+    {
+     "w": "set",
+     "t": 14.493
+    },
+    {
+     "w": "from",
+     "t": 14.771
+    },
+    {
+     "w": "the",
+     "t": 15.118
+    },
+    {
+     "w": "knob",
+     "t": 15.396
+    },
+    {
+     "w": "or",
+     "t": 15.743
+    },
+    {
+     "w": "remotely",
+     "t": 15.952
+    },
+    {
+     "w": "It",
+     "t": 16.646
+    },
+    {
+     "w": "converts",
+     "t": 16.855
+    },
+    {
+     "w": "at",
+     "t": 17.48
+    },
+    {
+     "w": "48",
+     "t": 17.688
+    },
+    {
+     "w": "or",
+     "t": 17.897
+    },
+    {
+     "w": "96",
+     "t": 18.105
+    },
+    {
+     "w": "kilohertz",
+     "t": 18.313
+    },
+    {
+     "w": "24",
+     "t": 19.078
+    },
+    {
+     "w": "bits",
+     "t": 19.286
+    },
+    {
+     "w": "and",
+     "t": 19.703
+    },
+    {
+     "w": "the",
+     "t": 19.981
+    },
+    {
+     "w": "sheet",
+     "t": 20.258
+    },
+    {
+     "w": "claims",
+     "t": 20.675
+    },
+    {
+     "w": "more",
+     "t": 21.161
+    },
+    {
+     "w": "than",
+     "t": 21.509
+    },
+    {
+     "w": "110",
+     "t": 21.856
+    },
+    {
+     "w": "dB",
+     "t": 22.134
+    },
+    {
+     "w": "of",
+     "t": 22.342
+    },
+    {
+     "w": "dynamic",
+     "t": 22.551
+    },
+    {
+     "w": "range",
+     "t": 23.106
+    },
+    {
+     "w": "credited",
+     "t": 23.593
+    },
+    {
+     "w": "to",
+     "t": 24.218
+    },
+    {
+     "w": "an",
+     "t": 24.426
+    },
+    {
+     "w": "analog-to-digital",
+     "t": 24.635
+    },
+    {
+     "w": "channel",
+     "t": 25.885
+    },
+    {
+     "w": "summation",
+     "t": 26.441
+    },
+    {
+     "w": "technique",
+     "t": 27.135
+    },
+    {
+     "w": "The",
+     "t": 27.899
+    },
+    {
+     "w": "stream",
+     "t": 28.177
+    },
+    {
+     "w": "leaves",
+     "t": 28.664
+    },
+    {
+     "w": "through",
+     "t": 29.15
+    },
+    {
+     "w": "a",
+     "t": 29.706
+    },
+    {
+     "w": "standard",
+     "t": 29.844
+    },
+    {
+     "w": "RJ45",
+     "t": 30.47
+    },
+    {
+     "w": "jack",
+     "t": 30.817
+    },
+    {
+     "w": "with",
+     "t": 31.164
+    },
+    {
+     "w": "low",
+     "t": 31.512
+    },
+    {
+     "w": "latency",
+     "t": 31.789
+    },
+    {
+     "w": "A",
+     "t": 32.415
+    },
+    {
+     "w": "web",
+     "t": 32.554
+    },
+    {
+     "w": "page",
+     "t": 32.831
+    },
+    {
+     "w": "handles",
+     "t": 33.179
+    },
+    {
+     "w": "everything",
+     "t": 33.734
+    },
+    {
+     "w": "the",
+     "t": 34.499
+    },
+    {
+     "w": "old",
+     "t": 34.776
+    },
+    {
+     "w": "consoles",
+     "t": 35.054
+    },
+    {
+     "w": "did",
+     "t": 35.679
+    },
+    {
+     "w": "with",
+     "t": 35.957
+    },
+    {
+     "w": "jumpers",
+     "t": 36.305
+    },
+    {
+     "w": "and",
+     "t": 36.86
+    },
+    {
+     "w": "drawings",
+     "t": 37.138
+    },
+    {
+     "w": "status",
+     "t": 37.833
+    },
+    {
+     "w": "synchronization",
+     "t": 38.389
+    },
+    {
+     "w": "the",
+     "t": 39.569
+    },
+    {
+     "w": "media",
+     "t": 39.847
+    },
+    {
+     "w": "clock",
+     "t": 40.264
+    },
+    {
+     "w": "the",
+     "t": 40.75
+    },
+    {
+     "w": "network",
+     "t": 41.028
+    },
+    {
+     "w": "transport",
+     "t": 41.584
+    },
+    {
+     "w": "the",
+     "t": 42.348
+    },
+    {
+     "w": "session",
+     "t": 42.626
+    },
+    {
+     "w": "description",
+     "t": 43.182
+    },
+    {
+     "w": "and",
+     "t": 44.015
+    },
+    {
+     "w": "who",
+     "t": 44.293
+    },
+    {
+     "w": "connected",
+     "t": 44.71
+    },
+    {
+     "w": "to",
+     "t": 45.405
+    },
+    {
+     "w": "what",
+     "t": 45.613
+    },
+    {
+     "w": "It",
+     "t": 46.03
+    },
+    {
+     "w": "runs",
+     "t": 46.238
+    },
+    {
+     "w": "from",
+     "t": 46.585
+    },
+    {
+     "w": "Power",
+     "t": 46.933
+    },
+    {
+     "w": "over",
+     "t": 47.35
+    },
+    {
+     "w": "Ethernet",
+     "t": 47.697
+    },
+    {
+     "w": "or",
+     "t": 48.322
+    },
+    {
+     "w": "a",
+     "t": 48.53
+    },
+    {
+     "w": "small",
+     "t": 48.669
+    },
+    {
+     "w": "adapter",
+     "t": 49.086
+    },
+    {
+     "w": "and",
+     "t": 49.711
+    },
+    {
+     "w": "the",
+     "t": 49.989
+    },
+    {
+     "w": "case",
+     "t": 50.267
+    },
+    {
+     "w": "is",
+     "t": 50.614
+    },
+    {
+     "w": "built",
+     "t": 50.823
+    },
+    {
+     "w": "for",
+     "t": 51.24
+    },
+    {
+     "w": "the",
+     "t": 51.517
+    },
+    {
+     "w": "twenty-four-seven",
+     "t": 51.795
+    },
+    {
+     "w": "life",
+     "t": 53.046
+    },
+    {
+     "w": "of",
+     "t": 53.393
+    },
+    {
+     "w": "a",
+     "t": 53.601
+    },
+    {
+     "w": "broadcast",
+     "t": 53.74
+    },
+    {
+     "w": "plant",
+     "t": 54.435
+    },
+    {
+     "w": "Later",
+     "t": 54.921
+    },
+    {
+     "w": "firmware",
+     "t": 55.338
+    },
+    {
+     "w": "added",
+     "t": 55.963
+    },
+    {
+     "w": "NMOS",
+     "t": 56.38
+    },
+    {
+     "w": "discovery",
+     "t": 56.727
+    },
+    {
+     "w": "and",
+     "t": 57.422
+    },
+    {
+     "w": "SMPTE",
+     "t": 57.7
+    },
+    {
+     "w": "ST",
+     "t": 58.116
+    },
+    {
+     "w": "2110-30",
+     "t": 58.325
+    },
+    {
+     "w": "so",
+     "t": 58.95
+    },
+    {
+     "w": "the",
+     "t": 59.158
+    },
+    {
+     "w": "rest",
+     "t": 59.436
+    },
+    {
+     "w": "of",
+     "t": 59.784
+    },
+    {
+     "w": "the",
+     "t": 59.992
+    },
+    {
+     "w": "plant",
+     "t": 60.27
+    },
+    {
+     "w": "could",
+     "t": 60.687
+    },
+    {
+     "w": "find",
+     "t": 61.103
+    },
+    {
+     "w": "it",
+     "t": 61.451
+    },
+    {
+     "w": "on",
+     "t": 61.659
+    },
+    {
+     "w": "its",
+     "t": 61.868
+    },
+    {
+     "w": "own",
+     "t": 62.145
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Why the preamp belongs at the microphone",
+   "text": "A microphone puts out a tiny signal, around a thousandth of a volt. For fifty years that signal travelled down a long copper pair, through a snake or a wall box, to a preamp in a console, picking up hum and losing level along the way. Ward-Beck spent decades building transformers, balanced inputs and careful grounding to protect it. The preMO takes the opposite approach. It raises the level and converts it to digital within a metre of the microphone, and from there the audio travels as numbers, which don't pick up hum and don't lose level over distance. The microphone is one more device on the network, with an address, a clock and a name.",
+   "start": 236.8,
+   "dur": 40.833333333333336,
+   "voice": 39.24,
+   "words": [
+    {
+     "w": "A",
+     "t": 0.6
+    },
+    {
+     "w": "microphone",
+     "t": 0.721
+    },
+    {
+     "w": "puts",
+     "t": 1.39
+    },
+    {
+     "w": "out",
+     "t": 1.693
+    },
+    {
+     "w": "a",
+     "t": 1.936
+    },
+    {
+     "w": "tiny",
+     "t": 2.058
+    },
+    {
+     "w": "signal",
+     "t": 2.362
+    },
+    {
+     "w": "around",
+     "t": 2.848
+    },
+    {
+     "w": "a",
+     "t": 3.273
+    },
+    {
+     "w": "thousandth",
+     "t": 3.394
+    },
+    {
+     "w": "of",
+     "t": 4.062
+    },
+    {
+     "w": "a",
+     "t": 4.245
+    },
+    {
+     "w": "volt",
+     "t": 4.366
+    },
+    {
+     "w": "For",
+     "t": 4.731
+    },
+    {
+     "w": "fifty",
+     "t": 4.974
+    },
+    {
+     "w": "years",
+     "t": 5.338
+    },
+    {
+     "w": "that",
+     "t": 5.702
+    },
+    {
+     "w": "signal",
+     "t": 6.006
+    },
+    {
+     "w": "travelled",
+     "t": 6.431
+    },
+    {
+     "w": "down",
+     "t": 7.039
+    },
+    {
+     "w": "a",
+     "t": 7.343
+    },
+    {
+     "w": "long",
+     "t": 7.464
+    },
+    {
+     "w": "copper",
+     "t": 7.768
+    },
+    {
+     "w": "pair",
+     "t": 8.193
+    },
+    {
+     "w": "through",
+     "t": 8.557
+    },
+    {
+     "w": "a",
+     "t": 9.043
+    },
+    {
+     "w": "snake",
+     "t": 9.165
+    },
+    {
+     "w": "or",
+     "t": 9.529
+    },
+    {
+     "w": "a",
+     "t": 9.711
+    },
+    {
+     "w": "wall",
+     "t": 9.833
+    },
+    {
+     "w": "box",
+     "t": 10.137
+    },
+    {
+     "w": "to",
+     "t": 10.44
+    },
+    {
+     "w": "a",
+     "t": 10.623
+    },
+    {
+     "w": "preamp",
+     "t": 10.744
+    },
+    {
+     "w": "in",
+     "t": 11.169
+    },
+    {
+     "w": "a",
+     "t": 11.352
+    },
+    {
+     "w": "console",
+     "t": 11.473
+    },
+    {
+     "w": "picking",
+     "t": 12.02
+    },
+    {
+     "w": "up",
+     "t": 12.506
+    },
+    {
+     "w": "hum",
+     "t": 12.688
+    },
+    {
+     "w": "and",
+     "t": 12.931
+    },
+    {
+     "w": "losing",
+     "t": 13.174
+    },
+    {
+     "w": "level",
+     "t": 13.599
+    },
+    {
+     "w": "along",
+     "t": 13.964
+    },
+    {
+     "w": "the",
+     "t": 14.328
+    },
+    {
+     "w": "way",
+     "t": 14.571
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 14.875
+    },
+    {
+     "w": "spent",
+     "t": 15.482
+    },
+    {
+     "w": "decades",
+     "t": 15.847
+    },
+    {
+     "w": "building",
+     "t": 16.333
+    },
+    {
+     "w": "transformers",
+     "t": 16.879
+    },
+    {
+     "w": "balanced",
+     "t": 17.73
+    },
+    {
+     "w": "inputs",
+     "t": 18.276
+    },
+    {
+     "w": "and",
+     "t": 18.702
+    },
+    {
+     "w": "careful",
+     "t": 18.944
+    },
+    {
+     "w": "grounding",
+     "t": 19.43
+    },
+    {
+     "w": "to",
+     "t": 20.038
+    },
+    {
+     "w": "protect",
+     "t": 20.22
+    },
+    {
+     "w": "it",
+     "t": 20.706
+    },
+    {
+     "w": "The",
+     "t": 20.949
+    },
+    {
+     "w": "preMO",
+     "t": 21.192
+    },
+    {
+     "w": "takes",
+     "t": 21.556
+    },
+    {
+     "w": "the",
+     "t": 21.921
+    },
+    {
+     "w": "opposite",
+     "t": 22.164
+    },
+    {
+     "w": "approach",
+     "t": 22.711
+    },
+    {
+     "w": "It",
+     "t": 23.318
+    },
+    {
+     "w": "raises",
+     "t": 23.5
+    },
+    {
+     "w": "the",
+     "t": 23.925
+    },
+    {
+     "w": "level",
+     "t": 24.168
+    },
+    {
+     "w": "and",
+     "t": 24.533
+    },
+    {
+     "w": "converts",
+     "t": 24.776
+    },
+    {
+     "w": "it",
+     "t": 25.323
+    },
+    {
+     "w": "to",
+     "t": 25.505
+    },
+    {
+     "w": "digital",
+     "t": 25.687
+    },
+    {
+     "w": "within",
+     "t": 26.173
+    },
+    {
+     "w": "a",
+     "t": 26.598
+    },
+    {
+     "w": "metre",
+     "t": 26.72
+    },
+    {
+     "w": "of",
+     "t": 27.084
+    },
+    {
+     "w": "the",
+     "t": 27.266
+    },
+    {
+     "w": "microphone",
+     "t": 27.509
+    },
+    {
+     "w": "and",
+     "t": 28.238
+    },
+    {
+     "w": "from",
+     "t": 28.481
+    },
+    {
+     "w": "there",
+     "t": 28.785
+    },
+    {
+     "w": "the",
+     "t": 29.149
+    },
+    {
+     "w": "audio",
+     "t": 29.392
+    },
+    {
+     "w": "travels",
+     "t": 29.757
+    },
+    {
+     "w": "as",
+     "t": 30.243
+    },
+    {
+     "w": "numbers",
+     "t": 30.425
+    },
+    {
+     "w": "which",
+     "t": 30.972
+    },
+    {
+     "w": "don't",
+     "t": 31.336
+    },
+    {
+     "w": "pick",
+     "t": 31.701
+    },
+    {
+     "w": "up",
+     "t": 32.004
+    },
+    {
+     "w": "hum",
+     "t": 32.187
+    },
+    {
+     "w": "and",
+     "t": 32.429
+    },
+    {
+     "w": "don't",
+     "t": 32.672
+    },
+    {
+     "w": "lose",
+     "t": 33.037
+    },
+    {
+     "w": "level",
+     "t": 33.341
+    },
+    {
+     "w": "over",
+     "t": 33.705
+    },
+    {
+     "w": "distance",
+     "t": 34.009
+    },
+    {
+     "w": "The",
+     "t": 34.616
+    },
+    {
+     "w": "microphone",
+     "t": 34.859
+    },
+    {
+     "w": "is",
+     "t": 35.527
+    },
+    {
+     "w": "one",
+     "t": 35.71
+    },
+    {
+     "w": "more",
+     "t": 35.953
+    },
+    {
+     "w": "device",
+     "t": 36.256
+    },
+    {
+     "w": "on",
+     "t": 36.682
+    },
+    {
+     "w": "the",
+     "t": 36.864
+    },
+    {
+     "w": "network",
+     "t": 37.107
+    },
+    {
+     "w": "with",
+     "t": 37.653
+    },
+    {
+     "w": "an",
+     "t": 37.957
+    },
+    {
+     "w": "address",
+     "t": 38.139
+    },
+    {
+     "w": "a",
+     "t": 38.686
+    },
+    {
+     "w": "clock",
+     "t": 38.808
+    },
+    {
+     "w": "and",
+     "t": 39.172
+    },
+    {
+     "w": "a",
+     "t": 39.415
+    },
+    {
+     "w": "name",
+     "t": 39.536
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "preMO-221 and preMO-222",
+   "text": "In 2021 the preMO became a pair. The preMO-221 and 222 each put two microphone preamps on the network, each with its own mute, through XLR or quarter-inch inputs. The 221 adds a stereo headset amplifier and a balanced stereo line output on pluggable terminal blocks. The 222 drives two headsets, one jack on the front and one on the back, each with its own volume control. Both are AES67 and AES70 compliant, and both speak SMPTE 2110. There's a GPIO option on two RJ45 jacks, with illuminated capacitive touch switches, red and green or red and blue, so a talent can key a mic without a click or a pop. Microphone, headset and talkback in one box on one cable. It's the commentary position, rebuilt for the network.",
+   "start": 277.633,
+   "dur": 55.266666666666666,
+   "voice": 53.652,
+   "words": [
+    {
+     "w": "In",
+     "t": 0.6
+    },
+    {
+     "w": "2021",
+     "t": 0.825
+    },
+    {
+     "w": "the",
+     "t": 1.199
+    },
+    {
+     "w": "preMO",
+     "t": 1.499
+    },
+    {
+     "w": "became",
+     "t": 1.949
+    },
+    {
+     "w": "a",
+     "t": 2.473
+    },
+    {
+     "w": "pair",
+     "t": 2.623
+    },
+    {
+     "w": "The",
+     "t": 3.073
+    },
+    {
+     "w": "preMO-221",
+     "t": 3.372
+    },
+    {
+     "w": "and",
+     "t": 4.122
+    },
+    {
+     "w": "222",
+     "t": 4.422
+    },
+    {
+     "w": "each",
+     "t": 4.721
+    },
+    {
+     "w": "put",
+     "t": 5.096
+    },
+    {
+     "w": "two",
+     "t": 5.396
+    },
+    {
+     "w": "microphone",
+     "t": 5.695
+    },
+    {
+     "w": "preamps",
+     "t": 6.52
+    },
+    {
+     "w": "on",
+     "t": 7.119
+    },
+    {
+     "w": "the",
+     "t": 7.344
+    },
+    {
+     "w": "network",
+     "t": 7.644
+    },
+    {
+     "w": "each",
+     "t": 8.318
+    },
+    {
+     "w": "with",
+     "t": 8.693
+    },
+    {
+     "w": "its",
+     "t": 9.067
+    },
+    {
+     "w": "own",
+     "t": 9.367
+    },
+    {
+     "w": "mute",
+     "t": 9.667
+    },
+    {
+     "w": "through",
+     "t": 10.116
+    },
+    {
+     "w": "XLR",
+     "t": 10.716
+    },
+    {
+     "w": "or",
+     "t": 11.016
+    },
+    {
+     "w": "quarter-inch",
+     "t": 11.24
+    },
+    {
+     "w": "inputs",
+     "t": 12.215
+    },
+    {
+     "w": "The",
+     "t": 12.814
+    },
+    {
+     "w": "221",
+     "t": 13.114
+    },
+    {
+     "w": "adds",
+     "t": 13.413
+    },
+    {
+     "w": "a",
+     "t": 13.788
+    },
+    {
+     "w": "stereo",
+     "t": 13.938
+    },
+    {
+     "w": "headset",
+     "t": 14.462
+    },
+    {
+     "w": "amplifier",
+     "t": 15.062
+    },
+    {
+     "w": "and",
+     "t": 15.811
+    },
+    {
+     "w": "a",
+     "t": 16.111
+    },
+    {
+     "w": "balanced",
+     "t": 16.261
+    },
+    {
+     "w": "stereo",
+     "t": 16.935
+    },
+    {
+     "w": "line",
+     "t": 17.46
+    },
+    {
+     "w": "output",
+     "t": 17.834
+    },
+    {
+     "w": "on",
+     "t": 18.359
+    },
+    {
+     "w": "pluggable",
+     "t": 18.584
+    },
+    {
+     "w": "terminal",
+     "t": 19.333
+    },
+    {
+     "w": "blocks",
+     "t": 20.007
+    },
+    {
+     "w": "The",
+     "t": 20.607
+    },
+    {
+     "w": "222",
+     "t": 20.907
+    },
+    {
+     "w": "drives",
+     "t": 21.206
+    },
+    {
+     "w": "two",
+     "t": 21.731
+    },
+    {
+     "w": "headsets",
+     "t": 22.031
+    },
+    {
+     "w": "one",
+     "t": 22.78
+    },
+    {
+     "w": "jack",
+     "t": 23.08
+    },
+    {
+     "w": "on",
+     "t": 23.454
+    },
+    {
+     "w": "the",
+     "t": 23.679
+    },
+    {
+     "w": "front",
+     "t": 23.979
+    },
+    {
+     "w": "and",
+     "t": 24.428
+    },
+    {
+     "w": "one",
+     "t": 24.728
+    },
+    {
+     "w": "on",
+     "t": 25.028
+    },
+    {
+     "w": "the",
+     "t": 25.253
+    },
+    {
+     "w": "back",
+     "t": 25.552
+    },
+    {
+     "w": "each",
+     "t": 26.002
+    },
+    {
+     "w": "with",
+     "t": 26.377
+    },
+    {
+     "w": "its",
+     "t": 26.751
+    },
+    {
+     "w": "own",
+     "t": 27.051
+    },
+    {
+     "w": "volume",
+     "t": 27.351
+    },
+    {
+     "w": "control",
+     "t": 27.875
+    },
+    {
+     "w": "Both",
+     "t": 28.55
+    },
+    {
+     "w": "are",
+     "t": 28.924
+    },
+    {
+     "w": "AES67",
+     "t": 29.224
+    },
+    {
+     "w": "and",
+     "t": 29.674
+    },
+    {
+     "w": "AES70",
+     "t": 29.973
+    },
+    {
+     "w": "compliant",
+     "t": 30.423
+    },
+    {
+     "w": "and",
+     "t": 31.247
+    },
+    {
+     "w": "both",
+     "t": 31.547
+    },
+    {
+     "w": "speak",
+     "t": 31.922
+    },
+    {
+     "w": "SMPTE",
+     "t": 32.371
+    },
+    {
+     "w": "2110",
+     "t": 32.821
+    },
+    {
+     "w": "There",
+     "t": 33.27
+    },
+    {
+     "w": "a",
+     "t": 33.87
+    },
+    {
+     "w": "GPIO",
+     "t": 34.02
+    },
+    {
+     "w": "option",
+     "t": 34.394
+    },
+    {
+     "w": "on",
+     "t": 34.919
+    },
+    {
+     "w": "two",
+     "t": 35.144
+    },
+    {
+     "w": "RJ45",
+     "t": 35.444
+    },
+    {
+     "w": "jacks",
+     "t": 35.818
+    },
+    {
+     "w": "with",
+     "t": 36.343
+    },
+    {
+     "w": "illuminated",
+     "t": 36.717
+    },
+    {
+     "w": "capacitive",
+     "t": 37.617
+    },
+    {
+     "w": "touch",
+     "t": 38.441
+    },
+    {
+     "w": "switches",
+     "t": 38.89
+    },
+    {
+     "w": "red",
+     "t": 39.64
+    },
+    {
+     "w": "and",
+     "t": 39.939
+    },
+    {
+     "w": "green",
+     "t": 40.239
+    },
+    {
+     "w": "or",
+     "t": 40.689
+    },
+    {
+     "w": "red",
+     "t": 40.914
+    },
+    {
+     "w": "and",
+     "t": 41.213
+    },
+    {
+     "w": "blue",
+     "t": 41.513
+    },
+    {
+     "w": "so",
+     "t": 41.963
+    },
+    {
+     "w": "a",
+     "t": 42.187
+    },
+    {
+     "w": "talent",
+     "t": 42.337
+    },
+    {
+     "w": "can",
+     "t": 42.862
+    },
+    {
+     "w": "key",
+     "t": 43.162
+    },
+    {
+     "w": "a",
+     "t": 43.461
+    },
+    {
+     "w": "mic",
+     "t": 43.611
+    },
+    {
+     "w": "without",
+     "t": 43.911
+    },
+    {
+     "w": "a",
+     "t": 44.51
+    },
+    {
+     "w": "click",
+     "t": 44.66
+    },
+    {
+     "w": "or",
+     "t": 45.11
+    },
+    {
+     "w": "a",
+     "t": 45.335
+    },
+    {
+     "w": "pop",
+     "t": 45.484
+    },
+    {
+     "w": "Microphone",
+     "t": 45.859
+    },
+    {
+     "w": "headset",
+     "t": 46.758
+    },
+    {
+     "w": "and",
+     "t": 47.358
+    },
+    {
+     "w": "talkback",
+     "t": 47.657
+    },
+    {
+     "w": "in",
+     "t": 48.332
+    },
+    {
+     "w": "one",
+     "t": 48.557
+    },
+    {
+     "w": "box",
+     "t": 48.856
+    },
+    {
+     "w": "on",
+     "t": 49.156
+    },
+    {
+     "w": "one",
+     "t": 49.381
+    },
+    {
+     "w": "cable",
+     "t": 49.681
+    },
+    {
+     "w": "It",
+     "t": 50.205
+    },
+    {
+     "w": "the",
+     "t": 50.58
+    },
+    {
+     "w": "commentary",
+     "t": 50.88
+    },
+    {
+     "w": "position",
+     "t": 51.704
+    },
+    {
+     "w": "rebuilt",
+     "t": 52.453
+    },
+    {
+     "w": "for",
+     "t": 53.053
+    },
+    {
+     "w": "the",
+     "t": 53.352
+    },
+    {
+     "w": "network",
+     "t": 53.652
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "From turret to touch switch",
+   "text": "Look at the GPIO option again and you can see the whole history of the company in it. In 1971 the CBC job was intercom: who can talk to whom. In the eighties and nineties it was turrets, small panels of keys for announcers to talk back, cough and switch their mics on. On the preMO the same keys come back as two lit touch switches on a network cable. The talent presses one, the preMO sends that press across the network, and the plant decides what it means. The intercom, the turret and the mic preamp, which used to be three products in three racks, are one small box.",
+   "start": 332.9,
+   "dur": 39.5,
+   "voice": 35.618,
+   "words": [
+    {
+     "w": "Look",
+     "t": 0.6
+    },
+    {
+     "w": "at",
+     "t": 0.912
+    },
+    {
+     "w": "the",
+     "t": 1.099
+    },
+    {
+     "w": "GPIO",
+     "t": 1.349
+    },
+    {
+     "w": "option",
+     "t": 1.66
+    },
+    {
+     "w": "again",
+     "t": 2.097
+    },
+    {
+     "w": "and",
+     "t": 2.471
+    },
+    {
+     "w": "you",
+     "t": 2.721
+    },
+    {
+     "w": "can",
+     "t": 2.97
+    },
+    {
+     "w": "see",
+     "t": 3.22
+    },
+    {
+     "w": "the",
+     "t": 3.469
+    },
+    {
+     "w": "whole",
+     "t": 3.719
+    },
+    {
+     "w": "history",
+     "t": 4.093
+    },
+    {
+     "w": "of",
+     "t": 4.592
+    },
+    {
+     "w": "the",
+     "t": 4.779
+    },
+    {
+     "w": "company",
+     "t": 5.029
+    },
+    {
+     "w": "in",
+     "t": 5.528
+    },
+    {
+     "w": "it",
+     "t": 5.715
+    },
+    {
+     "w": "In",
+     "t": 5.965
+    },
+    {
+     "w": "1971",
+     "t": 6.152
+    },
+    {
+     "w": "the",
+     "t": 6.464
+    },
+    {
+     "w": "CBC",
+     "t": 6.713
+    },
+    {
+     "w": "job",
+     "t": 6.963
+    },
+    {
+     "w": "was",
+     "t": 7.212
+    },
+    {
+     "w": "intercom",
+     "t": 7.462
+    },
+    {
+     "w": "who",
+     "t": 8.085
+    },
+    {
+     "w": "can",
+     "t": 8.335
+    },
+    {
+     "w": "talk",
+     "t": 8.584
+    },
+    {
+     "w": "to",
+     "t": 8.896
+    },
+    {
+     "w": "whom",
+     "t": 9.083
+    },
+    {
+     "w": "In",
+     "t": 9.458
+    },
+    {
+     "w": "the",
+     "t": 9.645
+    },
+    {
+     "w": "eighties",
+     "t": 9.894
+    },
+    {
+     "w": "and",
+     "t": 10.456
+    },
+    {
+     "w": "nineties",
+     "t": 10.705
+    },
+    {
+     "w": "it",
+     "t": 11.267
+    },
+    {
+     "w": "was",
+     "t": 11.454
+    },
+    {
+     "w": "turrets",
+     "t": 11.703
+    },
+    {
+     "w": "small",
+     "t": 12.265
+    },
+    {
+     "w": "panels",
+     "t": 12.639
+    },
+    {
+     "w": "of",
+     "t": 13.076
+    },
+    {
+     "w": "keys",
+     "t": 13.263
+    },
+    {
+     "w": "for",
+     "t": 13.575
+    },
+    {
+     "w": "announcers",
+     "t": 13.824
+    },
+    {
+     "w": "to",
+     "t": 14.51
+    },
+    {
+     "w": "talk",
+     "t": 14.697
+    },
+    {
+     "w": "back",
+     "t": 15.009
+    },
+    {
+     "w": "cough",
+     "t": 15.384
+    },
+    {
+     "w": "and",
+     "t": 15.758
+    },
+    {
+     "w": "switch",
+     "t": 16.007
+    },
+    {
+     "w": "their",
+     "t": 16.444
+    },
+    {
+     "w": "mics",
+     "t": 16.818
+    },
+    {
+     "w": "on",
+     "t": 17.13
+    },
+    {
+     "w": "On",
+     "t": 17.38
+    },
+    {
+     "w": "the",
+     "t": 17.567
+    },
+    {
+     "w": "preMO",
+     "t": 17.816
+    },
+    {
+     "w": "the",
+     "t": 18.191
+    },
+    {
+     "w": "same",
+     "t": 18.44
+    },
+    {
+     "w": "keys",
+     "t": 18.752
+    },
+    {
+     "w": "come",
+     "t": 19.064
+    },
+    {
+     "w": "back",
+     "t": 19.376
+    },
+    {
+     "w": "as",
+     "t": 19.688
+    },
+    {
+     "w": "two",
+     "t": 19.875
+    },
+    {
+     "w": "lit",
+     "t": 20.124
+    },
+    {
+     "w": "touch",
+     "t": 20.374
+    },
+    {
+     "w": "switches",
+     "t": 20.748
+    },
+    {
+     "w": "on",
+     "t": 21.31
+    },
+    {
+     "w": "a",
+     "t": 21.497
+    },
+    {
+     "w": "network",
+     "t": 21.621
+    },
+    {
+     "w": "cable",
+     "t": 22.12
+    },
+    {
+     "w": "The",
+     "t": 22.557
+    },
+    {
+     "w": "talent",
+     "t": 22.807
+    },
+    {
+     "w": "presses",
+     "t": 23.243
+    },
+    {
+     "w": "one",
+     "t": 23.742
+    },
+    {
+     "w": "the",
+     "t": 24.054
+    },
+    {
+     "w": "preMO",
+     "t": 24.304
+    },
+    {
+     "w": "sends",
+     "t": 24.678
+    },
+    {
+     "w": "that",
+     "t": 25.052
+    },
+    {
+     "w": "press",
+     "t": 25.364
+    },
+    {
+     "w": "across",
+     "t": 25.738
+    },
+    {
+     "w": "the",
+     "t": 26.175
+    },
+    {
+     "w": "network",
+     "t": 26.425
+    },
+    {
+     "w": "and",
+     "t": 26.986
+    },
+    {
+     "w": "the",
+     "t": 27.235
+    },
+    {
+     "w": "plant",
+     "t": 27.485
+    },
+    {
+     "w": "decides",
+     "t": 27.859
+    },
+    {
+     "w": "what",
+     "t": 28.358
+    },
+    {
+     "w": "it",
+     "t": 28.67
+    },
+    {
+     "w": "means",
+     "t": 28.857
+    },
+    {
+     "w": "The",
+     "t": 29.294
+    },
+    {
+     "w": "intercom",
+     "t": 29.543
+    },
+    {
+     "w": "the",
+     "t": 30.167
+    },
+    {
+     "w": "turret",
+     "t": 30.417
+    },
+    {
+     "w": "and",
+     "t": 30.853
+    },
+    {
+     "w": "the",
+     "t": 31.103
+    },
+    {
+     "w": "mic",
+     "t": 31.352
+    },
+    {
+     "w": "preamp",
+     "t": 31.602
+    },
+    {
+     "w": "which",
+     "t": 32.101
+    },
+    {
+     "w": "used",
+     "t": 32.475
+    },
+    {
+     "w": "to",
+     "t": 32.787
+    },
+    {
+     "w": "be",
+     "t": 32.974
+    },
+    {
+     "w": "three",
+     "t": 33.161
+    },
+    {
+     "w": "products",
+     "t": 33.536
+    },
+    {
+     "w": "in",
+     "t": 34.097
+    },
+    {
+     "w": "three",
+     "t": 34.284
+    },
+    {
+     "w": "racks",
+     "t": 34.658
+    },
+    {
+     "w": "are",
+     "t": 35.095
+    },
+    {
+     "w": "one",
+     "t": 35.345
+    },
+    {
+     "w": "small",
+     "t": 35.594
+    },
+    {
+     "w": "box",
+     "t": 35.968
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "AMS222: the monitor joins them",
+   "text": "The AMS222 is the same idea in a rack: two networked microphone preamplifiers, a headset output and a stereo line output, with a speaker system of two full-range drivers and two woofers in one rack unit. Its sheet, like the preMO's, carries the logos of the groups writing the new standards: RAVENNA, AES67, AES70, SMPTE 2110, the Media Networking Alliance and AIMS, the Alliance for IP Media Solutions, where Ward-Beck was a member. Every sheet carries the same line: \u00abThe future of audio is by design.\u00bb",
+   "start": 372.4,
+   "dur": 37.4,
+   "voice": 35.789,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.6
+    },
+    {
+     "w": "AMS222",
+     "t": 0.884
+    },
+    {
+     "w": "is",
+     "t": 1.381
+    },
+    {
+     "w": "the",
+     "t": 1.594
+    },
+    {
+     "w": "same",
+     "t": 1.878
+    },
+    {
+     "w": "idea",
+     "t": 2.233
+    },
+    {
+     "w": "in",
+     "t": 2.588
+    },
+    {
+     "w": "a",
+     "t": 2.801
+    },
+    {
+     "w": "rack",
+     "t": 2.943
+    },
+    {
+     "w": "two",
+     "t": 3.369
+    },
+    {
+     "w": "networked",
+     "t": 3.653
+    },
+    {
+     "w": "microphone",
+     "t": 4.363
+    },
+    {
+     "w": "preamplifiers",
+     "t": 5.145
+    },
+    {
+     "w": "a",
+     "t": 6.21
+    },
+    {
+     "w": "headset",
+     "t": 6.352
+    },
+    {
+     "w": "output",
+     "t": 6.92
+    },
+    {
+     "w": "and",
+     "t": 7.417
+    },
+    {
+     "w": "a",
+     "t": 7.701
+    },
+    {
+     "w": "stereo",
+     "t": 7.843
+    },
+    {
+     "w": "line",
+     "t": 8.34
+    },
+    {
+     "w": "output",
+     "t": 8.695
+    },
+    {
+     "w": "with",
+     "t": 9.263
+    },
+    {
+     "w": "a",
+     "t": 9.618
+    },
+    {
+     "w": "speaker",
+     "t": 9.76
+    },
+    {
+     "w": "system",
+     "t": 10.328
+    },
+    {
+     "w": "of",
+     "t": 10.825
+    },
+    {
+     "w": "two",
+     "t": 11.038
+    },
+    {
+     "w": "full-range",
+     "t": 11.322
+    },
+    {
+     "w": "drivers",
+     "t": 12.103
+    },
+    {
+     "w": "and",
+     "t": 12.672
+    },
+    {
+     "w": "two",
+     "t": 12.956
+    },
+    {
+     "w": "woofers",
+     "t": 13.24
+    },
+    {
+     "w": "in",
+     "t": 13.808
+    },
+    {
+     "w": "one",
+     "t": 14.021
+    },
+    {
+     "w": "rack",
+     "t": 14.305
+    },
+    {
+     "w": "unit",
+     "t": 14.66
+    },
+    {
+     "w": "Its",
+     "t": 15.086
+    },
+    {
+     "w": "sheet",
+     "t": 15.37
+    },
+    {
+     "w": "like",
+     "t": 15.867
+    },
+    {
+     "w": "the",
+     "t": 16.222
+    },
+    {
+     "w": "preMO",
+     "t": 16.506
+    },
+    {
+     "w": "carries",
+     "t": 17.145
+    },
+    {
+     "w": "the",
+     "t": 17.713
+    },
+    {
+     "w": "logos",
+     "t": 17.997
+    },
+    {
+     "w": "of",
+     "t": 18.423
+    },
+    {
+     "w": "the",
+     "t": 18.636
+    },
+    {
+     "w": "groups",
+     "t": 18.92
+    },
+    {
+     "w": "writing",
+     "t": 19.417
+    },
+    {
+     "w": "the",
+     "t": 19.986
+    },
+    {
+     "w": "new",
+     "t": 20.27
+    },
+    {
+     "w": "standards",
+     "t": 20.554
+    },
+    {
+     "w": "RAVENNA",
+     "t": 21.335
+    },
+    {
+     "w": "AES67",
+     "t": 21.974
+    },
+    {
+     "w": "AES70",
+     "t": 22.471
+    },
+    {
+     "w": "SMPTE",
+     "t": 22.968
+    },
+    {
+     "w": "2110",
+     "t": 23.394
+    },
+    {
+     "w": "the",
+     "t": 23.82
+    },
+    {
+     "w": "Media",
+     "t": 24.104
+    },
+    {
+     "w": "Networking",
+     "t": 24.53
+    },
+    {
+     "w": "Alliance",
+     "t": 25.311
+    },
+    {
+     "w": "and",
+     "t": 25.95
+    },
+    {
+     "w": "AIMS",
+     "t": 26.234
+    },
+    {
+     "w": "the",
+     "t": 26.66
+    },
+    {
+     "w": "Alliance",
+     "t": 26.944
+    },
+    {
+     "w": "for",
+     "t": 27.584
+    },
+    {
+     "w": "IP",
+     "t": 27.868
+    },
+    {
+     "w": "Media",
+     "t": 28.081
+    },
+    {
+     "w": "Solutions",
+     "t": 28.507
+    },
+    {
+     "w": "where",
+     "t": 29.288
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 29.714
+    },
+    {
+     "w": "was",
+     "t": 30.424
+    },
+    {
+     "w": "a",
+     "t": 30.708
+    },
+    {
+     "w": "member",
+     "t": 30.85
+    },
+    {
+     "w": "Every",
+     "t": 31.418
+    },
+    {
+     "w": "sheet",
+     "t": 31.844
+    },
+    {
+     "w": "carries",
+     "t": 32.27
+    },
+    {
+     "w": "the",
+     "t": 32.838
+    },
+    {
+     "w": "same",
+     "t": 33.122
+    },
+    {
+     "w": "line",
+     "t": 33.477
+    },
+    {
+     "w": "The",
+     "t": 33.974
+    },
+    {
+     "w": "future",
+     "t": 34.258
+    },
+    {
+     "w": "of",
+     "t": 34.755
+    },
+    {
+     "w": "audio",
+     "t": 34.968
+    },
+    {
+     "w": "is",
+     "t": 35.395
+    },
+    {
+     "w": "by",
+     "t": 35.608
+    },
+    {
+     "w": "design",
+     "t": 35.821
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The technology: from copper to packets",
+   "text": "Look at what the cards do now. The openGear D6201B is a dual 1\u00d74 AES/EBU distribution amplifier with sample-rate conversion. The D6203A and D6204A convert between analog and AES. The D6207A decodes Dolby E and AC-3. The -N products put audio on the network using RAVENNA and AES67, while the 32ME packs 32 channels of metering into one rack unit. The RTO-144 sheets record how every module connects. The jobs have stayed the same: distribute the signal, measure it, route it. The wiring changed from transformers and copper pairs to packets.",
+   "start": 409.8,
+   "dur": 48.46666666666667,
+   "voice": 46.883,
+   "words": [
+    {
+     "w": "Look",
+     "t": 0.6
+    },
+    {
+     "w": "at",
+     "t": 1.033
+    },
+    {
+     "w": "what",
+     "t": 1.293
+    },
+    {
+     "w": "the",
+     "t": 1.727
+    },
+    {
+     "w": "cards",
+     "t": 2.073
+    },
+    {
+     "w": "do",
+     "t": 2.593
+    },
+    {
+     "w": "now",
+     "t": 2.853
+    },
+    {
+     "w": "The",
+     "t": 3.286
+    },
+    {
+     "w": "openGear",
+     "t": 3.633
+    },
+    {
+     "w": "D6201B",
+     "t": 4.413
+    },
+    {
+     "w": "is",
+     "t": 5.02
+    },
+    {
+     "w": "a",
+     "t": 5.28
+    },
+    {
+     "w": "dual",
+     "t": 5.453
+    },
+    {
+     "w": "1",
+     "t": 5.886
+    },
+    {
+     "w": "4",
+     "t": 6.06
+    },
+    {
+     "w": "AES",
+     "t": 6.233
+    },
+    {
+     "w": "EBU",
+     "t": 6.58
+    },
+    {
+     "w": "distribution",
+     "t": 6.926
+    },
+    {
+     "w": "amplifier",
+     "t": 8.053
+    },
+    {
+     "w": "with",
+     "t": 8.919
+    },
+    {
+     "w": "sample-rate",
+     "t": 9.353
+    },
+    {
+     "w": "conversion",
+     "t": 10.393
+    },
+    {
+     "w": "The",
+     "t": 11.432
+    },
+    {
+     "w": "D6203A",
+     "t": 11.779
+    },
+    {
+     "w": "and",
+     "t": 12.386
+    },
+    {
+     "w": "D6204A",
+     "t": 12.732
+    },
+    {
+     "w": "convert",
+     "t": 13.339
+    },
+    {
+     "w": "between",
+     "t": 14.032
+    },
+    {
+     "w": "analog",
+     "t": 14.726
+    },
+    {
+     "w": "and",
+     "t": 15.332
+    },
+    {
+     "w": "AES",
+     "t": 15.679
+    },
+    {
+     "w": "The",
+     "t": 16.112
+    },
+    {
+     "w": "D6207A",
+     "t": 16.459
+    },
+    {
+     "w": "decodes",
+     "t": 17.065
+    },
+    {
+     "w": "Dolby",
+     "t": 17.759
+    },
+    {
+     "w": "E",
+     "t": 18.279
+    },
+    {
+     "w": "and",
+     "t": 18.452
+    },
+    {
+     "w": "AC-3",
+     "t": 18.799
+    },
+    {
+     "w": "The",
+     "t": 19.318
+    },
+    {
+     "w": "N",
+     "t": 19.752
+    },
+    {
+     "w": "products",
+     "t": 19.925
+    },
+    {
+     "w": "put",
+     "t": 20.705
+    },
+    {
+     "w": "audio",
+     "t": 21.052
+    },
+    {
+     "w": "on",
+     "t": 21.572
+    },
+    {
+     "w": "the",
+     "t": 21.832
+    },
+    {
+     "w": "network",
+     "t": 22.178
+    },
+    {
+     "w": "using",
+     "t": 22.872
+    },
+    {
+     "w": "RAVENNA",
+     "t": 23.392
+    },
+    {
+     "w": "and",
+     "t": 24.085
+    },
+    {
+     "w": "AES67",
+     "t": 24.431
+    },
+    {
+     "w": "while",
+     "t": 25.038
+    },
+    {
+     "w": "the",
+     "t": 25.558
+    },
+    {
+     "w": "32ME",
+     "t": 25.905
+    },
+    {
+     "w": "packs",
+     "t": 26.338
+    },
+    {
+     "w": "32",
+     "t": 26.858
+    },
+    {
+     "w": "channels",
+     "t": 27.118
+    },
+    {
+     "w": "of",
+     "t": 27.898
+    },
+    {
+     "w": "metering",
+     "t": 28.158
+    },
+    {
+     "w": "into",
+     "t": 28.938
+    },
+    {
+     "w": "one",
+     "t": 29.371
+    },
+    {
+     "w": "rack",
+     "t": 29.718
+    },
+    {
+     "w": "unit",
+     "t": 30.151
+    },
+    {
+     "w": "The",
+     "t": 30.671
+    },
+    {
+     "w": "RTO-144",
+     "t": 31.018
+    },
+    {
+     "w": "sheets",
+     "t": 31.711
+    },
+    {
+     "w": "record",
+     "t": 32.317
+    },
+    {
+     "w": "how",
+     "t": 32.924
+    },
+    {
+     "w": "every",
+     "t": 33.271
+    },
+    {
+     "w": "module",
+     "t": 33.791
+    },
+    {
+     "w": "connects",
+     "t": 34.397
+    },
+    {
+     "w": "The",
+     "t": 35.264
+    },
+    {
+     "w": "jobs",
+     "t": 35.611
+    },
+    {
+     "w": "have",
+     "t": 36.044
+    },
+    {
+     "w": "stayed",
+     "t": 36.477
+    },
+    {
+     "w": "the",
+     "t": 37.084
+    },
+    {
+     "w": "same",
+     "t": 37.43
+    },
+    {
+     "w": "distribute",
+     "t": 37.95
+    },
+    {
+     "w": "the",
+     "t": 38.904
+    },
+    {
+     "w": "signal",
+     "t": 39.25
+    },
+    {
+     "w": "measure",
+     "t": 39.944
+    },
+    {
+     "w": "it",
+     "t": 40.637
+    },
+    {
+     "w": "route",
+     "t": 40.983
+    },
+    {
+     "w": "it",
+     "t": 41.503
+    },
+    {
+     "w": "The",
+     "t": 41.85
+    },
+    {
+     "w": "wiring",
+     "t": 42.197
+    },
+    {
+     "w": "changed",
+     "t": 42.803
+    },
+    {
+     "w": "from",
+     "t": 43.497
+    },
+    {
+     "w": "transformers",
+     "t": 43.93
+    },
+    {
+     "w": "and",
+     "t": 45.056
+    },
+    {
+     "w": "copper",
+     "t": 45.403
+    },
+    {
+     "w": "pairs",
+     "t": 46.01
+    },
+    {
+     "w": "to",
+     "t": 46.53
+    },
+    {
+     "w": "packets",
+     "t": 46.79
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Ten years early",
+   "text": "Put the dates side by side. AES67 in 2013. Ward-Beck's first network converter and meter in 2014. A network microphone preamp, powered by the cable that carries its audio, on the NAB floor in 2017, the same year SMPTE published ST 2110. In 2017 most broadcast plants still ran on copper, and an audio network was something you heard about at a conference. Over the next ten years that changed. New facilities were built around the network, and remote production became normal: a microphone at the venue, the audio on the network, and the mix done hundreds of kilometres away. That's what a preMO did, ten years earlier. It's the same pattern as 1971: a client with a problem nobody's catalogue could solve, and a small Toronto company that built the answer first.",
+   "start": 458.267,
+   "dur": 55.03333333333333,
+   "voice": 53.433,
+   "words": [
+    {
+     "w": "Put",
+     "t": 0.6
+    },
+    {
+     "w": "the",
+     "t": 0.88
+    },
+    {
+     "w": "dates",
+     "t": 1.16
+    },
+    {
+     "w": "side",
+     "t": 1.58
+    },
+    {
+     "w": "by",
+     "t": 1.931
+    },
+    {
+     "w": "side",
+     "t": 2.141
+    },
+    {
+     "w": "AES67",
+     "t": 2.561
+    },
+    {
+     "w": "in",
+     "t": 2.981
+    },
+    {
+     "w": "2013",
+     "t": 3.191
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 3.611
+    },
+    {
+     "w": "first",
+     "t": 4.452
+    },
+    {
+     "w": "network",
+     "t": 4.872
+    },
+    {
+     "w": "converter",
+     "t": 5.432
+    },
+    {
+     "w": "and",
+     "t": 6.132
+    },
+    {
+     "w": "meter",
+     "t": 6.412
+    },
+    {
+     "w": "in",
+     "t": 6.833
+    },
+    {
+     "w": "2014",
+     "t": 7.043
+    },
+    {
+     "w": "A",
+     "t": 7.463
+    },
+    {
+     "w": "network",
+     "t": 7.603
+    },
+    {
+     "w": "microphone",
+     "t": 8.163
+    },
+    {
+     "w": "preamp",
+     "t": 8.934
+    },
+    {
+     "w": "powered",
+     "t": 9.494
+    },
+    {
+     "w": "by",
+     "t": 10.054
+    },
+    {
+     "w": "the",
+     "t": 10.264
+    },
+    {
+     "w": "cable",
+     "t": 10.544
+    },
+    {
+     "w": "that",
+     "t": 10.964
+    },
+    {
+     "w": "carries",
+     "t": 11.315
+    },
+    {
+     "w": "its",
+     "t": 11.875
+    },
+    {
+     "w": "audio",
+     "t": 12.155
+    },
+    {
+     "w": "on",
+     "t": 12.645
+    },
+    {
+     "w": "the",
+     "t": 12.855
+    },
+    {
+     "w": "NAB",
+     "t": 13.135
+    },
+    {
+     "w": "floor",
+     "t": 13.415
+    },
+    {
+     "w": "in",
+     "t": 13.836
+    },
+    {
+     "w": "2017",
+     "t": 14.046
+    },
+    {
+     "w": "the",
+     "t": 14.466
+    },
+    {
+     "w": "same",
+     "t": 14.746
+    },
+    {
+     "w": "year",
+     "t": 15.096
+    },
+    {
+     "w": "SMPTE",
+     "t": 15.446
+    },
+    {
+     "w": "published",
+     "t": 15.866
+    },
+    {
+     "w": "ST",
+     "t": 16.567
+    },
+    {
+     "w": "2110",
+     "t": 16.777
+    },
+    {
+     "w": "In",
+     "t": 17.197
+    },
+    {
+     "w": "2017",
+     "t": 17.407
+    },
+    {
+     "w": "most",
+     "t": 17.757
+    },
+    {
+     "w": "broadcast",
+     "t": 18.107
+    },
+    {
+     "w": "plants",
+     "t": 18.808
+    },
+    {
+     "w": "still",
+     "t": 19.298
+    },
+    {
+     "w": "ran",
+     "t": 19.718
+    },
+    {
+     "w": "on",
+     "t": 19.998
+    },
+    {
+     "w": "copper",
+     "t": 20.208
+    },
+    {
+     "w": "and",
+     "t": 20.769
+    },
+    {
+     "w": "an",
+     "t": 21.049
+    },
+    {
+     "w": "audio",
+     "t": 21.259
+    },
+    {
+     "w": "network",
+     "t": 21.679
+    },
+    {
+     "w": "was",
+     "t": 22.239
+    },
+    {
+     "w": "something",
+     "t": 22.519
+    },
+    {
+     "w": "you",
+     "t": 23.22
+    },
+    {
+     "w": "heard",
+     "t": 23.5
+    },
+    {
+     "w": "about",
+     "t": 23.92
+    },
+    {
+     "w": "at",
+     "t": 24.34
+    },
+    {
+     "w": "a",
+     "t": 24.55
+    },
+    {
+     "w": "conference",
+     "t": 24.69
+    },
+    {
+     "w": "Over",
+     "t": 25.531
+    },
+    {
+     "w": "the",
+     "t": 25.881
+    },
+    {
+     "w": "next",
+     "t": 26.161
+    },
+    {
+     "w": "ten",
+     "t": 26.511
+    },
+    {
+     "w": "years",
+     "t": 26.791
+    },
+    {
+     "w": "that",
+     "t": 27.211
+    },
+    {
+     "w": "changed",
+     "t": 27.561
+    },
+    {
+     "w": "New",
+     "t": 28.192
+    },
+    {
+     "w": "facilities",
+     "t": 28.472
+    },
+    {
+     "w": "were",
+     "t": 29.242
+    },
+    {
+     "w": "built",
+     "t": 29.592
+    },
+    {
+     "w": "around",
+     "t": 30.012
+    },
+    {
+     "w": "the",
+     "t": 30.503
+    },
+    {
+     "w": "network",
+     "t": 30.783
+    },
+    {
+     "w": "and",
+     "t": 31.413
+    },
+    {
+     "w": "remote",
+     "t": 31.693
+    },
+    {
+     "w": "production",
+     "t": 32.183
+    },
+    {
+     "w": "became",
+     "t": 32.954
+    },
+    {
+     "w": "normal",
+     "t": 33.444
+    },
+    {
+     "w": "a",
+     "t": 34.004
+    },
+    {
+     "w": "microphone",
+     "t": 34.144
+    },
+    {
+     "w": "at",
+     "t": 34.915
+    },
+    {
+     "w": "the",
+     "t": 35.125
+    },
+    {
+     "w": "venue",
+     "t": 35.405
+    },
+    {
+     "w": "the",
+     "t": 35.895
+    },
+    {
+     "w": "audio",
+     "t": 36.175
+    },
+    {
+     "w": "on",
+     "t": 36.595
+    },
+    {
+     "w": "the",
+     "t": 36.805
+    },
+    {
+     "w": "network",
+     "t": 37.085
+    },
+    {
+     "w": "and",
+     "t": 37.716
+    },
+    {
+     "w": "the",
+     "t": 37.996
+    },
+    {
+     "w": "mix",
+     "t": 38.276
+    },
+    {
+     "w": "done",
+     "t": 38.556
+    },
+    {
+     "w": "hundreds",
+     "t": 38.906
+    },
+    {
+     "w": "of",
+     "t": 39.536
+    },
+    {
+     "w": "kilometres",
+     "t": 39.747
+    },
+    {
+     "w": "away",
+     "t": 40.517
+    },
+    {
+     "w": "That",
+     "t": 40.937
+    },
+    {
+     "w": "what",
+     "t": 41.427
+    },
+    {
+     "w": "a",
+     "t": 41.777
+    },
+    {
+     "w": "preMO",
+     "t": 41.917
+    },
+    {
+     "w": "did",
+     "t": 42.338
+    },
+    {
+     "w": "ten",
+     "t": 42.688
+    },
+    {
+     "w": "years",
+     "t": 42.968
+    },
+    {
+     "w": "earlier",
+     "t": 43.388
+    },
+    {
+     "w": "It",
+     "t": 44.018
+    },
+    {
+     "w": "the",
+     "t": 44.369
+    },
+    {
+     "w": "same",
+     "t": 44.649
+    },
+    {
+     "w": "pattern",
+     "t": 44.999
+    },
+    {
+     "w": "as",
+     "t": 45.559
+    },
+    {
+     "w": "1971",
+     "t": 45.769
+    },
+    {
+     "w": "a",
+     "t": 46.189
+    },
+    {
+     "w": "client",
+     "t": 46.329
+    },
+    {
+     "w": "with",
+     "t": 46.82
+    },
+    {
+     "w": "a",
+     "t": 47.17
+    },
+    {
+     "w": "problem",
+     "t": 47.31
+    },
+    {
+     "w": "nobody",
+     "t": 47.87
+    },
+    {
+     "w": "catalogue",
+     "t": 48.5
+    },
+    {
+     "w": "could",
+     "t": 49.201
+    },
+    {
+     "w": "solve",
+     "t": 49.621
+    },
+    {
+     "w": "and",
+     "t": 50.111
+    },
+    {
+     "w": "a",
+     "t": 50.391
+    },
+    {
+     "w": "small",
+     "t": 50.531
+    },
+    {
+     "w": "Toronto",
+     "t": 50.951
+    },
+    {
+     "w": "company",
+     "t": 51.512
+    },
+    {
+     "w": "that",
+     "t": 52.072
+    },
+    {
+     "w": "built",
+     "t": 52.422
+    },
+    {
+     "w": "the",
+     "t": 52.842
+    },
+    {
+     "w": "answer",
+     "t": 53.122
+    },
+    {
+     "w": "first",
+     "t": 53.612
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Legacy: built like tanks",
+   "text": "The last products in the archive are dated 2021: the AMS222 monitor and the preMO-221 and 222 preamps, all of them on the network. In January 2021, after more than fifty years, Ward-Beck announced that it would cease manufacturing. The gear didn't stop. Engineers had always said Ward-Beck was built like tanks, and the consoles and modules are still sought after by engineers and collectors. They've been modelled in software and kept running by the people who own them. A preservation society has gathered the schematics, the manuals and the history, which is how this series exists.",
+   "start": 513.3,
+   "dur": 40.833333333333336,
+   "voice": 39.217,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.6
+    },
+    {
+     "w": "last",
+     "t": 0.868
+    },
+    {
+     "w": "products",
+     "t": 1.203
+    },
+    {
+     "w": "in",
+     "t": 1.807
+    },
+    {
+     "w": "the",
+     "t": 2.008
+    },
+    {
+     "w": "archive",
+     "t": 2.276
+    },
+    {
+     "w": "are",
+     "t": 2.812
+    },
+    {
+     "w": "dated",
+     "t": 3.08
+    },
+    {
+     "w": "2021",
+     "t": 3.483
+    },
+    {
+     "w": "the",
+     "t": 3.885
+    },
+    {
+     "w": "AMS222",
+     "t": 4.153
+    },
+    {
+     "w": "monitor",
+     "t": 4.622
+    },
+    {
+     "w": "and",
+     "t": 5.159
+    },
+    {
+     "w": "the",
+     "t": 5.427
+    },
+    {
+     "w": "preMO-221",
+     "t": 5.695
+    },
+    {
+     "w": "and",
+     "t": 6.365
+    },
+    {
+     "w": "222",
+     "t": 6.633
+    },
+    {
+     "w": "preamps",
+     "t": 6.902
+    },
+    {
+     "w": "all",
+     "t": 7.505
+    },
+    {
+     "w": "of",
+     "t": 7.773
+    },
+    {
+     "w": "them",
+     "t": 7.974
+    },
+    {
+     "w": "on",
+     "t": 8.309
+    },
+    {
+     "w": "the",
+     "t": 8.51
+    },
+    {
+     "w": "network",
+     "t": 8.779
+    },
+    {
+     "w": "In",
+     "t": 9.382
+    },
+    {
+     "w": "January",
+     "t": 9.583
+    },
+    {
+     "w": "2021",
+     "t": 10.119
+    },
+    {
+     "w": "after",
+     "t": 10.522
+    },
+    {
+     "w": "more",
+     "t": 10.924
+    },
+    {
+     "w": "than",
+     "t": 11.259
+    },
+    {
+     "w": "fifty",
+     "t": 11.594
+    },
+    {
+     "w": "years",
+     "t": 11.996
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 12.466
+    },
+    {
+     "w": "announced",
+     "t": 13.136
+    },
+    {
+     "w": "that",
+     "t": 13.806
+    },
+    {
+     "w": "it",
+     "t": 14.142
+    },
+    {
+     "w": "would",
+     "t": 14.343
+    },
+    {
+     "w": "cease",
+     "t": 14.745
+    },
+    {
+     "w": "manufacturing",
+     "t": 15.147
+    },
+    {
+     "w": "The",
+     "t": 16.153
+    },
+    {
+     "w": "gear",
+     "t": 16.421
+    },
+    {
+     "w": "didn't",
+     "t": 16.756
+    },
+    {
+     "w": "stop",
+     "t": 17.225
+    },
+    {
+     "w": "Engineers",
+     "t": 17.628
+    },
+    {
+     "w": "had",
+     "t": 18.298
+    },
+    {
+     "w": "always",
+     "t": 18.566
+    },
+    {
+     "w": "said",
+     "t": 19.035
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 19.371
+    },
+    {
+     "w": "was",
+     "t": 20.041
+    },
+    {
+     "w": "built",
+     "t": 20.309
+    },
+    {
+     "w": "like",
+     "t": 20.711
+    },
+    {
+     "w": "tanks",
+     "t": 21.046
+    },
+    {
+     "w": "and",
+     "t": 21.516
+    },
+    {
+     "w": "the",
+     "t": 21.784
+    },
+    {
+     "w": "consoles",
+     "t": 22.052
+    },
+    {
+     "w": "and",
+     "t": 22.655
+    },
+    {
+     "w": "modules",
+     "t": 22.924
+    },
+    {
+     "w": "are",
+     "t": 23.46
+    },
+    {
+     "w": "still",
+     "t": 23.728
+    },
+    {
+     "w": "sought",
+     "t": 24.13
+    },
+    {
+     "w": "after",
+     "t": 24.599
+    },
+    {
+     "w": "by",
+     "t": 25.002
+    },
+    {
+     "w": "engineers",
+     "t": 25.203
+    },
+    {
+     "w": "and",
+     "t": 25.873
+    },
+    {
+     "w": "collectors",
+     "t": 26.141
+    },
+    {
+     "w": "They've",
+     "t": 26.946
+    },
+    {
+     "w": "been",
+     "t": 27.482
+    },
+    {
+     "w": "modelled",
+     "t": 27.817
+    },
+    {
+     "w": "in",
+     "t": 28.421
+    },
+    {
+     "w": "software",
+     "t": 28.622
+    },
+    {
+     "w": "and",
+     "t": 29.225
+    },
+    {
+     "w": "kept",
+     "t": 29.493
+    },
+    {
+     "w": "running",
+     "t": 29.828
+    },
+    {
+     "w": "by",
+     "t": 30.365
+    },
+    {
+     "w": "the",
+     "t": 30.566
+    },
+    {
+     "w": "people",
+     "t": 30.834
+    },
+    {
+     "w": "who",
+     "t": 31.303
+    },
+    {
+     "w": "own",
+     "t": 31.571
+    },
+    {
+     "w": "them",
+     "t": 31.839
+    },
+    {
+     "w": "A",
+     "t": 32.242
+    },
+    {
+     "w": "preservation",
+     "t": 32.376
+    },
+    {
+     "w": "society",
+     "t": 33.247
+    },
+    {
+     "w": "has",
+     "t": 33.784
+    },
+    {
+     "w": "gathered",
+     "t": 34.052
+    },
+    {
+     "w": "the",
+     "t": 34.655
+    },
+    {
+     "w": "schematics",
+     "t": 34.923
+    },
+    {
+     "w": "the",
+     "t": 35.728
+    },
+    {
+     "w": "manuals",
+     "t": 35.996
+    },
+    {
+     "w": "and",
+     "t": 36.532
+    },
+    {
+     "w": "the",
+     "t": 36.8
+    },
+    {
+     "w": "history",
+     "t": 37.068
+    },
+    {
+     "w": "which",
+     "t": 37.672
+    },
+    {
+     "w": "is",
+     "t": 38.074
+    },
+    {
+     "w": "how",
+     "t": 38.275
+    },
+    {
+     "w": "this",
+     "t": 38.543
+    },
+    {
+     "w": "series",
+     "t": 38.878
+    },
+    {
+     "w": "exists",
+     "t": 39.348
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "End card",
+   "text": "This series is built from the Ward-Beck Systems archive. Drawings, manuals, ads and photos: WBSps.ca. If you have a Ward-Beck console, module or document, get in touch so it can go in the archive.",
+   "start": 554.133,
+   "dur": 15.566666666666666,
+   "voice": 13.96,
+   "words": [
+    {
+     "w": "This",
+     "t": 0.6
+    },
+    {
+     "w": "series",
+     "t": 0.956
+    },
+    {
+     "w": "is",
+     "t": 1.455
+    },
+    {
+     "w": "built",
+     "t": 1.668
+    },
+    {
+     "w": "from",
+     "t": 2.096
+    },
+    {
+     "w": "the",
+     "t": 2.452
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 2.737
+    },
+    {
+     "w": "Systems",
+     "t": 3.449
+    },
+    {
+     "w": "archive",
+     "t": 4.019
+    },
+    {
+     "w": "Drawings",
+     "t": 4.66
+    },
+    {
+     "w": "manuals",
+     "t": 5.372
+    },
+    {
+     "w": "ads",
+     "t": 6.013
+    },
+    {
+     "w": "and",
+     "t": 6.298
+    },
+    {
+     "w": "photos",
+     "t": 6.583
+    },
+    {
+     "w": "WBSps",
+     "t": 7.153
+    },
+    {
+     "w": "ca",
+     "t": 7.58
+    },
+    {
+     "w": "If",
+     "t": 7.865
+    },
+    {
+     "w": "you",
+     "t": 8.079
+    },
+    {
+     "w": "have",
+     "t": 8.364
+    },
+    {
+     "w": "a",
+     "t": 8.72
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 8.862
+    },
+    {
+     "w": "console",
+     "t": 9.574
+    },
+    {
+     "w": "module",
+     "t": 10.215
+    },
+    {
+     "w": "or",
+     "t": 10.714
+    },
+    {
+     "w": "document",
+     "t": 10.928
+    },
+    {
+     "w": "get",
+     "t": 11.64
+    },
+    {
+     "w": "in",
+     "t": 11.925
+    },
+    {
+     "w": "touch",
+     "t": 12.139
+    },
+    {
+     "w": "so",
+     "t": 12.566
+    },
+    {
+     "w": "it",
+     "t": 12.78
+    },
+    {
+     "w": "can",
+     "t": 12.993
+    },
+    {
+     "w": "go",
+     "t": 13.278
+    },
+    {
+     "w": "in",
+     "t": 13.492
+    },
+    {
+     "w": "the",
+     "t": 13.706
+    },
+    {
+     "w": "archive",
+     "t": 13.99
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Ten Years Early: preMO and the Network",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 6",
+   "sub": "2013|46 \u2013 2021|54",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 3.5,
+   "start": 0.0,
+   "id": "card:Ten Years Early: preMO and the Network",
+   "frame": {
+    "view": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-f10ebead3a89a6b7.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.36976337994925357,
+     0.94,
+     0.26047324010149286
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.380942023170276,
+     0.40028333333333327,
+     0.09973954485552997
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/001-a00d6d13c6f22af4.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Mic in, multicast out",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 3.5,
+   "start": 3.5,
+   "id": "card:Mic in, multicast out",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/002-7e362e9d6d44adb6.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "NAB 2017 rack: AMS2 and PoE switch",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.48,
+     0.48,
+     1.15
+    ]
+   ],
+   "dur": 4.0,
+   "start": 7.0,
+   "id": "DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+   "cue": 12,
+   "auto": false,
+   "frame": {
+    "view": "DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-366094fa124b0c8e.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.8311166666666665
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 3,
+   "src": "DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/003-4ca1c8460cdb4f17.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "xfade",
+   "caption": "preMO-A1: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 5.5,
+   "start": 11.0,
+   "id": "xfade:Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg | Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e7c22d445e70642b.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.12909166666666672,
+     0.35222961647727274,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.06486486486486487,
+     0.31666666666666665,
+     0.6324324324324324,
+     0.22916666666666666
+    ],
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e7c22d445e70642b.jpg",
+     "pic": [
+      0.2957102272727273,
+      0.03000000000000003,
+      0.4085795454545454,
+      0.94
+     ],
+     "ink": [
+      0.3217571732954545,
+      0.12909166666666672,
+      0.35222961647727274,
+      0.732025
+     ],
+     "faces": [],
+     "figure": [
+      0.06486486486486487,
+      0.31666666666666665,
+      0.6324324324324324,
+      0.22916666666666666
+     ],
+     "figure_v": 2
+    },
+    {
+     "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+     "pic": [
+      0.17792410714285722,
+      0.030000000000000086,
+      0.6441517857142856,
+      0.9399999999999998
+     ],
+     "ink": [
+      0.22569869791666672,
+      0.07034166666666675,
+      0.5284728608630951,
+      0.7516083333333332
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "n": 4,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "srcs": [
+    "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+    "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg"
+   ],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/004-6f838283d4e1bd00.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "preMO-A1",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.032
+    ],
+    [
+     1,
+     0.468,
+     0.539,
+     0.344
+    ]
+   ],
+   "dur": 4.0,
+   "start": 16.5,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 5,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/005-f0c17b588dd45a8f.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "AA6201A \u00b7 , ISS5 resize \u00b7 2015|48",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.412,
+     0.362,
+     1.665
+    ],
+    [
+     1,
+     0.423,
+     0.385,
+     1.303
+    ]
+   ],
+   "dur": 4.466666666666667,
+   "start": 20.5,
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-94dfa8c9fecc4e26.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.302211486849168,
+     0.94,
+     0.39557702630166397
+    ],
+    "ink": [
+     0.089925,
+     0.3645148684916801,
+     0.8299416666666667,
+     0.32453798532832345
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 6,
+   "src": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/006-7021a9a6304b6ded.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "AA6201A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.534,
+     0.209,
+     0.746
+    ],
+    [
+     0.18,
+     0.534,
+     0.209,
+     0.746
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.0,
+   "start": 24.967,
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-334d117f398a2124.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7516083333333334
+    ],
+    "faces": [],
+    "figure": [
+     0.04864864864864865,
+     0.175,
+     0.918918918918919,
+     0.175
+    ],
+    "figure_v": 2
+   },
+   "n": 7,
+   "src": "Products/OPENGEAR/AA6201A/2015 - AA6201A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/007-13177af9b679836a.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "On the network: RAVENNA and AES67",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 6.533333333333333,
+   "start": 30.967,
+   "id": "card:On the network: RAVENNA and AES67",
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-765e68377eda67ea.jpg",
+    "pic": [
+     0.030000000000000072,
+     0.29590383182335184,
+     0.9399999999999998,
+     0.40819233635329644
+    ],
+    "ink": [
+     0.12909166666666672,
+     0.31767408976219424,
+     0.673275,
+     0.32638378894248987
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 8,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/008-69d1aa794467c528.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "AMS8-1AN, 2014",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 6.533333333333333,
+   "start": 37.5,
+   "id": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-765e68377eda67ea.jpg",
+    "pic": [
+     0.030000000000000072,
+     0.29590383182335184,
+     0.9399999999999998,
+     0.40819233635329644
+    ],
+    "ink": [
+     0.12909166666666672,
+     0.31767408976219424,
+     0.673275,
+     0.32638378894248987
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 9,
+   "src": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/009-040fe82d0a8c7ab9.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "xfade",
+   "caption": "AMS8-1AN: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 6.533333333333333,
+   "start": 44.033,
+   "id": "xfade:Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg | Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-29876659a2c657f2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.3309494318181818,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.4875,
+     0.9081081081081082,
+     0.1625
+    ],
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-29876659a2c657f2.jpg",
+     "pic": [
+      0.2957102272727273,
+      0.03000000000000003,
+      0.4085795454545454,
+      0.94
+     ],
+     "ink": [
+      0.3175011363636363,
+      0.10950833333333335,
+      0.3309494318181818,
+      0.7516083333333333
+     ],
+     "faces": [],
+     "figure": [
+      0.043243243243243246,
+      0.4875,
+      0.9081081081081082,
+      0.1625
+     ],
+     "figure_v": 2
+    },
+    {
+     "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-765e68377eda67ea.jpg",
+     "pic": [
+      0.030000000000000072,
+      0.29590383182335184,
+      0.9399999999999998,
+      0.40819233635329644
+     ],
+     "ink": [
+      0.12909166666666672,
+      0.31767408976219424,
+      0.673275,
+      0.32638378894248987
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "n": 10,
+   "src": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "srcs": [
+    "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+    "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg"
+   ],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/010-9b6cd926b7196ded.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "AMS2-N",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.62,
+     1.15
+    ]
+   ],
+   "dur": 6.533333333333333,
+   "start": 50.567,
+   "id": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-76623785c0e9b370.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3094275767144361,
+     0.94,
+     0.3811448465711278
+    ],
+    "ink": [
+     0.09971666666666668,
+     0.3297553018648962,
+     0.6928583333333334,
+     0.30078680808571506
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 11,
+   "src": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/011-01f06da9a8e41bb5.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "AV6201A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "sweep_up",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.88,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.38,
+     1.15
+    ]
+   ],
+   "dur": 6.5,
+   "start": 57.1,
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-dd4a47166a2f7f4b.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32214603174603174,
+     0.94,
+     0.35570793650793653
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.3707594497354497,
+     0.908275,
+     0.29182871957671963
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 12,
+   "src": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/012-c57c953ad8bb6379.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "AV6201A \u00b7 , Iss3 resize \u00b7 2015|48",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.415,
+     0.365,
+     1.656
+    ],
+    [
+     1,
+     0.429,
+     0.394,
+     1.2
+    ]
+   ],
+   "dur": 6.533333333333333,
+   "start": 63.6,
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-d5522deed62b3adf.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.30080355555555555,
+     0.94,
+     0.3983928888888889
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.35110065777777777,
+     0.8984833333333334,
+     0.3475977955555556
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 13,
+   "src": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/013-103432519588bd45.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "The first network products",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 4.233333333333333,
+   "start": 70.133,
+   "id": "card:The first network products",
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-76623785c0e9b370.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3094275767144361,
+     0.94,
+     0.3811448465711278
+    ],
+    "ink": [
+     0.09971666666666668,
+     0.3297553018648962,
+     0.6928583333333334,
+     0.30078680808571506
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 14,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/014-709ff6dfe12769f2.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "AV6201A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.528,
+     0.207,
+     0.776
+    ],
+    [
+     0.18,
+     0.528,
+     0.207,
+     0.776
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.0,
+   "start": 74.367,
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cdc18bd20178e9a2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.12909166666666672,
+     0.34797357954545455,
+     0.7418166666666667
+    ],
+    "faces": [],
+    "figure": [
+     0.05405405405405406,
+     0.18333333333333332,
+     0.8972972972972973,
+     0.17083333333333334
+    ],
+    "figure_v": 2
+   },
+   "n": 15,
+   "src": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/015-31b62671744cde92.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "32ME-N information sheet",
+   "move": "scroll",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.556,
+     1.0
+    ]
+   ],
+   "dur": 5.266666666666667,
+   "start": 80.367,
+   "id": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "cue": 21,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-34c3d804b1cd5580.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.10950833333333335,
+     0.3437175426136363,
+     0.7614
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 16,
+   "src": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/016-fe70f7cf1d0bd868.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "AV6202A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 7.0,
+   "start": 85.633,
+   "id": "Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-59e77ff5daac9abb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32887822222222224,
+     0.94,
+     0.3422435555555556
+    ],
+    "ink": [
+     0.03117500000000001,
+     0.3756515081481482,
+     0.938825,
+     0.2807823170370371
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 17,
+   "src": "Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/017-49def65577bbc445.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "AMS8-1AN \u00b7 Information Sheet \u00b7 2014|47",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.548,
+     0.606,
+     0.713
+    ],
+    [
+     0.18,
+     0.548,
+     0.606,
+     0.713
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 10.0,
+   "start": 92.633,
+   "id": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "cue": 57,
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-29876659a2c657f2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.3309494318181818,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.4875,
+     0.9081081081081082,
+     0.1625
+    ],
+    "figure_v": 2
+   },
+   "n": 18,
+   "src": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/018-0d9f2678c0d15129.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "xfade",
+   "caption": "AMS2-N: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 5.5,
+   "start": 102.633,
+   "id": "xfade:Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg | Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+   "cue": 85,
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-fa5affb41b8330e3.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3302692471590909,
+     0.11930000000000002,
+     0.32669339488636356,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.05405405405405406,
+     0.5375,
+     0.8864864864864865,
+     0.175
+    ],
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-fa5affb41b8330e3.jpg",
+     "pic": [
+      0.2957102272727273,
+      0.03000000000000003,
+      0.4085795454545454,
+      0.94
+     ],
+     "ink": [
+      0.3302692471590909,
+      0.11930000000000002,
+      0.32669339488636356,
+      0.732025
+     ],
+     "faces": [],
+     "figure": [
+      0.05405405405405406,
+      0.5375,
+      0.8864864864864865,
+      0.175
+     ],
+     "figure_v": 2
+    },
+    {
+     "view": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-76623785c0e9b370.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.3094275767144361,
+      0.94,
+      0.3811448465711278
+     ],
+     "ink": [
+      0.09971666666666668,
+      0.3297553018648962,
+      0.6928583333333334,
+      0.30078680808571506
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "n": 19,
+   "src": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+   "srcs": [
+    "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+    "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg"
+   ],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/019-e88f9fd3383b236a.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "AMS2-N information sheet",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.516,
+     0.681,
+     0.742
+    ],
+    [
+     0.18,
+     0.516,
+     0.681,
+     0.742
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 7.4,
+   "start": 108.133,
+   "id": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+   "cue": 85,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-fa5affb41b8330e3.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3302692471590909,
+     0.11930000000000002,
+     0.32669339488636356,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.05405405405405406,
+     0.5375,
+     0.8864864864864865,
+     0.175
+    ],
+    "figure_v": 2
+   },
+   "n": 20,
+   "src": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/020-f8f93991582912f2.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "MLC8-N",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 4.0,
+   "start": 115.533,
+   "id": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+   "cue": 115,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-f10ebead3a89a6b7.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.36976337994925357,
+     0.94,
+     0.26047324010149286
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.380942023170276,
+     0.40028333333333327,
+     0.09973954485552997
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 21,
+   "src": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/021-150ccc49f54bad38.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "MLC8-N \u00b7 Information Sheet \u00b7 2018|51",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.528,
+     0.215,
+     0.746
+    ],
+    [
+     0.18,
+     0.528,
+     0.215,
+     0.746
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.0,
+   "start": 119.533,
+   "id": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+   "cue": 115,
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-f167bd0ccc2df0fb.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.34797357954545455,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.17916666666666667,
+     0.918918918918919,
+     0.15416666666666667
+    ],
+    "figure_v": 2
+   },
+   "n": 22,
+   "src": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/022-47b4a83f635bf609.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "PreMO-A1: the microphone on the network",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.966666666666667,
+   "start": 125.533,
+   "id": "card:PreMO-A1: the microphone on the network",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 23,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/023-851c16a89767fcdd.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "preMO-A1 information sheet",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.368,
+     0.418,
+     1.088
+    ],
+    [
+     0.18,
+     0.368,
+     0.418,
+     1.088
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 7.966666666666667,
+   "start": 133.5,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e7c22d445e70642b.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.12909166666666672,
+     0.35222961647727274,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.06486486486486487,
+     0.31666666666666665,
+     0.6324324324324324,
+     0.22916666666666666
+    ],
+    "figure_v": 2
+   },
+   "n": 24,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/024-3871562fdaf0df3e.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "preMO-A1, issue 1",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 7.966666666666667,
+   "start": 141.467,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 25,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/025-1c10df03dce0c422.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "AV6202A \u00b7 file \u00b7 2015|48",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.62,
+     1.15
+    ]
+   ],
+   "dur": 8.0,
+   "start": 149.433,
+   "id": "Products/OPENGEAR/AV6202A/2015 - AV6202A - file.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6202A/2015 - AV6202A - file.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-8364d8e15e7ceda8.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3074254132593093,
+     0.94,
+     0.38514917348138145
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.3074254132593093,
+     0.94,
+     0.38514917348138145
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 26,
+   "src": "Products/OPENGEAR/AV6202A/2015 - AV6202A - file.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/026-bf545428a7341fc0.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "D6201A \u00b7 +RM \u00b7 2015|48",
+   "move": "sweep_up",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.88,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.38,
+     1.15
+    ]
+   ],
+   "dur": 7.966666666666667,
+   "start": 157.433,
+   "id": "Products/OPENGEAR/D6201A/2015 - D6201A - +RM.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201A/2015 - D6201A - +RM.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-ce355afb54e27771.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32887822222222224,
+     0.94,
+     0.3422435555555556
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.34356617481481483,
+     0.8103583333333333,
+     0.2986075022222222
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 27,
+   "src": "Products/OPENGEAR/D6201A/2015 - D6201A - +RM.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/027-4a2e68f50f126476.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "D6201A \u00b7 file \u00b7 2015|48",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 7.966666666666667,
+   "start": 165.4,
+   "id": "Products/OPENGEAR/D6201A/2015 - D6201A - file.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201A/2015 - D6201A - file.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-d6297d4e5d4e39be.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.307165001377307,
+     0.94,
+     0.38566999724538603
+    ],
+    "ink": [
+     0.10950833333333333,
+     0.32371667209242144,
+     0.8299416666666667,
+     0.32042748937804155
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 28,
+   "src": "Products/OPENGEAR/D6201A/2015 - D6201A - file.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/028-01b382aaa0b00581.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "Inside the preMO-A1",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 173.367,
+   "id": "card:Inside the preMO-A1",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 29,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/029-d9816482cbf992b5.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "preMO-A1 specifications",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 181.3,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e7c22d445e70642b.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.12909166666666672,
+     0.35222961647727274,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.06486486486486487,
+     0.31666666666666665,
+     0.6324324324324324,
+     0.22916666666666666
+    ],
+    "figure_v": 2
+   },
+   "n": 30,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/030-b23d90af231c95a1.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "AES67 jack, PoE, updates port",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.537,
+     0.469,
+     0.5
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 189.233,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 31,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/031-e95641799d2cb94b.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "D6201B \u00b7 +RM \u00b7 2015|48",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.62,
+     1.15
+    ]
+   ],
+   "dur": 7.9,
+   "start": 197.167,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-2f601da944400fdb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32820977777777777,
+     0.94,
+     0.34358044444444447
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.3393761422222222,
+     0.8103583333333333,
+     0.32482667851851854
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 32,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/032-f8108939cb3d961f.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "D6201B \u00b7 file \u00b7 2015|48",
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 205.067,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-9b603cd905b004c3.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3058867545511613,
+     0.94,
+     0.38822649089767736
+    ],
+    "ink": [
+     0.1193,
+     0.3265921673990374,
+     0.8299416666666667,
+     0.3589477430424775
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 33,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/033-c9c253c70008271e.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "D6202A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 213.0,
+   "id": "Products/OPENGEAR/D6202A/2015 - D6202A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6202A/2015 - D6202A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-5579397019b44f07.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32095238095238093,
+     0.94,
+     0.3580952380952381
+    ],
+    "ink": [
+     0.03117500000000001,
+     0.3437809523809524,
+     0.9180666666666666,
+     0.32362857142857143
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 34,
+   "src": "Products/OPENGEAR/D6202A/2015 - D6202A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/034-0e694e004ee5ab41.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "D6202A \u00b7 , Iss3 Resize \u00b7 2015|48",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.453,
+     0.556,
+     0.5
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 220.933,
+   "id": "Products/OPENGEAR/D6202A/2015 - D6202A - , Iss3 Resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6202A/2015 - D6202A - , Iss3 Resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-72697ed5fbaa9620.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.29882289994649547,
+     0.94,
+     0.40235420010700906
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.34542892812555737,
+     0.82015,
+     0.3552452291778134
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 35,
+   "src": "Products/OPENGEAR/D6202A/2015 - D6202A - , Iss3 Resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/035-cabad82a3afb3bd1.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "D6202B \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.537,
+     0.236,
+     0.723
+    ],
+    [
+     0.18,
+     0.537,
+     0.236,
+     0.723
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 7.933333333333334,
+   "start": 228.867,
+   "id": "Products/OPENGEAR/D6202B/2015 - D6202B - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6202B/2015 - D6202B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-2473df4326e05f4b.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.16666666666666666,
+     0.9351351351351351,
+     0.20833333333333334
+    ],
+    "figure_v": 2
+   },
+   "n": 36,
+   "src": "Products/OPENGEAR/D6202B/2015 - D6202B - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/036-b2f6d4d6ea095188.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "Why the preamp belongs at the microphone",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 5.833333333333333,
+   "start": 236.8,
+   "id": "card:Why the preamp belongs at the microphone",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 37,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/037-56a5f2011fd61dc8.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "preMO-A1: XLR in, AES67 out",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.59,
+     0.59,
+     1.15
+    ]
+   ],
+   "dur": 5.833333333333333,
+   "start": 242.633,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 38,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/038-8c3e8c7e10871387.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "D6203A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.57,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 5.833333333333333,
+   "start": 248.467,
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6203A/2015 - D6203A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-61c6ae6985e706cb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32095238095238093,
+     0.94,
+     0.3580952380952381
+    ],
+    "ink": [
+     0.04096666666666668,
+     0.3437809523809524,
+     0.9082749999999999,
+     0.32362857142857143
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 39,
+   "src": "Products/OPENGEAR/D6203A/2015 - D6203A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/039-b374d45c828cd2ae.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "D6203A \u00b7 , Iss4 Resize \u00b7 2015|48",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.042
+    ],
+    [
+     1,
+     0.458,
+     0.551,
+     0.449
+    ]
+   ],
+   "dur": 5.833333333333333,
+   "start": 254.3,
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-46ec5ba3f9e2cb09.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.29849946409431943,
+     0.94,
+     0.4030010718113612
+    ],
+    "ink": [
+     0.1193,
+     0.3451804215791354,
+     0.8299416666666667,
+     0.3474205073240443
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 40,
+   "src": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/040-9e9ca0f071b078f5.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "D6203A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.521,
+     0.191,
+     0.743
+    ],
+    [
+     0.18,
+     0.521,
+     0.191,
+     0.743
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.0,
+   "start": 260.133,
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-8e0466a903a8dcb0.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.3564856534090909,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.11666666666666667,
+     0.9405405405405406,
+     0.25833333333333336
+    ],
+    "figure_v": 2
+   },
+   "n": 41,
+   "src": "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/041-23a4a5c45e4d7d7f.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "D6204A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.041
+    ],
+    [
+     1,
+     0.459,
+     0.549,
+     0.44
+    ]
+   ],
+   "dur": 5.666666666666667,
+   "start": 266.133,
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6204A/2015 - D6204A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-ead7856462b14568.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3215492063492063,
+     0.94,
+     0.3569015873015873
+    ],
+    "ink": [
+     0.04096666666666668,
+     0.3368662328042328,
+     0.8886916666666667,
+     0.3262675343915344
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 42,
+   "src": "Products/OPENGEAR/D6204A/2015 - D6204A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/042-e3215861a8c0ac60.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "D6204A \u00b7 , Iss4 Resize \u00b7 2015|48",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.042
+    ],
+    [
+     1,
+     0.534,
+     0.472,
+     0.449
+    ]
+   ],
+   "dur": 5.833333333333333,
+   "start": 271.8,
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - , Iss4 Resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6204A/2015 - D6204A - , Iss4 Resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-8bd7fbf1724d0638.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.29884773662551445,
+     0.94,
+     0.40230452674897116
+    ],
+    "ink": [
+     0.07034166666666669,
+     0.32449465020576135,
+     0.8593166666666666,
+     0.35939204389574764
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 43,
+   "src": "Products/OPENGEAR/D6204A/2015 - D6204A - , Iss4 Resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/043-203933cba18a4a1b.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "PreMO-221 and preMO-222",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 6.733333333333333,
+   "start": 277.633,
+   "id": "card:PreMO-221 and preMO-222",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-911f6b22479dbdcf.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3260132102272727,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.016216216216216217,
+     0.6041666666666666,
+     0.7675675675675676,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "n": 44,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/044-6f968decf9184cc5.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "preMO-221",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.369,
+     0.732,
+     1.055
+    ],
+    [
+     0.18,
+     0.369,
+     0.732,
+     1.055
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.766666666666667,
+   "start": 284.367,
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-911f6b22479dbdcf.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3260132102272727,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.016216216216216217,
+     0.6041666666666666,
+     0.7675675675675676,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "n": 45,
+   "src": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/045-1fa6f0abb467d3bd.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "preMO-222",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.349,
+     0.741,
+     1.014
+    ],
+    [
+     0.18,
+     0.349,
+     0.741,
+     1.014
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.733333333333333,
+   "start": 291.133,
+   "id": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-50984e9c90a41033.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3302692471590909,
+     0.10950833333333335,
+     0.3564856534090909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.0,
+     0.6125,
+     0.7783783783783784,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "n": 46,
+   "src": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/046-97d62af40ce17434.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "D6204A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 6.733333333333333,
+   "start": 297.867,
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-6c4617c46cde561d.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.11930000000000002,
+     0.35222961647727274,
+     0.7124416666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 47,
+   "src": "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/047-87fdb11b40fdc447.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "M6202A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 6.766666666666667,
+   "start": 304.6,
+   "id": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-13cb095e55bc22a0.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.09971666666666669,
+     0.35222961647727263,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 48,
+   "src": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/048-18e20c85bc095b0f.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "GPIO option and touch switches",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.518,
+     0.301,
+     0.78
+    ],
+    [
+     0.18,
+     0.518,
+     0.301,
+     0.78
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 10.766666666666667,
+   "start": 311.367,
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+   "cue": 80,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-7f56c2cd437fe1a2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.26666666666666666,
+     0.9243243243243243,
+     0.17916666666666667
+    ],
+    "figure_v": 2
+   },
+   "n": 49,
+   "src": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/049-65b2ef7e7f06e835.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "D6207A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.524,
+     0.194,
+     0.736
+    ],
+    [
+     0.18,
+     0.524,
+     0.194,
+     0.736
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 10.766666666666667,
+   "start": 322.133,
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-4b2c317dee9a30b7.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.3564856534090909,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.11666666666666667,
+     0.9459459459459459,
+     0.25833333333333336
+    ],
+    "figure_v": 2
+   },
+   "n": 50,
+   "src": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/050-9080cfaae20a4314.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "From turret to touch switch",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 3.5,
+   "start": 332.9,
+   "id": "card:From turret to touch switch",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-7f56c2cd437fe1a2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.26666666666666666,
+     0.9243243243243243,
+     0.17916666666666667
+    ],
+    "figure_v": 2
+   },
+   "n": 51,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/051-50fb6f14d8ef5feb.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "+GPIO switches, red/green or red/blue",
+   "move": "scroll",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.48,
+     1.0
+    ]
+   ],
+   "dur": 4.0,
+   "start": 336.4,
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+   "cue": 3,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-7f56c2cd437fe1a2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.26666666666666666,
+     0.9243243243243243,
+     0.17916666666666667
+    ],
+    "figure_v": 2
+   },
+   "n": 52,
+   "src": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/052-ba9241e30a95460a.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "940449 \u00b7 940449-03-001 \u00b7 Eng Detail Host Turret Front Panel Note Revove \u00b7 1994|27",
+   "move": "lift",
+   "keys": [],
+   "dur": 6.0,
+   "start": 340.4,
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-da58722e389099c1.jpg",
+    "pic": [
+     0.0876455427531838,
+     0.030000000000000086,
+     0.8247089144936324,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.1316300181928442,
+     0.5207583333333333,
+     0.7453306814736202,
+     0.43827499999999997
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 53,
+   "src": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/053-54eac02ac6a9abe8.mp4",
+   "rendered": true,
+   "lift": true
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "940449 \u00b7 940449-03-002 \u00b7 Grit And Paint Textured Grey Texcote Vinyl \u00b7 1994|27",
+   "move": "lift",
+   "keys": [],
+   "dur": 6.0,
+   "start": 346.4,
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-4c05491df11e7270.jpg",
+    "pic": [
+     0.09021073377804735,
+     0.030000000000000086,
+     0.8195785324439053,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.1339215888417223,
+     0.5599249999999999,
+     0.7663059278350516,
+     0.4089
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 54,
+   "src": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/054-01752a98e557a4c2.mp4",
+   "rendered": true,
+   "lift": true
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "940449 \u00b7 940449-03-005 \u00b7 Grit And Paint Textured Grey Texcote Vinyl \u00b7 1994|27",
+   "move": "lift",
+   "keys": [],
+   "dur": 6.0,
+   "start": 352.4,
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-31fcf81e83c37cd8.jpg",
+    "pic": [
+     0.09021073377804735,
+     0.030000000000000086,
+     0.8195785324439053,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.1339215888417223,
+     0.24659166666666674,
+     0.7577686514554274,
+     0.7234083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 55,
+   "src": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/055-7e4c7f60b6dad9f3.mp4",
+   "rendered": true,
+   "lift": true
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "940449 \u00b7 940449-04-003 \u00b7 News Talk Temp Clock Timer Talkback Microphone \u00b7 1994|27",
+   "move": "console_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.48
+    ]
+   ],
+   "dur": 4.0,
+   "start": 358.4,
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-62cc4da88ce6c76f.jpg",
+    "pic": [
+     0.13468181818181826,
+     0.030000000000000086,
+     0.7306363636363635,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.257367840909091,
+     0.30534166666666673,
+     0.59942625,
+     0.6634833333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 56,
+   "src": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/056-83ad1225c1157cd3.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "940449 \u00b7 940449-04-004 \u00b7 Note All Ese Components Are Supplied \u00b7 1994|27",
+   "move": "console_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.48
+    ]
+   ],
+   "dur": 4.0,
+   "start": 362.4,
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-ad44834d6cf3f58f.jpg",
+    "pic": [
+     0.09213462704669499,
+     0.030000000000000086,
+     0.81573074590661,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.7304439357186173,
+     0.7263833333333333,
+     0.1774214372346877,
+     0.24244166666666667
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 57,
+   "src": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/057-5e9c3530e437a716.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "M6203A-3G \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.518,
+     0.209,
+     0.752
+    ],
+    [
+     0.18,
+     0.518,
+     0.209,
+     0.752
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.0,
+   "start": 366.4,
+   "id": "Products/OPENGEAR/M6203A-3G/2015 - M6203A-3G - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6203A-3G/2015 - M6203A-3G - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-70ed680ac56c8b85.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.35222961647727263,
+     0.7516083333333334
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.175,
+     0.9243243243243243,
+     0.175
+    ],
+    "figure_v": 2
+   },
+   "n": 58,
+   "src": "Products/OPENGEAR/M6203A-3G/2015 - M6203A-3G - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/058-08d796d3c22d75ef.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "AMS222: the monitor joins them",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 3.5,
+   "start": 372.4,
+   "id": "card:AMS222: the monitor joins them",
+   "frame": {
+    "view": "Products/OPENGEAR/M6203A/2015 - M6203A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b806d1ee8782bbe7.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32214603174603174,
+     0.94,
+     0.35570793650793653
+    ],
+    "ink": [
+     0.03117500000000001,
+     0.3262959576719577,
+     0.8984833333333334,
+     0.3325869206349206
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 59,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/M6203A/2015 - M6203A - +RM resize.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/059-8f2d5ee20cb1fb2c.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "AMS222",
+   "move": "scroll",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.618,
+     1.0
+    ]
+   ],
+   "dur": 6.3,
+   "start": 375.9,
+   "id": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "cue": 1,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-5d0ccdea2c464bf5.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.11930000000000002,
+     0.33946150568181815,
+     0.8397333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 60,
+   "src": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/060-ff91113ee68135d3.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "M6203A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.453,
+     0.556,
+     0.5
+    ]
+   ],
+   "dur": 9.2,
+   "start": 382.2,
+   "id": "Products/OPENGEAR/M6203A/2015 - M6203A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6203A/2015 - M6203A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b806d1ee8782bbe7.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32214603174603174,
+     0.94,
+     0.35570793650793653
+    ],
+    "ink": [
+     0.03117500000000001,
+     0.3262959576719577,
+     0.8984833333333334,
+     0.3325869206349206
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 61,
+   "src": "Products/OPENGEAR/M6203A/2015 - M6203A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/061-27951431b2fed213.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "M6203A \u00b7 , Iss3 Resize \u00b7 2015|48",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.537,
+     0.469,
+     0.5
+    ]
+   ],
+   "dur": 9.2,
+   "start": 391.4,
+   "id": "Products/OPENGEAR/M6203A/2015 - M6203A - , Iss3 Resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6203A/2015 - M6203A - , Iss3 Resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e3bb8d203aab0118.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3000035698348951,
+     0.94,
+     0.3999928603302097
+    ],
+    "ink": [
+     0.34450833333333336,
+     0.3338362992711587,
+     0.5949416666666667,
+     0.3448271783430016
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 62,
+   "src": "Products/OPENGEAR/M6203A/2015 - M6203A - , Iss3 Resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/062-1aad72a7cacfea89.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "M6204A \u00b7 , Iss3 Resize \u00b7 2015|48",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.62,
+     1.15
+    ]
+   ],
+   "dur": 9.2,
+   "start": 400.6,
+   "id": "Products/OPENGEAR/M6204A/2015 - M6204A - , Iss3 Resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6204A/2015 - M6204A - , Iss3 Resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-c17cc414cdae0b90.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3029287295263391,
+     0.94,
+     0.3941425409473218
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.32805531651173087,
+     0.8691083333333334,
+     0.34799501844473957
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 63,
+   "src": "Products/OPENGEAR/M6204A/2015 - M6204A - , Iss3 Resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/063-0768dbf29319e7c0.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "card",
+   "title": "The technology: from copper to packets",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 4.1,
+   "start": 409.8,
+   "id": "card:The technology: from copper to packets",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-2f601da944400fdb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32820977777777777,
+     0.94,
+     0.34358044444444447
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.3393761422222222,
+     0.8103583333333333,
+     0.32482667851851854
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 64,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/064-6d14d2d1a5d872a2.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "D6201B AES/EBU DA with SRC",
+   "move": "scroll",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.48,
+     1.0
+    ]
+   ],
+   "dur": 4.0,
+   "start": 413.9,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "cue": 9,
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 65,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/065-3105b5dc020b1d73.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "xfade",
+   "caption": "D6201B: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 5.5,
+   "start": 417.9,
+   "id": "xfade:Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "cue": 9,
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cee46c6595429069.jpg",
+     "pic": [
+      0.2957102272727273,
+      0.03000000000000003,
+      0.4085795454545454,
+      0.94
+     ],
+     "ink": [
+      0.3175011363636363,
+      0.11930000000000002,
+      0.34797357954545455,
+      0.7418166666666666
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-2f601da944400fdb.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.32820977777777777,
+      0.94,
+      0.34358044444444447
+     ],
+     "ink": [
+      0.12909166666666666,
+      0.3393761422222222,
+      0.8103583333333333,
+      0.32482667851851854
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "n": 66,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "srcs": [
+    "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg"
+   ],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/066-5dc213006d783427.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "triple",
+   "caption": "D6201B \u00b7 D6207A",
+   "move": "triple",
+   "keys": [],
+   "dur": 5.5,
+   "start": 423.4,
+   "id": "triple:Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg | Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "cue": 9,
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-9b603cd905b004c3.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3058867545511613,
+     0.94,
+     0.38822649089767736
+    ],
+    "ink": [
+     0.1193,
+     0.3265921673990374,
+     0.8299416666666667,
+     0.3589477430424775
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-9b603cd905b004c3.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.3058867545511613,
+      0.94,
+      0.38822649089767736
+     ],
+     "ink": [
+      0.1193,
+      0.3265921673990374,
+      0.8299416666666667,
+      0.3589477430424775
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+     "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cf78976ac481fb3e.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.3086829609636627,
+      0.94,
+      0.3826340780726745
+     ],
+     "ink": [
+      0.17804999999999999,
+      0.3410474267339765,
+      0.7516083333333334,
+      0.3502696123023608
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "n": 67,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "srcs": [
+    "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+    "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg"
+   ],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/067-3cedb2b572e59e80.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "D6207A Dolby E / AC-3 decoder",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 11.633333333333333,
+   "start": 428.9,
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "cue": 32,
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cf78976ac481fb3e.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3086829609636627,
+     0.94,
+     0.3826340780726745
+    ],
+    "ink": [
+     0.17804999999999999,
+     0.3410474267339765,
+     0.7516083333333334,
+     0.3502696123023608
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 68,
+   "src": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/068-caad178a5e209519.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "RTO-144, rev 10",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.579,
+     0.497,
+     0.296
+    ],
+    [
+     0.18,
+     0.579,
+     0.497,
+     0.296
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 8.866666666666667,
+   "start": 440.533,
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "cue": 63,
+   "auto": false,
+   "frame": {
+    "view": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/pdf-a560bbfdac7d9dad.png",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-a560bbfdac7d9dad.jpg",
+    "pic": [
+     0.0914204545454546,
+     0.03000000000000003,
+     0.8171590909090908,
+     0.94
+    ],
+    "ink": [
+     0.16053849431818185,
+     0.32492499999999996,
+     0.7044592329545453,
+     0.3403583333333334
+    ],
+    "faces": [],
+    "figure": [
+     0.23333333333333334,
+     0.33548387096774196,
+     0.7,
+     0.3161290322580645
+    ],
+    "figure_v": 2
+   },
+   "n": 69,
+   "src": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/069-c70aef8a136b1de0.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "AA6201A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.62,
+     1.15
+    ]
+   ],
+   "dur": 8.866666666666667,
+   "start": 449.4,
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-147e6cea7faf2036.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32453333333333334,
+     0.94,
+     0.3509333333333333
+    ],
+    "ink": [
+     0.05075833333333334,
+     0.35056088888888887,
+     0.8789,
+     0.3098448888888889
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 70,
+   "src": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/070-c462156cf0baa143.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "card",
+   "title": "Ten years early",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 6.866666666666666,
+   "start": 458.267,
+   "id": "card:Ten years early",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 71,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/071-698ac9008ebb5beb.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "M6204A \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.524,
+     0.228,
+     0.767
+    ],
+    [
+     0.18,
+     0.524,
+     0.228,
+     0.767
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 6.866666666666666,
+   "start": 465.133,
+   "id": "Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-5a0492d963f69422.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.35222961647727263,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.04864864864864865,
+     0.17083333333333334,
+     0.9135135135135135,
+     0.20416666666666666
+    ],
+    "figure_v": 2
+   },
+   "n": 72,
+   "src": "Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/072-140a4a6516443e49.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "preMO-A1, 2017",
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 8.266666666666667,
+   "start": 472.0,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "cue": 34,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 73,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/073-8fca95e32415bcd8.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "preMO-222, 2021",
+   "move": "scroll",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1
+    ],
+    [
+     1,
+     0.5,
+     0.62,
+     1
+    ]
+   ],
+   "dur": 8.266666666666667,
+   "start": 480.267,
+   "id": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-50984e9c90a41033.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3302692471590909,
+     0.10950833333333335,
+     0.3564856534090909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.0,
+     0.6125,
+     0.7783783783783784,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "n": 74,
+   "src": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/074-3e40ac52cbb33368.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "M6205A-3G \u00b7 + Dts-2-1 \u00b7 2015|48",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.537,
+     0.469,
+     0.5
+    ]
+   ],
+   "dur": 8.266666666666667,
+   "start": 488.533,
+   "id": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - + DTS-2-1.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - + DTS-2-1.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-4d92a9e7e2e4a661.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.31353546036782426,
+     0.94,
+     0.3729290792643516
+    ],
+    "ink": [
+     0.07034166666666669,
+     0.333425011261923,
+     0.8788999999999999,
+     0.34868868911216877
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 75,
+   "src": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - + DTS-2-1.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/075-ec1565ceb5c679ce.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "M6205A-3G \u00b7 Information Sheet (openGear Series) \u00b7 2015|48",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.533,
+     0.149,
+     0.832
+    ],
+    [
+     0.18,
+     0.533,
+     0.149,
+     0.832
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 8.233333333333333,
+   "start": 496.8,
+   "id": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-8a60e9109d49e9e3.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.11930000000000002,
+     0.3139252840909091,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": [
+     0.05945945945945946,
+     0.11666666666666667,
+     0.827027027027027,
+     0.19166666666666668
+    ],
+    "figure_v": 2
+   },
+   "n": 76,
+   "src": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/076-f79e652f38bfccdd.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "M6205A-3G \u00b7 file \u00b7 2015|48",
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 8.266666666666667,
+   "start": 505.033,
+   "id": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-94fffecff9679135.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3072810251009303,
+     0.94,
+     0.3854379497981394
+    ],
+    "ink": [
+     0.05075833333333334,
+     0.3198077584693699,
+     0.8984833333333333,
+     0.36439946170499093
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 77,
+   "src": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/077-5338b6126e511057.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "card",
+   "title": "Legacy: built like tanks",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 3.5,
+   "start": 513.3,
+   "id": "card:Legacy: built like tanks",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 78,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/078-1d16c9be1a092902.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "preMO-222, 2021",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 4.0,
+   "start": 516.8,
+   "id": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "cue": 8,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-50984e9c90a41033.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3302692471590909,
+     0.10950833333333335,
+     0.3564856534090909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.0,
+     0.6125,
+     0.7783783783783784,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "n": 79,
+   "src": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/079-62f244ba9567e867.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "AMS222, 2021",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 5.6,
+   "start": 520.8,
+   "id": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "cue": 10,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-5d0ccdea2c464bf5.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.11930000000000002,
+     0.33946150568181815,
+     0.8397333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 80,
+   "src": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/080-c8287881c2e98141.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "preMO-A1",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.415,
+     0.365,
+     1.656
+    ],
+    [
+     1,
+     0.429,
+     0.394,
+     1.2
+    ]
+   ],
+   "dur": 9.233333333333333,
+   "start": 526.4,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 81,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/081-b64a63b22c9d2e70.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "M6205A \u00b7 DTS \u00b7 2015|48",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.62,
+     0.62,
+     1.15
+    ]
+   ],
+   "dur": 9.233333333333333,
+   "start": 535.633,
+   "id": "Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-1fd5c4c6592cb873.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3099990052720581,
+     0.94,
+     0.38000198945588387
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.32630742398620644,
+     0.8984833333333334,
+     0.3632185682549156
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 82,
+   "src": "Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/082-91d4364d36a05705.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "M6205A \u00b7 Dolby \u00b7 2015|48",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.415,
+     0.365,
+     1.656
+    ],
+    [
+     1,
+     0.429,
+     0.394,
+     1.2
+    ]
+   ],
+   "dur": 9.266666666666667,
+   "start": 544.867,
+   "id": "Products/OPENGEAR/M6205A/2015 - M6205A - Dolby.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/M6205A/2015 - M6205A - Dolby.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e985e242ff0be6f2.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.31018643474783825,
+     0.94,
+     0.37962713050432345
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.32252431648922875,
+     0.8984833333333334,
+     0.3668147148498026
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "n": 83,
+   "src": "Products/OPENGEAR/M6205A/2015 - M6205A - Dolby.jpg",
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/083-c60b584781c9e0cc.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "End card",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.766666666666667,
+   "start": 554.133,
+   "id": "card:End card",
+   "n": 84,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/084-ba463fd933547bdf.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "Anthony Peter Kuzub",
+   "top": "Unmistakably Ward-Beck",
+   "sub": "WBSps.ca \u00b7 WBSps.Kuzub.com \u00b7 from the Ward-Beck Systems archive",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.8,
+   "start": 561.9,
+   "id": "card:Anthony Peter Kuzub",
+   "n": 85,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/085-ed0ca8804fa501c9.mp4",
+   "rendered": true,
+   "lift": false
+  }
+ ],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

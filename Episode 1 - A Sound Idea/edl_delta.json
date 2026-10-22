@@ -1,0 +1,80 @@
+{
+ "duration": [
+  944.833,
+  944.833
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png | PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg",
+    "beat": 5,
+    "start": 187.467,
+    "label": "Photos"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0271.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0272.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0273.jpg | Modules/MONITORING/M413/1969 - M413 - wbsps - module - m413 - talk back module.jpg",
+    "beat": 11,
+    "start": 483.067,
+    "label": "M413"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0271.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0272.jpg",
+    "beat": 9,
+    "label": "M413"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0273.jpg | Modules/MONITORING/M413/1969 - M413 - wbsps - module - m413 - talk back module.jpg",
+    "beat": 11,
+    "label": "M413"
+   }
+  ],
+  "changed": [
+   {
+    "id": "broll:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0181.jpg",
+    "label": "M124",
+    "fields": {
+     "beat": [
+      5,
+      8
+     ],
+     "start": [
+      187.467,
+      279.833
+     ],
+     "dur": [
+      27.167,
+      47.0
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply 001.jpg | Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply.jpg",
+    "label": "M128",
+    "fields": {
+     "beat": [
+      8,
+      9
+     ],
+     "start": [
+      279.833,
+      398.9
+     ],
+     "dur": [
+      47.0,
+      40.367
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "15:44.8 → 15:44.8; 0 added, 0 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 6 changes",
+ "at": "2026-10-20 23:46:14",
+ "stamp": "20261020-234614"
+}

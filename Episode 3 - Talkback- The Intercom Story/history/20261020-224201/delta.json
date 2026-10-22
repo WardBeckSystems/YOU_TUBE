@@ -1,0 +1,148 @@
+{
+ "duration": [
+  879.533,
+  876.1
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "n": 80,
+   "label": "940449 · 940449-03-002 · Grit And Paint Textured Grey Texcote Vinyl · 1994|27",
+   "fields": {
+    "move": [
+     "settle",
+     "yours"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/960325 - , CBC EHQ CUSTOM IFB MATRIX SYSTEM/1996 - 960325 - DOC - 960325-03-001 - REC'D TOLERANCES.jpg",
+   "n": 81,
+   "label": "960325 · 960325-03-001 · Rec'D Tolerances · 1996|29",
+   "fields": {
+    "move": [
+     "lift",
+     "console_in"
+    ],
+    "dur": [
+     12.0,
+     8.57
+    ],
+    "keys": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:TV intercom: M7840 and M7880",
+   "n": 82,
+   "label": "TV intercom: M7840 and M7880",
+   "fields": {
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+   "n": 83,
+   "label": "M7840",
+   "fields": {
+    "move": [
+     "settle_out",
+     "yours"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Minicom: the mainframe on the desk",
+   "n": 84,
+   "label": "Minicom: the mainframe on the desk",
+   "fields": {
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png",
+   "n": 85,
+   "label": "Minicom ad",
+   "fields": {
+    "move": [
+     "push",
+     "yours"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 87,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "keys": [
+     2,
+     2
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "id": "broll:Modules/COMMUNICATION/M7000/1995 - 7000-03-035 - COVER SUPPORT - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1995 - 7000-03-037 - IKR-10B (1 RACK UNIT) PANEL - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1997 - 7000-03-036 - IKR-10A PANEL (2RU) - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1997 - 7000-03-036 - IKR-10A PANEL(2RU) - DRN DRG - ISS 1.jpg",
+    "label": "M7000",
+    "fields": {
+     "dur": [
+      45.533,
+      42.1
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7840/1989 - M7840 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg | Modules/COMMUNICATION/M7840/1994 - M7840 - DOC - 940145-01-001 - PROGRAM SOUND PROGRAM SOUND PROGRAM SOUND.jpg",
+    "label": "M7840",
+    "fields": {
+     "start": [
+      822.733,
+      819.3
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M529/1985 - 529-03-005 - IDENT COVER - DRN BD - ENG MRW - ISS 2.jpg | Modules/COMMUNICATION/M529/1985 - M529 - B 14-124-02-001 - SA14-124 OSCILLATOR ASSEMBLY - SCHEMATIC.jpg | Modules/COMMUNICATION/M529/1985 - M529 - B 529-01-001 - COMMUNICATIONS MODULE - FUNCTIONAL.jpg | Modules/COMMUNICATION/M529/1985 - 529-02-011 - M529A UTILITY MODULE - ENG ELJ - ISS 1.jpg",
+    "label": "M529",
+    "fields": {
+     "start": [
+      845.9,
+      842.467
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "14:39.5 → 14:36.1; 0 added, 0 removed, 7 changed, 0 moved, 0 chapters rewritten, V2 3 changes",
+ "at": "2026-10-20 22:42:01",
+ "stamp": "20261020-224201"
+}

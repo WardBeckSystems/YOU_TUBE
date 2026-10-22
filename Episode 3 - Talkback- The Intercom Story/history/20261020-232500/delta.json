@@ -1,0 +1,652 @@
+{
+ "duration": [
+  876.1,
+  874.067
+ ],
+ "added": [
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_014 - crop.jpg",
+   "n": 54,
+   "beat": 10,
+   "kind": "pic",
+   "label": "The WBS MicroCOM system",
+   "start": 530.6
+  }
+ ],
+ "removed": [
+  {
+   "id": "Modules/UNSORTED/M743/1971 - 743-02-001 - (M743) INTERCOM ENCODER CARD SCHEMATIC - ISS 2.jpg",
+   "n": 26,
+   "beat": 5,
+   "kind": "pic",
+   "label": "M743 · 743-02-001 · (M743) Intercom Encoder Card Schematic · Iss 2 · 1971|4"
+  }
+ ],
+ "changed": [
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 034-02-002 - STATUS SELECTOR ASSEMBLY SCHEMATIC.jpg",
+   "n": 20,
+   "label": "microCOM · 034-02-002 · Status Selector Assembly Schematic · 1981|14",
+   "fields": {
+    "beat": [
+     7,
+     4
+    ],
+    "dur": [
+     8.0,
+     11.4
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg",
+   "n": 23,
+   "label": "7000 Series Intercom Systems",
+   "fields": {
+    "dur": [
+     8.8,
+     12.7
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/POWER/M628/1970 - M628 - DOC - REGULATOR COMPONENT LAYOUT FOR.jpg | Modules/POWER/M628/19xx - M628 - Lamp Power Supply.jpg",
+   "n": 24,
+   "label": "M628: from the drawing to the module",
+   "fields": {
+    "dur": [
+     11.13,
+     13.13
+    ]
+   }
+  },
+  {
+   "id": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 002.jpg",
+   "n": 25,
+   "label": "7000 series description",
+   "fields": {
+    "dur": [
+     11.13,
+     13.1
+    ]
+   }
+  },
+  {
+   "id": "card:In and out: the 701, 702 and 703",
+   "n": 26,
+   "label": "In and out: the 701, 702 and 703",
+   "fields": {
+    "dur": [
+     8.23,
+     8.07
+    ]
+   }
+  },
+  {
+   "id": "Modules/UNSORTED/M701/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+   "n": 27,
+   "label": "M701 intercom preamp functional, P. Mahoney",
+   "fields": {
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "triple:Modules/COMMUNICATION/M703/1977 - M703 - 002.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 003.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 004.jpg",
+   "n": 29,
+   "label": "M703",
+   "fields": {
+    "dur": [
+     12.87,
+     12.23
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2068-2013-04-08.jpg",
+   "n": 35,
+   "label": "microCOM II · Img_2068-2013-04-08",
+   "fields": {
+    "beat": [
+     4,
+     7
+    ],
+    "dur": [
+     11.4,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 035-02-001 - STATUS INDICATOR ASSEMBLY SCHEMATIC.jpg",
+   "n": 37,
+   "label": "microCOM · 035-02-001 · Status Indicator Assembly Schematic · 1981|14",
+   "fields": {
+    "dur": [
+     12.4,
+     10.9
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2075-2013-04-08.jpg",
+   "n": 38,
+   "label": "microCOM II · Img_2075-2013-04-08",
+   "fields": {
+    "dur": [
+     10.9,
+     12.4
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 10-02-001 - INTERCOM STUDIO TERMINAL SCHEMATIC.jpg",
+   "n": 46,
+   "label": "microCOM · 10-02-001 · Intercom Studio Terminal Schematic · 1981|14",
+   "fields": {
+    "move": [
+     "sweep",
+     "settle_out"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/COMMUNICATION/M703/1977 - M703 - 008.jpg",
+   "n": 47,
+   "label": "M703 · 008 · 1977|10",
+   "fields": {
+    "move": [
+     "settle_out",
+     "settle_in"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 14-018-02-001 - LEVER KEY ASSEMBLY SCHEMATIC.jpg",
+   "n": 48,
+   "label": "microCOM · 14-018-02-001 · Lever Key Assembly Schematic · 1981|14",
+   "fields": {
+    "beat": [
+     11,
+     9
+    ],
+    "dur": [
+     9.7,
+     9.93
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2076-2013-04-08.jpg",
+   "n": 49,
+   "label": "microCOM II · Img_2076-2013-04-08",
+   "fields": {
+    "dur": [
+     9.93,
+     16.3
+    ]
+   }
+  },
+  {
+   "id": "card:MicroCOM: the matrix gets a brain",
+   "n": 50,
+   "label": "MicroCOM: the matrix gets a brain",
+   "fields": {
+    "dur": [
+     11.27,
+     9.03
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - microcom.jpg",
+   "n": 51,
+   "label": "microCOM ad",
+   "fields": {
+    "move": [
+     "push",
+     "settle_out"
+    ],
+    "dur": [
+     11.27,
+     9.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "xfade:Products/MICRO SERIES/microCOM/1981 - microCOM - 777-04-002 - STATUS MONITOR MODULE FRONT PANEL LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - Australia intercom 001.jpg",
+   "n": 52,
+   "label": "microCOM: from the drawing to the module",
+   "fields": {
+    "dur": [
+     11.3,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg | ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
+   "n": 53,
+   "label": "ADVERTISEMENTS",
+   "fields": {
+    "dur": [
+     11.27,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/COMMUNICATION/M703/1977 - M703 - 009.jpg",
+   "n": 60,
+   "label": "M703 · 009 · 1977|10",
+   "fields": {
+    "beat": [
+     9,
+     11
+    ],
+    "dur": [
+     16.3,
+     9.7
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-02-001 - DATA TRANSMITIRECEIVE MODULE SCHEMATIC.jpg",
+   "n": 63,
+   "label": "microCOM · 772-02-001 · Data Transmitireceive Module Schematic · 1981|14",
+   "fields": {
+    "beat": [
+     13,
+     11
+    ],
+    "dur": [
+     11.27,
+     9.7
+    ]
+   }
+  },
+  {
+   "id": "Modules/COMMUNICATION/M703/1977 - M703 - 010.jpg",
+   "n": 74,
+   "label": "M703 · 010 · 1977|10",
+   "fields": {
+    "beat": [
+     11,
+     13
+    ],
+    "dur": [
+     9.7,
+     11.27
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2086-2013-04-08.jpg",
+   "n": 76,
+   "label": "microCOM II · Img_2086-2013-04-08",
+   "fields": {
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 033-02-001 - CONTROLLER DAUGHTER BOARD ASEY SCHEMATIC.jpg",
+   "label": "microCOM · 033-02-001 · Controller Daughter Board Asey Schematic · 1981|14",
+   "was": 19,
+   "now": 18
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2066-2013-04-08.jpg",
+   "label": "microCOM II · Img_2066-2013-04-08",
+   "was": 18,
+   "now": 19
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 034-02-002 - STATUS SELECTOR ASSEMBLY SCHEMATIC.jpg",
+   "label": "microCOM · 034-02-002 · Status Selector Assembly Schematic · 1981|14",
+   "was": 36,
+   "now": 20
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2068-2013-04-08.jpg",
+   "label": "microCOM II · Img_2068-2013-04-08",
+   "was": 20,
+   "now": 35
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2074-2013-04-08.jpg",
+   "label": "microCOM II · Img_2074-2013-04-08",
+   "was": 35,
+   "now": 36
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 035-02-001 - STATUS INDICATOR ASSEMBLY SCHEMATIC.jpg",
+   "label": "microCOM · 035-02-001 · Status Indicator Assembly Schematic · 1981|14",
+   "was": 38,
+   "now": 37
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2075-2013-04-08.jpg",
+   "label": "microCOM II · Img_2075-2013-04-08",
+   "was": 37,
+   "now": 38
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 10-02-001 - INTERCOM STUDIO TERMINAL SCHEMATIC.jpg",
+   "label": "microCOM · 10-02-001 · Intercom Studio Terminal Schematic · 1981|14",
+   "was": 47,
+   "now": 46
+  },
+  {
+   "id": "Modules/COMMUNICATION/M703/1977 - M703 - 008.jpg",
+   "label": "M703 · 008 · 1977|10",
+   "was": 46,
+   "now": 47
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 14-018-02-001 - LEVER KEY ASSEMBLY SCHEMATIC.jpg",
+   "label": "microCOM · 14-018-02-001 · Lever Key Assembly Schematic · 1981|14",
+   "was": 59,
+   "now": 48
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2076-2013-04-08.jpg",
+   "label": "microCOM II · Img_2076-2013-04-08",
+   "was": 48,
+   "now": 49
+  },
+  {
+   "id": "Modules/COMMUNICATION/M703/1977 - M703 - 009.jpg",
+   "label": "M703 · 009 · 1977|10",
+   "was": 49,
+   "now": 59
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 771-02-001 - BUS SELECT STROBE MATRIX LATCH CARD SCHEMATIC.jpg",
+   "label": "microCOM · 771-02-001 · Bus Select Strobe Matrix Latch Card Schematic · 1981|14",
+   "was": 61,
+   "now": 60
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2079-2013-04-08.jpg",
+   "label": "microCOM II · Img_2079-2013-04-08",
+   "was": 60,
+   "now": 61
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-02-001 - DATA TRANSMITIRECEIVE MODULE SCHEMATIC.jpg",
+   "label": "microCOM · 772-02-001 · Data Transmitireceive Module Schematic · 1981|14",
+   "was": 73,
+   "now": 62
+  },
+  {
+   "id": "Modules/COMMUNICATION/M703/1977 - M703 - 010.jpg",
+   "label": "M703 · 010 · 1977|10",
+   "was": 62,
+   "now": 73
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - 778-02-001 - RELAY MODULE SCHEMATIC.jpg",
+   "label": "microCOM · 778-02-001 · Relay Module Schematic · 1981|14",
+   "was": 76,
+   "now": 74
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2086-2013-04-08.jpg",
+   "label": "microCOM II · Img_2086-2013-04-08",
+   "was": 74,
+   "now": 75
+  }
+ ],
+ "beats": [
+  {
+   "n": 5,
+   "title": "The 7000 series",
+   "was": "By 1977 it's a catalogue line: the 7000 series. Two basic plug-ins do everything, an amplifier module and a crosspoint module. Each crosspoint card holds twelve crosspoints, switches without clicks at unity gain with 100 dB of isolation, and closes on a contact to ground. Systems could be 120 by 120 and larger, all in standard MF7 frames wired with telephone-type terminal blocks. The preamp would take a dynamic mic or a carbon telephone element, and the 3-watt amp had a solid-state mute. Keep that mute in mind for Episode 3.",
+   "now": "By 1977 it's a catalogue line: the 7000 series. Two basic plug-ins do everything, an amplifier module and a crosspoint module. Each crosspoint card holds twelve crosspoints, switches without clicks at unity gain with 100 dB of isolation, and closes on a contact to ground. Systems could be 120 by 120 and larger, all in standard MF7 frames wired with telephone-type terminal blocks. The preamp would take a dynamic mic or a carbon telephone element, and the 3-watt amp had a solid-state mute."
+  }
+ ],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Modules/UNSORTED/M701/1978 - 701-02-101 - M701B INTERCOM PRE-AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 12.jpg | Modules/UNSORTED/M701/1978 - 701-02-101 - M701B INTERCOM PRE-AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 2.png",
+    "beat": 6,
+    "start": 257.133,
+    "label": "M701"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M701/19xx - M701 - DOC - 7000 series - 013 (2).jpg | Modules/COMMUNICATION/M701/1975 - M701 - PRICE LIST - PRICE LIST.jpg | Modules/COMMUNICATION/M701/1977 - M701 - PRICE LIST - price list.jpg",
+    "beat": 7,
+    "start": 296.433,
+    "label": "M701"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M494/19xx - 494-06-001.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-02-001 - IOK AIR RZO.jpg",
+    "beat": 8,
+    "start": 378.467,
+    "label": "M494"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M494/19xx - M494 - 494-04-002 - RSLKY CONNECTOR REAR VIEW ALE.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-04-003 - CONNECTED ACROSS BRCHEEM REMOTE INE AND THE GREEN.jpg | Modules/COMMUNICATION/M494/19xx - M494 - DOC - 494-02-001 - REMOTE LINE TB-CUE MODULE.jpg | Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 007.jpg",
+    "beat": 9,
+    "start": 405.333,
+    "label": "M494"
+   },
+   {
+    "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 772-06-001 - DATA TRANSMITIRECEIVE MODULE COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 7750-02-022 - OUTPUT MONITOR FOR MODULS AND CONNECTORS FRAME LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 7750-04-021 - CONTROL ASSEMBLY FRAME LAYOUT.jpg",
+    "beat": 9,
+    "start": 448.333,
+    "label": "microCOM"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7800/19xx - 7800-04-001 - M7800A COMMUNICATION TERMINAL FRONT & REAR LAYOUT - ISS 3.jpg | Modules/COMMUNICATION/M7800/19xx - 7800-01-001 - M7800A COMMUNICATION TERMINAL FUNCTIONAL - ISS 2.jpg",
+    "beat": 10,
+    "start": 490.567,
+    "label": "M7800"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M703/1977 - M703 - LB 703-06-001 - M703 - I-C PRE & OUTPUT AMPLIFIER - LAYOUT.jpg | Modules/COMMUNICATION/M703/1978 - 703-02-001 - INTERCOM AMPLIFIERS CONNECTOR STRAPPINGS - DRN P. MAHONEY - ISS 5.png | Modules/COMMUNICATION/M703/19xx - M703 - DOC - 7000 series - promo - 002.jpg",
+    "beat": 11,
+    "start": 538.6,
+    "label": "M703"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg",
+    "beat": 12,
+    "start": 626.1,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M724/19xx - M724 - 724-06-001.jpg | Modules/COMMUNICATION/M724/19xx - M724 - B724-0-001.jpg | Modules/COMMUNICATION/M724/19xx - M724 - DOC - 7000 series - 010 (2).jpg",
+    "beat": 13,
+    "start": 688.933,
+    "label": "M724"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7000/1995 - 7000-03-034 - IKR COVER - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1995 - 7000-03-035 - COVER SUPPORT - DRN DRG - ISS 1.jpg",
+    "beat": 13,
+    "start": 745.333,
+    "label": "M7000"
+   },
+   {
+    "id": "broll:Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg | Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg | Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+    "beat": 14,
+    "start": 779.167,
+    "label": "940449 - WBZ Boston Radio Control Turrets Project No"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7880G/1993 - M7880G - DOC - 93032-01-001 - IRIX OUTPUTS JSSUEL REVSION.jpg | Modules/COMMUNICATION/M7880G/1993 - M7880G - DOC - 930420-04-003 - PER CUSTOMER SALES REVISION LISSUE.jpg | Modules/COMMUNICATION/M7880G/1994 - M7880G - DOC - 94068-01-001 - SEE NOTE COMMUNICA TIONS TERMINALS.jpg | Modules/COMMUNICATION/M7880G/1995 - M7880G - DOC - 950006-01-001 - OHMS MATRIX OUTPUTS SSUEL REMISION.jpg",
+    "beat": 15,
+    "start": 817.267,
+    "label": "M7880G"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 003.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
+    "beat": 16,
+    "start": 840.433,
+    "label": "ADVERTISEMENTS"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/COMMUNICATION/M7000/1986 - 7000-03-019 - IKP-24C INTERCOM KEY PANELS - DRN BD - ENG GEB - ISS 1.jpg | Modules/COMMUNICATION/M7000/1988 - 7000-03-017 - BELT CLIP - DRN DRG - ISS 5.jpg",
+    "beat": 5,
+    "label": "M7000"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M702/1978 - 702-02-101 - M702B INTERCOM OUTPUT AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 5.jpg | Modules/COMMUNICATION/M702/1978 - 702-02-101 - M702B INTERCOM OUTPUT AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW.png | Modules/COMMUNICATION/M702/1988 - 702-03-002 - M702C HEATSINK - DRN BD -88 - ENG WS - ISS 1.jpg",
+    "beat": 6,
+    "label": "M702"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M701/19xx - M701 - DOC - 7000 series - 013 (2).jpg | Modules/COMMUNICATION/M701/1975 - M701 - PRICE LIST - PRICE LIST.jpg",
+    "beat": 7,
+    "label": "M701"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M494/19xx - 494-06-001.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-02-001 - IOK AIR RZO.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-04-002 - RSLKY CONNECTOR REAR VIEW ALE.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-04-003 - CONNECTED ACROSS BRCHEEM REMOTE INE AND THE GREEN.jpg",
+    "beat": 8,
+    "label": "M494"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M494/19xx - M494 - DOC - 494-02-001 - REMOTE LINE TB-CUE MODULE.jpg | Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 007.jpg | Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 016.jpg",
+    "beat": 9,
+    "label": "M494"
+   },
+   {
+    "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 772-06-001 - DATA TRANSMITIRECEIVE MODULE COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 7750-02-022 - OUTPUT MONITOR FOR MODULS AND CONNECTORS FRAME LAYOUT.jpg",
+    "beat": 9,
+    "label": "microCOM"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7800/19xx - 7800-04-001 - M7800A COMMUNICATION TERMINAL FRONT & REAR LAYOUT - ISS 3.jpg | Modules/COMMUNICATION/M7800/19xx - 7800-01-001 - M7800A COMMUNICATION TERMINAL FUNCTIONAL - ISS 2.jpg | Modules/COMMUNICATION/M7800/19xx - 7800-02-001 - M7800A COMMUNICATION TERMINAL SCHEMATIC - ISS 2.jpg",
+    "beat": 10,
+    "label": "M7800"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M703/1977 - M703 - LB 703-06-001 - M703 - I-C PRE & OUTPUT AMPLIFIER - LAYOUT.jpg | Modules/COMMUNICATION/M703/1978 - 703-02-001 - INTERCOM AMPLIFIERS CONNECTOR STRAPPINGS - DRN P. MAHONEY - ISS 5.png",
+    "beat": 11,
+    "label": "M703"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 003.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
+    "beat": 12,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M712/19xx - 712-02-104 - M712A T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg | Modules/COMMUNICATION/M712/19xx - M712 - DOC - 7000 series - promo - 002.jpg",
+    "beat": 13,
+    "label": "M712"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7000/1995 - 7000-03-031 - IKR-4A REAR HOUSING - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1995 - 7000-03-032 - IKR-10 PANEL - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1995 - 7000-03-034 - IKR COVER - DRN DRG - ISS 1.jpg",
+    "beat": 13,
+    "label": "M7000"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7000/1995 - 7000-03-035 - COVER SUPPORT - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1995 - 7000-03-037 - IKR-10B (1 RACK UNIT) PANEL - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1997 - 7000-03-036 - IKR-10A PANEL (2RU) - DRN DRG - ISS 1.jpg | Modules/COMMUNICATION/M7000/1997 - 7000-03-036 - IKR-10A PANEL(2RU) - DRN DRG - ISS 1.jpg",
+    "beat": 14,
+    "label": "M7000"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M7840/1989 - M7840 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg | Modules/COMMUNICATION/M7840/1994 - M7840 - DOC - 940145-01-001 - PROGRAM SOUND PROGRAM SOUND PROGRAM SOUND.jpg",
+    "beat": 15,
+    "label": "M7840"
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M529/1985 - 529-03-005 - IDENT COVER - DRN BD - ENG MRW - ISS 2.jpg | Modules/COMMUNICATION/M529/1985 - M529 - B 14-124-02-001 - SA14-124 OSCILLATOR ASSEMBLY - SCHEMATIC.jpg | Modules/COMMUNICATION/M529/1985 - M529 - B 529-01-001 - COMMUNICATIONS MODULE - FUNCTIONAL.jpg | Modules/COMMUNICATION/M529/1985 - 529-02-011 - M529A UTILITY MODULE - ENG ELJ - ISS 1.jpg",
+    "beat": 16,
+    "label": "M529"
+   }
+  ],
+  "changed": [
+   {
+    "id": "broll:Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 003.jpg | Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 004.jpg | Modules/COMMUNICATION/M7000/1980 - 7000-03-008 - 7000 SERIES INTERCOM DESK PANELS MOUNTING DETAIL - DRN P. Mahoney - ENG MRW - ISS 1.jpg",
+    "label": "M7000",
+    "fields": {
+     "dur": [
+      50.067,
+      57.933
+     ]
+    }
+   },
+   {
+    "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 013-06-001 - INTERCOM TURRET CONTROLLER COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 14-012-06-001 - INTERCOM TURRET AUDIO AMPLIFIER COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 7710-04-002 - MONITOR TERMINAL FRONT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 772-01-001 - DATA TRANSMIT-RECENE MODULE FUNCTIONAL.jpg",
+    "label": "microCOM",
+    "fields": {
+     "start": [
+      301.4,
+      339.167
+     ],
+     "dur": [
+      46.733,
+      43.3
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMMUNICATION/M712/1973 - 712-02-012 - M728 CROSSPOINT - DRN GEB - ISS 3.jpg | Modules/COMMUNICATION/M712/1974 - 712-02-009 - M725 CROSSPOINT - DRN GEB - ISS 3.jpg | Modules/COMMUNICATION/M712/1974 - 712-02-013 - M729 CROSSPOINT - DRN GEB - ISS 1.jpg | Modules/COMMUNICATION/M712/1979 - 712-02-102 - M712B INTERCOM MATRIX AMPLIFIER CONNECTION OF MULTIPLE MODULES - DRN MRW - ENG MRW - ISS 1.jpg",
+    "label": "M712",
+    "fields": {
+     "start": [
+      540.633,
+      587.233
+     ],
+     "dur": [
+      52.633,
+      42.867
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "14:36.1 → 14:34.1; 1 added, 1 removed, 22 changed, 18 moved, 1 chapters rewritten, V2 30 changes",
+ "at": "2026-10-20 23:25:00",
+ "stamp": "20261020-232500"
+}

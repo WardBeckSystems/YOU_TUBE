@@ -1,0 +1,1 @@
+By then the audio often travelled inside the video signal: up to sixteen channels embedded in an SDI stream. The M6202A takes them out, three groups to six AES outputs. The M6204A puts eight AES signals back in. The M6205A sits in the middle and works on the audio without leaving the stream: level trim, channel swap and shuffle.

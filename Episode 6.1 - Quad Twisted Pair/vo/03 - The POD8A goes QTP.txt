@@ -1,0 +1,1 @@
+The POD8A, a distribution amplifier from 2015, came with a choice of rear panels: terminal blocks, XLRs, or QTP. Same amplifier inside, and the outputs leave on twisted-pair cable instead of a loom of individual lines.

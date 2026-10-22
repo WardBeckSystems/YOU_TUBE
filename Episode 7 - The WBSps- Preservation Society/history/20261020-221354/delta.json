@@ -1,0 +1,134 @@
+{
+ "duration": [
+  996.6,
+  996.6
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Modules/DYNAMICS/M466/1976 - 6-106-06-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER COMPONENT LAYOUT - DRN MRW - ISS 5.jpg | Modules/DYNAMICS/M466/1976 - M466 - 8-109-06-005 - OUT PUT AMPLIFIER COMPONENT LAYOUT.jpg | Modules/DYNAMICS/M466/1976 - M466 - MIMISA COMPRESSOR-LIMITER COMPONENT LAYOUT.jpg | Modules/DYNAMICS/M466/1976 - M466 - OUTPUT AMPLIFIER SCHEMATIC ISSU IOO.jpg",
+    "beat": 2,
+    "start": 68.3,
+    "label": "M466"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 003.jpg",
+    "beat": 3,
+    "start": 126.2,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470/1977 - 470-03-100 - INPUT MODULE EXTRUSION - DRN GEB - ISS 6.jpg | Modules/INPUT-PRE-AMPS/M470/1977 - 470-03-101 - B&C INPUT MODULE ESCUTCHEON - DRN GEB - ISS 6.jpg | Modules/INPUT-PRE-AMPS/M470/1988 - WBS 10-014 - WBS STANDARD PARTS POTENTIOMETER SINGLE 7K5 OHM RZ (B) TAPER - DRN GEB.jpg",
+    "beat": 4,
+    "start": 208.033,
+    "label": "M470"
+   },
+   {
+    "id": "broll:Consoles/1980-1989/1980-1989/1980 - 1980-1989 - 1202-04-007 - OSCILLATOR CUE-SOLO RE-ENTRY AND AUX LEVEL SCHEMATIC.jpg | Consoles/1980-1989/1980-1989/1980 - 1980-1989 - 1202-04-008 - CONNECTOR LAYOUT.jpg",
+    "beat": 5,
+    "start": 264.667,
+    "label": "1980-1989"
+   },
+   {
+    "id": "broll:Consoles/1980-1989/1980-1989/1980 - 1980-1989 - 77038-04-002 - TILAN AUDIO CONSOLE OUTLINE ISSA.jpg | Consoles/1980-1989/1980-1989/1980 - 1980-1989 - CONNECTOR LAYOUT.jpg | Consoles/1980-1989/1980-1989/1980 - 1980-1989 - wbsps - console - t1202-02.jpg",
+    "beat": 5,
+    "start": 320.2,
+    "label": "1980-1989"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1970 - 468-02-002 - 8 WAY RELAY SWITCHER SCHEMATIC - DRN DJG - ISS 3.jpg | Modules/ROUTING/M468/1970 - B 468 - RELAY SWI... SCHEMATIC - DRN DJG.jpg | Modules/ROUTING/M468/1973 - 468-03-002 - ESCUTCHEON MTG PLATE - DRN ALF - ISS 1.jpg | Modules/ROUTING/M468/1973 - 468-03-003 - ESCUTCHEON. (SCHADOW SWITCH) - DRN ALF - ISS 3.jpg",
+    "beat": 6,
+    "start": 333.867,
+    "label": "M468"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470/1977 - M470 - 20130218 - M470 and M472 hookup.png | Modules/INPUT-PRE-AMPS/M470/1977 - M470 - 470-04-003 - TNE FADER AND CHANNEL.jpg",
+    "beat": 6,
+    "start": 379.767,
+    "label": "M470"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1974 - 468-02-021 - M468H TAPE INPUT SWITCHER - DRN DM - ISS 2.png | Modules/ROUTING/M468/1976 - 468-02-023 - M468K & M468X ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1.png | Modules/ROUTING/M468/1976 - 468-02-025 - M468M ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1 (2).jpg | Modules/ROUTING/M468/1976 - 468-02-027 - M468P ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1.jpg",
+    "beat": 7,
+    "start": 397.0,
+    "label": "M468"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1976 - 468-03-035 - M468P ESCUTCHEON - DRN MING - ISS 2.jpg | Modules/ROUTING/M468/1976 - 468-03-036 - M468N ESCUTCHEON - DRN A-F - ISS 2.jpg | Modules/ROUTING/M468/1977 - 468-02-024 - M468L ASSIGNMENT MODULE SCHEMATIC - DRN DB - ENG PA - ISS 1.png",
+    "beat": 7,
+    "start": 444.633,
+    "label": "M468"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1978 - 468-02-033 - M468V REVERB ASSIGN MODULE SCHEMATIC - DRN MRW - ISS 1.jpg | Modules/ROUTING/M468/1982 - 468-02-104 - AE ASSIGNMENT MODULE SCHEMATIC - DRN JP - ENG EIJ - ISS 1.jpg",
+    "beat": 8,
+    "start": 452.633,
+    "label": "M468"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "beat": 9,
+    "start": 507.067,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg | PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg",
+    "beat": 10,
+    "start": 557.0,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg | PHOTOS/Drawings/19xx - 8224-03-001 - FRONT PANEL - DRN D.SCOTT - ISS 3.png",
+    "beat": 11,
+    "start": 612.433,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 8224-03-010 - ISP-6 FRONT PANEL - DRN D.SCOTT - ISS 2.png | PHOTOS/Drawings/19xx - 8224-03-017 - FRONT PANEL FOR IPH-1 - DRN WS - ENG WS - ISS 1.png | PHOTOS/Drawings/19xx - 8224-03-018 - FRONT PANEL SUBPLATE FOR IPH-1 - DRN WS - ENG WS - ISS 2.png | PHOTOS/Drawings/19xx - 8224-03-021 - FRONT PANEL (IPH-2) - DRN DRG - ISS 1.png",
+    "beat": 12,
+    "start": 666.233,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - BitKit Marketing Sheet.jpg | DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - Commonly Requested Parts _ Accessories.jpg | DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - MP Series Information Sheet.jpg",
+    "beat": 13,
+    "start": 720.633,
+    "label": "2021 Information sheets"
+   },
+   {
+    "id": "broll:DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1970 - DOC - REGULATOR COMPONENT LAYOUT FOR.jpg | DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/19xx - DOC - 468-02-025 - ASSIGN MODULE SCHEMATIC.jpg",
+    "beat": 14,
+    "start": 778.633,
+    "label": "WBSps.ca 20210320 - Scans"
+   },
+   {
+    "id": "broll:DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/19xx - DOC - 471-02-001 - STEREO INPUT MODULE SCHEMATIC.jpg | DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/19xx - DOC - 473-02-001 - DAYE JUNE SUB MASTER MODULE CKDA SCHEMATIC.jpg | DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/19xx - DOC - 475-02-001 - MONITOR MODULE SCHEMATIC.jpg",
+    "beat": 14,
+    "start": 832.333,
+    "label": "WBSps.ca 20210320 - Scans"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 8224-03-026 - FRONT PANEL FOR IPH-4C, IPH-4D, IPH-4E - DRN DRG - ISS 1.png | PHOTOS/Photos/4-110 Pre-Amp - HP Filter Schematic.jpg | Consoles/1990-1999/950272 - TTC/1995 - 950272 - DOC - 950272-01-002 - IERN MULT MULT BROADVEW CASTLE FRANK SHERBOURNE YCNGE.jpg | Products/PODS/POD22A/2014 - POD22A - Information Sheet.jpg",
+    "beat": 15,
+    "start": 843.067,
+    "label": "950272 - TTC · Drawings · POD22A · Photos"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470/19xx - M470 - Input Channel 1.png | DOCUMENTS/Members/Ian/19xx - DOC - equipment rack.jpg",
+    "beat": 15,
+    "start": 912.6,
+    "label": "Ian · M470"
+   }
+  ],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "16:36.6 → 16:36.6; 0 added, 0 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 19 changes",
+ "at": "2026-10-20 22:13:54",
+ "stamp": "20261020-221354"
+}

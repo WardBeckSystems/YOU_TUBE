@@ -1,0 +1,154 @@
+# Changes — Episode 3 - Talkback- The Intercom Story
+
+2026-10-20 21:58:49  
+10:01.0 → 14:39.5; 15 added, 32 removed, 72 changed, 19 moved, 0 chapters rewritten, V2 2 changes
+
+## Added
+- PRESS (chapter 2, triple, at 0:58.0)
+- M743 · 743-02-001 · (M743) Intercom Encoder Card Schematic · Iss 2 · 1971|4 (chapter 5, pic, at 4:09.3)
+- M703 (chapter 6, triple, at 4:48.5)
+- M703 (chapter 7, triple, at 5:33.1)
+- M703 · 008 · 1977|10 (chapter 9, pic, at 7:33.3)
+- M703 · 009 · 1977|10 (chapter 9, pic, at 7:59.2)
+- ADVERTISEMENTS (chapter 10, triple, at 8:49.4)
+- M703 · 010 · 1977|10 (chapter 11, pic, at 10:18.4)
+- microCOM II: from the drawing to the module (chapter 12, xfade, at 10:48.6)
+- ADVERTISEMENTS (chapter 12, triple, at 11:09.0)
+- ADVERTISEMENTS (chapter 12, triple, at 11:20.0)
+- microCOM · 772-02-001 · Data Transmitireceive Module Schematic · 1981|14 (chapter 13, pic, at 12:16.1)
+- M703 · 011 · 1977|10 (chapter 13, pic, at 12:38.7)
+- microCOM · 778-02-001 · Relay Module Schematic · 1981|14 (chapter 13, pic, at 12:49.9)
+- microCOM II · Img_2088-2013-04-08 (chapter 16, pic, at 14:20.9)
+
+## Removed
+- microCOM · 777-04-002 · Status Monitor Module Front Panel Layout · 1981|14 (chapter 1, pic)
+- M703 · Lb 703-06-001 · I-C Pre & Output Amplifier · Layout · 1977|10 (chapter 2, pic)
+- Intercom matrix amplifier schematic (chapter 3, pic)
+- M712 crosspoint motherboard with twelve crosspoints (chapter 4, pic)
+- microCOM · 013-06-001 · Intercom Turret Controller Component Layout · 1981|14 (chapter 4, pic)
+- M703 · 703-02-001 · Intercom Amplifiers Connector Strappings · Drn P. Mahoney ·  (chapter 4, pic)
+- M703 · 703-02-001 · M703B T Test Fixture Schematic · Drn Hm · Eng Hm · Iss 1 (chapter 4, pic)
+- M724 part-mute crosspoint layout (chapter 4, pic)
+- M7000 · 7000 series · 003 · 1977|10 (chapter 5, pic)
+- M628 · Regulator Component Layout For · 1970|3 (chapter 5, pic)
+- M702 intercom output amp functional (chapter 6, pic)
+- Intercom preamplifier functional diagram (chapter 7, pic)
+- M703 · 7000 series · 002 (chapter 7, pic)
+- M703 · 7000 series · 003 (chapter 7, pic)
+- M703 · 7000 series · 004 (chapter 9, pic)
+- microCOM · 14-012-06-001 · Intercom Turret Audio Amplifier Component Layout · 19 (chapter 9, pic)
+- M703 · 7000 series · 002 (chapter 9, pic)
+- 'Communications in the digital world': Molinare (chapter 10, pic)
+- M7800 · microCOM (chapter 10, triple)
+- microCOM (chapter 11, triple)
+- M703 · 7000 series · 003 (chapter 11, pic)
+- microCOM II: from the drawing to the module (chapter 12, xfade)
+- Central matrix monitoring and test (chapter 12, pic)
+- microCOM II · Img_2048-2013-04-08 (chapter 12, pic)
+- microCOM II (chapter 12, triple)
+- microCOM · microCOM II (chapter 13, triple)
+- M703 · 7000 series · 004 (chapter 13, pic)
+- microCOM · 7710-04-002 · Monitor Terminal Front · 1981|14 (chapter 13, pic)
+- M703 · 001 · 1977|10 (chapter 13, pic)
+- microCOM · 772-01-001 · Data Transmit-Recene Module Functional · 1981|14 (chapter 13, pic)
+- 940449 · 940449-03-005 · Grit And Paint Textured Grey Texcote Vinyl · 1994|27 (chapter 14, pic)
+- Microcom II 0012 (chapter 16, pic)
+
+## Changed
+- 1. Talkback: The Intercom Story: dur 4.00 → 8.60
+- 2. A voice in the right ear: dur 3.97 → 8.60
+- 3. 1972: 'intercom systems for its existence': dur 6.00 → 12.00
+- 4. 1971: the CBC job: dur 3.50 → 7.00
+- 5. Broadcaster, 1971: the CBC intercom and the Ampex commission: move figure → settle_in; dur 6.00 → 8.20; keys 3 → 3
+- 6. 'A Sound Idea', Broadcaster, 1971: dur 6.00 → 13.63
+- 8. The crosspoint: dur 6.17 → 9.27
+- 9. M712 crosspoint board: move scroll → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 10. M712: from the drawing to the module: dur 5.50 → 11.00
+- 11. M724 crosspoint, drawn by Gerry E. Bell, 1973: dur 6.00 → 13.53
+- 12. Inside the M712 crosspoint: dur 3.50 → 9.73
+- 13. Intercom matrix amplifier functional diagram: move sweep_up → sweep; dur 4.20 → 8.00; keys 2 → 2; cue  → 17
+- 14. 7000 Series brochure describing the M712: move scroll → settle_in; dur 4.00 → 8.00; keys 2 → 3
+- 15. microCOM II · Img_2050-2013-04-08: beat 2 → 4; move scroll → settle_out; dur 6.30 → 8.00; keys 2 → 3
+- 16. microCOM II · Img_2051-2013-04-08: move push → settle_in; dur 6.63 → 10.27; keys 2 → 3
+- 17. microCOM II · Img_2053-2013-04-08: move push → settle_out; dur 4.00 → 11.43; keys 2 → 3
+- 18. microCOM II · Img_2066-2013-04-08: beat 7 → 4; move push → scroll; dur 4.00 → 11.43; keys 2 → 2
+- 19. microCOM · 033-02-001 · Controller Daughter Board Asey Schematic · 1981|14: dur 6.67 → 11.43; keys 2 → 2
+- 20. microCOM II · Img_2068-2013-04-08: beat 7 → 4; move push → settle_in; dur 7.30 → 11.40; keys 2 → 3
+- 21. The 7000 series: dur 3.50 → 7.00
+- 22. 7000 series price list, 1977: move push → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 23. 7000 Series Intercom Systems: move push → settle_top; dur 5.77 → 8.80; keys 2 → 3
+- 24. M628: from the drawing to the module: dur 6.40 → 11.13
+- 25. 7000 series description: move scroll → push; dur 6.40 → 11.13; keys 2 → 2
+- 27. In and out: the 701, 702 and 703: dur 5.27 → 8.23
+- 28. M701 intercom preamp functional, P. Mahoney: move dive → settle; dur 4.00 → 8.03; keys 3 → 3
+- 29. M703: from the drawing to the module: dur 13.17 → 11.00
+- 31. Inside the M701: dur 4.97 → 7.73
+- 32. M701 circuit description, M703 manual, 1977: move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 33. M701 schematic 701-02-001: move sweep_up → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 34. M701 compressor characteristics: move sweep → reveal; dur 4.00 → 8.00; keys 2 → 3
+- 36. microCOM II · Img_2074-2013-04-08: beat 9 → 7; move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 37. microCOM · 034-02-002 · Status Selector Assembly Schematic · 1981|14: move sweep → dive_b; dur 4.00 → 8.00; keys 2 → 3
+- 38. microCOM II · Img_2075-2013-04-08: beat 9 → 7; move scroll → push; dur 8.20 → 10.90; keys 2 → 2
+- 39. microCOM · 035-02-001 · Status Indicator Assembly Schematic · 1981|14: move pan_r → settle_out; dur 7.30 → 12.40; keys 2 → 3
+- 40. Talkback in the console: dur 3.57 → 7.00
+- 41. M494 remote line talkback: dur 13.67 → 19.87
+- 42. Inside the M494: dur 3.50 → 7.00
+- 43. M494 remote line talkback/cue functional diagram: move lift → settle; dur 6.00 → 8.00; keys 0 → 3
+- 44. M494 schematic, 1978: dur 6.00 → 12.00
+- 45. M494 circuit description page: move push → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 46. M494 component layout: dur 4.00 → 8.00
+- 48. microCOM · 10-02-001 · Intercom Studio Terminal Schematic · 1981|14: move pan_r → sweep; dur 4.00 → 8.00; keys 2 → 2
+- 49. microCOM II · Img_2076-2013-04-08: beat 11 → 9; move scroll → push; dur 5.50 → 9.93; keys 2 → 2
+- 51. MicroCOM: the matrix gets a brain: dur 5.53 → 11.27
+- 52. microCOM ad: dur 5.50 → 11.27
+- 53. microCOM: from the drawing to the module: dur 5.53 → 11.30
+- 55. Inside microCOM: dur 5.53 → 9.73
+- 56. WBS MicroCOM System racks: move dive_b → yours; dur 5.50 → 9.70; keys 3 → 3
+- 57. Systems description: central matrix audio: move push → yours; dur 5.53 → 9.73; keys 2 → 2
+- 58. Typical microCOM audio path figure: move push → yours; dur 5.50 → 9.73; keys 2 → 2
+- 59. M771 matrix latch module functional diagram: move pan_l → yours; dur 5.53 → 9.73; keys 2 → 2
+- 60. microCOM · 14-018-02-001 · Lever Key Assembly Schematic · 1981|14: dur 5.53 → 9.70; keys 3 → 3
+- 61. microCOM II · Img_2079-2013-04-08: move push → settle_out; dur 5.53 → 9.73; keys 2 → 3
+- 62. microCOM · 771-02-001 · Bus Select Strobe Matrix Latch Card Schematic · 1981|14: move pan_r → yours; dur 5.50 → 9.73; keys 2 → 2
+- 64. MicroCOM II: configured from a PC: dur 6.43 → 10.20; keys 2 → 3
+- 65. microCOM II manual cover: move push → yours; dur 6.40 → 10.23; keys 2 → 3
+- 67. microCOM II Digital Communications System: move scroll → yours; dur 6.40 → 9.40; keys 2 → 2
+- 70. Inside microCOM II: dur 6.17 → 11.27
+- 71. WBS MicroCOM II racks with central assignment computer: move reveal → pan_r; dur 6.20 → 11.30; keys 3 → 2
+- 72. M7880 communications terminal outline drawing: move pan_l → settle; dur 6.17 → 11.27; keys 2 → 3
+- 73. MicroCOM II advertisement: move push → scroll; dur 6.17 → 11.30; keys 2 → 2
+- 75. microCOM II · Img_2086-2013-04-08: move scroll → settle_out; dur 6.17 → 11.30; keys 2 → 3
+- 78. IFB and the turrets: dur 5.17 → 9.53
+- 79. WBZ host turret, 1994: dur 6.00 → 12.00
+- 80. 940449 · 940449-03-002 · Grit And Paint Textured Grey Texcote Vinyl · 1994|27: move lift → settle; dur 6.00 → 8.00; keys 0 → 3
+- 81. 960325 · 960325-03-001 · Rec'D Tolerances · 1996|29: dur 6.00 → 12.00
+- 82. TV intercom: M7840 and M7880: dur 3.50 → 7.00
+- 83. M7840: move pan_r → settle_out; dur 12.27 → 16.17; keys 2 → 3
+- 84. Minicom: the mainframe on the desk: dur 3.50 → 7.00
+- 85. Minicom ad: move scroll → push; dur 4.00 → 8.00; keys 2 → 2
+- 87. Anthony Peter Kuzub: dur 7.07 → 10.63
+
+## Moved
+- The crosspoint: 8 → 7
+- Intercom matrix amplifier functional diagram: 15 → 12
+- 7000 Series brochure describing the M712: 14 → 13
+- microCOM II · Img_2050-2013-04-08: 7 → 14
+- microCOM II · Img_2051-2013-04-08: 16 → 15
+- microCOM II · Img_2053-2013-04-08: 13 → 16
+- microCOM II · Img_2066-2013-04-08: 31 → 17
+- microCOM · 033-02-001 · Controller Daughter Board Asey Schematic · 1981|14: 17 → 18
+- microCOM II · Img_2068-2013-04-08: 33 → 19
+- The 7000 series: 18 → 20
+- microCOM II · Img_2074-2013-04-08: 42 → 32
+- microCOM · 034-02-002 · Status Selector Assembly Schematic · 1981|14: 30 → 33
+- microCOM II · Img_2075-2013-04-08: 43 → 34
+- microCOM · 035-02-001 · Status Indicator Assembly Schematic · 1981|14: 32 → 35
+- Talkback in the console: 34 → 36
+- microCOM II · Img_2076-2013-04-08: 53 → 44
+- MicroCOM: the matrix gets a brain: 44 → 45
+- microCOM II · Img_2079-2013-04-08: 55 → 54
+- microCOM · 771-02-001 · Bus Select Strobe Matrix Latch Card Schematic · 1981|14: 54 → 55
+
+## V2 b-roll
+- added: ADVERTISEMENTS · M7800 (chapter 1, at 0:00.0)
+- added: M7880 (chapter 2, at 0:29.2)

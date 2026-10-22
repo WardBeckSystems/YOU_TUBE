@@ -1,0 +1,1 @@
+QTP was never one product. The manuals call it a series of cabling and connecting products: small boards and panels that move audio between the connectors a studio already has and the four pairs of an RJ45. The parts list has a whole group of them. The QTP-DB25 boards come in male, female and Y versions, and in July 2015 the inventory counted seventy in one bin.

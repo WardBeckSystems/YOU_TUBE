@@ -1,0 +1,918 @@
+{
+ "duration": [
+  569.7,
+  784.733
+ ],
+ "added": [
+  {
+   "id": "triple:Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg | Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "n": 32,
+   "beat": 10,
+   "kind": "triple",
+   "label": "D6201B",
+   "start": 608.7
+  }
+ ],
+ "removed": [
+  {
+   "id": "xfade:Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg | Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "preMO-A1: from the drawing to the module"
+  },
+  {
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "n": 6,
+   "beat": 1,
+   "kind": "pic",
+   "label": "AA6201A · , ISS5 resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - Information Sheet (openGear Series).jpg",
+   "n": 7,
+   "beat": 1,
+   "kind": "pic",
+   "label": "AA6201A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "xfade:Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg | Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "n": 10,
+   "beat": 2,
+   "kind": "xfade",
+   "label": "AMS8-1AN: from the drawing to the module"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "n": 12,
+   "beat": 2,
+   "kind": "pic",
+   "label": "AV6201A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "n": 13,
+   "beat": 2,
+   "kind": "pic",
+   "label": "AV6201A · , Iss3 resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "n": 15,
+   "beat": 3,
+   "kind": "pic",
+   "label": "AV6201A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg",
+   "n": 17,
+   "beat": 3,
+   "kind": "pic",
+   "label": "AV6202A · +RM resize · 2015|48"
+  },
+  {
+   "id": "xfade:Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg | Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+   "n": 19,
+   "beat": 3,
+   "kind": "xfade",
+   "label": "AMS2-N: from the drawing to the module"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg+",
+   "n": 25,
+   "beat": 4,
+   "kind": "pic",
+   "label": "preMO-A1, issue 1"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6202A/2015 - AV6202A - file.jpg",
+   "n": 26,
+   "beat": 4,
+   "kind": "pic",
+   "label": "AV6202A · file · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6201A/2015 - D6201A - +RM.jpg",
+   "n": 27,
+   "beat": 4,
+   "kind": "pic",
+   "label": "D6201A · +RM · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6201A/2015 - D6201A - file.jpg",
+   "n": 28,
+   "beat": 4,
+   "kind": "pic",
+   "label": "D6201A · file · 2015|48"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg+",
+   "n": 30,
+   "beat": 5,
+   "kind": "pic",
+   "label": "preMO-A1 specifications"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg++",
+   "n": 31,
+   "beat": 5,
+   "kind": "pic",
+   "label": "AES67 jack, PoE, updates port"
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "n": 32,
+   "beat": 5,
+   "kind": "pic",
+   "label": "D6201B · +RM · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "n": 33,
+   "beat": 5,
+   "kind": "pic",
+   "label": "D6201B · file · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6202A/2015 - D6202A - +RM resize.jpg",
+   "n": 34,
+   "beat": 5,
+   "kind": "pic",
+   "label": "D6202A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6202A/2015 - D6202A - , Iss3 Resize.jpg",
+   "n": 35,
+   "beat": 5,
+   "kind": "pic",
+   "label": "D6202A · , Iss3 Resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6202B/2015 - D6202B - Information Sheet (openGear Series).jpg",
+   "n": 36,
+   "beat": 5,
+   "kind": "pic",
+   "label": "D6202B · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg+++",
+   "n": 38,
+   "beat": 6,
+   "kind": "pic",
+   "label": "preMO-A1: XLR in, AES67 out"
+  },
+  {
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - +RM resize.jpg",
+   "n": 39,
+   "beat": 6,
+   "kind": "pic",
+   "label": "D6203A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "n": 40,
+   "beat": 6,
+   "kind": "pic",
+   "label": "D6203A · , Iss4 Resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
+   "n": 41,
+   "beat": 6,
+   "kind": "pic",
+   "label": "D6203A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - +RM resize.jpg",
+   "n": 42,
+   "beat": 6,
+   "kind": "pic",
+   "label": "D6204A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - , Iss4 Resize.jpg",
+   "n": 43,
+   "beat": 6,
+   "kind": "pic",
+   "label": "D6204A · , Iss4 Resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
+   "n": 47,
+   "beat": 7,
+   "kind": "pic",
+   "label": "D6204A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "n": 48,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M6202A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg+",
+   "n": 52,
+   "beat": 8,
+   "kind": "pic",
+   "label": "+GPIO switches, red/green or red/blue"
+  },
+  {
+   "id": "Products/OPENGEAR/M6203A-3G/2015 - M6203A-3G - Information Sheet (openGear Series).jpg",
+   "n": 58,
+   "beat": 8,
+   "kind": "pic",
+   "label": "M6203A-3G · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6203A/2015 - M6203A - +RM resize.jpg",
+   "n": 61,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M6203A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6203A/2015 - M6203A - , Iss3 Resize.jpg",
+   "n": 62,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M6203A · , Iss3 Resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6204A/2015 - M6204A - , Iss3 Resize.jpg",
+   "n": 63,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M6204A · , Iss3 Resize · 2015|48"
+  },
+  {
+   "id": "xfade:Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "n": 66,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "D6201B: from the drawing to the module"
+  },
+  {
+   "id": "triple:Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg | Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "n": 67,
+   "beat": 10,
+   "kind": "triple",
+   "label": "D6201B · D6207A"
+  },
+  {
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "n": 70,
+   "beat": 10,
+   "kind": "pic",
+   "label": "AA6201A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+   "n": 72,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M6204A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg++++",
+   "n": 73,
+   "beat": 11,
+   "kind": "pic",
+   "label": "preMO-A1, 2017"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg+",
+   "n": 74,
+   "beat": 11,
+   "kind": "pic",
+   "label": "preMO-222, 2021"
+  },
+  {
+   "id": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - + DTS-2-1.jpg",
+   "n": 75,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M6205A-3G · + Dts-2-1 · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg",
+   "n": 76,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M6205A-3G · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+   "n": 77,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M6205A-3G · file · 2015|48"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg++",
+   "n": 79,
+   "beat": 12,
+   "kind": "pic",
+   "label": "preMO-222, 2021"
+  },
+  {
+   "id": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg+",
+   "n": 80,
+   "beat": 12,
+   "kind": "pic",
+   "label": "AMS222, 2021"
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg+++++",
+   "n": 81,
+   "beat": 12,
+   "kind": "pic",
+   "label": "preMO-A1"
+  },
+  {
+   "id": "Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg",
+   "n": 82,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M6205A · DTS · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/M6205A/2015 - M6205A - Dolby.jpg",
+   "n": 83,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M6205A · Dolby · 2015|48"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:Ten Years Early: preMO and the Network",
+   "n": 1,
+   "label": "Ten Years Early: preMO and the Network",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "card:Mic in, multicast out",
+   "n": 2,
+   "label": "Mic in, multicast out",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+   "n": 3,
+   "label": "NAB 2017 rack: AMS2 and PoE switch",
+   "fields": {
+    "move": [
+     "sweep",
+     "settle_out"
+    ],
+    "dur": [
+     4.0,
+     12.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "n": 4,
+   "label": "preMO-A1",
+   "fields": {
+    "move": [
+     "dive_b",
+     "reveal"
+    ],
+    "dur": [
+     4.0,
+     18.83
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:On the network: RAVENNA and AES67",
+   "n": 5,
+   "label": "On the network: RAVENNA and AES67",
+   "fields": {
+    "dur": [
+     6.53,
+     19.13
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "n": 6,
+   "label": "AMS8-1AN, 2014",
+   "fields": {
+    "move": [
+     "pan_r",
+     "pull"
+    ],
+    "dur": [
+     6.53,
+     19.17
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Front Three Quarter.jpg",
+   "n": 7,
+   "label": "AMS2-N",
+   "fields": {
+    "move": [
+     "sweep",
+     "sweep_up"
+    ],
+    "dur": [
+     6.53,
+     19.13
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:The first network products",
+   "n": 8,
+   "label": "The first network products",
+   "fields": {
+    "dur": [
+     4.23,
+     12.67
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "n": 9,
+   "label": "32ME-N information sheet",
+   "fields": {
+    "move": [
+     "scroll",
+     "settle_top"
+    ],
+    "dur": [
+     5.27,
+     19.67
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "n": 10,
+   "label": "AMS8-1AN · Information Sheet · 2014|47",
+   "fields": {
+    "dur": [
+     10.0,
+     14.03
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/AMS2-N/2016 - AMS2-N - Information Sheet.jpg",
+   "n": 11,
+   "label": "AMS2-N information sheet",
+   "fields": {
+    "move": [
+     "figure",
+     "settle_in"
+    ],
+    "dur": [
+     7.4,
+     18.07
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+   "n": 12,
+   "label": "MLC8-N",
+   "fields": {
+    "move": [
+     "pan_r",
+     "sweep"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+   "n": 13,
+   "label": "MLC8-N · Information Sheet · 2018|51",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "card:PreMO-A1: the microphone on the network",
+   "n": 14,
+   "label": "PreMO-A1: the microphone on the network",
+   "fields": {
+    "dur": [
+     7.97,
+     35.0
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "n": 15,
+   "label": "preMO-A1 information sheet",
+   "fields": {
+    "move": [
+     "figure",
+     "push"
+    ],
+    "dur": [
+     7.97,
+     35.03
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the preMO-A1",
+   "n": 16,
+   "label": "Inside the preMO-A1",
+   "fields": {
+    "dur": [
+     7.93,
+     87.83
+    ]
+   }
+  },
+  {
+   "id": "card:Why the preamp belongs at the microphone",
+   "n": 17,
+   "label": "Why the preamp belongs at the microphone",
+   "fields": {
+    "dur": [
+     5.83,
+     59.0
+    ]
+   }
+  },
+  {
+   "id": "card:PreMO-221 and preMO-222",
+   "n": 18,
+   "label": "PreMO-221 and preMO-222",
+   "fields": {
+    "dur": [
+     6.73,
+     15.93
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "n": 19,
+   "label": "preMO-221",
+   "fields": {
+    "dur": [
+     6.77,
+     15.93
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-222/19xx - preMO-222 - Information Sheet.jpg",
+   "n": 20,
+   "label": "preMO-222",
+   "fields": {
+    "move": [
+     "figure",
+     "scroll"
+    ],
+    "dur": [
+     6.73,
+     15.93
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - +GPIO option for PreMo-221 and PreMo-222.jpg",
+   "n": 21,
+   "label": "GPIO option and touch switches",
+   "fields": {
+    "dur": [
+     10.77,
+     32.03
+    ]
+   }
+  },
+  {
+   "id": "card:From turret to touch switch",
+   "n": 22,
+   "label": "From turret to touch switch",
+   "fields": {
+    "dur": [
+     3.5,
+     8.93
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "n": 23,
+   "label": "940449 · 940449-03-001 · Eng Detail Host Turret Front Panel Note Revove · 1994|2",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "n": 24,
+   "label": "940449 · 940449-03-002 · Grit And Paint Textured Grey Texcote Vinyl · 1994|27",
+   "fields": {
+    "move": [
+     "lift",
+     "settle"
+    ],
+    "dur": [
+     6.0,
+     8.0
+    ],
+    "keys": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+   "n": 25,
+   "label": "940449 · 940449-03-005 · Grit And Paint Textured Grey Texcote Vinyl · 1994|27",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg",
+   "n": 26,
+   "label": "940449 · 940449-04-003 · News Talk Temp Clock Timer Talkback Microphone · 1994|2",
+   "fields": {
+    "dur": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+   "n": 27,
+   "label": "940449 · 940449-04-004 · Note All Ese Components Are Supplied · 1994|27",
+   "fields": {
+    "move": [
+     "console_in",
+     "settle_out"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:AMS222: the monitor joins them",
+   "n": 28,
+   "label": "AMS222: the monitor joins them",
+   "fields": {
+    "dur": [
+     3.5,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "n": 29,
+   "label": "AMS222",
+   "fields": {
+    "move": [
+     "scroll",
+     "settle_in"
+    ],
+    "dur": [
+     6.3,
+     46.37
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The technology: from copper to packets",
+   "n": 30,
+   "label": "The technology: from copper to packets",
+   "fields": {
+    "dur": [
+     4.1,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "n": 31,
+   "label": "D6201B AES/EBU DA with SRC",
+   "fields": {
+    "move": [
+     "scroll",
+     "push"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "n": 33,
+   "label": "D6207A Dolby E / AC-3 decoder",
+   "fields": {
+    "move": [
+     "pan_r",
+     "dive_b"
+    ],
+    "dur": [
+     11.63,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "n": 34,
+   "label": "D6207A · Information Sheet (openGear Series) · 2015|48",
+   "fields": {
+    "beat": [
+     7,
+     10
+    ],
+    "dur": [
+     10.77,
+     12.0
+    ],
+    "cue": [
+     null,
+     32
+    ]
+   }
+  },
+  {
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "n": 35,
+   "label": "RTO-144, rev 10",
+   "fields": {
+    "move": [
+     "figure",
+     "push"
+    ],
+    "dur": [
+     8.87,
+     8.0
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Ten years early",
+   "n": 36,
+   "label": "Ten years early",
+   "fields": {
+    "dur": [
+     6.87,
+     62.0
+    ]
+   }
+  },
+  {
+   "id": "card:Legacy: built like tanks",
+   "n": 37,
+   "label": "Legacy: built like tanks",
+   "fields": {
+    "dur": [
+     3.5,
+     49.53
+    ]
+   }
+  },
+  {
+   "id": "card:End card",
+   "n": 38,
+   "label": "End card",
+   "fields": {
+    "dur": [
+     7.77,
+     12.77
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 39,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     7.8,
+     12.73
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "card:From turret to touch switch",
+   "label": "From turret to touch switch",
+   "was": 23,
+   "now": 22
+  },
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "label": "D6207A · Information Sheet (openGear Series) · 2015|48",
+   "was": 22,
+   "now": 33
+  }
+ ],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "9:29.7 → 13:04.7; 1 added, 47 removed, 38 changed, 2 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-20 23:01:02",
+ "stamp": "20261020-230102"
+}

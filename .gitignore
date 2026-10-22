@@ -1,0 +1,42 @@
+# YOU_TUBE: only the scripts and edit decisions go to git. All media stays offline on this disk.
+
+# Rendered video and audio, anywhere
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# Pictures (copied in from the archive at build time; the originals live in 2026/)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.tif
+*.tiff
+*.webp
+*.pdf
+
+# Per-episode build output: slides, renders, TTS takes, pulled pictures
+*/video/
+*/vo/tts/
+*/media/
+Videos/
+sources/
+
+# Voice models and the TTS environment
+.tts/
+tools/.tts/
+tools/.models/
+*.onnx
+
+# Generated or local state
+tools/editor_data.js
+tools/.picture_looks.json
+*.log
+__pycache__/
+*.pyc

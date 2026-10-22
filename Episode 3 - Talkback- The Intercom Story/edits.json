@@ -1,0 +1,439 @@
+{
+ "beats": {},
+ "shots": {
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - System.jpg": {
+   "keys": [
+    [
+     0,
+     0.538,
+     0.65,
+     0.546
+    ],
+    [
+     0.35,
+     0.65,
+     0.489,
+     1.704
+    ],
+    [
+     1,
+     0.532,
+     0.49,
+     1.113
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - Inst Man p9.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     1
+    ],
+    [
+     1,
+     0.472,
+     0.896,
+     0.664
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - Inst Man p10.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     1
+    ],
+    [
+     1,
+     0.529,
+     0.739,
+     0.78
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 771-01-001 - MATRIX LATCH MODULE FUNCTIONAL.jpg": {
+   "keys": [
+    [
+     0,
+     0.548,
+     0.622,
+     1
+    ],
+    [
+     1,
+     0.448,
+     0.5,
+     1
+    ]
+   ]
+  },
+  "triple:Products/MICRO SERIES/microCOM/1981 - microCOM - Australia intercom 003.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - Australia intercom 004.jpg": {
+   "layout": "side"
+  },
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 771-02-001 - BUS SELECT STROBE MATRIX LATCH CARD SCHEMATIC.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.1,
+     1
+    ],
+    [
+     1,
+     0.5,
+     0.6,
+     1
+    ]
+   ]
+  },
+  "card:MicroCOM II: configured from a PC": {
+   "keys": [
+    [
+     0,
+     0.371,
+     0.53,
+     1.7,
+     89.6
+    ],
+    [
+     0.3,
+     0.45,
+     0.4,
+     5.714,
+     89.8
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     1.553,
+     -89.5
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 001 - Cover.jpg": {
+   "keys": [
+    [
+     0,
+     0.174,
+     0.817,
+     1.7
+    ],
+    [
+     0.3,
+     0.65,
+     0.65,
+     0.295
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.1,
+     1
+    ],
+    [
+     1,
+     0.497,
+     0.647,
+     0.591
+    ]
+   ]
+  },
+  "card:Inside microCOM II": {
+   "keys": [
+    [
+     0,
+     0.704,
+     0.425,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     1.217
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg": {
+   "keys": [
+    [
+     0,
+     0.468,
+     0.35,
+     2.162
+    ],
+    [
+     1,
+     0.559,
+     0.5,
+     2.162
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg": {
+   "keys": [
+    [
+     0,
+     0.257,
+     0.809,
+     1.5
+    ],
+    [
+     0.45,
+     0.679,
+     0.842,
+     1.541
+    ],
+    [
+     1,
+     0.486,
+     0.655,
+     0.46
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1
+    ],
+    [
+     1,
+     0.5,
+     0.579,
+     1
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-02-001 - DATA TRANSMITIRECEIVE MODULE SCHEMATIC.jpg": {
+   "keys": [
+    [
+     0,
+     0.811,
+     0.844,
+     3.633
+    ],
+    [
+     1,
+     0.498,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "Modules/COMMUNICATION/M703/1977 - M703 - 011.jpg": {
+   "keys": [
+    [
+     0,
+     0.183,
+     0.413,
+     1
+    ],
+    [
+     1,
+     0.812,
+     0.175,
+     1.877
+    ]
+   ]
+  },
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 778-02-001 - RELAY MODULE SCHEMATIC.jpg": {
+   "keys": [
+    [
+     0,
+     0.702,
+     0.787,
+     2.629
+    ],
+    [
+     0.3,
+     0.35,
+     0.274,
+     1.358
+    ],
+    [
+     1,
+     0.387,
+     0.484,
+     0.421
+    ]
+   ]
+  },
+  "card:IFB and the turrets": {
+   "keys": [
+    [
+     0,
+     0.802,
+     0.824,
+     5.7
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     2.928
+    ]
+   ]
+  },
+  "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg": {
+   "keys": [
+    [
+     0,
+     0.759,
+     0.564,
+     1.5
+    ],
+    [
+     0.45,
+     0.456,
+     -0.182,
+     1.384
+    ],
+    [
+     1,
+     0.517,
+     0.499,
+     0.168
+    ]
+   ]
+  },
+  "card:TV intercom: M7840 and M7880": {
+   "keys": [
+    [
+     0,
+     0.803,
+     0.569,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg": {
+   "keys": [
+    [
+     0,
+     0.154,
+     0.362,
+     3.097
+    ],
+    [
+     0.5,
+     0.595,
+     0.405,
+     0.773
+    ],
+    [
+     1,
+     0.802,
+     0.489,
+     2.868
+    ]
+   ]
+  },
+  "card:Minicom: the mainframe on the desk": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.54,
+     0.141,
+     1.876
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.474,
+     0.918,
+     1
+    ]
+   ]
+  },
+  "card:Anthony Peter Kuzub": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.411,
+     0.25,
+     5.714
+    ]
+   ]
+  }
+ },
+ "order": {},
+ "add": [
+  {
+   "beat": "microCOM: the matrix gets a brain",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_014 - crop.jpg",
+   "caption": "The WBS MicroCOM system"
+  }
+ ],
+ "recent": [
+  "card:Anthony Peter Kuzub",
+  "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png",
+  "card:Minicom: the mainframe on the desk",
+  "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+  "card:TV intercom: M7840 and M7880",
+  "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+  "card:IFB and the turrets",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 778-02-001 - RELAY MODULE SCHEMATIC.jpg",
+  "Modules/COMMUNICATION/M703/1977 - M703 - 011.jpg",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-02-001 - DATA TRANSMITIRECEIVE MODULE SCHEMATIC.jpg",
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg",
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
+  "card:Inside microCOM II",
+  "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg",
+  "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 001 - Cover.jpg",
+  "card:MicroCOM II: configured from a PC",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 771-02-001 - BUS SELECT STROBE MATRIX LATCH CARD SCHEMATIC.jpg",
+  "triple:Products/MICRO SERIES/microCOM/1981 - microCOM - Australia intercom 003.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - Australia intercom 004.jpg",
+  "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2076-2013-04-08.jpg",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - 771-01-001 - MATRIX LATCH MODULE FUNCTIONAL.jpg",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - Inst Man p10.jpg",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - Inst Man p9.jpg",
+  "Products/MICRO SERIES/microCOM/1981 - microCOM - System.jpg"
+ ]
+}

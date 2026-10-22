@@ -1,0 +1,1082 @@
+{
+ "beats": {},
+ "shots": {
+  "card:August 2003: the box from Toronto": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     4.062
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "Modules/DYNAMICS/M466/1976 - M466 - P01 - Cover.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.212,
+     1.43
+    ],
+    [
+     1,
+     0.291,
+     0.828,
+     0.354
+    ]
+   ]
+  },
+  "card:The WBSps: Preservation Society": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "card:It rained on the way to Regina": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Jeff and the guys.jpg": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - View of console through window.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     2.108
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Kevin.jpg": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Off the Truck.jpg": {
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1
+    ],
+    [
+     1,
+     0.706,
+     1.325,
+     0.081
+    ]
+   ]
+  },
+  "card:A kid with a console": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     5.185
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Tony Laying on Console.jpg": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Tony Laying on frame.jpg": {
+   "keys": [
+    [
+     0,
+     0.434,
+     0.528,
+     1.968
+    ],
+    [
+     0.18,
+     0.434,
+     0.528,
+     1.968
+    ],
+    [
+     1,
+     0.82,
+     0.741,
+     4.149
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - Tony Console and Rack.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     3.042
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/2003 - DOC - the setup - May 19 - May 19 - 2003 - Full frontal.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.478,
+     0.915,
+     1.215
+    ],
+    [
+     1,
+     0.641,
+     0.914,
+     3.775
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/wbs 001/19xx - DOC - DSC03076 copy.jpg": {
+   "keys": [
+    [
+     0,
+     0.338,
+     0.653,
+     31.333
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     3.194
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Len/19xx - DOC - reBECKa 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.256
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1976 - B 70-8 - OUTPUT TRANSFORMER TYPE 70-8 - DRN ELJ - ISS 1.png": {
+   "keys": [
+    [
+     0,
+     0.788,
+     0.857,
+     5.446
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     1
+    ]
+   ]
+  },
+  "card:The members": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     4.379
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "DOCUMENTS/old website/Rackmounting/19xx - DOC - wbskit2.jpg": {
+   "keys": [
+    [
+     0,
+     0.474,
+     0.232,
+     1
+    ],
+    [
+     1,
+     0.488,
+     0.5,
+     1
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Dave/19xx - DOC - WB24x8x2pic1.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.983
+    ],
+    [
+     0.35,
+     0.669,
+     0.977,
+     1.049
+    ],
+    [
+     1,
+     0.468,
+     0.539,
+     0.376
+    ]
+   ]
+  },
+  "card:Racked, parted out, rescued": {
+   "keys": [
+    [
+     0,
+     0.786,
+     0.723,
+     5.714
+    ],
+    [
+     1,
+     0.837,
+     0.304,
+     1.371
+    ]
+   ]
+  },
+  "DOCUMENTS/old website/Rackmounting/19xx - DOC - WardBeckMn.jpg": {
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.321,
+     0.341,
+     1.535
+    ],
+    [
+     1,
+     0.538,
+     0.516,
+     0.137
+    ]
+   ]
+  },
+  "DOCUMENTS/old website/Consoles/19xx - DOC - L3242 - Ad.jpg": {
+   "keys": [
+    [
+     0,
+     0.454,
+     0.218,
+     1.6
+    ],
+    [
+     0.5,
+     0.422,
+     0.554,
+     1.608
+    ],
+    [
+     1,
+     0.479,
+     0.658,
+     0.526
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/wbs 001/19xx - DOC - IMG_7052 copy.jpg": {
+   "keys": [
+    [
+     0,
+     0.34,
+     0.212,
+     7.773
+    ],
+    [
+     1,
+     0.494,
+     0.5,
+     1
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.22
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "card:The forum": {
+   "keys": [
+    [
+     0,
+     0.437,
+     0.179,
+     4.371
+    ],
+    [
+     1,
+     0.516,
+     0.492,
+     0.682
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Forum/19xx - DOC - 718 c51641467c6c840430c845c15f1f98190e3d1020.jpg": {
+   "keys": [
+    [
+     0,
+     0.505,
+     0.431,
+     0.474
+    ],
+    [
+     0.18,
+     0.505,
+     0.431,
+     0.474
+    ],
+    [
+     1,
+     0.582,
+     0.319,
+     1.97
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Forum/19xx - DOC - 699 c88808303030d5eef6f470aac81c0b47eec49bf4.png": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     1.805
+    ],
+    [
+     1,
+     0.529,
+     0.476,
+     0.391
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Helpers.jpg": {
+   "drop": true
+  },
+  "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg": {
+   "keys": [
+    [
+     0,
+     0.464,
+     0.303,
+     0.896
+    ],
+    [
+     0.18,
+     0.464,
+     0.303,
+     0.896
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  "card:Permission, 2009": {
+   "keys": [
+    [
+     0,
+     0.813,
+     0.824,
+     5.387
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.09
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg": {
+   "keys": [
+    [
+     0,
+     0.426,
+     0.609,
+     1.15
+    ],
+    [
+     1,
+     0.532,
+     0.532,
+     0.336
+    ]
+   ]
+  },
+  "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - made to measure.jpg": {
+   "keys": [
+    [
+     0,
+     0.446,
+     0.859,
+     1.6
+    ],
+    [
+     0.5,
+     0.448,
+     0.16,
+     1.108
+    ],
+    [
+     1,
+     0.491,
+     0.397,
+     0.266
+    ]
+   ]
+  },
+  "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - 600 series.jpg": {
+   "keys": [
+    [
+     0,
+     0.453,
+     0.747,
+     0.1
+    ],
+    [
+     0.5,
+     0.482,
+     0.477,
+     0.375
+    ],
+    [
+     1,
+     0.484,
+     0.479,
+     1
+    ]
+   ]
+  },
+  "PHOTOS/Photos/IMG_1294-2015-04-29.jpg": {
+   "keys": [
+    [
+     0,
+     0.076,
+     0.201,
+     1.328
+    ],
+    [
+     0.3,
+     0.52,
+     0.328,
+     1.328
+    ],
+    [
+     1,
+     0.425,
+     0.387,
+     0.302
+    ]
+   ]
+  },
+  "card:The domain that lapsed": {
+   "drop": true
+  },
+  "PHOTOS/Photos/IMG_1287-2015-04-29.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     1.071
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "drop": true
+  },
+  "PHOTOS/Photos/IMG_1293-2015-04-29.jpg": {
+   "drop": true
+  },
+  "card:Back at Ward-Beck": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.631,
+     0.623,
+     5.714
+    ]
+   ]
+  },
+  "PHOTOS/Photos/2014-06-27-18.41.15-1024x764.jpg": {
+   "keys": [
+    [
+     0,
+     0.617,
+     0.763,
+     4.061
+    ],
+    [
+     1,
+     0.449,
+     0.658,
+     1.76
+    ]
+   ]
+  },
+  "PHOTOS/Photos/2014-06-27-18.40.52.jpg": {
+   "drop": true
+  },
+  "PHOTOS/Photos/Screen Shot 2014-11-18 at 8.35.39 AM.png": {
+   "keys": [
+    [
+     0,
+     0.806,
+     0.765,
+     2.866
+    ],
+    [
+     1,
+     0.62,
+     0.38,
+     0.006
+    ]
+   ]
+  },
+  "card:Keeping them working": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.532,
+     0.556,
+     4.782
+    ]
+   ]
+  },
+  "PHOTOS/Photos/IMG_5542-1024x764.jpg": {
+   "drop": true
+  },
+  "PHOTOS/Photos/WBS console Value copy 2.png": {
+   "keys": [
+    [
+     0,
+     0.795,
+     0.12,
+     1.4
+    ],
+    [
+     0.45,
+     0.82,
+     0.432,
+     1.444
+    ],
+    [
+     1,
+     0.759,
+     0.717,
+     1.224
+    ]
+   ]
+  },
+  "card:Scanning days": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714,
+     -90.8
+    ],
+    [
+     1,
+     0.622,
+     0.496,
+     2.607,
+     -88.9
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_015.jpg": {
+   "keys": [
+    [
+     0,
+     0.106,
+     0.35,
+     3.918,
+     -89.6
+    ],
+    [
+     0.3,
+     0.118,
+     0.549,
+     3.918,
+     -89.8
+    ],
+    [
+     1,
+     0.085,
+     0.351,
+     3.025,
+     -88.9
+    ]
+   ]
+  },
+  "DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - RTO Racks Information Sheet.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.298
+    ],
+    [
+     0.5,
+     0.478,
+     0.473,
+     0.426
+    ],
+    [
+     1,
+     0.481,
+     0.476,
+     0.442
+    ]
+   ]
+  },
+  "DOCUMENTS/RECENT SCANS/WBSps.ca - 20220208 - 11 x 48s/19xx - DOC - 2022-2-8-21-22-46.jpg": {
+   "keys": [
+    [
+     0,
+     0.649,
+     0.508,
+     1.15
+    ],
+    [
+     1,
+     0.61,
+     0.61,
+     0.275
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.216,
+     1.441
+    ],
+    [
+     1,
+     0.537,
+     0.218,
+     0.689
+    ]
+   ]
+  },
+  "card:Sorting it all": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     -0.098
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.747
+    ]
+   ]
+  },
+  "DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1970 - DOC - WBSps.ca 20210320 - Scans.jpg": {
+   "keys": [
+    [
+     0,
+     0.491,
+     0.6,
+     1
+    ],
+    [
+     1,
+     0.449,
+     0.561,
+     0.577
+    ]
+   ]
+  },
+  "DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1972 - DOC - 495-02-001 - STEREO MONITOR MODULE SCHEMATIC.jpg": {
+   "keys": [
+    [
+     0,
+     0.564,
+     0.662,
+     1.5
+    ],
+    [
+     0.45,
+     0.678,
+     0.408,
+     4.502
+    ],
+    [
+     1,
+     0.38,
+     0.446,
+     1.464
+    ]
+   ]
+  },
+  "card:The people on the drawings": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.724,
+     0.287,
+     3.284
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg": {
+   "keys": [
+    [
+     0,
+     0.595,
+     0.832,
+     1.392
+    ],
+    [
+     0.3,
+     0.481,
+     0.441,
+     0.451
+    ],
+    [
+     1,
+     0.534,
+     0.478,
+     0.17
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png": {
+   "keys": [
+    [
+     0,
+     0.159,
+     0.721,
+     9.644
+    ],
+    [
+     1,
+     0.809,
+     0.794,
+     9.644
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1967 - 70-2 - OUTPUT TRANSFORMER TYPE 70-2 - DRN R BECK - ISS 2.png": {
+   "keys": [
+    [
+     0,
+     0.376,
+     0.194,
+     4.155
+    ],
+    [
+     1,
+     0.484,
+     0.57,
+     0.604
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1978 - 8-109-02-006 - 8-109E BOOSTER AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.png": {
+   "keys": [
+    [
+     0,
+     0.449,
+     0.439,
+     1.15
+    ],
+    [
+     1,
+     0.456,
+     0.673,
+     5.038
+    ]
+   ]
+  },
+  "card:Close: do you have one?": {
+   "keys": [
+    [
+     0,
+     0.585,
+     0.627,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.025
+    ]
+   ]
+  },
+  "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - communications in the digital world.jpg": {
+   "keys": [
+    [
+     0,
+     0.473,
+     0.867,
+     1.306
+    ],
+    [
+     1,
+     0.56,
+     0.357,
+     0.35
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor section.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.183,
+     0.504,
+     3.739
+    ],
+    [
+     1,
+     0.672,
+     0.65,
+     1.469
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - Aux and main summing.jpg": {
+   "keys": [
+    [
+     0,
+     0.393,
+     0.484,
+     2.439
+    ],
+    [
+     1,
+     0.238,
+     0.812,
+     6.481
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor routing.jpg": {
+   "keys": [
+    [
+     0,
+     0.329,
+     0.339,
+     1.5
+    ],
+    [
+     0.45,
+     0.381,
+     0.781,
+     1.539
+    ],
+    [
+     1,
+     0.67,
+     0.428,
+     1.461
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/wbs 001/19xx - DOC - P1010006_80 copy.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.636,
+     0.325,
+     1.316
+    ]
+   ]
+  },
+  "card:Anthony Peter Kuzub": {
+   "keys": [
+    [
+     0,
+     0.455,
+     0.719,
+     5.714
+    ],
+    [
+     1,
+     0.836,
+     0.746,
+     1.082
+    ]
+   ]
+  }
+ },
+ "order": {},
+ "add": [],
+ "recent": [
+  "card:Anthony Peter Kuzub",
+  "DOCUMENTS/APK/wbs 001/19xx - DOC - P1010006_80 copy.jpg",
+  "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor routing.jpg",
+  "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - Aux and main summing.jpg",
+  "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor section.jpg",
+  "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - communications in the digital world.jpg",
+  "card:Close: do you have one?",
+  "PHOTOS/Drawings/1978 - 8-109-02-006 - 8-109E BOOSTER AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.png",
+  "PHOTOS/Drawings/1967 - 70-2 - OUTPUT TRANSFORMER TYPE 70-2 - DRN R BECK - ISS 2.png",
+  "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+  "PHOTOS/Drawings/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
+  "card:The people on the drawings",
+  "DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1972 - DOC - 495-02-001 - STEREO MONITOR MODULE SCHEMATIC.jpg",
+  "DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1970 - DOC - WBSps.ca 20210320 - Scans.jpg",
+  "card:Sorting it all",
+  "ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg",
+  "DOCUMENTS/RECENT SCANS/WBSps.ca - 20220208 - 11 x 48s/19xx - DOC - 2022-2-8-21-22-46.jpg",
+  "DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - RTO Racks Information Sheet.jpg",
+  "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_015.jpg",
+  "card:Scanning days",
+  "PHOTOS/Photos/WBS console Value copy 2.png",
+  "PHOTOS/Photos/IMG_5542-1024x764.jpg",
+  "card:Keeping them working",
+  "PHOTOS/Photos/Screen Shot 2014-11-18 at 8.35.39 AM.png",
+  "PHOTOS/Photos/2014-06-27-18.40.52.jpg",
+  "PHOTOS/Photos/2014-06-27-18.41.15-1024x764.jpg",
+  "card:Back at Ward-Beck",
+  "PHOTOS/Photos/IMG_1293-2015-04-29.jpg",
+  "PHOTOS/Photos/IMG_1287-2015-04-29.jpg",
+  "card:The domain that lapsed",
+  "PHOTOS/Photos/IMG_1294-2015-04-29.jpg",
+  "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - 600 series.jpg",
+  "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - made to measure.jpg",
+  "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+  "card:Permission, 2009",
+  "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg",
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Helpers.jpg",
+  "DOCUMENTS/Members/Forum/19xx - DOC - 699 c88808303030d5eef6f470aac81c0b47eec49bf4.png",
+  "DOCUMENTS/Members/Forum/19xx - DOC - 718 c51641467c6c840430c845c15f1f98190e3d1020.jpg",
+  "card:The forum"
+ ]
+}

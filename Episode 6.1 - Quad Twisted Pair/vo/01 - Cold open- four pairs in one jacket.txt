@@ -1,0 +1,1 @@
+Look inside a network cable and you find four twisted pairs. Ethernet uses them for data. But a twisted pair is also exactly what a balanced audio line has always been. Ward-Beck saw a cable that was cheap, everywhere and already in the walls, and four audio circuits in every run. It called the idea QTP: quad twisted pair.

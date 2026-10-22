@@ -1,0 +1,179 @@
+# Changes — Episode 2.3 - The Needle That Falls
+
+2026-10-20 23:29:18  
+10:58.2 → 16:15.1; 26 added, 42 removed, 63 changed, 7 moved, 2 chapters rewritten, V2 23 changes
+
+## Added
+- M467 (chapter 1, triple, at 0:19.3)
+- M466: from the drawing to the module (chapter 1, xfade, at 0:38.3)
+- M466 (chapter 1, triple, at 0:49.3)
+- M466M (chapter 2, triple, at 1:11.1)
+- M467 · IMG_7052 copy (chapter 2, pic, at 1:33.1)
+- ADVERTISEMENTS (chapter 3, triple, at 2:10.6)
+- ADVERTISEMENTS (chapter 3, triple, at 2:28.0)
+- M406B (chapter 4, triple, at 3:41.3)
+- M406B · module · m406b compressors · 1969|2 (chapter 7, pic, at 6:19.6)
+- M466 · module · m466 compressor 013 · 1976|9 (chapter 7, pic, at 6:27.6)
+- M466 · module · m466 compressor 014 · 1976|9 (chapter 7, pic, at 6:39.9)
+- M466 · module · m466 compressor 009 · 1976|9 (chapter 8, pic, at 7:21.9)
+- M466 · module · m466 compressor 010 · 1976|9 (chapter 8, pic, at 7:29.9)
+- M466 · module · m466 compressor 011 · 1976|9 (chapter 8, pic, at 7:37.9)
+- M466 · module · m466 compressor 012 · 1976|9 (chapter 8, pic, at 7:45.9)
+- M466 · P46 · Schematic · 1976|9 (chapter 9, pic, at 8:29.5)
+- M466M · Schematic (chapter 11, pic, at 10:27.5)
+- M466M · Component Layout (chapter 11, pic, at 10:43.5)
+- M466M · 466-06-002 · Bus Stereo Tie Noie For Component Layout See (chapter 11, pic, at 10:51.5)
+- M467: from the drawing to the module (chapter 11, xfade, at 10:59.5)
+- M467 · noise gate and meter module · 1976|9 (chapter 11, pic, at 11:10.5)
+- M467 · 467-02-001 · Noisegate Meter Module (chapter 12, pic, at 12:09.0)
+- M467 · WBS test procedures 0 · 1976|9 (chapter 12, pic, at 12:17.0)
+- M467 · WBS test procedures 1 · 1976|9 (chapter 12, pic, at 12:25.0)
+- BIG CFTO TV done · 3642-02-009 · Out Processing Out Processing Out · 1988|21 (chapter 14, pic, at 14:51.2)
+- M466 · module · m466 compressor 015 · 1976|9 (chapter 15, pic, at 15:19.2)
+
+## Removed
+- M466: from the drawing to the module (chapter 1, xfade)
+- M466 · 466-02-003 · Compressor Meter Module Schematic · Drn Geb · Iss 1 · 1976|9 (chapter 1, pic)
+- M466 · M467 (chapter 1, triple)
+- M466 · 466-02-003 · M466M Compressor Meter Module Schematic · Drn Geb · Iss 1 ·  (chapter 2, pic)
+- M467 · module · m467 noise gate and meter module 004 · 1976|9 (chapter 2, pic)
+- M406 · P2 · 1968|1 (chapter 2, pic)
+- M406 · P3 · 1968|1 (chapter 2, pic)
+- B 406-02-001, M406 compressor schematic, July 1968|1 (chapter 3, pic)
+- M406 · 406-09-001 · Compressor Package Outline · Drn C.S. O'Connell · 1968|1 (chapter 3, pic)
+- 1972|5 ad: CFTO-TV and CHAN-TV console 'with comprehensive equalizer, compressor (chapter 3, pic)
+- M406B · B 406-02--13 · Compressor Schematic Ceiling Control Modified · Iss 2 · 1 (chapter 4, pic)
+- M406B (chapter 4, triple)
+- M406B (chapter 5, triple)
+- M406B · Schematic Ceiling Control Modified · 1969|2 (chapter 5, pic)
+- M406B · WBSps.ca · Part 1 · 1969|2 (chapter 6, pic)
+- M406B · Schematic and layout · 1969|2 (chapter 7, pic)
+- M466M · module · m466m meter 002 · 1976|9 (chapter 7, pic)
+- M466 · 8-109-06-005 · Out Put Amplifier Component Layout · 1976|9 (chapter 7, pic)
+- M467 · module · m467 noise gate and meter module 005 · 1976|9 (chapter 7, pic)
+- M466 · Img_4630 · 1976|9 (chapter 8, pic)
+- M466 · module · m466 compressor 006 · 1976|9 (chapter 8, pic)
+- M466 · module · m466 compressor 007 · 1976|9 (chapter 8, pic)
+- M466 · module · m466 compressor 008 · 1976|9 (chapter 8, pic)
+- M466 (chapter 8, triple)
+- M466 · 6-106-02-001 · Compressor Control Amplifier Schematic · 1976|9 (chapter 9, pic)
+- M466 · 6-106-06-001 · Fimish Compressor Control Amplifier Component Layout · 197 (chapter 9, pic)
+- M466 (chapter 9, triple)
+- M466 (chapter 10, triple)
+- M466M: from the drawing to the module (chapter 11, xfade)
+- '…a 0 VU reading on an external VU meter (approx. 0.6 V)' (chapter 11, pic)
+- M466M · Bus Stereo Tie Nqie For Component Layout See · 1976|9 (chapter 11, pic)
+- M466 · M466M · M467 (chapter 11, triple)
+- The M467's edgewise meter resting at 0 VU beside an M466 (chapter 11, pic)
+- M467 · module · m467 noise gate and meter module 003 · 1976|9 (chapter 11, pic)
+- M467: from the drawing to the module (chapter 12, xfade)
+- M467 · 467-01-001 · Rzla Functional Diagram · 1976|9 (chapter 12, pic)
+- M467 · 467-02-001 · Noisegate & Meter Module Schematic · Drn Af · Iss 7 · 1977|1 (chapter 12, pic)
+- M466 (chapter 13, triple)
+- M467 · 567 · P002 · 1-1 · 1976|9 (chapter 14, pic)
+- M467 · 567 · P003 · 1-2 · 1976|9 (chapter 14, pic)
+- M466M · module · m466m meter 003 · 1976|9 (chapter 15, pic)
+- M466 · Mimisa Compressor-Limiter Component Layout · 1976|9 (chapter 15, pic)
+
+## Changed
+- 1. The Needle That Falls: dur 9.87 → 9.63; keys 2 → 2
+- 2. The needle that falls: dur 9.90 → 9.67; keys 2 → 2
+- 4. M466 compressor-limiter and M467 noise gate and meter, side by side, 1976|9: move dive → yours; dur 4.00 → 8.00; keys 3 → 3
+- 7. Why broadcasters squeeze: dur 9.63 → 10.80; keys 2 → 2
+- 9. M467: beat 12 → 2; dur 5.50 → 11.00; cue 2 → 
+- 11. M406 manual, 1968|1: 'The object of a compressor is to reduce the dynamic range…: move scroll → yours; dur 4.00 → 8.00; keys 2 → 2
+- 12. 1968: the M406 at CFTO: dur 3.50 → 7.00; keys 2 → 2
+- 13. M406 manual, 1968|1: 'Property of CFTO-TV Eng. Dept. Do not remove': move push → yours; dur 4.00 → 12.03; keys 2 → 2
+- 16. A compressor the size of a fader: dur 20.13 → 28.93; keys 2 → 2
+- 17. Rodger Beck, 'A Unique Compressor Limiter', page 6: the conclusion: move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 18. M406B: from the drawing to the module: dur 5.50 → 11.00
+- 19. Four M406B compressors in a frame: move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 21. Threshold, ratio, attack and release: dur 8.60 → 13.37; keys 2 → 2
+- 22. M406B technical data, 1969|2: ratios, 25 dB range, attack and recovery: move scroll → yours; dur 4.00 → 8.00; keys 2 → 2
+- 23. M406 operating procedure: set up 'about a point of reference up the slope of com: move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 24. M406B · P3 · 1969|2: move scroll → settle_in; dur 4.00 → 8.00; keys 2 → 3
+- 25. M406B · P6 · 1969|2: move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 26. M406B · P7 · 1969|2: move scroll → yours; dur 4.00 → 8.00; keys 2 → 2
+- 27. M406B · P8 · 1969|2: move scroll → yours; dur 4.00 → 16.93; keys 2 → 2
+- 28. The first de-esser: dur 11.87 → 17.63; keys 2 → 2
+- 29. M406B operation: the DE-ESS control, 0 to 8 dB: move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 30. M406 comp/lim/de-esser, a technician's redrawn schematic (W-B406), showing the d: move sweep_up → yours; dur 4.00 → 8.00; keys 2 → 2
+- 31. M406 · 406-02-010 · M406B Compressor Schematic · drawn by DJG · Iss 5 · 1969|2: dur 6.00 → 12.00; caption M406 · 406-02-010 · M406B Compressor Schematic · Drn Djg · Iss 5 · 1969|2 → M406 · 406-02-010 · M406B Compressor Schematic · drawn by DJG · Iss 5 · 1969|2
+- 32. M406 · 406-02-013 · M406B Compressor Schematic Ceiling Control Modified · drawn : move lift → settle_up; dur 6.00 → 8.00; caption M406 · 406-02-013 · M406B Compressor Schematic Ceiling Control Modified · Drn Djg · Iss 2 · 1969|2 → M406 · 406-02-013 · M406B Compressor Schematic Ceiling Control Modified · drawn by DJG · Iss 2 · 1969|2; keys 0 → 3
+- 33. Gain reduction you can see: dur 4.50 → 7.40; keys 2 → 2
+- 34. US price schedule, 1 May 1975|8: M406B $435, 'Edgewise gain reduction meter for : move reveal → yours; dur 4.00 → 8.00; keys 3 → 3
+- 35. M406 · Sel Recovery Meter Cal · 1969|2: move pan_r → yours; dur 4.00 → 8.00; keys 2 → 2
+- 39. 1976: the M466: dur 5.27 → 7.90; keys 2 → 2
+- 40. 466-04-002, M466 front panel, redrawn 10/1977|10: move reveal → yours; dur 4.00 → 8.00; keys 3 → 3
+- 41. A pair of M466 compressor-limiters: move dive_b → yours; dur 4.00 → 8.00; keys 3 → 3
+- 46. How the M466 turns the gain down: dur 3.50 → 7.00; keys 2 → 2
+- 47. B 6-106-02-001, compressor control amplifier schematic, July 1976|9: dur 14.80 → 12.00; cue 55 → 7
+- 48. M466 compressor transfer characteristics: four slopes, make-up gain up to +16: move scroll → yours; dur 4.00 → 8.00; keys 2 → 2
+- 50. M466 · 6-106-06-001 · 6-106 Compressor Control Amplifier Component Layout · draw: move dive_b → yours; dur 4.00 → 8.00; caption M466 · 6-106-06-001 · 6-106 Compressor Control Amplifier Component Layout · Drn Mrw · Iss 5 · 1976|9 → M466 · 6-106-06-001 · 6-106 Compressor Control Amplifier Component Layout · drawn by MRW · Iss 5 · 1976|9; keys 3 → 3
+- 51. M466 · 466-01-001 · M466C Limiter · Compressor Module Functional Diagram · drawn: dur 6.00 → 28.53; caption M466 · 466-01-001 · M466C Limiter · Compressor Module Functional Diagram · Drn Db · Eng Rkb · Iss 2 · 1977|10 → M466 · 466-01-001 · M466C Limiter · Compressor Module Functional Diagram · drawn by DB · engineered by RKB · Iss 2 · 1977|10
+- 52. De-essing, the M466 way: dur 3.50 → 7.00; keys 2 → 2
+- 53. M466 circuit description: 'DE-ESS Control': move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 54. M466 operating instructions: sibilance 'predominant in the 1 kHz to 6 kHz range': move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 55. M466 · P07 · 2-1 · 1976|9: move scroll → yours; dur 4.00 → 8.00; keys 2 → 2
+- 56. M466 · P09 · 2-3 · 1976|9: move push → yours; dur 4.00 → 8.00; keys 2 → 2
+- 57. M466 · P11 · 3-2 · 1976|9: move scroll → yours; dur 4.00 → 19.50; keys 2 → 2
+- 58. The vertical meter: dur 3.50 → 7.00; keys 2 → 2
+- 59. M466M compressor meter module, 1976|9: move scroll → yours; dur 4.00 → 8.00; keys 2 → 2
+- 61. M466M · Component Layout · 1976|9: move reveal → pan_r; dur 4.00 → 8.00; keys 3 → 2
+- 66. The gate beside the meter: dur 3.50 → 7.00
+- 67. B 467-01-001, noise gate and meter module functional diagram, Dec 1976|9: dur 6.00 → 12.00; cue  → 2
+- 68. M467: meter, comp tie, attenuation, threshold, release: move scroll → push; dur 4.00 → 8.00; keys 2 → 2
+- 69. M467 · 467-02-001 · Unles Otherwst Stid All Reldtott' · 1976|9: dur 6.00 → 12.00
+- 73. Who used them: dur 3.50 → 7.00
+- 74. ST series brochure, 1985|18: 'M466 Monaural Limiter/Compressor/De-esser': move scroll → settle_in; dur 4.00 → 10.37; keys 2 → 3
+- 75. L3242 audio console specification: optional M466 and M467: move scroll → settle_out; dur 16.60 → 21.90; keys 2 → 3; cue 26 → 23
+- 76. 76045 · 452-02-001 · Swti Component Noie For Schematic See · 1976|9: dur 16.60 → 21.93
+- 77. Job 93021, TTC evaluation package, 1993|26: dur 6.00 → 12.00; cue 78 → 75
+- 78. The 500-series twins: M566 and M567: dur 9.93 → 14.40
+- 79. M467/M567 noise gate and meter module manual, issue 1, Sept 1985|18: move scroll → settle_top; dur 4.00 → 38.57; keys 2 → 3
+- 80. BIG CFTO TV done · 3642-02-009 · Essing Out Processing Dule Module · 1988|21: dur 6.00 → 12.00
+- 82. 'Processing modules may be M562 EQ, M564 HP/LP filter, M566 lim/comp., M566M met: move dive_b → tilt_d; dur 5.57 → 8.00; keys 3 → 2
+- 83. Close: the sound of control: dur 7.90 → 12.03
+- 85. Rodger Beck, 'A Unique Compressor Limiter', page 5: the chopper technique: move scroll → push; dur 8.70 → 12.83; keys 2 → 2
+- 86. M8207 audio compressor/limiter data sheet, 1995|28: move scroll → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 87. M8207 · audio compressor · limiter 002 · 1995|28: move scroll → push; dur 4.00 → 8.00; keys 2 → 2
+- 88. M8207 · audio compressor · limiter 003 · 1995|28: move reveal → settle_b; dur 4.00 → 8.00; keys 3 → 3
+- 89. Anthony Peter Kuzub: dur 3.50 → 7.00
+
+## Moved
+- M467: 47 → 5
+- M406 manual, 1968|1: 'The object of a compressor is to reduce the dynamic range…: 5 → 6
+- B 6-106-02-001, compressor control amplifier schematic, July 1976|9: 34 → 32
+- M466 compressor transfer characteristics: four slopes, make-up gain up to +16: 31 → 33
+- De-essing, the M466 way: 35 → 36
+- B 467-01-001, noise gate and meter module functional diagram, Dec 1976|9: 48 → 46
+- M467: meter, comp tie, attenuation, threshold, release: 45 → 47
+
+## Chapters rewritten
+- 4. A compressor the size of a fader
+- 13. Who used them
+
+## V2 b-roll
+- added: ADVERTISEMENTS (chapter 1, at 0:00.0)
+- added: ADVERTISEMENTS (chapter 2, at 1:00.3)
+- added: M406 (chapter 3, at 1:51.6)
+- added: M406 (chapter 4, at 2:45.4)
+- added: M406B (chapter 5, at 3:52.3)
+- added: M406B (chapter 5, at 4:37.7)
+- added: M406 (chapter 6, at 5:02.6)
+- added: M467 (chapter 7, at 5:56.2)
+- added: M406 (chapter 7, at 6:39.9)
+- added: M406C (chapter 8, at 6:58.0)
+- added: M466 (chapter 8, at 7:37.9)
+- added: M466M (chapter 9, at 8:02.5)
+- added: 76045 - CFTO (chapter 9, at 8:45.5)
+- added: 76045 - CFTO (chapter 10, at 9:14.0)
+- added: 76045 - CFTO (chapter 10, at 9:53.0)
+- added: 77038 - 04-001 L3242 layout iss 1 (chapter 11, at 10:12.5)
+- added: 77038 - 04-001 L3242 layout iss 1 (chapter 11, at 10:51.5)
+- added: 76045 - CFTO (chapter 12, at 11:30.0)
+- added: 790236 - Maryland L3242A (chapter 12, at 12:17.0)
+- added: 790236 - Maryland L3242A (chapter 13, at 12:33.0)
+- added: BIG CFTO TV done (chapter 14, at 13:46.2)
+- added: 790236 - Maryland L3242A (chapter 15, at 15:07.2)
+- added: BIG CFTO TV done (chapter 15, at 16:00.1)

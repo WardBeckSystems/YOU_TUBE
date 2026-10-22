@@ -1,0 +1,1 @@
+By 2018 the rest of the catalogue was being redesigned around it. The AMS8-1 MKIII monitor and the MLC8A level controller moved their analog outputs to a DB25 with the Tascam pinout, and the manuals say why: it is now compatible with Ward-Beck's QTP series. One DB25, eight channels, two RJ45s away from the rest of the plant.

@@ -1,0 +1,1 @@
+In between the old plant and the new one sit the converters. The D6203A takes analog audio to AES and distributes it. The D6204A brings AES back to analog. Two small boards, and a station could keep its copper and its consoles while the rest of the building went digital.

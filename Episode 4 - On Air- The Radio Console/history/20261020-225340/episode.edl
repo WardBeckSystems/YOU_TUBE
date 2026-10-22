@@ -1,0 +1,621 @@
+TITLE: Episode 4 - On Air- The Radio Console
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:04:25 01:00:00:00 01:00:04:25
+* FROM CLIP NAME: 001-efe762574260c3c0.mp4
+* COMMENT: On Air: The Radio Console
+
+002  AX       V     C        00:00:04:25 00:00:04:25 01:00:04:25 01:00:04:25
+002  AX       V     D    060 00:00:00:00 00:00:04:25 01:00:04:25 01:00:09:20
+* FROM CLIP NAME: 001-efe762574260c3c0.mp4
+* TO CLIP NAME: 002-2d48282ca9c8993d.mp4
+* COMMENT: 'Stands alone'
+
+003  AX       V     C        00:00:04:25 00:00:04:25 01:00:09:20 01:00:09:20
+003  AX       V     D    060 00:00:00:00 00:00:04:25 01:00:09:20 01:00:14:15
+* FROM CLIP NAME: 002-2d48282ca9c8993d.mp4
+* TO CLIP NAME: 003-2ca581c945147ade.mp4
+* COMMENT: 'Stands alone' Renaissance-era ad
+
+004  AX       V     C        00:00:04:25 00:00:04:25 01:00:14:15 01:00:14:15
+004  AX       V     D    060 00:00:00:00 00:00:04:25 01:00:14:15 01:00:19:10
+* FROM CLIP NAME: 003-2ca581c945147ade.mp4
+* TO CLIP NAME: 004-90207837fe629283.mp4
+* COMMENT: Renaissance console 002
+
+005  AX       V     C        00:00:04:25 00:00:04:25 01:00:19:10 01:00:19:10
+005  AX       V     D    060 00:00:00:00 00:00:04:25 01:00:19:10 01:00:24:05
+* FROM CLIP NAME: 004-90207837fe629283.mp4
+* TO CLIP NAME: 005-14332df5f04bc5d7.mp4
+* COMMENT: A radio console is an intercom that mutes to a bus
+
+006  AX       V     C        00:00:04:25 00:00:04:25 01:00:24:05 01:00:24:05
+006  AX       V     D    060 00:00:00:00 00:00:06:00 01:00:24:05 01:00:30:05
+* FROM CLIP NAME: 005-14332df5f04bc5d7.mp4
+* TO CLIP NAME: 006-076beee457e5357d.mp4
+* COMMENT: Timer reset, tally selector
+
+007  AX       V     C        00:00:06:00 00:00:06:00 01:00:30:05 01:00:30:05
+007  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:30:05 01:00:34:05
+* FROM CLIP NAME: 006-076beee457e5357d.mp4
+* TO CLIP NAME: 007-e60117fa741df8d6.mp4
+* COMMENT: 900438 · 490-06-025 · Stereo Input Module Component Layout · 1990|23
+
+008  AX       V     C        00:00:04:00 00:00:04:00 01:00:34:05 01:00:34:05
+008  AX       V     D    060 00:00:00:00 00:00:06:00 01:00:34:05 01:00:40:05
+* FROM CLIP NAME: 007-e60117fa741df8d6.mp4
+* TO CLIP NAME: 008-387b090e43e011a5.mp4
+* COMMENT: 900438 · 900438-01-001 · Uoduilz Vocule Radio Console Audiq Functional Outpitc Cutpmtc · 1990|23
+
+009  AX       V     C        00:00:06:00 00:00:06:00 01:00:40:05 01:00:40:05
+009  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:40:05 01:00:44:05
+* FROM CLIP NAME: 008-387b090e43e011a5.mp4
+* TO CLIP NAME: 009-329f934eeb7234bf.mp4
+* COMMENT: 900438-02-001 · Input Channels 1 To 3 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+010  AX       V     C        00:00:04:00 00:00:04:00 01:00:44:05 01:00:44:05
+010  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:44:05 01:00:48:05
+* FROM CLIP NAME: 009-329f934eeb7234bf.mp4
+* TO CLIP NAME: 010-532b8f7a44274b49.mp4
+* COMMENT: CHIN Radio R1400 audio functional, Gerry E. Bell, 1990
+
+011  AX       V     C        00:00:04:00 00:00:04:00 01:00:48:05 01:00:48:05
+011  AX       V     D    060 00:00:00:00 00:00:06:00 01:00:48:05 01:00:54:05
+* FROM CLIP NAME: 010-532b8f7a44274b49.mp4
+* TO CLIP NAME: 011-fa17cc8902e74709.mp4
+* COMMENT: CHIN Radio R1400 DC functional: tally, timer, mute
+
+012  AX       V     C        00:00:06:00 00:00:06:00 01:00:54:05 01:00:54:05
+012  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:54:05 01:00:58:05
+* FROM CLIP NAME: 011-fa17cc8902e74709.mp4
+* TO CLIP NAME: 012-16ebd8f5a811a4ae.mp4
+* COMMENT: 900438-02-002 · Input Channels 4 And 5 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+013  AX       V     C        00:00:04:00 00:00:04:00 01:00:58:05 01:00:58:05
+013  AX       V     D    060 00:00:00:00 00:00:05:00 01:00:58:05 01:01:03:05
+* FROM CLIP NAME: 012-16ebd8f5a811a4ae.mp4
+* TO CLIP NAME: 013-8d835add06db2f77.mp4
+* COMMENT: R2K console manual: 'generates timer reset and mute control'
+
+014  AX       V     C        00:00:05:00 00:00:05:00 01:01:03:05 01:01:03:05
+014  AX       V     D    060 00:00:00:00 00:00:06:09 01:01:03:05 01:01:09:14
+* FROM CLIP NAME: 013-8d835add06db2f77.mp4
+* TO CLIP NAME: 014-def6c66c76ab1008.mp4
+* COMMENT: One Button, Four Jobs
+
+015  AX       V     C        00:00:06:09 00:00:06:09 01:01:09:14 01:01:09:14
+015  AX       V     D    060 00:00:00:00 00:00:06:09 01:01:09:14 01:01:15:23
+* FROM CLIP NAME: 014-def6c66c76ab1008.mp4
+* TO CLIP NAME: 015-41e6211d0ec56a46.mp4
+* COMMENT: Renaisance · 14-295-06-001 · Opto-Isolator Assembly Component Layout · 1994|27
+
+016  AX       V     C        00:00:06:09 00:00:06:09 01:01:15:23 01:01:15:23
+016  AX       V     D    060 00:00:00:00 00:00:06:10 01:01:15:23 01:01:22:03
+* FROM CLIP NAME: 015-41e6211d0ec56a46.mp4
+* TO CLIP NAME: 016-3a2200b034dc64ad.mp4
+* COMMENT: 900438-02-003 · Input Channels 6 To 14 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+017  AX       V     C        00:00:06:10 00:00:06:10 01:01:22:03 01:01:22:03
+017  AX       V     D    060 00:00:00:00 00:00:06:09 01:01:22:03 01:01:28:12
+* FROM CLIP NAME: 016-3a2200b034dc64ad.mp4
+* TO CLIP NAME: 017-7122397500527cfc.mp4
+* COMMENT: Renaisance · 906-02-001 · Control Room Monitor Module Schematic · 1994|27
+
+018  AX       V     C        00:00:06:09 00:00:06:09 01:01:28:12 01:01:28:12
+018  AX       V     D    060 00:00:00:00 00:00:06:09 01:01:28:12 01:01:34:21
+* FROM CLIP NAME: 017-7122397500527cfc.mp4
+* TO CLIP NAME: 018-bd1ee6b03ececb24.mp4
+* COMMENT: 900438-02-004 · Stereo Output Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+019  AX       V     C        00:00:06:09 00:00:06:09 01:01:34:21 01:01:34:21
+019  AX       V     D    060 00:00:00:00 00:00:06:09 01:01:34:21 01:01:41:00
+* FROM CLIP NAME: 018-bd1ee6b03ececb24.mp4
+* TO CLIP NAME: 019-0002617c93ab40cf.mp4
+* COMMENT: Renaisance · 940238-02-070 · Control Room Monitor Module Schematic (2) · 1994|27
+
+020  AX       V     C        00:00:06:09 00:00:06:09 01:01:41:00 01:01:41:00
+020  AX       V     D    060 00:00:00:00 00:00:06:10 01:01:41:00 01:01:47:10
+* FROM CLIP NAME: 019-0002617c93ab40cf.mp4
+* TO CLIP NAME: 020-e5bf104b42a1a3e1.mp4
+* COMMENT: 900438-02-005 · Mono Output Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+021  AX       V     C        00:00:06:10 00:00:06:10 01:01:47:10 01:01:47:10
+021  AX       V     D    060 00:00:00:00 00:00:06:00 01:01:47:10 01:01:53:10
+* FROM CLIP NAME: 020-e5bf104b42a1a3e1.mp4
+* TO CLIP NAME: 021-61057bbbf93ef04c.mp4
+* COMMENT: WBZ news air studio, Renaissance Mark One functional
+
+022  AX       V     C        00:00:06:00 00:00:06:00 01:01:53:10 01:01:53:10
+022  AX       V     D    060 00:00:00:00 00:00:06:00 01:01:53:10 01:01:59:10
+* FROM CLIP NAME: 021-61057bbbf93ef04c.mp4
+* TO CLIP NAME: 022-d24cf6594640d12e.mp4
+* COMMENT: CKWX Radio, Renaissance Mark Two functional
+
+023  AX       V     C        00:00:06:00 00:00:06:00 01:01:59:10 01:01:59:10
+023  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:59:10 01:02:03:10
+* FROM CLIP NAME: 022-d24cf6594640d12e.mp4
+* TO CLIP NAME: 023-bc1447779b2c1d23.mp4
+* COMMENT: Renaissance opto-isolator assembly schematic, part of the console's control logic
+
+024  AX       V     C        00:00:04:00 00:00:04:00 01:02:03:10 01:02:03:10
+024  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:03:10 01:02:07:10
+* FROM CLIP NAME: 023-bc1447779b2c1d23.mp4
+* TO CLIP NAME: 024-3acbc9884ec3e754.mp4
+* COMMENT: Renaissance console brochure
+
+025  AX       V     C        00:00:04:00 00:00:04:00 01:02:07:10 01:02:07:10
+025  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:07:10 01:02:11:10
+* FROM CLIP NAME: 024-3acbc9884ec3e754.mp4
+* TO CLIP NAME: 025-5b2a572863ec3863.mp4
+* COMMENT: Renaisance · 940238-02-070 · Miosnw Control Room Monitor Module Schematic (2) · 1994|27
+
+026  AX       V     C        00:00:04:00 00:00:04:00 01:02:11:10 01:02:11:10
+026  AX       V     D    060 00:00:00:00 00:00:06:17 01:02:11:10 01:02:17:27
+* FROM CLIP NAME: 025-5b2a572863ec3863.mp4
+* TO CLIP NAME: 026-5c805dbcd9b77ee3.mp4
+* COMMENT: The mute bus
+
+027  AX       V     C        00:00:06:17 00:00:06:17 01:02:17:27 01:02:17:27
+027  AX       V     D    060 00:00:00:00 00:00:06:16 01:02:17:27 01:02:24:13
+* FROM CLIP NAME: 026-5c805dbcd9b77ee3.mp4
+* TO CLIP NAME: 027-d320cbc4cfadc812.mp4
+* COMMENT: 14-295 opto-isolator assembly: the external mute
+
+028  AX       V     C        00:00:06:16 00:00:06:16 01:02:24:13 01:02:24:13
+028  AX       V     D    060 00:00:00:00 00:00:06:17 01:02:24:13 01:02:31:00
+* FROM CLIP NAME: 027-d320cbc4cfadc812.mp4
+* TO CLIP NAME: 028-5ede7fdda4f5d619.mp4
+* COMMENT: Control room monitor module
+
+029  AX       V     C        00:00:06:17 00:00:06:17 01:02:31:00 01:02:31:00
+029  AX       V     D    060 00:00:00:00 00:00:06:17 01:02:31:00 01:02:37:17
+* FROM CLIP NAME: 028-5ede7fdda4f5d619.mp4
+* TO CLIP NAME: 029-a8df2be5e1ed2583.mp4
+* COMMENT: WBZ studio monitor module
+
+030  AX       V     C        00:00:06:17 00:00:06:17 01:02:37:17 01:02:37:17
+030  AX       V     D    060 00:00:00:00 00:00:06:16 01:02:37:17 01:02:44:03
+* FROM CLIP NAME: 029-a8df2be5e1ed2583.mp4
+* TO CLIP NAME: 030-81d1d50498e4eba0.mp4
+* COMMENT: Renaisance · 14-268-02-001 · Meterillumina Tion Assembly Schematic · 1994|27
+
+031  AX       V     C        00:00:06:16 00:00:06:16 01:02:44:03 01:02:44:03
+031  AX       V     D    060 00:00:00:00 00:00:06:17 01:02:44:03 01:02:50:20
+* FROM CLIP NAME: 030-81d1d50498e4eba0.mp4
+* TO CLIP NAME: 031-9a08383b7b33b450.mp4
+* COMMENT: M495 stereo monitor module, 1978
+
+032  AX       V     C        00:00:06:17 00:00:06:17 01:02:50:20 01:02:50:20
+032  AX       V     D    060 00:00:00:00 00:00:04:01 01:02:50:20 01:02:54:21
+* FROM CLIP NAME: 031-9a08383b7b33b450.mp4
+* TO CLIP NAME: 032-a345377812c5a380.mp4
+* COMMENT: Inside the M495
+
+033  AX       V     C        00:00:04:01 00:00:04:01 01:02:54:21 01:02:54:21
+033  AX       V     D    060 00:00:00:00 00:00:04:01 01:02:54:21 01:02:58:22
+* FROM CLIP NAME: 032-a345377812c5a380.mp4
+* TO CLIP NAME: 033-774df48ce02e7bf1.mp4
+* COMMENT: 900438-02-008 · Monitor Selector Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+034  AX       V     C        00:00:04:01 00:00:04:01 01:02:58:22 01:02:58:22
+034  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:58:22 01:03:02:22
+* FROM CLIP NAME: 033-774df48ce02e7bf1.mp4
+* TO CLIP NAME: 034-f2fb0b40dd08b8a3.mp4
+* COMMENT: M495 functional diagram: mute control and mute assign
+
+035  AX       V     C        00:00:04:00 00:00:04:00 01:03:02:22 01:03:02:22
+035  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:02:22 01:03:06:22
+* FROM CLIP NAME: 034-f2fb0b40dd08b8a3.mp4
+* TO CLIP NAME: 035-d1da75277c3d6861.mp4
+* COMMENT: The manual's circuit description page
+
+036  AX       V     C        00:00:04:00 00:00:04:00 01:03:06:22 01:03:06:22
+036  AX       V     D    060 00:00:00:00 00:00:06:00 01:03:06:22 01:03:12:22
+* FROM CLIP NAME: 035-d1da75277c3d6861.mp4
+* TO CLIP NAME: 036-15d71734627241b5.mp4
+* COMMENT: M495 schematic, issue 3
+
+037  AX       V     C        00:00:06:00 00:00:06:00 01:03:12:22 01:03:12:22
+037  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:12:22 01:03:16:22
+* FROM CLIP NAME: 036-15d71734627241b5.mp4
+* TO CLIP NAME: 037-96f09af01348dcc7.mp4
+* COMMENT: The M495 stereo monitor module
+
+038  AX       V     C        00:00:04:00 00:00:04:00 01:03:16:22 01:03:16:22
+038  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:16:22 01:03:20:22
+* FROM CLIP NAME: 037-96f09af01348dcc7.mp4
+* TO CLIP NAME: 038-88d7e56cf02491aa.mp4
+* COMMENT: 900438-02-006 · Auxiliary Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+039  AX       V     C        00:00:04:00 00:00:04:00 01:03:20:22 01:03:20:22
+039  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:20:22 01:03:24:22
+* FROM CLIP NAME: 038-88d7e56cf02491aa.mp4
+* TO CLIP NAME: 039-e230e235303b340f.mp4
+* COMMENT: Renaisance · 940238-02-080 · Meter-Mix Minus Module Schematic · 1994|27
+
+040  AX       V     C        00:00:04:00 00:00:04:00 01:03:24:22 01:03:24:22
+040  AX       V     D    060 00:00:00:00 00:00:06:26 01:03:24:22 01:03:31:18
+* FROM CLIP NAME: 039-e230e235303b340f.mp4
+* TO CLIP NAME: 040-03b0f6eaaf4e077b.mp4
+* COMMENT: 900438-02-007 · Monitor Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+041  AX       V     C        00:00:06:26 00:00:06:26 01:03:31:18 01:03:31:18
+041  AX       V     D    060 00:00:00:00 00:00:08:07 01:03:31:18 01:03:39:25
+* FROM CLIP NAME: 040-03b0f6eaaf4e077b.mp4
+* TO CLIP NAME: 041-5e93cd897d98ab88.mp4
+* COMMENT: Renaisance · 940238-02-080 · Mioinw Meter-Mix-Minus Module Schematic · 1994|27
+
+042  AX       V     C        00:00:08:07 00:00:08:07 01:03:39:25 01:03:39:25
+042  AX       V     D    060 00:00:00:00 00:00:08:06 01:03:39:25 01:03:48:01
+* FROM CLIP NAME: 041-5e93cd897d98ab88.mp4
+* TO CLIP NAME: 042-d3f3afa95970fbd8.mp4
+* COMMENT: Renaisance · 940238-04-003 · Mioinw Stereo Line Input Module Layout · 1994|27
+
+043  AX       V     C        00:00:08:06 00:00:08:06 01:03:48:01 01:03:48:01
+043  AX       V     D    060 00:00:00:00 00:00:06:27 01:03:48:01 01:03:54:28
+* FROM CLIP NAME: 042-d3f3afa95970fbd8.mp4
+* TO CLIP NAME: 043-04a630848cc0fdcd.mp4
+* COMMENT: Inside the M202
+
+044  AX       V     C        00:00:06:27 00:00:06:27 01:03:54:28 01:03:54:28
+044  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:54:28 01:03:58:28
+* FROM CLIP NAME: 043-04a630848cc0fdcd.mp4
+* TO CLIP NAME: 044-092afc590ba43901.mp4
+* COMMENT: M202 circuit description, page one: interlocking push-button logic
+
+045  AX       V     C        00:00:04:00 00:00:04:00 01:03:58:28 01:03:58:28
+045  AX       V     D    060 00:00:00:00 00:00:05:15 01:03:58:28 01:04:04:13
+* FROM CLIP NAME: 044-092afc590ba43901.mp4
+* TO CLIP NAME: 045-12b21d5d17e0100f.mp4
+* COMMENT: M202: from the drawing to the module
+
+046  AX       V     C        00:00:05:15 00:00:05:15 01:04:04:13 01:04:04:13
+046  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:04:13 01:04:08:13
+* FROM CLIP NAME: 045-12b21d5d17e0100f.mp4
+* TO CLIP NAME: 046-da143ecd170e670f.mp4
+* COMMENT: Page two: outputs 'for control or tally purposes'
+
+047  AX       V     C        00:00:04:00 00:00:04:00 01:04:08:13 01:04:08:13
+047  AX       V     D    060 00:00:00:00 00:00:06:00 01:04:08:13 01:04:14:13
+* FROM CLIP NAME: 046-da143ecd170e670f.mp4
+* TO CLIP NAME: 047-0485fb3e6c354625.mp4
+* COMMENT: M202 logic latch schematic
+
+048  AX       V     C        00:00:06:00 00:00:06:00 01:04:14:13 01:04:14:13
+048  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:14:13 01:04:18:13
+* FROM CLIP NAME: 047-0485fb3e6c354625.mp4
+* TO CLIP NAME: 048-fea295e36be0bd24.mp4
+* COMMENT: Photo of an M202 module
+
+049  AX       V     C        00:00:04:00 00:00:04:00 01:04:18:13 01:04:18:13
+049  AX       V     D    060 00:00:00:00 00:00:05:15 01:04:18:13 01:04:23:28
+* FROM CLIP NAME: 048-fea295e36be0bd24.mp4
+* TO CLIP NAME: 049-bd7340de83f71bec.mp4
+* COMMENT: M202
+
+050  AX       V     C        00:00:05:15 00:00:05:15 01:04:23:28 01:04:23:28
+050  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:23:28 01:04:27:28
+* FROM CLIP NAME: 049-bd7340de83f71bec.mp4
+* TO CLIP NAME: 050-0bd096911afa5861.mp4
+* COMMENT: 900438-02-009 · Line Selectors Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+051  AX       V     C        00:00:04:00 00:00:04:00 01:04:27:28 01:04:27:28
+051  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:27:28 01:04:31:28
+* FROM CLIP NAME: 050-0bd096911afa5861.mp4
+* TO CLIP NAME: 051-e233233f1784e4fb.mp4
+* COMMENT: Renaisance · 940238-04-004 · Miosnw Control Room Monitor Module Layout (2) · 1994|27
+
+052  AX       V     C        00:00:04:00 00:00:04:00 01:04:31:28 01:04:31:28
+052  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:31:28 01:04:35:28
+* FROM CLIP NAME: 051-e233233f1784e4fb.mp4
+* TO CLIP NAME: 052-e2ab3a46e6408342.mp4
+* COMMENT: 900438-02-010 · Talkback Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+053  AX       V     C        00:00:04:00 00:00:04:00 01:04:35:28 01:04:35:28
+053  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:35:28 01:04:39:28
+* FROM CLIP NAME: 052-e2ab3a46e6408342.mp4
+* TO CLIP NAME: 053-a073da82a1163cf3.mp4
+* COMMENT: Renaisance · 940444-02-022 · Studio Monitor Module Schematic · 1994|27
+
+054  AX       V     C        00:00:04:00 00:00:04:00 01:04:39:28 01:04:39:28
+054  AX       V     D    060 00:00:00:00 00:00:06:25 01:04:39:28 01:04:46:23
+* FROM CLIP NAME: 053-a073da82a1163cf3.mp4
+* TO CLIP NAME: 054-351cbf703f570e71.mp4
+* COMMENT: 900438-02-011 · Cue Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+055  AX       V     C        00:00:06:25 00:00:06:25 01:04:46:23 01:04:46:23
+055  AX       V     D    060 00:00:00:00 00:00:07:19 01:04:46:23 01:04:54:12
+* FROM CLIP NAME: 054-351cbf703f570e71.mp4
+* TO CLIP NAME: 055-dff37e48eb27e25f.mp4
+* COMMENT: Turrets: the intercom comes into the studio
+
+056  AX       V     C        00:00:07:19 00:00:07:19 01:04:54:12 01:04:54:12
+056  AX       V     D    060 00:00:00:00 00:00:07:19 01:04:54:12 01:05:02:01
+* FROM CLIP NAME: 055-dff37e48eb27e25f.mp4
+* TO CLIP NAME: 056-4d6a40affaee4425.mp4
+* COMMENT: R2K guest turret
+
+057  AX       V     C        00:00:07:19 00:00:07:19 01:05:02:01 01:05:02:01
+057  AX       V     D    060 00:00:00:00 00:00:06:00 01:05:02:01 01:05:08:01
+* FROM CLIP NAME: 056-4d6a40affaee4425.mp4
+* TO CLIP NAME: 057-d81c41917333c306.mp4
+* COMMENT: WBZ host turret front panel, 1994
+
+058  AX       V     C        00:00:06:00 00:00:06:00 01:05:08:01 01:05:08:01
+058  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:08:01 01:05:12:01
+* FROM CLIP NAME: 057-d81c41917333c306.mp4
+* TO CLIP NAME: 058-e1d3f0f055caecae.mp4
+* COMMENT: WBZ news air studio, Renaissance MK I functional
+
+059  AX       V     C        00:00:04:00 00:00:04:00 01:05:12:01 01:05:12:01
+059  AX       V     D    060 00:00:00:00 00:00:04:08 01:05:12:01 01:05:16:09
+* FROM CLIP NAME: 058-e1d3f0f055caecae.mp4
+* TO CLIP NAME: 059-fbe995755d644e53.mp4
+* COMMENT: 940444 · Binder spine · Wbz Boston · Control Room Renaissance Mki News Air Studio (01) · 1994|27
+
+060  AX       V     C        00:00:04:08 00:00:04:08 01:05:16:09 01:05:16:09
+060  AX       V     D    060 00:00:00:00 00:00:07:08 01:05:16:09 01:05:23:17
+* FROM CLIP NAME: 059-fbe995755d644e53.mp4
+* TO CLIP NAME: 060-7a6e9d2e09f41415.mp4
+* COMMENT: The R-series
+
+061  AX       V     C        00:00:07:08 00:00:07:08 01:05:23:17 01:05:23:17
+061  AX       V     D    060 00:00:00:00 00:00:08:22 01:05:23:17 01:05:32:09
+* FROM CLIP NAME: 060-7a6e9d2e09f41415.mp4
+* TO CLIP NAME: 061-fa9feb21f84fd341.mp4
+* COMMENT: R1400 radio console desk cut-out, drawn by Gerry E. Bell
+
+062  AX       V     C        00:00:08:22 00:00:08:22 01:05:32:09 01:05:32:09
+062  AX       V     D    060 00:00:00:00 00:00:08:23 01:05:32:09 01:05:41:02
+* FROM CLIP NAME: 061-fa9feb21f84fd341.mp4
+* TO CLIP NAME: 062-c87f7e5c05f5dc9c.mp4
+* COMMENT: MP1: from the drawing to the module
+
+063  AX       V     C        00:00:08:23 00:00:08:23 01:05:41:02 01:05:41:02
+063  AX       V     D    060 00:00:00:00 00:00:08:22 01:05:41:02 01:05:49:24
+* FROM CLIP NAME: 062-c87f7e5c05f5dc9c.mp4
+* TO CLIP NAME: 063-b9d7a64286f55774.mp4
+* COMMENT: MP1 · MP2
+
+064  AX       V     C        00:00:08:22 00:00:08:22 01:05:49:24 01:05:49:24
+064  AX       V     D    060 00:00:00:00 00:00:09:09 01:05:49:24 01:05:59:03
+* FROM CLIP NAME: 063-b9d7a64286f55774.mp4
+* TO CLIP NAME: 064-63da7a6d0e43ec8a.mp4
+* COMMENT: The 8200 series
+
+065  AX       V     C        00:00:09:09 00:00:09:09 01:05:59:03 01:05:59:03
+065  AX       V     D    060 00:00:00:00 00:00:06:00 01:05:59:03 01:06:05:03
+* FROM CLIP NAME: 064-63da7a6d0e43ec8a.mp4
+* TO CLIP NAME: 065-520631a93475f258.mp4
+* COMMENT: M8200 brochure, 1989
+
+066  AX       V     C        00:00:06:00 00:00:06:00 01:06:05:03 01:06:05:03
+066  AX       V     D    060 00:00:00:00 00:00:08:20 01:06:05:03 01:06:13:23
+* FROM CLIP NAME: 065-520631a93475f258.mp4
+* TO CLIP NAME: 066-fe105f1ce8f9ca33.mp4
+* COMMENT: M8200: from the drawing to the module
+
+067  AX       V     C        00:00:08:20 00:00:08:20 01:06:13:23 01:06:13:23
+067  AX       V     D    060 00:00:00:00 00:00:04:14 01:06:13:23 01:06:18:07
+* FROM CLIP NAME: 066-fe105f1ce8f9ca33.mp4
+* TO CLIP NAME: 067-5a925ccf4df706f4.mp4
+* COMMENT: Inside the M8200
+
+068  AX       V     C        00:00:04:14 00:00:04:14 01:06:18:07 01:06:18:07
+068  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:18:07 01:06:22:07
+* FROM CLIP NAME: 067-5a925ccf4df706f4.mp4
+* TO CLIP NAME: 068-c400f8c7c0bad5ce.mp4
+* COMMENT: M8200 circuit description, page one
+
+069  AX       V     C        00:00:04:00 00:00:04:00 01:06:22:07 01:06:22:07
+069  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:22:07 01:06:26:07
+* FROM CLIP NAME: 068-c400f8c7c0bad5ce.mp4
+* TO CLIP NAME: 069-0f4afe43dadc27a5.mp4
+* COMMENT: Circuit description, page two: the remote sensitivity control amplifier
+
+070  AX       V     C        00:00:04:00 00:00:04:00 01:06:26:07 01:06:26:07
+070  AX       V     D    060 00:00:00:00 00:00:06:00 01:06:26:07 01:06:32:07
+* FROM CLIP NAME: 069-0f4afe43dadc27a5.mp4
+* TO CLIP NAME: 070-c061ff4332c9caf3.mp4
+* COMMENT: M8200 schematic, issue 2
+
+071  AX       V     C        00:00:06:00 00:00:06:00 01:06:32:07 01:06:32:07
+071  AX       V     D    060 00:00:00:00 00:00:06:00 01:06:32:07 01:06:38:07
+* FROM CLIP NAME: 070-c061ff4332c9caf3.mp4
+* TO CLIP NAME: 071-e0b69e356a9b9551.mp4
+* COMMENT: Centennial College drawing: M8200 with talkback and cough-off outputs
+
+072  AX       V     C        00:00:06:00 00:00:06:00 01:06:38:07 01:06:38:07
+072  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:38:07 01:06:42:07
+* FROM CLIP NAME: 071-e0b69e356a9b9551.mp4
+* TO CLIP NAME: 072-8ee78a08cc534b68.mp4
+* COMMENT: Renaisance · 940444-02-023 · Control Room Monitor Module Schematic (2) · 1994|27
+
+073  AX       V     C        00:00:04:00 00:00:04:00 01:06:42:07 01:06:42:07
+073  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:42:07 01:06:46:07
+* FROM CLIP NAME: 072-8ee78a08cc534b68.mp4
+* TO CLIP NAME: 073-f1f835cc0c63e921.mp4
+* COMMENT: 900438-02-012 · Meter Panel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+074  AX       V     C        00:00:04:00 00:00:04:00 01:06:46:07 01:06:46:07
+074  AX       V     D    060 00:00:00:00 00:00:04:02 01:06:46:07 01:06:50:09
+* FROM CLIP NAME: 073-f1f835cc0c63e921.mp4
+* TO CLIP NAME: 074-c9655e68f59c46e5.mp4
+* COMMENT: Renaisance · 940444-02-200 · Line Input Module Schematic · 1994|27
+
+075  AX       V     C        00:00:04:02 00:00:04:02 01:06:50:09 01:06:50:09
+075  AX       V     D    060 00:00:00:00 00:00:08:00 01:06:50:09 01:06:58:09
+* FROM CLIP NAME: 074-c9655e68f59c46e5.mp4
+* TO CLIP NAME: 075-4885ed438f390728.mp4
+* COMMENT: 900438-02-013 · Oscillator Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+076  AX       V     C        00:00:08:00 00:00:08:00 01:06:58:09 01:06:58:09
+076  AX       V     D    060 00:00:00:00 00:00:08:01 01:06:58:09 01:07:06:10
+* FROM CLIP NAME: 075-4885ed438f390728.mp4
+* TO CLIP NAME: 076-0ccf9218dca03be3.mp4
+* COMMENT: Renaisance · 940444-06-302 · Studio Monitor Module Component Layout · 1994|27
+
+077  AX       V     C        00:00:08:01 00:00:08:01 01:07:06:10 01:07:06:10
+077  AX       V     D    060 00:00:00:00 00:00:08:00 01:07:06:10 01:07:14:10
+* FROM CLIP NAME: 076-0ccf9218dca03be3.mp4
+* TO CLIP NAME: 077-268ce0570d46d1be.mp4
+* COMMENT: 900438-02-014 · Insertion Switcher Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23
+
+078  AX       V     C        00:00:08:00 00:00:08:00 01:07:14:10 01:07:14:10
+078  AX       V     D    060 00:00:00:00 00:00:04:28 01:07:14:10 01:07:19:08
+* FROM CLIP NAME: 077-268ce0570d46d1be.mp4
+* TO CLIP NAME: 078-402f79ec2cb71201.mp4
+* COMMENT: 1994: R2K and Renaissance
+
+079  AX       V     C        00:00:04:28 00:00:04:28 01:07:19:08 01:07:19:08
+079  AX       V     D    060 00:00:00:00 00:00:04:28 01:07:19:08 01:07:24:06
+* FROM CLIP NAME: 078-402f79ec2cb71201.mp4
+* TO CLIP NAME: 079-b3402e5b3c4b5365.mp4
+* COMMENT: WBS renaisance console · Picture 2 · 1994|27
+
+080  AX       V     C        00:00:04:28 00:00:04:28 01:07:24:06 01:07:24:06
+080  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:24:06 01:07:28:06
+* FROM CLIP NAME: 079-b3402e5b3c4b5365.mp4
+* TO CLIP NAME: 080-21da32ac369b39af.mp4
+* COMMENT: Renaissance brochure cover
+
+081  AX       V     C        00:00:04:00 00:00:04:00 01:07:28:06 01:07:28:06
+081  AX       V     D    060 00:00:00:00 00:00:06:00 01:07:28:06 01:07:34:06
+* FROM CLIP NAME: 080-21da32ac369b39af.mp4
+* TO CLIP NAME: 081-33fae7b5f9e5dc88.mp4
+* COMMENT: Renaissance MK I, MK II, MK III
+
+082  AX       V     C        00:00:06:00 00:00:06:00 01:07:34:06 01:07:34:06
+082  AX       V     D    060 00:00:00:00 00:00:06:00 01:07:34:06 01:07:40:06
+* FROM CLIP NAME: 081-33fae7b5f9e5dc88.mp4
+* TO CLIP NAME: 082-fe3ce7ea28602ca2.mp4
+* COMMENT: 'So, why choose Renaissance?'
+
+083  AX       V     C        00:00:06:00 00:00:06:00 01:07:40:06 01:07:40:06
+083  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:40:06 01:07:44:06
+* FROM CLIP NAME: 082-fe3ce7ea28602ca2.mp4
+* TO CLIP NAME: 083-a96f9e9e6a53119a.mp4
+* COMMENT: Renaissance modules, R badge
+
+084  AX       V     C        00:00:04:00 00:00:04:00 01:07:44:06 01:07:44:06
+084  AX       V     D    060 00:00:00:00 00:00:09:21 01:07:44:06 01:07:53:27
+* FROM CLIP NAME: 083-a96f9e9e6a53119a.mp4
+* TO CLIP NAME: 084-81afa3f998319fb7.mp4
+* COMMENT: WBS renaisance console · Picture 1 · 1994|27
+
+085  AX       V     C        00:00:09:21 00:00:09:21 01:07:53:27 01:07:53:27
+085  AX       V     D    060 00:00:00:00 00:00:10:18 01:07:53:27 01:08:04:15
+* FROM CLIP NAME: 084-81afa3f998319fb7.mp4
+* TO CLIP NAME: 085-a46128bcc9a5732b.mp4
+* COMMENT: The 900-series cards
+
+086  AX       V     C        00:00:10:18 00:00:10:18 01:08:04:15 01:08:04:15
+086  AX       V     D    060 00:00:00:00 00:00:22:23 01:08:04:15 01:08:27:08
+* FROM CLIP NAME: 085-a46128bcc9a5732b.mp4
+* TO CLIP NAME: 086-7ed09ef190920ec1.mp4
+* COMMENT: M924B power supply front panel
+
+087  AX       V     C        00:00:22:23 00:00:22:23 01:08:27:08 01:08:27:08
+087  AX       V     D    060 00:00:00:00 00:00:03:15 01:08:27:08 01:08:30:23
+* FROM CLIP NAME: 086-7ed09ef190920ec1.mp4
+* TO CLIP NAME: 087-ce7ade3a8a0fca71.mp4
+* COMMENT: The CBC, coast to coast to coast
+
+088  AX       V     C        00:00:03:15 00:00:03:15 01:08:30:23 01:08:30:23
+088  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:30:23 01:08:36:23
+* FROM CLIP NAME: 087-ce7ade3a8a0fca71.mp4
+* TO CLIP NAME: 088-f598e00c17abe76f.mp4
+* COMMENT: 960296-01-001 · Cbc Regina Central Electronics Functional · Drn Drg · Iss 1 · 1996|29
+
+089  AX       V     C        00:00:06:00 00:00:06:00 01:08:36:23 01:08:36:23
+089  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:36:23 01:08:42:23
+* FROM CLIP NAME: 088-f598e00c17abe76f.mp4
+* TO CLIP NAME: 089-e789291d276a762e.mp4
+* COMMENT: 930420-01-002 · Cbc Fredericton Intercom Interface Facility Functional · Drn Mgb · Eng Geb · Iss 5 · 1993|26
+
+090  AX       V     C        00:00:06:00 00:00:06:00 01:08:42:23 01:08:42:23
+090  AX       V     D    060 00:00:00:00 00:00:04:00 01:08:42:23 01:08:46:23
+* FROM CLIP NAME: 089-e789291d276a762e.mp4
+* TO CLIP NAME: 090-af65f36686813b61.mp4
+* COMMENT: 'Communications in the digital world'
+
+091  AX       V     C        00:00:04:00 00:00:04:00 01:08:46:23 01:08:46:23
+091  AX       V     D    060 00:00:00:00 00:00:11:18 01:08:46:23 01:08:58:11
+* FROM CLIP NAME: 090-af65f36686813b61.mp4
+* TO CLIP NAME: 091-dc3480334986b277.mp4
+* COMMENT: Minicom ad
+
+092  AX       V     C        00:00:11:18 00:00:11:18 01:08:58:11 01:08:58:11
+092  AX       V     D    060 00:00:00:00 00:00:06:28 01:08:58:11 01:09:05:09
+* FROM CLIP NAME: 091-dc3480334986b277.mp4
+* TO CLIP NAME: 092-a1498977c8b9437f.mp4
+* COMMENT: The technology: losing the transformer
+
+093  AX       V     C        00:00:06:28 00:00:06:28 01:09:05:09 01:09:05:09
+093  AX       V     D    060 00:00:00:00 00:00:25:00 01:09:05:09 01:09:30:09
+* FROM CLIP NAME: 092-a1498977c8b9437f.mp4
+* TO CLIP NAME: 093-d40062f5701e0e0a.mp4
+* COMMENT: M8200 transformerless preamp: 'the first of its kind'
+
+094  AX       V     C        00:00:25:00 00:00:25:00 01:09:30:09 01:09:30:09
+094  AX       V     D    060 00:00:00:00 00:00:06:00 01:09:30:09 01:09:36:09
+* FROM CLIP NAME: 093-d40062f5701e0e0a.mp4
+* TO CLIP NAME: 094-183bee3a787da591.mp4
+* COMMENT: M8205 · 8205-03-003 · Heatsink Used On 14-147 & 14-148 Pcb (M8205 & M8206 Da) · Drn J · Iss 1 · 1986|19
+
+095  AX       V     C        00:00:06:00 00:00:06:00 01:09:36:09 01:09:36:09
+095  AX       V     D    060 00:00:00:00 00:00:06:00 01:09:36:09 01:09:42:09
+* FROM CLIP NAME: 094-183bee3a787da591.mp4
+* TO CLIP NAME: 095-c55e6ada71c897ca.mp4
+* COMMENT: M8205 · 8205-03-005 · Insulating Wafer (Used On Pcb 14-147 & 14-148) · Drn Geb · Eng Geb May · Iss 1 · 1987|20
+
+096  AX       V     C        00:00:06:00 00:00:06:00 01:09:42:09 01:09:42:09
+096  AX       V     D    060 00:00:00:00 00:00:05:15 01:09:42:09 01:09:47:24
+* FROM CLIP NAME: 095-c55e6ada71c897ca.mp4
+* TO CLIP NAME: 096-45e4b0930c7e43a5.mp4
+* COMMENT: M8205
+
+097  AX       V     C        00:00:05:15 00:00:05:15 01:09:47:24 01:09:47:24
+097  AX       V     D    060 00:00:00:00 00:00:05:15 01:09:47:24 01:09:53:09
+* FROM CLIP NAME: 096-45e4b0930c7e43a5.mp4
+* TO CLIP NAME: 097-d24a5d01ba736cd6.mp4
+* COMMENT: M8206: from the drawing to the module
+
+098  AX       V     C        00:00:05:15 00:00:05:15 01:09:53:09 01:09:53:09
+098  AX       V     D    060 00:00:00:00 00:00:06:00 01:09:53:09 01:09:59:09
+* FROM CLIP NAME: 097-d24a5d01ba736cd6.mp4
+* TO CLIP NAME: 098-932a3a1d90ebf712.mp4
+* COMMENT: M8206 · Matrixing Audio Distribution Amplifier 001
+
+099  AX       V     C        00:00:06:00 00:00:06:00 01:09:59:09 01:09:59:09
+099  AX       V     D    060 00:00:00:00 00:00:04:00 01:09:59:09 01:10:03:09
+* FROM CLIP NAME: 098-932a3a1d90ebf712.mp4
+* TO CLIP NAME: 099-67b671011e95e47f.mp4
+* COMMENT: M8206 · Matrixing Audio Distribution Amplifier 002
+
+100  AX       V     C        00:00:04:00 00:00:04:00 01:10:03:09 01:10:03:09
+100  AX       V     D    060 00:00:00:00 00:00:04:00 01:10:03:09 01:10:07:09
+* FROM CLIP NAME: 099-67b671011e95e47f.mp4
+* TO CLIP NAME: 100-bee7809fb14eb5a8.mp4
+* COMMENT: Renaissance card
+
+101  AX       V     C        00:00:04:00 00:00:04:00 01:10:07:09 01:10:07:09
+101  AX       V     D    060 00:00:00:00 00:00:04:22 01:10:07:09 01:10:12:01
+* FROM CLIP NAME: 100-bee7809fb14eb5a8.mp4
+* TO CLIP NAME: 101-223b3d8f179a90cd.mp4
+* COMMENT: Close: MK III
+
+102  AX       V     C        00:00:04:22 00:00:04:22 01:10:12:01 01:10:12:01
+102  AX       V     D    060 00:00:00:00 00:00:04:02 01:10:12:01 01:10:16:03
+* FROM CLIP NAME: 101-223b3d8f179a90cd.mp4
+* TO CLIP NAME: 102-d1835db7b5193f0a.mp4
+* COMMENT: Renaissance brochure
+
+103  AX       V     C        00:00:04:02 00:00:04:02 01:10:16:03 01:10:16:03
+103  AX       V     D    060 00:00:00:00 00:00:04:01 01:10:16:03 01:10:20:04
+* FROM CLIP NAME: 102-d1835db7b5193f0a.mp4
+* TO CLIP NAME: 103-3ddf1150d9ab5e1f.mp4
+* COMMENT: Anthony Peter Kuzub
+
+104  AX       A     C        00:00:00:00 00:10:20:04 01:00:00:00 01:10:20:04
+* FROM CLIP NAME: voice.wav

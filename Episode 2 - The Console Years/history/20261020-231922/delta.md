@@ -1,0 +1,177 @@
+# Changes — Episode 2 - The Console Years
+
+2026-10-20 23:19:22  
+11:04.5 → 16:22.2; 29 added, 36 removed, 65 changed, 10 moved, 0 chapters rewritten, V2 23 changes
+
+## Added
+- ADVERTISEMENTS (chapter 1, triple, at 0:22.0)
+- M463A (chapter 3, triple, at 1:38.3)
+- M463A (chapter 3, triple, at 1:49.3)
+- M460A: from the drawing to the module (chapter 5, xfade, at 3:27.9)
+- M460A (chapter 5, triple, at 3:38.9)
+- M460A (chapter 6, triple, at 4:45.8)
+- M460A (chapter 6, triple, at 4:56.8)
+- M460A · 8-109-02-002 · 8-109A Output Amplifier Schematic · drawn by Gerry E. Bel (chapter 6, pic, at 5:07.8)
+- M462: from the drawing to the module (chapter 7, xfade, at 5:47.0)
+- M462 (chapter 7, triple, at 6:22.0)
+- M462 (chapter 7, triple, at 6:33.0)
+- Ward-Beck ad: "Success Story!", CFTO and the M2484A (chapter 8, pic, at 7:10.6)
+- Ward-Beck ad: "Ward-Beck loves NY", ABC Studio TV2 (chapter 8, pic, at 7:19.5)
+- M461: from the drawing to the module (chapter 9, xfade, at 7:43.4)
+- M461 (chapter 9, triple, at 7:54.4)
+- M470A (chapter 10, triple, at 8:32.7)
+- Ward-Beck ad: "Aloha!" and "Architects of Audio!" (chapter 10, pic, at 8:51.7)
+- Ward-Beck ad: "Las Vegas welcomes two winners" (chapter 10, pic, at 9:02.0)
+- M460A · Img_4079 · 1976|9 (chapter 12, pic, at 10:59.3)
+- Ward-Beck ad: the 800886 console, Hamilton Convention Centre (chapter 14, pic, at 11:50.7)
+- M562C: from the drawing to the module (chapter 14, xfade, at 11:58.7)
+- M562C (chapter 14, triple, at 12:09.7)
+- Ward-Beck ad: "The Evolution of the Ultimate Standard", M2484B (chapter 14, pic, at 12:28.7)
+- M526 (chapter 15, triple, at 13:10.0)
+- Ward-Beck ad: "Ward-Beck's Ubiquitous ST!" (chapter 15, pic, at 13:21.1)
+- M524A: from the drawing to the module (chapter 15, xfade, at 13:32.2)
+- M524A (chapter 15, triple, at 13:55.2)
+- Ward-Beck ad: the ST Series, television's first true stereo console (chapter 15, pic, at 14:06.2)
+- M460A · Img_4081 · 1976|9 (chapter 16, pic, at 15:14.3)
+
+## Removed
+- brochure 002 · 002 (chapter 1, pic)
+- brochure 002 · 004 (chapter 1, pic)
+- M463A submaster (chapter 3, pic)
+- M463A (chapter 3, triple)
+- M460A · 4-110-06-001 · Pre-Ampihp Filter Gcale Component Layout · 1976|9 (chapter 4, pic)
+- M460A · 4-136-06-002 · Motherboard Layout Gcale · 1976|9 (chapter 4, pic)
+- M460A: from the drawing to the module (chapter 5, xfade)
+- M460A · M462B · M467 (chapter 5, triple)
+- The M460A input module (chapter 6, pic)
+- M460A (chapter 6, triple)
+- M460A · Img_4066 · 1976|9 (chapter 6, pic)
+- M460A · Img_4068 · 1976|9 (chapter 6, pic)
+- M462: from the drawing to the module (chapter 7, xfade)
+- M462 (chapter 7, triple)
+- M460A · Img_4069 · 1976|9 (chapter 7, pic)
+- M460A · Img_4070 · 1976|9 (chapter 7, pic)
+- M461: from the drawing to the module (chapter 9, xfade)
+- M405 · M461 (chapter 9, triple)
+- M1002 transportable audio console (chapter 9, pic)
+- M470A input module (chapter 10, pic)
+- M470 · M470A (chapter 10, triple)
+- M490F: from the drawing to the module (chapter 12, xfade)
+- M460A · Img_4071 · 1976|9 (chapter 12, pic)
+- M460A · Img_4072 · 1976|9 (chapter 12, pic)
+- M562C: from the drawing to the module (chapter 14, xfade)
+- M562C stereo EQ (chapter 14, pic)
+- M524A · M562C (chapter 14, triple)
+- M526 · 526-03-006 · Front Panel Display Screens · Drn Bd · Eng Mrw · Iss 1 · 198 (chapter 15, pic)
+- M524A: from the drawing to the module (chapter 15, xfade)
+- M524A · 524-03-103 · Front Panel Display Screens (chapter 15, pic)
+- M524A · M526 (chapter 15, triple)
+- M5201 · 14-089-06-001 · Readout Assembly Component Layout · 1986|19 (chapter 15, pic)
+- M460A · Img_4073 · 1976|9 (chapter 16, pic)
+- M460A · Img_4074 · 1976|9 (chapter 16, pic)
+- ad · what makes a champion at indy (chapter 16, pic)
+- M460A · Img_4075 · 1976|9 (chapter 16, pic)
+
+## Changed
+- 1. The Console Years: dur 3.50 → 7.00
+- 2. Unmistakably Ward-Beck: dur 3.50 → 7.00
+- 3. '460 Series: Unmistakably Ward-Beck': dur 4.00 → 8.00
+- 5. The 440s: first channel amps: dur 3.50 → 7.00
+- 6. M441M channel amplifier sheet: move push → scroll; dur 17.30 → 22.23; keys 2 → 2
+- 7. The 450s: summing and the service cards: dur 20.53 → 28.07
+- 8. M457 pre-mixer modules: move push → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 11. Inside the M450: dur 5.67 → 8.60
+- 12. M450A functional diagram: dur 6.00 → 12.00
+- 13. Program summing amplifier schematic: move lift → settle_in; dur 6.00 → 8.00; keys 0 → 3; cue  → 16
+- 14. Circuit description, page 3-1: dur 4.00 → 8.00
+- 15. The M450 module: move pan_r → dive_b; dur 4.00 → 8.00; keys 2 → 3
+- 16. ad · 100 huntley street: move push → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 17. ad · That_s Entertainment · Ontario Place: move scroll → settle_top; dur 6.97 → 8.00; keys 2 → 3
+- 18. ad · The Art of Sound: dur 7.00 → 12.00
+- 19. ad · contemporary reflections: beat 6 → 4; dur 4.00 → 8.00
+- 20. The 460 series: dur 3.67 → 7.00
+- 23. 460 Series brochure: move pan_r → dive; dur 15.67 → 20.87; keys 2 → 3
+- 24. Inside the M460A: dur 3.50 → 7.00
+- 25. M460A functional diagram: dur 6.00 → 12.00
+- 26. Input module schematic, revision 12: move pan_l → sweep_up; dur 4.00 → 8.00; keys 2 → 2
+- 27. Circuit description, page 2-1: move push → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 31. ad · eloquent audio: move push → scroll; dur 15.73 → 8.07; keys 2 → 2
+- 32. Inside the M462: dur 4.80 → 7.20
+- 33. Equalizer module functional diagram: dur 6.00 → 12.00; cue  → 12
+- 35. M462 equalizer schematic: move lift → reveal; dur 6.00 → 8.00; keys 0 → 3
+- 36. Circuit description, page 2-1: dur 4.00 → 8.00
+- 37. The M462 equalizer: move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 40. Client spotlight: CFTO, job 76045: dur 10.30 → 8.87
+- 41. Client list from the 460 Series brochure: move dive_b → pan_r; dur 10.30 → 8.87; keys 3 → 2
+- 42. 76045 · 452-02-001 · Swti Component Noie For Schematic See · 1976|9: dur 10.30 → 8.87; keys 3 → 3
+- 45. The M461 transportables: dur 3.50 → 7.00
+- 46. M461 input module: move scroll → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 49. The 470s and the L-series: dur 3.50 → 7.00
+- 50. M470A: from the drawing to the module: dur 5.50 → 11.00
+- 52. L3242 ad: move push → scroll; dur 25.93 → 8.00; keys 2 → 2
+- 55. 1978: Ampex: dur 11.17 → 16.83
+- 56. M490E stereo input: dur 4.00 → 8.00
+- 57. M490E: from the drawing to the module: dur 5.50 → 11.00
+- 58. Inside the M490F: dur 5.30 → 8.30
+- 59. M490F functional diagram: dur 6.00 → 12.00
+- 60. Stereo input module schematic: move lift → reveal; dur 6.00 → 8.00; keys 0 → 3
+- 61. Circuit description, page 2-1: move push → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 62. The M490F stereo input module: dur 4.00 → 8.00
+- 63. ad · innovative audio: beat 7 → 12; move push → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 64. ad · inspired audio: dur 4.00 → 13.47; keys 2 → 2
+- 66. Intercoms go digital: microCOM: dur 7.83 → 12.30
+- 67. microCOM ad: move push → settle_out; dur 7.87 → 12.27; keys 2 → 3
+- 68. The 500 series came and went: dur 5.57 → 7.70
+- 72. 'Ward-Beck's Ubiquitous ST!': move scroll → settle_in; dur 5.60 → 8.00; keys 2 → 3
+- 74. The technology: microprocessors move into the console: dur 9.87 → 11.10
+- 75. LS series: 'fourth generation console system': move pan_r → pull; dur 9.87 → 11.07; keys 2 → 2
+- 76. microCOM II system: move reveal → dive_b; dur 9.90 → 11.10; keys 3 → 3
+- 80. M524A front-panel display screens, 1986: dur 6.00 → 12.00
+- 83. Penny & Giles fader schematic, 1979: move reveal_b → pan_l; dur 4.00 → 8.00; keys 3 → 2
+- 84. Inside the M5200: dur 3.90 → 7.00
+- 85. Typical M5200 system interconnect for ST series consoles: dur 4.00 → 8.00
+- 86. SA14-094 controller assembly schematic: dur 6.00 → 12.00
+- 87. Circuit description, controller assembly page 1-1: move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3
+- 88. ad · significant audio: beat 12 → 16; move scroll → push; dur 8.67 → 8.00; keys 2 → 2
+- 89. ad · the look of major market audio: move push → scroll; dur 4.00 → 9.10; keys 2 → 2
+- 91. ad · the ultimate choice: dur 7.63 → 15.30
+- 92. Close: TVO and the end of the eighties: dur 3.50 → 7.00
+- 93. WBS M1204B console (TVO, job 880651): move console_in → settle_out; dur 10.63 → 14.23; keys 2 → 3
+- 94. Anthony Peter Kuzub: dur 11.00 → 16.13
+
+## Moved
+- Program summing amplifier schematic: 12 → 10
+- Circuit description, page 3-1: 10 → 11
+- ad · contemporary reflections: 22 → 16
+- The 460 series: 16 → 17
+- Equalizer module functional diagram: 28 → 25
+- M462 equalizer schematic: 25 → 26
+- Client spotlight: CFTO, job 76045: 30 → 29
+- ad · innovative audio: 29 → 45
+- Intercoms go digital: microCOM: 48 → 47
+- ad · significant audio: 47 → 60
+
+## V2 b-roll
+- added: ADVERTISEMENTS (chapter 1, at 0:00.0)
+- added: M441M (chapter 2, at 0:33.0)
+- added: ADVERTISEMENTS (chapter 3, at 1:02.2)
+- added: M462B (chapter 4, at 2:00.3)
+- added: ADVERTISEMENTS (chapter 4, at 2:44.9)
+- added: M462B (chapter 5, at 3:20.9)
+- added: M467 (chapter 6, at 4:10.8)
+- added: M470A (chapter 6, at 4:56.8)
+- added: M441M (chapter 7, at 5:27.8)
+- added: M470A (chapter 7, at 6:14.0)
+- added: M467 (chapter 8, at 6:44.0)
+- added: M405 (chapter 9, at 7:28.4)
+- added: M466 (chapter 10, at 8:14.7)
+- added: M562C (chapter 10, at 9:02.0)
+- added: M441 (chapter 11, at 9:17.7)
+- added: M441 (chapter 12, at 9:53.6)
+- added: M461 · M462B · M524A (chapter 12, at 10:37.9)
+- added: M522 (chapter 13, at 11:18.5)
+- added: M526 (chapter 14, at 11:43.0)
+- added: M526 (chapter 14, at 12:28.7)
+- added: M5200 (chapter 15, at 12:36.7)
+- added: M5200 (chapter 15, at 13:32.2)
+- added: M1204 (chapter 16, at 14:22.2)

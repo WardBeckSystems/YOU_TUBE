@@ -1,0 +1,106 @@
+{
+ "duration": [
+  306.067,
+  306.067
+ ],
+ "added": [
+  {
+   "id": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "A bobCAT box and QTP parts · 2022|55",
+   "start": 52.167
+  },
+  {
+   "id": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "n": 11,
+   "beat": 4,
+   "kind": "pic",
+   "label": "QTP-BAC boards, bare · 2022|55",
+   "start": 119.967
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "id": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "n": 5,
+   "label": "QTP patchbay wiring",
+   "fields": {
+    "dur": [
+     32.63,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "n": 10,
+   "label": "QTP-BAC encoder PCB, rev 17.1 · 2016|49",
+   "fields": {
+    "dur": [
+     15.5,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "PARTS/Footprints/Neutrik A - for QTP #footprint/QTP - Drawing+NC3FAH-0.pdf",
+   "n": 12,
+   "label": "Neutrik NC3FAH, marked for QTP",
+   "fields": {
+    "dur": [
+     9.6,
+     9.1
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+    "beat": 3,
+    "start": 76.8,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+    "beat": 4,
+    "start": 104.033,
+    "label": "Drawings"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg | PHOTOS/Drawings/19xx - 8224-03-001 - FRONT PANEL - DRN D.SCOTT - ISS 3.png",
+    "beat": 3,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 8224-03-010 - ISP-6 FRONT PANEL - DRN D.SCOTT - ISS 2.png | PHOTOS/Drawings/19xx - 8224-03-017 - FRONT PANEL FOR IPH-1 - DRN WS - ENG WS - ISS 1.png",
+    "beat": 4,
+    "label": "Drawings"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "5:06.1 → 5:06.1; 2 added, 0 removed, 3 changed, 0 moved, 0 chapters rewritten, V2 4 changes",
+ "at": "2026-10-21 00:14:25",
+ "stamp": "20261021-001425"
+}

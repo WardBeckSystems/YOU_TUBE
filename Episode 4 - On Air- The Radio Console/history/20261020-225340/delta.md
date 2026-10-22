@@ -1,0 +1,169 @@
+# Changes — Episode 4 - On Air- The Radio Console
+
+2026-10-20 22:53:40  
+10:20.1 → 15:41.1; 17 added, 32 removed, 71 changed, 13 moved, 0 chapters rewritten, V2 22 changes
+
+## Added
+- 940376 - CKWX Radio · 940444 - WBZ (chapter 3, triple, at 1:47.3)
+- brochure - renaissence console (chapter 3, triple, at 3:14.5)
+- 900438 · 1400-4-009 · 1990|23 (chapter 5, pic, at 5:13.4)
+- M202: from the drawing to the module (chapter 6, xfade, at 6:04.9)
+- M202 (chapter 6, triple, at 6:43.9)
+- M202 (chapter 6, triple, at 6:54.9)
+- 940444 · Scan_20210323 (2) · 1994|27 (chapter 7, pic, at 7:37.2)
+- 940444 · 940444-03-004 · Card Tubs Note Revove All Burrs And Sharp · 1994|27 (chapter 7, pic, at 7:57.2)
+- MP2 (chapter 8, triple, at 8:42.1)
+- M8200: from the drawing to the module (chapter 10, xfade, at 9:45.7)
+- M908 · Scan_20210323 · 1993|26 (chapter 12, pic, at 12:27.6)
+- ADVERTISEMENTS (chapter 13, triple, at 12:52.8)
+- ADVERTISEMENTS (chapter 13, triple, at 13:03.8)
+- M8205 · 2013-03-14 11_21_09 · 1995|28 (chapter 14, pic, at 14:24.9)
+- M8205 · 2013-03-14 11_21_11 · 1995|28 (chapter 14, pic, at 14:32.9)
+- M8205 (chapter 14, triple, at 14:40.9)
+- M8206 · Matrixing Audio Distribution Amplifier 003 (chapter 14, pic, at 15:02.9)
+
+## Removed
+- Renaissance console 002 (chapter 1, pic)
+- 900438 · 490-06-025 · Stereo Input Module Component Layout · 1990|23 (chapter 2, pic)
+- 900438 · 900438-01-001 · Uoduilz Vocule Radio Console Audiq Functional Outpitc C (chapter 2, pic)
+- Renaisance · 14-295-06-001 · Opto-Isolator Assembly Component Layout · 1994|27 (chapter 3, pic)
+- 900438-02-003 · Input Channels 6 To 14 Schematic · Drn Geb · Eng Geb · Iss 1 · 1 (chapter 3, pic)
+- Renaisance · 906-02-001 · Control Room Monitor Module Schematic · 1994|27 (chapter 3, pic)
+- Renaisance · 940238-02-070 · Miosnw Control Room Monitor Module Schematic (2) ·  (chapter 3, pic)
+- 14-295 opto-isolator assembly: the external mute (chapter 4, pic)
+- M495 functional diagram: mute control and mute assign (chapter 5, pic)
+- Renaisance · 940238-04-003 · Mioinw Stereo Line Input Module Layout · 1994|27 (chapter 5, pic)
+- M202: from the drawing to the module (chapter 6, xfade)
+- M202 (chapter 6, triple)
+- Renaisance · 940238-04-004 · Miosnw Control Room Monitor Module Layout (2) · 199 (chapter 6, pic)
+- 900438-02-011 · Cue Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 (chapter 6, pic)
+- WBZ news air studio, Renaissance MK I functional (chapter 7, pic)
+- 940444 · Binder spine · Wbz Boston · Control Room Renaissance Mki News Air Studi (chapter 7, pic)
+- MP1 · MP2 (chapter 8, triple)
+- M8200: from the drawing to the module (chapter 9, xfade)
+- Renaisance · 940444-02-023 · Control Room Monitor Module Schematic (2) · 1994|27 (chapter 10, pic)
+- 900438-02-012 · Meter Panel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 (chapter 10, pic)
+- 900438-02-013 · Oscillator Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 (chapter 10, pic)
+- Renaisance · 940444-06-302 · Studio Monitor Module Component Layout · 1994|27 (chapter 10, pic)
+- 900438-02-014 · Insertion Switcher Schematic · Drn Geb · Eng Geb · Iss 1 · 1990| (chapter 10, pic)
+- Renaissance brochure cover (chapter 11, pic)
+- 960296-01-001 · Cbc Regina Central Electronics Functional · Drn Drg · Iss 1 · 19 (chapter 13, pic)
+- 930420-01-002 · Cbc Fredericton Intercom Interface Facility Functional · Drn Mgb (chapter 13, pic)
+- 'Communications in the digital world' (chapter 13, pic)
+- M8200 transformerless preamp: 'the first of its kind' (chapter 14, pic)
+- M8205 · 8205-03-003 · Heatsink Used On 14-147 & 14-148 Pcb (M8205 & M8206 Da) ·  (chapter 14, pic)
+- M8205 · 8205-03-005 · Insulating Wafer (Used On Pcb 14-147 & 14-148) · Drn Geb · (chapter 14, pic)
+- M8206 · Matrixing Audio Distribution Amplifier 001 (chapter 14, pic)
+- M8206 · Matrixing Audio Distribution Amplifier 002 (chapter 14, pic)
+
+## Changed
+- 1. On Air: The Radio Console: dur 4.83 → 10.63
+- 2. 'Stands alone': dur 4.83 → 10.63; keys 2 → 2
+- 3. 'Stands alone' Renaissance-era ad: move push → yours; dur 4.83 → 10.63; keys 2 → 2
+- 4. A radio console is an intercom that mutes to a bus: dur 4.83 → 8.40; keys 2 → 2
+- 5. Timer reset, tally selector: dur 6.00 → 12.00
+- 6. 900438-02-001 · Input Channels 1 To 3 Schematic · drawn by Gerry E. Bell · engin: move reveal → yours; dur 4.00 → 8.00; caption 900438-02-001 · Input Channels 1 To 3 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-001 · Input Channels 1 To 3 Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 3 → 3
+- 7. 900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engi: move pan_r → yours; dur 4.00 → 8.00; caption 900438-02-002 · Input Channels 4 And 5 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 2 → 2
+- 8. CHIN Radio R1400 audio functional, Gerry E. Bell, 1990: move dive_b → yours; dur 4.00 → 8.00; keys 3 → 3
+- 9. CHIN Radio R1400 DC functional: tally, timer, mute: move lift → settle_out; dur 6.00 → 8.00; keys 0 → 3
+- 10. R2K console manual: 'generates timer reset and mute control': move push → yours; dur 5.00 → 10.17; keys 2 → 2
+- 11. One Button, Four Jobs: dur 6.30 → 12.80; keys 2 → 2
+- 13. Renaisance · 940238-02-070 · Control Room Monitor Module Schematic (2) · 1994|27: move dive_b → sweep; dur 6.30 → 12.80; keys 3 → 2
+- 14. 900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engin: move sweep → yours; dur 6.30 → 12.80; caption 900438-02-004 · Stereo Output Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 2 → 2
+- 15. Renaisance · 940238-02-080 · Meter-Mix Minus Module Schematic · 1994|27: beat 5 → 3; move reveal_b → settle_up; dur 4.00 → 12.80; keys 3 → 3
+- 16. WBZ news air studio, Renaissance Mark One functional: dur 6.00 → 12.00
+- 17. CKWX Radio, Renaissance Mark Two functional: move lift → settle_out; dur 6.00 → 8.00; keys 0 → 3
+- 18. Renaissance opto-isolator assembly schematic, part of the console's control logi: move reveal → dive_b; dur 4.00 → 8.00; keys 3 → 3
+- 19. Renaissance console brochure: move push → settle_in; dur 4.00 → 8.00; keys 2 → 3
+- 21. The mute bus: dur 6.57 → 11.23
+- 22. Control room monitor module: move sweep → sweep_up; dur 6.57 → 11.20; keys 2 → 2
+- 23. WBZ studio monitor module: dur 6.57 → 11.23
+- 24. Renaisance · 14-268-02-001 · Meterillumina Tion Assembly Schematic · 1994|27: move pan_r → sweep_up; dur 6.53 → 11.23; keys 2 → 2
+- 25. M495 stereo monitor module, 1978: dur 6.57 → 12.00
+- 26. Inside the M495: dur 4.03 → 7.00
+- 27. 900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry: move reveal → settle_in; dur 6.87 → 8.00; caption 900438-02-007 · Monitor Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 3 → 3
+- 28. The manual's circuit description page: move push → scroll; dur 4.00 → 8.00; keys 2 → 2
+- 29. M495 schematic, issue 3: dur 6.00 → 12.00
+- 30. The M495 stereo monitor module: move dive_b → settle_in; dur 4.00 → 8.00; keys 3 → 3
+- 31. 900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · enginee: beat 3 → 5; move pan_r → sweep_up; dur 6.33 → 8.00; caption 900438-02-005 · Mono Output Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 2 → 2
+- 33. Renaisance · 940238-02-080 · Mioinw Meter-Mix-Minus Module Schematic · 1994|27: move sweep → dive_b; dur 8.23 → 10.60; keys 2 → 3
+- 34. 900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineere: move sweep_up → reveal; dur 4.00 → 14.33; caption 900438-02-006 · Auxiliary Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 2 → 3
+- 35. Inside the M202: dur 6.90 → 10.60
+- 36. M202 circuit description, page one: interlocking push-button logic: move push → settle_in; dur 4.00 → 8.00; keys 2 → 3
+- 38. Page two: outputs 'for control or tally purposes': dur 4.00 → 8.00
+- 39. M202 logic latch schematic: dur 6.00 → 12.00
+- 40. Photo of an M202 module: move dive_b → settle_in; dur 4.00 → 8.00; keys 3 → 3
+- 43. 900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered: beat 5 → 6; move dive_b → pan_l; dur 4.03 → 8.00; caption 900438-02-008 · Monitor Selector Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 3 → 2
+- 44. Renaisance · 940444-02-022 · Studio Monitor Module Schematic · 1994|27: move reveal → dive; dur 4.00 → 8.00; keys 3 → 3
+- 45. Turrets: the intercom comes into the studio: dur 7.63 → 7.27
+- 46. R2K guest turret: dur 7.63 → 8.00; keys 2 → 2
+- 48. WBZ host turret front panel, 1994: dur 6.00 → 12.00
+- 50. The R-series: dur 7.27 → 10.97
+- 51. R1400 radio console desk cut-out, drawn by Gerry E. Bell: move dive → settle_up; dur 8.73 → 12.87; keys 3 → 3
+- 52. MP1: from the drawing to the module: dur 8.77 → 12.87
+- 54. The 8200 series: dur 9.30 → 13.53
+- 55. M8200 brochure, 1989: dur 6.00 → 22.17
+- 56. Inside the M8200: dur 4.47 → 7.00
+- 57. M8200 circuit description, page one: move push → settle_out; dur 4.00 → 8.00; keys 2 → 3
+- 59. Circuit description, page two: the remote sensitivity control amplifier: move scroll → push; dur 4.00 → 8.00; keys 2 → 2
+- 60. M8200 schematic, issue 2: dur 6.00 → 12.00
+- 61. Centennial College drawing: M8200 with talkback and cough-off outputs: move lift → reveal; dur 6.00 → 8.00; keys 0 → 3
+- 62. 900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered b: beat 6 → 10; move reveal → pan_r; dur 4.00 → 8.00; caption 900438-02-009 · Line Selectors Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23; keys 3 → 2
+- 63. 900438-02-010 · Talkback Schematic · drawn by Gerry E. Bell · engineered by Gerr: beat 6 → 10; dur 4.00 → 8.00; caption 900438-02-010 · Talkback Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23 → 900438-02-010 · Talkback Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23
+- 64. Renaisance · 940444-02-200 · Line Input Module Schematic · 1994|27: move dive → settle_out; dur 4.07 → 17.13; keys 3 → 3
+- 65. 1994: R2K and Renaissance: dur 4.93 → 7.37
+- 66. WBS renaisance console · Picture 2 · 1994|27: dur 4.93 → 8.00; keys 2 → 2
+- 67. Renaissance MK I, MK II, MK III: dur 6.00 → 12.00
+- 68. 'So, why choose Renaissance?': move figure → scroll; dur 6.00 → 8.00; keys 3 → 2
+- 69. Renaissance modules, R badge: move console_in → settle; dur 4.00 → 8.00; keys 2 → 3
+- 70. WBS renaisance console · Picture 1 · 1994|27: dur 9.70 → 15.47
+- 71. The 900-series cards: dur 10.60 → 14.87
+- 72. M924B power supply front panel: move sweep → settle_up; dur 22.77 → 16.13; keys 2 → 3
+- 74. The CBC, coast to coast to coast: dur 3.50 → 9.00
+- 77. Minicom ad: move scroll → push; dur 11.60 → 15.10; keys 2 → 2
+- 78. The technology: losing the transformer: dur 6.93 → 44.07
+- 79. M8205: dur 5.50 → 11.00
+- 83. M8206: from the drawing to the module: dur 5.50 → 11.00
+- 85. Renaissance card: move console_in → settle_in; dur 4.00 → 8.00; keys 2 → 3
+- 86. Close: MK III: dur 4.73 → 7.13
+- 87. Renaissance brochure: dur 4.07 → 8.00; keys 2 → 2
+- 88. Anthony Peter Kuzub: dur 4.03 → 7.00
+
+## Moved
+- 900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engi: 9 → 7
+- CHIN Radio R1400 audio functional, Gerry E. Bell, 1990: 7 → 8
+- Renaisance · 940238-02-070 · Control Room Monitor Module Schematic (2) · 1994|27: 13 → 12
+- 900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engin: 12 → 13
+- Renaisance · 940238-02-080 · Meter-Mix Minus Module Schematic · 1994|27: 30 → 14
+- 900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry: 31 → 25
+- 900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · enginee: 14 → 29
+- Renaisance · 940238-02-080 · Mioinw Meter-Mix-Minus Module Schematic · 1994|27: 32 → 30
+- 900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineere: 29 → 31
+- Inside the M202: 33 → 32
+- 900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered: 25 → 37
+- Renaisance · 940444-02-022 · Studio Monitor Module Schematic · 1994|27: 40 → 38
+- 900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered b: 38 → 52
+
+## V2 b-roll
+- added: ADVERTISEMENTS (chapter 1, at 0:00.0)
+- added: MP2 (chapter 2, at 0:31.9)
+- added: M202 (chapter 2, at 1:16.3)
+- added: MP2 (chapter 3, at 1:34.5)
+- added: MP2 (chapter 3, at 2:38.5)
+- added: M8204 (chapter 4, at 3:25.5)
+- added: POD1 (chapter 5, at 4:22.4)
+- added: POD4 (chapter 5, at 5:05.4)
+- added: POD5 (chapter 6, at 5:46.3)
+- added: POD8 (chapter 6, at 6:35.9)
+- added: M8200 · M8201 · M8205 (chapter 7, at 7:21.9)
+- added: POD9 (chapter 8, at 8:05.4)
+- added: POD2 (chapter 9, at 8:55.0)
+- added: M495 (chapter 10, at 9:30.7)
+- added: M8200 (chapter 10, at 10:16.7)
+- added: Renaisance (chapter 11, at 10:57.8)
+- added: 900438 - CHIN Radio (chapter 11, at 11:41.2)
+- added: M924 (chapter 12, at 11:56.6)
+- added: ADVERTISEMENTS (chapter 13, at 12:43.8)
+- added: M8206 (chapter 14, at 13:29.9)
+- added: M8205 (chapter 14, at 14:51.9)
+- added: M495 (chapter 15, at 15:18.9)

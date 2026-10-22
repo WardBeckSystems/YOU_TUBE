@@ -1,0 +1,1 @@
+Most microphones and most patch points still end in an XLR. The QTP-BAC encoder board, revision 17.1, drawn in April 2016, is where an XLR meets the pairs. The connector drawings in the parts library are marked QTP too: a Neutrik female and male, chosen for the job.

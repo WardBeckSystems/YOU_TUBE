@@ -1,0 +1,213 @@
+{
+ "beats": {},
+ "shots": {
+  "card:August 2003: the box from Toronto": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     4.062
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "Modules/DYNAMICS/M466/1976 - M466 - P01 - Cover.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.212,
+     1.43
+    ],
+    [
+     1,
+     0.291,
+     0.828,
+     0.354
+    ]
+   ]
+  },
+  "card:The WBSps: Preservation Society": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ]
+  },
+  "card:It rained on the way to Regina": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Jeff and the guys.jpg": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - View of console through window.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     2.108
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Kevin.jpg": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Off the Truck.jpg": {
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1
+    ],
+    [
+     1,
+     0.706,
+     1.325,
+     0.081
+    ]
+   ]
+  },
+  "card:A kid with a console": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     5.185
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Tony Laying on Console.jpg": {
+   "drop": true
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Tony Laying on frame.jpg": {
+   "keys": [
+    [
+     0,
+     0.434,
+     0.528,
+     1.968
+    ],
+    [
+     0.18,
+     0.434,
+     0.528,
+     1.968
+    ],
+    [
+     1,
+     0.82,
+     0.741,
+     4.149
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/19xx - DOC - Tony Console and Rack.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     3.042
+    ]
+   ]
+  },
+  "DOCUMENTS/Members/Tony/2003 - DOC - the setup - May 19 - May 19 - 2003 - Full frontal.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.478,
+     0.915,
+     1.215
+    ],
+    [
+     1,
+     0.641,
+     0.914,
+     3.775
+    ]
+   ]
+  },
+  "DOCUMENTS/APK/wbs 001/19xx - DOC - DSC03076 copy.jpg": {
+   "keys": [
+    [
+     0,
+     0.338,
+     0.653,
+     31.333
+    ],
+    [
+     1,
+     0.4,
+     0.5,
+     3.194
+    ]
+   ]
+  }
+ },
+ "order": {},
+ "add": [],
+ "recent": [
+  "card:August 2003: the box from Toronto",
+  "DOCUMENTS/APK/wbs 001/19xx - DOC - DSC03076 copy.jpg",
+  "DOCUMENTS/Members/Tony/2003 - DOC - the setup - May 19 - May 19 - 2003 - Full frontal.jpg",
+  "DOCUMENTS/Members/Tony/19xx - DOC - Tony Console and Rack.jpg",
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Tony Laying on frame.jpg",
+  "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Tony Laying on Console.jpg",
+  "card:A kid with a console",
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Off the Truck.jpg",
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Kevin.jpg",
+  "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - View of console through window.jpg",
+  "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Jeff and the guys.jpg",
+  "card:It rained on the way to Regina",
+  "card:The WBSps: Preservation Society",
+  "Modules/DYNAMICS/M466/1976 - M466 - P01 - Cover.jpg"
+ ]
+}

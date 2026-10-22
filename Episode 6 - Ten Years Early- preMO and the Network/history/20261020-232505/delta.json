@@ -1,0 +1,90 @@
+{
+ "duration": [
+  828.4,
+  828.4
+ ],
+ "added": [
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Front panel screen.jpg",
+   "n": 17,
+   "beat": 5,
+   "kind": "pic",
+   "label": "preMO-A1 screen: mic to headphones, input mute, 2021|54",
+   "start": 300.667
+  },
+  {
+   "id": "xfade:Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg | Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg",
+   "n": 35,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "RTO-144: from the drawing to the module",
+   "start": 637.133
+  }
+ ],
+ "removed": [
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "n": 34,
+   "beat": 10,
+   "kind": "pic",
+   "label": "D6207A · Information Sheet (openGear Series) · 2015|48"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:Inside the preMO-A1",
+   "n": 16,
+   "label": "Inside the preMO-A1",
+   "fields": {
+    "dur": [
+     87.83,
+     43.93
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "n": 34,
+   "label": "D6207A Dolby E / AC-3 decoder",
+   "fields": {
+    "dur": [
+     8.0,
+     17.43
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "n": 36,
+   "label": "RTO-144, rev 10",
+   "fields": {
+    "move": [
+     "push",
+     "figure"
+    ],
+    "dur": [
+     24.1,
+     15.67
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "13:48.4 → 13:48.4; 2 added, 1 removed, 3 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-20 23:25:05",
+ "stamp": "20261020-232505"
+}

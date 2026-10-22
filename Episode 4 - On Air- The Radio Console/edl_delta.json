@@ -1,0 +1,80 @@
+{
+ "duration": [
+  938.167,
+  938.167
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
+    "beat": 8,
+    "start": 485.767,
+    "label": "NAB photos"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M495/1975 - 5-101-02-003 - 5-101B DUAL BOOSTER AMPLIFIER SCHEMATIC - DRN DM - ISS 2.jpg | Modules/MONITORING/M495/1972 - M495 - DOC - 495-02-001 - STEREO MONITOR MODULE SCHEMATIC.jpg",
+    "beat": 15,
+    "start": 916.033,
+    "label": "M495"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/MONITORING/M495/1975 - 5-101-02-003 - 5-101B DUAL BOOSTER AMPLIFIER SCHEMATIC - DRN DM - ISS 2.jpg | Modules/MONITORING/M495/1972 - M495 - DOC - 495-02-001 - STEREO MONITOR MODULE SCHEMATIC.jpg | Modules/MONITORING/M495/1975 - M495 - 101-02-003 - ALL ICS LMGOI AND ALL DIODES.jpg | Modules/MONITORING/M495/1975 - M495 - 101-02-003 - XTERNAL CONNECTIDN.jpg",
+    "beat": 10,
+    "label": "M495"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M495/1975 - M495 - 101-02-003.jpg | Modules/MONITORING/M495/1975 - M495 - 461-03-015 - DUAL BOOSTER AMPLIFIER.jpg",
+    "beat": 15,
+    "label": "M495"
+   }
+  ],
+  "changed": [
+   {
+    "id": "broll:Products/PODS/POD9/1995 - POD9 - Front.jpg | Products/PODS/POD9/1995 - POD9 - Rear.jpg",
+    "label": "POD9",
+    "fields": {
+     "beat": [
+      8,
+      9
+     ],
+     "start": [
+      485.767,
+      534.0
+     ],
+     "dur": [
+      52.233,
+      39.7
+     ]
+    }
+   },
+   {
+    "id": "broll:Products/PODS/POD2/1997 - POD2 - Front.jpg | Products/PODS/POD2/1997 - POD2 - Rear.jpg",
+    "label": "POD2",
+    "fields": {
+     "beat": [
+      9,
+      10
+     ],
+     "start": [
+      534.0,
+      569.7
+     ],
+     "dur": [
+      39.7,
+      50.0
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "15:38.2 → 15:38.2; 0 added, 0 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 6 changes",
+ "at": "2026-10-20 23:50:32",
+ "stamp": "20261020-235032"
+}

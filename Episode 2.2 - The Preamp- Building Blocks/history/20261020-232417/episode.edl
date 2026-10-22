@@ -1,0 +1,669 @@
+TITLE: Episode 2.2 - The Preamp- Building Blocks
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:03:15 01:00:00:00 01:00:03:15
+* FROM CLIP NAME: 001-5e4ecfe6cb7c718e.mp4
+* COMMENT: The Preamp: Building Blocks
+
+002  AX       V     C        00:00:03:15 00:00:03:15 01:00:03:15 01:00:03:15
+002  AX       V     D    060 00:00:00:00 00:00:03:15 01:00:03:15 01:00:07:00
+* FROM CLIP NAME: 001-5e4ecfe6cb7c718e.mp4
+* TO CLIP NAME: 002-19e1494f7c8da871.mp4
+* COMMENT: One card
+
+003  AX       V     C        00:00:03:15 00:00:03:15 01:00:07:00 01:00:07:00
+003  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:07:00 01:00:11:00
+* FROM CLIP NAME: 002-19e1494f7c8da871.mp4
+* TO CLIP NAME: 003-3dd9fe4e5a58b18b.mp4
+* COMMENT: M124 spec sheet, 45 Munham Gate, 1968|1: 'An entire console system ... may be designed around the M124 plug-in card'
+
+004  AX       V     C        00:00:04:00 00:00:04:00 01:00:11:00 01:00:11:00
+004  AX       V     D    060 00:00:00:00 00:00:05:15 01:00:11:00 01:00:16:15
+* FROM CLIP NAME: 003-3dd9fe4e5a58b18b.mp4
+* TO CLIP NAME: 004-f30dd9210006921f.mp4
+* COMMENT: M124: from the drawing to the module
+
+005  AX       V     C        00:00:05:15 00:00:05:15 01:00:16:15 01:00:16:15
+005  AX       V     D    060 00:00:00:00 00:00:06:00 01:00:16:15 01:00:22:15
+* FROM CLIP NAME: 004-f30dd9210006921f.mp4
+* TO CLIP NAME: 005-6834770ab061fd25.mp4
+* COMMENT: M124 audio amplifier promo sheet
+
+006  AX       V     C        00:00:06:00 00:00:06:00 01:00:22:15 01:00:22:15
+006  AX       V     D    060 00:00:00:00 00:00:09:09 01:00:22:15 01:00:31:24
+* FROM CLIP NAME: 005-6834770ab061fd25.mp4
+* TO CLIP NAME: 006-56de05294d429e09.mp4
+* COMMENT: M124
+
+007  AX       V     C        00:00:09:09 00:00:09:09 01:00:31:24 01:00:31:24
+007  AX       V     D    060 00:00:00:00 00:00:03:15 01:00:31:24 01:00:35:09
+* FROM CLIP NAME: 006-56de05294d429e09.mp4
+* TO CLIP NAME: 007-e87570d63d69c696.mp4
+* COMMENT: The M124: one card, any job
+
+008  AX       V     C        00:00:03:15 00:00:03:15 01:00:35:09 01:00:35:09
+008  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:35:09 01:00:39:09
+* FROM CLIP NAME: 007-e87570d63d69c696.mp4
+* TO CLIP NAME: 008-5e15eae7a0e903d0.mp4
+* COMMENT: M124 strapped as a microphone input, +48 V
+
+009  AX       V     C        00:00:04:00 00:00:04:00 01:00:39:09 01:00:39:09
+009  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:39:09 01:00:43:09
+* FROM CLIP NAME: 008-5e15eae7a0e903d0.mp4
+* TO CLIP NAME: 009-779ce07583ecf8c5.mp4
+* COMMENT: The same card strapped as a line input
+
+010  AX       V     C        00:00:04:00 00:00:04:00 01:00:43:09 01:00:43:09
+010  AX       V     D    060 00:00:00:00 00:00:06:00 01:00:43:09 01:00:49:09
+* FROM CLIP NAME: 009-779ce07583ecf8c5.mp4
+* TO CLIP NAME: 010-ecb8451a764f5521.mp4
+* COMMENT: M124 · 124-09-001 · Connector Wiring · Drn C.S. O'Connell · Iss 1 · 1968|1
+
+011  AX       V     C        00:00:06:00 00:00:06:00 01:00:49:09 01:00:49:09
+011  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:49:09 01:00:53:09
+* FROM CLIP NAME: 010-ecb8451a764f5521.mp4
+* TO CLIP NAME: 011-37d9b17738f4b6ee.mp4
+* COMMENT: M124 · 124-09-001 · Connector Wiring · Drn C.S. O'Connell · 1968|1
+
+012  AX       V     C        00:00:04:00 00:00:04:00 01:00:53:09 01:00:53:09
+012  AX       V     D    060 00:00:00:00 00:00:04:00 01:00:53:09 01:00:57:09
+* FROM CLIP NAME: 011-37d9b17738f4b6ee.mp4
+* TO CLIP NAME: 012-92e5d5bde0c3ca5b.mp4
+* COMMENT: M124 · 124-06-001 · Component Layout Amplifier · 1968|1
+
+013  AX       V     C        00:00:04:00 00:00:04:00 01:00:57:09 01:00:57:09
+013  AX       V     D    060 00:00:00:00 00:00:05:15 01:00:57:09 01:01:02:24
+* FROM CLIP NAME: 012-92e5d5bde0c3ca5b.mp4
+* TO CLIP NAME: 013-c509465bb37e9abe.mp4
+* COMMENT: M124
+
+014  AX       V     C        00:00:05:15 00:00:05:15 01:01:02:24 01:01:02:24
+014  AX       V     D    060 00:00:00:00 00:00:15:15 01:01:02:24 01:01:18:09
+* FROM CLIP NAME: 013-c509465bb37e9abe.mp4
+* TO CLIP NAME: 014-9f39910fdf33d41b.mp4
+* COMMENT: 60-5 input transformer, 1968|1
+
+015  AX       V     C        00:00:15:15 00:00:15:15 01:01:18:09 01:01:18:09
+015  AX       V     D    060 00:00:00:00 00:00:03:15 01:01:18:09 01:01:21:24
+* FROM CLIP NAME: 014-9f39910fdf33d41b.mp4
+* TO CLIP NAME: 015-3c5833c3ec2dbd94.mp4
+* COMMENT: The transistors that stayed
+
+016  AX       V     C        00:00:03:15 00:00:03:15 01:01:21:24 01:01:21:24
+016  AX       V     D    060 00:00:00:00 00:00:08:10 01:01:21:24 01:01:30:04
+* FROM CLIP NAME: 015-3c5833c3ec2dbd94.mp4
+* TO CLIP NAME: 016-d01c748a232486e4.mp4
+* COMMENT: M124 parts list: 2N4401, 2N3569, 2N3645, 2N2102, 2N4037
+
+017  AX       V     C        00:00:08:10 00:00:08:10 01:01:30:04 01:01:30:04
+017  AX       V     D    060 00:00:00:00 00:00:05:15 01:01:30:04 01:01:35:19
+* FROM CLIP NAME: 016-d01c748a232486e4.mp4
+* TO CLIP NAME: 017-621c6bcd7124ef7f.mp4
+* COMMENT: M600: from the drawing to the module
+
+018  AX       V     C        00:00:05:15 00:00:05:15 01:01:35:19 01:01:35:19
+018  AX       V     D    060 00:00:00:00 00:00:04:00 01:01:35:19 01:01:39:19
+* FROM CLIP NAME: 017-621c6bcd7124ef7f.mp4
+* TO CLIP NAME: 018-54750d18a42cd1e7.mp4
+* COMMENT: SA122 amplifier assembly, M600, 1970|3
+
+019  AX       V     C        00:00:04:00 00:00:04:00 01:01:39:19 01:01:39:19
+019  AX       V     D    060 00:00:00:00 00:00:06:00 01:01:39:19 01:01:45:19
+* FROM CLIP NAME: 018-54750d18a42cd1e7.mp4
+* TO CLIP NAME: 019-daa9af05ca842a87.mp4
+* COMMENT: M600 universal amplifier
+
+020  AX       V     C        00:00:06:00 00:00:06:00 01:01:45:19 01:01:45:19
+020  AX       V     D    060 00:00:00:00 00:00:06:00 01:01:45:19 01:01:51:19
+* FROM CLIP NAME: 019-daa9af05ca842a87.mp4
+* TO CLIP NAME: 020-b93e8e15b92e58bf.mp4
+* COMMENT: M600 · 00-02-012 · Audio Amplifier Typical System Wiring Schematic · 1970|3
+
+021  AX       V     C        00:00:06:00 00:00:06:00 01:01:51:19 01:01:51:19
+021  AX       V     D    060 00:00:00:00 00:00:10:06 01:01:51:19 01:02:01:25
+* FROM CLIP NAME: 020-b93e8e15b92e58bf.mp4
+* TO CLIP NAME: 021-0b9d9a838235367f.mp4
+* COMMENT: M600
+
+022  AX       V     C        00:00:10:06 00:00:10:06 01:02:01:25 01:02:01:25
+022  AX       V     D    060 00:00:00:00 00:00:03:15 01:02:01:25 01:02:05:10
+* FROM CLIP NAME: 021-0b9d9a838235367f.mp4
+* TO CLIP NAME: 022-0fee584cb2be8057.mp4
+* COMMENT: The M441: a whole channel on a card
+
+023  AX       V     C        00:00:03:15 00:00:03:15 01:02:05:10 01:02:05:10
+023  AX       V     D    060 00:00:00:00 00:00:06:00 01:02:05:10 01:02:11:10
+* FROM CLIP NAME: 022-0fee584cb2be8057.mp4
+* TO CLIP NAME: 023-49c57009268f309c.mp4
+* COMMENT: M441A input module schematic, drawn DJG, November 1970|3
+
+024  AX       V     C        00:00:06:00 00:00:06:00 01:02:11:10 01:02:11:10
+024  AX       V     D    060 00:00:00:00 00:00:05:15 01:02:11:10 01:02:16:25
+* FROM CLIP NAME: 023-49c57009268f309c.mp4
+* TO CLIP NAME: 024-97348aa189f86227.mp4
+* COMMENT: M441: from the drawing to the module
+
+025  AX       V     C        00:00:05:15 00:00:05:15 01:02:16:25 01:02:16:25
+025  AX       V     D    060 00:00:00:00 00:00:04:00 01:02:16:25 01:02:20:25
+* FROM CLIP NAME: 024-97348aa189f86227.mp4
+* TO CLIP NAME: 025-a3160427b6fbfa5c.mp4
+* COMMENT: M441M channel amplifier
+
+026  AX       V     C        00:00:04:00 00:00:04:00 01:02:20:25 01:02:20:25
+026  AX       V     D    060 00:00:00:00 00:00:06:00 01:02:20:25 01:02:26:25
+* FROM CLIP NAME: 025-a3160427b6fbfa5c.mp4
+* TO CLIP NAME: 026-90d8dffd900cedec.mp4
+* COMMENT: Board 181, the preamplifier
+
+027  AX       V     C        00:00:06:00 00:00:06:00 01:02:26:25 01:02:26:25
+027  AX       V     D    060 00:00:00:00 00:00:06:00 01:02:26:25 01:02:32:25
+* FROM CLIP NAME: 026-90d8dffd900cedec.mp4
+* TO CLIP NAME: 027-dcc4d7967c8cdbdc.mp4
+* COMMENT: M441 · 441-02-004 · M441C Input Module Schematic · Drn Mrw · Iss 2 · 1971|4
+
+028  AX       V     C        00:00:06:00 00:00:06:00 01:02:32:25 01:02:32:25
+028  AX       V     D    060 00:00:00:00 00:00:19:17 01:02:32:25 01:02:52:12
+* FROM CLIP NAME: 027-dcc4d7967c8cdbdc.mp4
+* TO CLIP NAME: 028-edf1f1bb1eb62587.mp4
+* COMMENT: M441
+
+029  AX       V     C        00:00:19:17 00:00:19:17 01:02:52:12 01:02:52:12
+029  AX       V     D    060 00:00:00:00 00:00:03:15 01:02:52:12 01:02:55:27
+* FROM CLIP NAME: 028-edf1f1bb1eb62587.mp4
+* TO CLIP NAME: 029-26166768f3470664.mp4
+* COMMENT: Job 73050: old and new in one desk
+
+030  AX       V     C        00:00:03:15 00:00:03:15 01:02:55:27 01:02:55:27
+030  AX       V     D    060 00:00:00:00 00:00:06:00 01:02:55:27 01:03:01:27
+* FROM CLIP NAME: 029-26166768f3470664.mp4
+* TO CLIP NAME: 030-54b53c7c4a49ad9e.mp4
+* COMMENT: Job 73050, T1202 input and output schematic: M441M in, M124 out, 1973|6
+
+031  AX       V     C        00:00:06:00 00:00:06:00 01:03:01:27 01:03:01:27
+031  AX       V     D    060 00:00:00:00 00:00:05:15 01:03:01:27 01:03:07:12
+* FROM CLIP NAME: 030-54b53c7c4a49ad9e.mp4
+* TO CLIP NAME: 031-48c5b9876b1f75e8.mp4
+* COMMENT: M441M: from the drawing to the module
+
+032  AX       V     C        00:00:05:15 00:00:05:15 01:03:07:12 01:03:07:12
+032  AX       V     D    060 00:00:00:00 00:00:06:22 01:03:07:12 01:03:14:04
+* FROM CLIP NAME: 031-48c5b9876b1f75e8.mp4
+* TO CLIP NAME: 032-dd9c03afc9d79a97.mp4
+* COMMENT: M441M, rear
+
+033  AX       V     C        00:00:06:22 00:00:06:22 01:03:14:04 01:03:14:04
+033  AX       V     D    060 00:00:00:00 00:00:12:27 01:03:14:04 01:03:27:01
+* FROM CLIP NAME: 032-dd9c03afc9d79a97.mp4
+* TO CLIP NAME: 033-78f12b8a4c85d8c9.mp4
+* COMMENT: 73050 · Img_5483 · 1973|6
+
+034  AX       V     C        00:00:12:27 00:00:12:27 01:03:27:01 01:03:27:01
+034  AX       V     D    060 00:00:00:00 00:00:03:26 01:03:27:01 01:03:30:27
+* FROM CLIP NAME: 033-78f12b8a4c85d8c9.mp4
+* TO CLIP NAME: 034-5dad79a9e4326508.mp4
+* COMMENT: The 460: three boards and a motherboard
+
+035  AX       V     C        00:00:03:26 00:00:03:26 01:03:30:27 01:03:30:27
+035  AX       V     D    060 00:00:00:00 00:00:06:00 01:03:30:27 01:03:36:27
+* FROM CLIP NAME: 034-5dad79a9e4326508.mp4
+* TO CLIP NAME: 035-8d74a622b95dc189.mp4
+* COMMENT: M460M input module functional diagram, 1974|7
+
+036  AX       V     C        00:00:06:00 00:00:06:00 01:03:36:27 01:03:36:27
+036  AX       V     D    060 00:00:00:00 00:00:05:15 01:03:36:27 01:03:42:12
+* FROM CLIP NAME: 035-8d74a622b95dc189.mp4
+* TO CLIP NAME: 036-97ca1272e60e8d5a.mp4
+* COMMENT: M460A: from the drawing to the module
+
+037  AX       V     C        00:00:05:15 00:00:05:15 01:03:42:12 01:03:42:12
+037  AX       V     D    060 00:00:00:00 00:00:04:00 01:03:42:12 01:03:46:12
+* FROM CLIP NAME: 036-97ca1272e60e8d5a.mp4
+* TO CLIP NAME: 037-6ae252c43d29a5f0.mp4
+* COMMENT: 'designed to be used as an internal component of the M460 and M461'
+
+038  AX       V     C        00:00:04:00 00:00:04:00 01:03:46:12 01:03:46:12
+038  AX       V     D    060 00:00:00:00 00:00:06:00 01:03:46:12 01:03:52:12
+* FROM CLIP NAME: 037-6ae252c43d29a5f0.mp4
+* TO CLIP NAME: 038-5f3a101087d40eb5.mp4
+* COMMENT: M460 · 460-01-003 · Input Module Functional Diagram · Drn Dnm · Iss 2 · 1976|9
+
+039  AX       V     C        00:00:06:00 00:00:06:00 01:03:52:12 01:03:52:12
+039  AX       V     D    060 00:00:00:00 00:00:05:15 01:03:52:12 01:03:57:27
+* FROM CLIP NAME: 038-5f3a101087d40eb5.mp4
+* TO CLIP NAME: 039-4bbbb75412c2993d.mp4
+* COMMENT: M460 · M460A
+
+040  AX       V     C        00:00:05:15 00:00:05:15 01:03:57:27 01:03:57:27
+040  AX       V     D    060 00:00:00:00 00:00:17:24 01:03:57:27 01:04:15:21
+* FROM CLIP NAME: 039-4bbbb75412c2993d.mp4
+* TO CLIP NAME: 040-a151cfbd63a4f879.mp4
+* COMMENT: 4-110 preamp / high-pass filter schematic, 8 March 1974|7
+
+041  AX       V     C        00:00:17:24 00:00:17:24 01:04:15:21 01:04:15:21
+041  AX       V     D    060 00:00:00:00 00:00:35:08 01:04:15:21 01:04:50:29
+* FROM CLIP NAME: 040-a151cfbd63a4f879.mp4
+* TO CLIP NAME: 041-04809af2a31e258f.mp4
+* COMMENT: The 8-109: one amplifier everywhere
+
+042  AX       V     C        00:00:35:08 00:00:35:08 01:04:50:29 01:04:50:29
+042  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:50:29 01:04:54:29
+* FROM CLIP NAME: 041-04809af2a31e258f.mp4
+* TO CLIP NAME: 042-c5e3c9c02d73cbc0.mp4
+* COMMENT: 8-109 booster amplifier, drawn GEB, engineer MRW
+
+043  AX       V     C        00:00:04:00 00:00:04:00 01:04:54:29 01:04:54:29
+043  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:54:29 01:04:58:29
+* FROM CLIP NAME: 042-c5e3c9c02d73cbc0.mp4
+* TO CLIP NAME: 043-0e2cfebd2bef3c6c.mp4
+* COMMENT: 8-109 parts list: PN3569, PN3645, 2N2102, 2N4037
+
+044  AX       V     C        00:00:04:00 00:00:04:00 01:04:58:29 01:04:58:29
+044  AX       V     D    060 00:00:00:00 00:00:04:00 01:04:58:29 01:05:02:29
+* FROM CLIP NAME: 043-0e2cfebd2bef3c6c.mp4
+* TO CLIP NAME: 044-cdce9c80c69d584f.mp4
+* COMMENT: 'utilized as an internal component within various WBS series of audio console modules'
+
+045  AX       V     C        00:00:04:00 00:00:04:00 01:05:02:29 01:05:02:29
+045  AX       V     D    060 00:00:00:00 00:00:05:15 01:05:02:29 01:05:08:14
+* FROM CLIP NAME: 044-cdce9c80c69d584f.mp4
+* TO CLIP NAME: 045-2c620d8d3b6e3ffb.mp4
+* COMMENT: M460A
+
+046  AX       V     C        00:00:05:15 00:00:05:15 01:05:08:14 01:05:08:14
+046  AX       V     D    060 00:00:00:00 00:00:06:22 01:05:08:14 01:05:15:06
+* FROM CLIP NAME: 045-2c620d8d3b6e3ffb.mp4
+* TO CLIP NAME: 046-1c4f7e83b4666577.mp4
+* COMMENT: M462: from the drawing to the module
+
+047  AX       V     C        00:00:06:22 00:00:06:22 01:05:15:06 01:05:15:06
+047  AX       V     D    060 00:00:00:00 00:00:03:15 01:05:15:06 01:05:18:21
+* FROM CLIP NAME: 046-1c4f7e83b4666577.mp4
+* TO CLIP NAME: 047-3ced8b8021873217.mp4
+* COMMENT: Same filters: the M460 and the M462
+
+048  AX       V     C        00:00:03:15 00:00:03:15 01:05:18:21 01:05:18:21
+048  AX       V     D    060 00:00:00:00 00:00:06:00 01:05:18:21 01:05:24:21
+* FROM CLIP NAME: 047-3ced8b8021873217.mp4
+* TO CLIP NAME: 048-a25a39063fee0987.mp4
+* COMMENT: M462 front panel
+
+049  AX       V     C        00:00:06:00 00:00:06:00 01:05:24:21 01:05:24:21
+049  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:24:21 01:05:28:21
+* FROM CLIP NAME: 048-a25a39063fee0987.mp4
+* TO CLIP NAME: 049-fd7bc4ff2d7283fb.mp4
+* COMMENT: M462 circuit description: the same words
+
+050  AX       V     C        00:00:04:00 00:00:04:00 01:05:28:21 01:05:28:21
+050  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:28:21 01:05:32:21
+* FROM CLIP NAME: 049-fd7bc4ff2d7283fb.mp4
+* TO CLIP NAME: 050-823d98af87dc3a6e.mp4
+* COMMENT: 4-126 equalizer filter component assembly, July 1974|7
+
+051  AX       V     C        00:00:04:00 00:00:04:00 01:05:32:21 01:05:32:21
+051  AX       V     D    060 00:00:00:00 00:00:06:00 01:05:32:21 01:05:38:21
+* FROM CLIP NAME: 050-823d98af87dc3a6e.mp4
+* TO CLIP NAME: 051-90413fe71b90fc91.mp4
+* COMMENT: M462 · 462-02-003 · M462B Equalizer Schematic · Drn Dm · Iss 5 · 1974|7
+
+052  AX       V     C        00:00:06:00 00:00:06:00 01:05:38:21 01:05:38:21
+052  AX       V     D    060 00:00:00:00 00:00:04:00 01:05:38:21 01:05:42:21
+* FROM CLIP NAME: 051-90413fe71b90fc91.mp4
+* TO CLIP NAME: 052-c12d72bdbf287f10.mp4
+* COMMENT: M460M circuit description: '... derived from the outputs of the 4-126 filter networks'
+
+053  AX       V     C        00:00:04:00 00:00:04:00 01:05:42:21 01:05:42:21
+053  AX       V     D    060 00:00:00:00 00:00:23:24 01:05:42:21 01:06:06:15
+* FROM CLIP NAME: 052-c12d72bdbf287f10.mp4
+* TO CLIP NAME: 053-f73663c5c4b63ebe.mp4
+* COMMENT: M460A · M462
+
+054  AX       V     C        00:00:23:24 00:00:23:24 01:06:06:15 01:06:06:15
+054  AX       V     D    060 00:00:00:00 00:00:11:07 01:06:06:15 01:06:17:22
+* FROM CLIP NAME: 053-f73663c5c4b63ebe.mp4
+* TO CLIP NAME: 054-e33ac373e5e0e3a9.mp4
+* COMMENT: One filter board, many modules
+
+055  AX       V     C        00:00:11:07 00:00:11:07 01:06:17:22 01:06:17:22
+055  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:17:22 01:06:21:22
+* FROM CLIP NAME: 054-e33ac373e5e0e3a9.mp4
+* TO CLIP NAME: 055-1ae92ab320ae31bc.mp4
+* COMMENT: M462B equalizer component layout, 4-111 (OCR once read the model as 'M4626')
+
+056  AX       V     C        00:00:04:00 00:00:04:00 01:06:21:22 01:06:21:22
+056  AX       V     D    060 00:00:00:00 00:00:05:15 01:06:21:22 01:06:27:07
+* FROM CLIP NAME: 055-1ae92ab320ae31bc.mp4
+* TO CLIP NAME: 056-e763127c930474e2.mp4
+* COMMENT: M462B: from the drawing to the module
+
+057  AX       V     C        00:00:05:15 00:00:05:15 01:06:27:07 01:06:27:07
+057  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:27:07 01:06:31:07
+* FROM CLIP NAME: 056-e763127c930474e2.mp4
+* TO CLIP NAME: 057-cc67195450449396.mp4
+* COMMENT: 4-112 four-band filter board, M462B
+
+058  AX       V     C        00:00:04:00 00:00:04:00 01:06:31:07 01:06:31:07
+058  AX       V     D    060 00:00:00:00 00:00:04:00 01:06:31:07 01:06:35:07
+* FROM CLIP NAME: 057-cc67195450449396.mp4
+* TO CLIP NAME: 058-7dab45ebab93bcb3.mp4
+* COMMENT: M462/M562: 'The electrical and mechanical parameters of both modules are identical'
+
+059  AX       V     C        00:00:04:00 00:00:04:00 01:06:35:07 01:06:35:07
+059  AX       V     D    060 00:00:00:00 00:00:06:00 01:06:35:07 01:06:41:07
+* FROM CLIP NAME: 058-7dab45ebab93bcb3.mp4
+* TO CLIP NAME: 059-810b347a85241612.mp4
+* COMMENT: M462B · 462-02-003 · Equai Izer Module Schematic · 1974|7
+
+060  AX       V     C        00:00:06:00 00:00:06:00 01:06:41:07 01:06:41:07
+060  AX       V     D    060 00:00:00:00 00:00:20:25 01:06:41:07 01:07:02:02
+* FROM CLIP NAME: 059-810b347a85241612.mp4
+* TO CLIP NAME: 060-e6bbe59cd0c404dd.mp4
+* COMMENT: M462A · M462B
+
+061  AX       V     C        00:00:20:25 00:00:20:25 01:07:02:02 01:07:02:02
+061  AX       V     D    060 00:00:00:00 00:00:03:15 01:07:02:02 01:07:05:17
+* FROM CLIP NAME: 060-e6bbe59cd0c404dd.mp4
+* TO CLIP NAME: 061-df7012d1a9d841d5.mp4
+* COMMENT: Inside the M470A
+
+062  AX       V     C        00:00:03:15 00:00:03:15 01:07:05:17 01:07:05:17
+062  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:05:17 01:07:09:17
+* FROM CLIP NAME: 061-df7012d1a9d841d5.mp4
+* TO CLIP NAME: 062-259311ba8ef55974.mp4
+* COMMENT: M470A circuit description, page 2-1
+
+063  AX       V     C        00:00:04:00 00:00:04:00 01:07:09:17 01:07:09:17
+063  AX       V     D    060 00:00:00:00 00:00:05:15 01:07:09:17 01:07:15:02
+* FROM CLIP NAME: 062-259311ba8ef55974.mp4
+* TO CLIP NAME: 063-ebd608262a8a065f.mp4
+* COMMENT: M470A: from the drawing to the module
+
+064  AX       V     C        00:00:05:15 00:00:05:15 01:07:15:02 01:07:15:02
+064  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:15:02 01:07:19:02
+* FROM CLIP NAME: 063-ebd608262a8a065f.mp4
+* TO CLIP NAME: 064-07f60e4ff29b574a.mp4
+* COMMENT: M470A schematic
+
+065  AX       V     C        00:00:04:00 00:00:04:00 01:07:19:02 01:07:19:02
+065  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:19:02 01:07:23:02
+* FROM CLIP NAME: 064-07f60e4ff29b574a.mp4
+* TO CLIP NAME: 065-ca561c34e3cd86ec.mp4
+* COMMENT: The M470A module
+
+066  AX       V     C        00:00:04:00 00:00:04:00 01:07:23:02 01:07:23:02
+066  AX       V     D    060 00:00:00:00 00:00:05:15 01:07:23:02 01:07:28:17
+* FROM CLIP NAME: 065-ca561c34e3cd86ec.mp4
+* TO CLIP NAME: 066-6c5985fc84888bbb.mp4
+* COMMENT: M470A
+
+067  AX       V     C        00:00:05:15 00:00:05:15 01:07:28:17 01:07:28:17
+067  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:28:17 01:07:32:17
+* FROM CLIP NAME: 066-6c5985fc84888bbb.mp4
+* TO CLIP NAME: 067-1b99c11d0543dd66.mp4
+* COMMENT: M470A · module · m470a input module 009 · 1977|10
+
+068  AX       V     C        00:00:04:00 00:00:04:00 01:07:32:17 01:07:32:17
+068  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:32:17 01:07:36:17
+* FROM CLIP NAME: 067-1b99c11d0543dd66.mp4
+* TO CLIP NAME: 068-41cfce26def2d099.mp4
+* COMMENT: M470A · module · m470a input module 010 · 1977|10
+
+069  AX       V     C        00:00:04:00 00:00:04:00 01:07:36:17 01:07:36:17
+069  AX       V     D    060 00:00:00:00 00:00:04:00 01:07:36:17 01:07:40:17
+* FROM CLIP NAME: 068-41cfce26def2d099.mp4
+* TO CLIP NAME: 069-e774df8e192c226c.mp4
+* COMMENT: M460A · 4-136-06-002 · Motherboard Layout Gcale · 1976|9
+
+070  AX       V     C        00:00:04:00 00:00:04:00 01:07:40:17 01:07:40:17
+070  AX       V     D    060 00:00:00:00 00:00:10:15 01:07:40:17 01:07:51:02
+* FROM CLIP NAME: 069-e774df8e192c226c.mp4
+* TO CLIP NAME: 070-0f0b69c4ea5beadf.mp4
+* COMMENT: M462 · P6 · Front Panel · 1974|7
+
+071  AX       V     C        00:00:10:15 00:00:10:15 01:07:51:02 01:07:51:02
+071  AX       V     D    060 00:00:00:00 00:00:16:04 01:07:51:02 01:08:07:06
+* FROM CLIP NAME: 070-0f0b69c4ea5beadf.mp4
+* TO CLIP NAME: 071-781f82035196f644.mp4
+* COMMENT: M460A · Img_4066 · 1976|9
+
+072  AX       V     C        00:00:16:04 00:00:16:04 01:08:07:06 01:08:07:06
+072  AX       V     D    060 00:00:00:00 00:00:03:15 01:08:07:06 01:08:10:21
+* FROM CLIP NAME: 071-781f82035196f644.mp4
+* TO CLIP NAME: 072-9728699b591c7ffb.mp4
+* COMMENT: The 470: the same recipe on one board
+
+073  AX       V     C        00:00:03:15 00:00:03:15 01:08:10:21 01:08:10:21
+073  AX       V     D    060 00:00:00:00 00:00:04:00 01:08:10:21 01:08:14:21
+* FROM CLIP NAME: 072-9728699b591c7ffb.mp4
+* TO CLIP NAME: 073-8b47807bc3c09296.mp4
+* COMMENT: M470A circuit description, May 1977|10
+
+074  AX       V     C        00:00:04:00 00:00:04:00 01:08:14:21 01:08:14:21
+074  AX       V     D    060 00:00:00:00 00:00:05:15 01:08:14:21 01:08:20:06
+* FROM CLIP NAME: 073-8b47807bc3c09296.mp4
+* TO CLIP NAME: 074-9857b0efaeea241f.mp4
+* COMMENT: M470: from the drawing to the module
+
+075  AX       V     C        00:00:05:15 00:00:05:15 01:08:20:06 01:08:20:06
+075  AX       V     D    060 00:00:00:00 00:00:04:00 01:08:20:06 01:08:24:06
+* FROM CLIP NAME: 074-9857b0efaeea241f.mp4
+* TO CLIP NAME: 075-2fe38596609ff86b.mp4
+* COMMENT: M470A input modules, one board each
+
+076  AX       V     C        00:00:04:00 00:00:04:00 01:08:24:06 01:08:24:06
+076  AX       V     D    060 00:00:00:00 00:00:04:00 01:08:24:06 01:08:28:06
+* FROM CLIP NAME: 075-2fe38596609ff86b.mp4
+* TO CLIP NAME: 076-d7d2fc9f2c50c5ff.mp4
+* COMMENT: M470A schematic
+
+077  AX       V     C        00:00:04:00 00:00:04:00 01:08:28:06 01:08:28:06
+077  AX       V     D    060 00:00:00:00 00:00:04:00 01:08:28:06 01:08:32:06
+* FROM CLIP NAME: 076-d7d2fc9f2c50c5ff.mp4
+* TO CLIP NAME: 077-60ee4c054882c63c.mp4
+* COMMENT: M470A · module · m470a input module 003 · 1977|10
+
+078  AX       V     C        00:00:04:00 00:00:04:00 01:08:32:06 01:08:32:06
+078  AX       V     D    060 00:00:00:00 00:00:20:08 01:08:32:06 01:08:52:14
+* FROM CLIP NAME: 077-60ee4c054882c63c.mp4
+* TO CLIP NAME: 078-119eb872eafab41d.mp4
+* COMMENT: M470A
+
+079  AX       V     C        00:00:20:08 00:00:20:08 01:08:52:14 01:08:52:14
+079  AX       V     D    060 00:00:00:00 00:00:03:15 01:08:52:14 01:08:55:29
+* FROM CLIP NAME: 078-119eb872eafab41d.mp4
+* TO CLIP NAME: 079-4932afea66246a74.mp4
+* COMMENT: The 490: the fader moves onto the card
+
+080  AX       V     C        00:00:03:15 00:00:03:15 01:08:55:29 01:08:55:29
+080  AX       V     D    060 00:00:00:00 00:00:06:00 01:08:55:29 01:09:01:29
+* FROM CLIP NAME: 079-4932afea66246a74.mp4
+* TO CLIP NAME: 080-d0020b2768da566f.mp4
+* COMMENT: M490A mic input functional diagram, drawn and engineered GEB, 1978|11
+
+081  AX       V     C        00:00:06:00 00:00:06:00 01:09:01:29 01:09:01:29
+081  AX       V     D    060 00:00:00:00 00:00:05:15 01:09:01:29 01:09:07:14
+* FROM CLIP NAME: 080-d0020b2768da566f.mp4
+* TO CLIP NAME: 081-7e2abc0e8eaa6ae0.mp4
+* COMMENT: M490A: from the drawing to the module
+
+082  AX       V     C        00:00:05:15 00:00:05:15 01:09:07:14 01:09:07:14
+082  AX       V     D    060 00:00:00:00 00:00:04:00 01:09:07:14 01:09:11:14
+* FROM CLIP NAME: 081-7e2abc0e8eaa6ae0.mp4
+* TO CLIP NAME: 082-66778a05e1c36f3a.mp4
+* COMMENT: M490A with its slide attenuator on the card
+
+083  AX       V     C        00:00:04:00 00:00:04:00 01:09:11:14 01:09:11:14
+083  AX       V     D    060 00:00:00:00 00:00:04:00 01:09:11:14 01:09:15:14
+* FROM CLIP NAME: 082-66778a05e1c36f3a.mp4
+* TO CLIP NAME: 083-acbc97bfbf61a199.mp4
+* COMMENT: M490A circuit description: two series-connected insert points
+
+084  AX       V     C        00:00:04:00 00:00:04:00 01:09:15:14 01:09:15:14
+084  AX       V     D    060 00:00:00:00 00:00:04:00 01:09:15:14 01:09:19:14
+* FROM CLIP NAME: 083-acbc97bfbf61a199.mp4
+* TO CLIP NAME: 084-f266a67fb9c7e2a1.mp4
+* COMMENT: M490A · 020 · PCB layout · 1978|11
+
+085  AX       V     C        00:00:04:00 00:00:04:00 01:09:19:14 01:09:19:14
+085  AX       V     D    060 00:00:00:00 00:00:12:24 01:09:19:14 01:09:32:08
+* FROM CLIP NAME: 084-f266a67fb9c7e2a1.mp4
+* TO CLIP NAME: 085-23d5337cca7b5bfc.mp4
+* COMMENT: M490 · 490-04-011 · M490C Line Input Module Front Panel · Drn Geb · Eng Geb · 1978|11
+
+086  AX       V     C        00:00:12:24 00:00:12:24 01:09:32:08 01:09:32:08
+086  AX       V     D    060 00:00:00:00 00:00:07:10 01:09:32:08 01:09:39:18
+* FROM CLIP NAME: 085-23d5337cca7b5bfc.mp4
+* TO CLIP NAME: 086-f4409bc5f572a79d.mp4
+* COMMENT: The iron: the 60 family
+
+087  AX       V     C        00:00:07:10 00:00:07:10 01:09:39:18 01:09:39:18
+087  AX       V     D    060 00:00:00:00 00:00:07:11 01:09:39:18 01:09:46:29
+* FROM CLIP NAME: 086-f4409bc5f572a79d.mp4
+* TO CLIP NAME: 087-3c03fd34e5fc9e8f.mp4
+* COMMENT: 60-11 input transformer, issue 2, 1983|16
+
+088  AX       V     C        00:00:07:11 00:00:07:11 01:09:46:29 01:09:46:29
+088  AX       V     D    060 00:00:00:00 00:00:08:10 01:09:46:29 01:09:55:09
+* FROM CLIP NAME: 087-3c03fd34e5fc9e8f.mp4
+* TO CLIP NAME: 088-4971efc6cbab933c.mp4
+* COMMENT: 60-9 input transformer (M441M)
+
+089  AX       V     C        00:00:08:10 00:00:08:10 01:09:55:09 01:09:55:09
+089  AX       V     D    060 00:00:00:00 00:00:08:11 01:09:55:09 01:10:03:20
+* FROM CLIP NAME: 088-4971efc6cbab933c.mp4
+* TO CLIP NAME: 089-e072d719c707a42d.mp4
+* COMMENT: 60-12 input transformer, issue 2, 1990|23
+
+090  AX       V     C        00:00:08:11 00:00:08:11 01:10:03:20 01:10:03:20
+090  AX       V     D    060 00:00:00:00 00:00:08:10 01:10:03:20 01:10:12:00
+* FROM CLIP NAME: 089-e072d719c707a42d.mp4
+* TO CLIP NAME: 090-4e5376b3214be399.mp4
+* COMMENT: B 9315 · 60-4 Input Transformer · drawn by D. McFarlane · Iss 1 · 1975|8
+
+091  AX       V     C        00:00:08:10 00:00:08:10 01:10:12:00 01:10:12:00
+091  AX       V     D    060 00:00:00:00 00:00:07:03 01:10:12:00 01:10:19:03
+* FROM CLIP NAME: 090-4e5376b3214be399.mp4
+* TO CLIP NAME: 091-fec2bdfa6a8e106d.mp4
+* COMMENT: The 500s: subassemblies come back
+
+092  AX       V     C        00:00:07:03 00:00:07:03 01:10:19:03 01:10:19:03
+092  AX       V     D    060 00:00:00:00 00:00:06:00 01:10:19:03 01:10:25:03
+* FROM CLIP NAME: 091-fec2bdfa6a8e106d.mp4
+* TO CLIP NAME: 092-b6cf938e8fd60d1d.mp4
+* COMMENT: SA14-081 preamplifier assembly, M520
+
+093  AX       V     C        00:00:06:00 00:00:06:00 01:10:25:03 01:10:25:03
+093  AX       V     D    060 00:00:00:00 00:00:05:15 01:10:25:03 01:10:30:18
+* FROM CLIP NAME: 092-b6cf938e8fd60d1d.mp4
+* TO CLIP NAME: 093-90618df5077cec0a.mp4
+* COMMENT: M520A: from the drawing to the module
+
+094  AX       V     C        00:00:05:15 00:00:05:15 01:10:30:18 01:10:30:18
+094  AX       V     D    060 00:00:00:00 00:00:04:00 01:10:30:18 01:10:34:18
+* FROM CLIP NAME: 093-90618df5077cec0a.mp4
+* TO CLIP NAME: 094-d80b7a2a88d6484d.mp4
+* COMMENT: M520A circuit description: the SA14-081 subassembly, 1988|21
+
+095  AX       V     C        00:00:04:00 00:00:04:00 01:10:34:18 01:10:34:18
+095  AX       V     D    060 00:00:00:00 00:00:06:00 01:10:34:18 01:10:40:18
+* FROM CLIP NAME: 094-d80b7a2a88d6484d.mp4
+* TO CLIP NAME: 095-67cc3dc8f9478225.mp4
+* COMMENT: M520 · 520-03-006 · Series Switch Mounting Bracket · Drn Bd · Eng Mrw · Iss 1 · 1983|16
+
+096  AX       V     C        00:00:06:00 00:00:06:00 01:10:40:18 01:10:40:18
+096  AX       V     D    060 00:00:00:00 00:00:13:26 01:10:40:18 01:10:54:14
+* FROM CLIP NAME: 095-67cc3dc8f9478225.mp4
+* TO CLIP NAME: 096-e34fbed97766c0a1.mp4
+* COMMENT: M520A
+
+097  AX       V     C        00:00:13:26 00:00:13:26 01:10:54:14 01:10:54:14
+097  AX       V     D    060 00:00:00:00 00:00:20:20 01:10:54:14 01:11:15:04
+* FROM CLIP NAME: 096-e34fbed97766c0a1.mp4
+* TO CLIP NAME: 097-394d872cf2944e4c.mp4
+* COMMENT: SA14-075 stereo preamplifier assembly
+
+098  AX       V     C        00:00:20:20 00:00:20:20 01:11:15:04 01:11:15:04
+098  AX       V     D    060 00:00:00:00 00:00:07:28 01:11:15:04 01:11:23:02
+* FROM CLIP NAME: 097-394d872cf2944e4c.mp4
+* TO CLIP NAME: 098-47852aa3a62cfa49.mp4
+* COMMENT: An hour on the bench: M462A to M522
+
+099  AX       V     C        00:00:07:28 00:00:07:28 01:11:23:02 01:11:23:02
+099  AX       V     D    060 00:00:00:00 00:00:04:00 01:11:23:02 01:11:27:02
+* FROM CLIP NAME: 098-47852aa3a62cfa49.mp4
+* TO CLIP NAME: 099-e04d1f7c9c64c264.mp4
+* COMMENT: 'Converting an M462A equalizer to an M522'
+
+100  AX       V     C        00:00:04:00 00:00:04:00 01:11:27:02 01:11:27:02
+100  AX       V     D    060 00:00:00:00 00:00:04:00 01:11:27:02 01:11:31:02
+* FROM CLIP NAME: 099-e04d1f7c9c64c264.mp4
+* TO CLIP NAME: 100-686a83f365591d71.mp4
+* COMMENT: '1) Remove the 8-109A output amplifier board.'
+
+101  AX       V     C        00:00:04:00 00:00:04:00 01:11:31:02 01:11:31:02
+101  AX       V     D    060 00:00:00:00 00:00:04:00 01:11:31:02 01:11:35:02
+* FROM CLIP NAME: 100-686a83f365591d71.mp4
+* TO CLIP NAME: 101-ebbb108287ec7c97.mp4
+* COMMENT: M462 · to M522 c · 1974|7
+
+102  AX       V     C        00:00:04:00 00:00:04:00 01:11:35:02 01:11:35:02
+102  AX       V     D    060 00:00:00:00 00:00:05:15 01:11:35:02 01:11:40:17
+* FROM CLIP NAME: 101-ebbb108287ec7c97.mp4
+* TO CLIP NAME: 102-3dea4c18841192c0.mp4
+* COMMENT: M462
+
+103  AX       V     C        00:00:05:15 00:00:05:15 01:11:40:17 01:11:40:17
+103  AX       V     D    060 00:00:00:00 00:00:14:27 01:11:40:17 01:11:55:14
+* FROM CLIP NAME: 102-3dea4c18841192c0.mp4
+* TO CLIP NAME: 103-a3533f75dcedd21d.mp4
+* COMMENT: M522: from the drawing to the module
+
+104  AX       V     C        00:00:14:27 00:00:14:27 01:11:55:14 01:11:55:14
+104  AX       V     D    060 00:00:00:00 00:00:29:13 01:11:55:14 01:12:24:27
+* FROM CLIP NAME: 103-a3533f75dcedd21d.mp4
+* TO CLIP NAME: 104-cacaff0857439603.mp4
+* COMMENT: Close: the recipe
+
+105  AX       V     C        00:00:29:13 00:00:29:13 01:12:24:27 01:12:24:27
+105  AX       V     D    060 00:00:00:00 00:00:04:00 01:12:24:27 01:12:28:27
+* FROM CLIP NAME: 104-cacaff0857439603.mp4
+* TO CLIP NAME: 105-0d6e0f5b75c421b3.mp4
+* COMMENT: Four M460 input modules, racked
+
+106  AX       V     C        00:00:04:00 00:00:04:00 01:12:28:27 01:12:28:27
+106  AX       V     D    060 00:00:00:00 00:00:05:15 01:12:28:27 01:12:34:12
+* FROM CLIP NAME: 105-0d6e0f5b75c421b3.mp4
+* TO CLIP NAME: 106-d05ead743c9e1283.mp4
+* COMMENT: M460: from the drawing to the module
+
+107  AX       V     C        00:00:05:15 00:00:05:15 01:12:34:12 01:12:34:12
+107  AX       V     D    060 00:00:00:00 00:00:04:00 01:12:34:12 01:12:38:12
+* FROM CLIP NAME: 106-d05ead743c9e1283.mp4
+* TO CLIP NAME: 107-daff116bb11a444e.mp4
+* COMMENT: M460A input module
+
+108  AX       V     C        00:00:04:00 00:00:04:00 01:12:38:12 01:12:38:12
+108  AX       V     D    060 00:00:00:00 00:00:04:00 01:12:38:12 01:12:42:12
+* FROM CLIP NAME: 107-daff116bb11a444e.mp4
+* TO CLIP NAME: 108-fdec1c1fcf480d8a.mp4
+* COMMENT: M460 · Racked · 2 · 1976|9
+
+109  AX       V     C        00:00:04:00 00:00:04:00 01:12:42:12 01:12:42:12
+109  AX       V     D    060 00:00:00:00 00:00:04:00 01:12:42:12 01:12:46:12
+* FROM CLIP NAME: 108-fdec1c1fcf480d8a.mp4
+* TO CLIP NAME: 109-e27d56605dedcf8c.mp4
+* COMMENT: M460A · 4-110-06-001 · Pre-Ampihp Filter Gcale Component Layout · 1976|9
+
+110  AX       V     C        00:00:04:00 00:00:04:00 01:12:46:12 01:12:46:12
+110  AX       V     D    060 00:00:00:00 00:00:05:15 01:12:46:12 01:12:51:27
+* FROM CLIP NAME: 109-e27d56605dedcf8c.mp4
+* TO CLIP NAME: 110-7ea5186dcd65a1eb.mp4
+* COMMENT: M460
+
+111  AX       V     C        00:00:05:15 00:00:05:15 01:12:51:27 01:12:51:27
+111  AX       V     D    060 00:00:00:00 00:00:03:15 01:12:51:27 01:12:55:12
+* FROM CLIP NAME: 110-7ea5186dcd65a1eb.mp4
+* TO CLIP NAME: 111-35cc84751731df32.mp4
+* COMMENT: Anthony Peter Kuzub
+
+112  AX       A     C        00:00:00:00 00:12:55:12 01:00:00:00 01:12:55:12
+* FROM CLIP NAME: voice.wav

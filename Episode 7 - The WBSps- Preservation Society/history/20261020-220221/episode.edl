@@ -1,0 +1,537 @@
+TITLE: Episode 7 - The WBSps- Preservation Society
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:07:00 01:00:00:00 01:00:07:00
+* FROM CLIP NAME: 001-ad47ad95330725f4.mp4
+* COMMENT: The WBSps: Preservation Society
+
+002  AX       V     C        00:00:07:00 00:00:07:00 01:00:07:00 01:00:07:00
+002  AX       V     D    120 00:00:00:00 00:00:07:00 01:00:07:00 01:00:14:00
+* FROM CLIP NAME: 001-ad47ad95330725f4.mp4
+* TO CLIP NAME: 002-2c2a478eac5360eb.mp4
+* COMMENT: It rained on the way to Regina
+
+003  AX       V     C        00:00:07:00 00:00:07:00 01:00:14:00 01:00:14:00
+003  AX       V     D    120 00:00:00:00 00:00:08:00 01:00:14:00 01:00:22:00
+* FROM CLIP NAME: 002-2c2a478eac5360eb.mp4
+* TO CLIP NAME: 003-f3a8715dd05e1e51.mp4
+* COMMENT: Taking it down: Studio 2, CBC Regina, May 9, 2003|36
+
+004  AX       V     C        00:00:08:00 00:00:08:00 01:00:22:00 01:00:22:00
+004  AX       V     D    120 00:00:00:00 00:00:08:00 01:00:22:00 01:00:30:00
+* FROM CLIP NAME: 003-f3a8715dd05e1e51.mp4
+* TO CLIP NAME: 004-91710208e4777426.mp4
+* COMMENT: Every module pulled and packed: the crew and the snakes, May 2003|36
+
+005  AX       V     C        00:00:08:00 00:00:08:00 01:00:30:00 01:00:30:00
+005  AX       V     D    120 00:00:00:00 00:00:08:00 01:00:30:00 01:00:38:00
+* FROM CLIP NAME: 004-91710208e4777426.mp4
+* TO CLIP NAME: 005-4e0d117f88d0f503.mp4
+* COMMENT: In the room it was going to, with the inches to spare, 2003|36
+
+006  AX       V     C        00:00:08:00 00:00:08:00 01:00:38:00 01:00:38:00
+006  AX       V     D    120 00:00:00:00 00:00:13:12 01:00:38:00 01:00:51:12
+* FROM CLIP NAME: 005-4e0d117f88d0f503.mp4
+* TO CLIP NAME: 006-41465ee74b2a9622.mp4
+* COMMENT: Kevin and his truck, the move, May 14, 2003|36
+
+007  AX       V     C        00:00:13:12 00:00:13:12 01:00:51:12 01:00:51:12
+007  AX       V     D    120 00:00:00:00 00:00:16:27 01:00:51:12 01:01:08:09
+* FROM CLIP NAME: 006-41465ee74b2a9622.mp4
+* TO CLIP NAME: 007-02ae99da6db26bd6.mp4
+* COMMENT: Off the truck, still in its poly, May 14, 2003|36
+
+008  AX       V     C        00:00:16:27 00:00:16:27 01:01:08:09 01:01:08:09
+008  AX       V     D    120 00:00:00:00 00:00:07:00 01:01:08:09 01:01:15:09
+* FROM CLIP NAME: 007-02ae99da6db26bd6.mp4
+* TO CLIP NAME: 008-e5ebbf4171983807.mp4
+* COMMENT: A kid with a console
+
+009  AX       V     C        00:00:07:00 00:00:07:00 01:01:15:09 01:01:15:09
+009  AX       V     D    120 00:00:00:00 00:00:08:00 01:01:15:09 01:01:23:09
+* FROM CLIP NAME: 008-e5ebbf4171983807.mp4
+* TO CLIP NAME: 009-c448128884e959a2.mp4
+* COMMENT: Tony Kuzub on the console he had just bought, May 2003|36
+
+010  AX       V     C        00:00:08:00 00:00:08:00 01:01:23:09 01:01:23:09
+010  AX       V     D    120 00:00:00:00 00:00:12:00 01:01:23:09 01:01:35:09
+* FROM CLIP NAME: 009-c448128884e959a2.mp4
+* TO CLIP NAME: 010-48b989ed668358f1.mp4
+* COMMENT: Tony on the frame, the day it moved in, May 14, 2003|36
+
+011  AX       V     C        00:00:12:00 00:00:12:00 01:01:35:09 01:01:35:09
+011  AX       V     D    120 00:00:00:00 00:00:08:00 01:01:35:09 01:01:43:09
+* FROM CLIP NAME: 010-48b989ed668358f1.mp4
+* TO CLIP NAME: 011-5961bccf0946d11d.mp4
+* COMMENT: Tony's console and rack, from his members page
+
+012  AX       V     C        00:00:08:00 00:00:08:00 01:01:43:09 01:01:43:09
+012  AX       V     D    120 00:00:00:00 00:00:08:00 01:01:43:09 01:01:51:09
+* FROM CLIP NAME: 011-5961bccf0946d11d.mp4
+* TO CLIP NAME: 012-01d0b071df3c298e.mp4
+* COMMENT: Set up and wired, May 19, 2003|36
+
+013  AX       V     C        00:00:08:00 00:00:08:00 01:01:51:09 01:01:51:09
+013  AX       V     D    120 00:00:00:00 00:00:14:27 01:01:51:09 01:02:06:06
+* FROM CLIP NAME: 012-01d0b071df3c298e.mp4
+* TO CLIP NAME: 013-6f1f69d2dd72fc92.mp4
+* COMMENT: M624 power supply panel on the Regina console
+
+014  AX       V     C        00:00:14:27 00:00:14:27 01:02:06:06 01:02:06:06
+014  AX       V     D    120 00:00:00:00 00:00:38:23 01:02:06:06 01:02:44:29
+* FROM CLIP NAME: 013-6f1f69d2dd72fc92.mp4
+* TO CLIP NAME: 014-1264b0f786144232.mp4
+* COMMENT: August 2003: the box from Toronto
+
+015  AX       V     C        00:00:38:23 00:00:38:23 01:02:44:29 01:02:44:29
+015  AX       V     D    120 00:00:00:00 00:00:13:02 01:02:44:29 01:02:58:01
+* FROM CLIP NAME: 014-1264b0f786144232.mp4
+* TO CLIP NAME: 015-71387dbc161b08c7.mp4
+* COMMENT: POD22A, a later POD22: a prototype POD22 came in the box
+
+016  AX       V     C        00:00:13:02 00:00:13:02 01:02:58:01 01:02:58:01
+016  AX       V     D    120 00:00:00:00 00:00:08:00 01:02:58:01 01:03:06:01
+* FROM CLIP NAME: 015-71387dbc161b08c7.mp4
+* TO CLIP NAME: 016-0a7e201abbae2002.mp4
+* COMMENT: M466 compressor-limiter manual: fifty pages, scanned August 2003|36
+
+017  AX       V     C        00:00:08:00 00:00:08:00 01:03:06:01 01:03:06:01
+017  AX       V     D    120 00:00:00:00 00:00:11:00 01:03:06:01 01:03:17:01
+* FROM CLIP NAME: 016-0a7e201abbae2002.mp4
+* TO CLIP NAME: 017-1f717713f28283eb.mp4
+* COMMENT: M466: from the drawing to the module
+
+018  AX       V     C        00:00:11:00 00:00:11:00 01:03:17:01 01:03:17:01
+018  AX       V     D    120 00:00:00:00 00:00:11:00 01:03:17:01 01:03:28:01
+* FROM CLIP NAME: 017-1f717713f28283eb.mp4
+* TO CLIP NAME: 018-9219c5fa09878f20.mp4
+* COMMENT: M466 · POD22A
+
+019  AX       V     C        00:00:11:00 00:00:11:00 01:03:28:01 01:03:28:01
+019  AX       V     D    120 00:00:00:00 00:00:07:00 01:03:28:01 01:03:35:01
+* FROM CLIP NAME: 018-9219c5fa09878f20.mp4
+* TO CLIP NAME: 019-269f6b2e9de7e80a.mp4
+* COMMENT: The engineer who kept the files
+
+020  AX       V     C        00:00:07:00 00:00:07:00 01:03:35:01 01:03:35:01
+020  AX       V     D    120 00:00:00:00 00:00:12:00 01:03:35:01 01:03:47:01
+* FROM CLIP NAME: 019-269f6b2e9de7e80a.mp4
+* TO CLIP NAME: 020-979e4e6e7bb566b9.mp4
+* COMMENT: M468N assign module schematic, drawn by ELJ, 1976|9
+
+021  AX       V     C        00:00:12:00 00:00:12:00 01:03:47:01 01:03:47:01
+021  AX       V     D    120 00:00:00:00 00:00:24:11 01:03:47:01 01:04:11:12
+* FROM CLIP NAME: 020-979e4e6e7bb566b9.mp4
+* TO CLIP NAME: 021-cdcd63654df099b1.mp4
+* COMMENT: B 70-8 · Output Transformer Type 70-8 · drawn by Eugene L. Johnson · Iss 1 · 1976|9
+
+022  AX       V     C        00:00:24:11 00:00:24:11 01:04:11:12 01:04:11:12
+022  AX       V     D    120 00:00:00:00 00:00:12:00 01:04:11:12 01:04:23:12
+* FROM CLIP NAME: 021-cdcd63654df099b1.mp4
+* TO CLIP NAME: 022-f9e5fc58caf09740.mp4
+* COMMENT: M470E functional diagram, engineer ELJ, 1984|17
+
+023  AX       V     C        00:00:12:00 00:00:12:00 01:04:23:12 01:04:23:12
+023  AX       V     D    120 00:00:00:00 00:00:11:00 01:04:23:12 01:04:34:12
+* FROM CLIP NAME: 022-f9e5fc58caf09740.mp4
+* TO CLIP NAME: 023-5dd76b8435025d65.mp4
+* COMMENT: M470: from the drawing to the module
+
+024  AX       V     C        00:00:11:00 00:00:11:00 01:04:34:12 01:04:34:12
+024  AX       V     D    120 00:00:00:00 00:00:07:00 01:04:34:12 01:04:41:12
+* FROM CLIP NAME: 023-5dd76b8435025d65.mp4
+* TO CLIP NAME: 024-48acc12c9290b567.mp4
+* COMMENT: The members
+
+025  AX       V     C        00:00:07:00 00:00:07:00 01:04:41:12 01:04:41:12
+025  AX       V     D    120 00:00:00:00 00:00:12:00 01:04:41:12 01:04:53:12
+* FROM CLIP NAME: 024-48acc12c9290b567.mp4
+* TO CLIP NAME: 025-f63896f25fc774d3.mp4
+* COMMENT: Justin at the console, from Ian Auger's members page
+
+026  AX       V     C        00:00:12:00 00:00:12:00 01:04:53:12 01:04:53:12
+026  AX       V     D    120 00:00:00:00 00:00:08:00 01:04:53:12 01:05:01:12
+* FROM CLIP NAME: 025-f63896f25fc774d3.mp4
+* TO CLIP NAME: 026-4061e8445ac95644.mp4
+* COMMENT: Wayne Barron's console, from his members page
+
+027  AX       V     C        00:00:08:00 00:00:08:00 01:05:01:12 01:05:01:12
+027  AX       V     D    120 00:00:00:00 00:00:18:17 01:05:01:12 01:05:19:29
+* FROM CLIP NAME: 026-4061e8445ac95644.mp4
+* TO CLIP NAME: 027-ee920a81865676ce.mp4
+* COMMENT: reBECKa: Lenny Milne's L2042, from his members page
+
+028  AX       V     C        00:00:18:17 00:00:18:17 01:05:19:29 01:05:19:29
+028  AX       V     D    120 00:00:00:00 00:00:09:29 01:05:19:29 01:05:29:28
+* FROM CLIP NAME: 027-ee920a81865676ce.mp4
+* TO CLIP NAME: 028-d90f60c34560f3ce.mp4
+* COMMENT: Frank Harrington, from his members page
+
+029  AX       V     C        00:00:09:29 00:00:09:29 01:05:29:28 01:05:29:28
+029  AX       V     D    120 00:00:00:00 00:00:13:20 01:05:29:28 01:05:43:18
+* FROM CLIP NAME: 028-d90f60c34560f3ce.mp4
+* TO CLIP NAME: 029-a254009bc1179157.mp4
+* COMMENT: Mark Plancke at his board, from his members page
+
+030  AX       V     C        00:00:13:20 00:00:13:20 01:05:43:18 01:05:43:18
+030  AX       V     D    120 00:00:00:00 00:00:07:00 01:05:43:18 01:05:50:18
+* FROM CLIP NAME: 029-a254009bc1179157.mp4
+* TO CLIP NAME: 030-97acb76c59f0fad0.mp4
+* COMMENT: Dr. Beck
+
+031  AX       V     C        00:00:07:00 00:00:07:00 01:05:50:18 01:05:50:18
+031  AX       V     D    120 00:00:00:00 00:00:08:00 01:05:50:18 01:05:58:18
+* FROM CLIP NAME: 030-97acb76c59f0fad0.mp4
+* TO CLIP NAME: 031-cd64e6d859c47982.mp4
+* COMMENT: Dave Thomas's console, before it was taken apart, from his members page
+
+032  AX       V     C        00:00:08:00 00:00:08:00 01:05:58:18 01:05:58:18
+032  AX       V     D    120 00:00:00:00 00:00:08:28 01:05:58:18 01:06:07:16
+* FROM CLIP NAME: 031-cd64e6d859c47982.mp4
+* TO CLIP NAME: 032-ca98302af85050ab.mp4
+* COMMENT: Racked M461 mic preamp, from the old site's rack-mounting page
+
+033  AX       V     C        00:00:08:28 00:00:08:28 01:06:07:16 01:06:07:16
+033  AX       V     D    120 00:00:00:00 00:00:09:29 01:06:07:16 01:06:17:15
+* FROM CLIP NAME: 032-ca98302af85050ab.mp4
+* TO CLIP NAME: 033-cc0ac466e7ce248e.mp4
+* COMMENT: WardBeck24x6x2
+
+034  AX       V     C        00:00:09:29 00:00:09:29 01:06:17:15 01:06:17:15
+034  AX       V     D    120 00:00:00:00 00:00:12:00 01:06:17:15 01:06:29:15
+* FROM CLIP NAME: 033-cc0ac466e7ce248e.mp4
+* TO CLIP NAME: 034-d3d24374f5b82432.mp4
+* COMMENT: WB460LAfunctions
+
+035  AX       V     C        00:00:12:00 00:00:12:00 01:06:29:15 01:06:29:15
+035  AX       V     D    120 00:00:00:00 00:00:17:07 01:06:29:15 01:06:46:22
+* FROM CLIP NAME: 034-d3d24374f5b82432.mp4
+* TO CLIP NAME: 035-418976f4f58ed557.mp4
+* COMMENT: Racked pair of M460 modules, from Dave's members page
+
+036  AX       V     C        00:00:17:07 00:00:17:07 01:06:46:22 01:06:46:22
+036  AX       V     D    120 00:00:00:00 00:00:09:05 01:06:46:22 01:06:55:27
+* FROM CLIP NAME: 035-418976f4f58ed557.mp4
+* TO CLIP NAME: 036-6246d8b11d5e177b.mp4
+* COMMENT: Racked, parted out, rescued
+
+037  AX       V     C        00:00:09:05 00:00:09:05 01:06:55:27 01:06:55:27
+037  AX       V     D    120 00:00:00:00 00:00:09:05 01:06:55:27 01:07:05:02
+* FROM CLIP NAME: 036-6246d8b11d5e177b.mp4
+* TO CLIP NAME: 037-2eb25d3a7df677b9.mp4
+* COMMENT: Racked modules, from the old site's rack-mounting page
+
+038  AX       V     C        00:00:09:05 00:00:09:05 01:07:05:02 01:07:05:02
+038  AX       V     D    120 00:00:00:00 00:00:09:05 01:07:05:02 01:07:14:07
+* FROM CLIP NAME: 037-2eb25d3a7df677b9.mp4
+* TO CLIP NAME: 038-b2b07d1769fb6e59.mp4
+* COMMENT: L3242, from the old site's consoles page
+
+039  AX       V     C        00:00:09:05 00:00:09:05 01:07:14:07 01:07:14:07
+039  AX       V     D    120 00:00:00:00 00:00:09:04 01:07:14:07 01:07:23:11
+* FROM CLIP NAME: 038-b2b07d1769fb6e59.mp4
+* TO CLIP NAME: 039-fd13cdcc96ee55d2.mp4
+* COMMENT: IMG_7052 copy
+
+040  AX       V     C        00:00:09:04 00:00:09:04 01:07:23:11 01:07:23:11
+040  AX       V     D    120 00:00:00:00 00:00:09:05 01:07:23:11 01:07:32:16
+* FROM CLIP NAME: 039-fd13cdcc96ee55d2.mp4
+* TO CLIP NAME: 040-02281f0c638e2e4b.mp4
+* COMMENT: Img_2051-2013-04-08
+
+041  AX       V     C        00:00:09:05 00:00:09:05 01:07:32:16 01:07:32:16
+041  AX       V     D    120 00:00:00:00 00:00:09:05 01:07:32:16 01:07:41:21
+* FROM CLIP NAME: 040-02281f0c638e2e4b.mp4
+* TO CLIP NAME: 041-c961f8374e22a178.mp4
+* COMMENT: M1204B · 20170522_121429_013
+
+042  AX       V     C        00:00:09:05 00:00:09:05 01:07:41:21 01:07:41:21
+042  AX       V     D    120 00:00:00:00 00:00:10:24 01:07:41:21 01:07:52:15
+* FROM CLIP NAME: 041-c961f8374e22a178.mp4
+* TO CLIP NAME: 042-43fbacdfe190ffcd.mp4
+* COMMENT: The forum
+
+043  AX       V     C        00:00:10:24 00:00:10:24 01:07:52:15 01:07:52:15
+043  AX       V     D    120 00:00:00:00 00:00:12:00 01:07:52:15 01:08:04:15
+* FROM CLIP NAME: 042-43fbacdfe190ffcd.mp4
+* TO CLIP NAME: 043-eaa97cfa0d851b5f.mp4
+* COMMENT: Posted to the forum: a Ward-Beck desk and the people around it
+
+044  AX       V     C        00:00:12:00 00:00:12:00 01:08:04:15 01:08:04:15
+044  AX       V     D    120 00:00:00:00 00:00:09:19 01:08:04:15 01:08:14:04
+* FROM CLIP NAME: 043-eaa97cfa0d851b5f.mp4
+* TO CLIP NAME: 044-2985902aa40e1103.mp4
+* COMMENT: Posted to the forum: at the console
+
+045  AX       V     C        00:00:09:19 00:00:09:19 01:08:14:04 01:08:14:04
+045  AX       V     D    120 00:00:00:00 00:00:12:00 01:08:14:04 01:08:26:04
+* FROM CLIP NAME: 044-2985902aa40e1103.mp4
+* TO CLIP NAME: 045-a05c16ef16276568.mp4
+* COMMENT: How do you move a Ward-Beck? With a lot of friends, May 14, 2003|36
+
+046  AX       V     C        00:00:12:00 00:00:12:00 01:08:26:04 01:08:26:04
+046  AX       V     D    120 00:00:00:00 00:00:12:00 01:08:26:04 01:08:38:04
+* FROM CLIP NAME: 045-a05c16ef16276568.mp4
+* TO CLIP NAME: 046-cbbd970444e8f4e8.mp4
+* COMMENT: 'WBS is in the insurance business!', Broadcaster, 1971|4
+
+047  AX       V     C        00:00:12:00 00:00:12:00 01:08:38:04 01:08:38:04
+047  AX       V     D    120 00:00:00:00 00:00:09:22 01:08:38:04 01:08:47:26
+* FROM CLIP NAME: 046-cbbd970444e8f4e8.mp4
+* TO CLIP NAME: 047-0cfb5bd026481354.mp4
+* COMMENT: Permission, 2009
+
+048  AX       V     C        00:00:09:22 00:00:09:22 01:08:47:26 01:08:47:26
+048  AX       V     D    120 00:00:00:00 00:00:09:22 01:08:47:26 01:08:57:18
+* FROM CLIP NAME: 047-0cfb5bd026481354.mp4
+* TO CLIP NAME: 048-aca2cf0e77518747.mp4
+* COMMENT: 'We've moved': Ward-Beck's change-of-address card
+
+049  AX       V     C        00:00:09:22 00:00:09:22 01:08:57:18 01:08:57:18
+049  AX       V     D    120 00:00:00:00 00:00:09:22 01:08:57:18 01:09:07:10
+* FROM CLIP NAME: 048-aca2cf0e77518747.mp4
+* TO CLIP NAME: 049-cccd749c15be7919.mp4
+* COMMENT: 'Made to Measure!': from the site's history pictures
+
+050  AX       V     C        00:00:09:22 00:00:09:22 01:09:07:10 01:09:07:10
+050  AX       V     D    120 00:00:00:00 00:00:09:22 01:09:07:10 01:09:17:02
+* FROM CLIP NAME: 049-cccd749c15be7919.mp4
+* TO CLIP NAME: 050-917f1c7cc088e556.mp4
+* COMMENT: ad · 600 series
+
+051  AX       V     C        00:00:09:22 00:00:09:22 01:09:17:02 01:09:17:02
+051  AX       V     D    120 00:00:00:00 00:00:09:22 01:09:17:02 01:09:26:24
+* FROM CLIP NAME: 050-917f1c7cc088e556.mp4
+* TO CLIP NAME: 051-4de2e8caf42f35e4.mp4
+* COMMENT: Img_1294-2015-04-29
+
+052  AX       V     C        00:00:09:22 00:00:09:22 01:09:26:24 01:09:26:24
+052  AX       V     D    120 00:00:00:00 00:00:11:03 01:09:26:24 01:09:37:27
+* FROM CLIP NAME: 051-4de2e8caf42f35e4.mp4
+* TO CLIP NAME: 052-fa4b918b7731cf1f.mp4
+* COMMENT: The domain that lapsed
+
+053  AX       V     C        00:00:11:03 00:00:11:03 01:09:37:27 01:09:37:27
+053  AX       V     D    120 00:00:00:00 00:00:11:02 01:09:37:27 01:09:48:29
+* FROM CLIP NAME: 052-fa4b918b7731cf1f.mp4
+* TO CLIP NAME: 053-e23eb78b5f20e5a8.mp4
+* COMMENT: Drawings photographed for the archive, 2015|48
+
+054  AX       V     C        00:00:11:02 00:00:11:02 01:09:48:29 01:09:48:29
+054  AX       V     D    120 00:00:00:00 00:00:11:03 01:09:48:29 01:10:00:02
+* FROM CLIP NAME: 053-e23eb78b5f20e5a8.mp4
+* TO CLIP NAME: 054-ead5d022dda43953.mp4
+* COMMENT: Binder spine: CTV 48 x 48 MicroCOM II, project 910251, photographed 2013|46
+
+055  AX       V     C        00:00:11:03 00:00:11:03 01:10:00:02 01:10:00:02
+055  AX       V     D    120 00:00:00:00 00:00:11:03 01:10:00:02 01:10:11:05
+* FROM CLIP NAME: 054-ead5d022dda43953.mp4
+* TO CLIP NAME: 055-a7a36bb7d0bff9d4.mp4
+* COMMENT: Img_1293-2015-04-29
+
+056  AX       V     C        00:00:11:03 00:00:11:03 01:10:11:05 01:10:11:05
+056  AX       V     D    120 00:00:00:00 00:00:11:02 01:10:11:05 01:10:22:07
+* FROM CLIP NAME: 055-a7a36bb7d0bff9d4.mp4
+* TO CLIP NAME: 056-e4fadd6373119a24.mp4
+* COMMENT: Img_2049-2013-04-08
+
+057  AX       V     C        00:00:11:02 00:00:11:02 01:10:22:07 01:10:22:07
+057  AX       V     D    120 00:00:00:00 00:00:07:00 01:10:22:07 01:10:29:07
+* FROM CLIP NAME: 056-e4fadd6373119a24.mp4
+* TO CLIP NAME: 057-a44fa174ef0e3f44.mp4
+* COMMENT: Back at Ward-Beck
+
+058  AX       V     C        00:00:07:00 00:00:07:00 01:10:29:07 01:10:29:07
+058  AX       V     D    120 00:00:00:00 00:00:08:00 01:10:29:07 01:10:37:07
+* FROM CLIP NAME: 057-a44fa174ef0e3f44.mp4
+* TO CLIP NAME: 058-aaef4afca9cdf0e2.mp4
+* COMMENT: 2014-06-27-18.41.15-1024x764
+
+059  AX       V     C        00:00:08:00 00:00:08:00 01:10:37:07 01:10:37:07
+059  AX       V     D    120 00:00:00:00 00:00:08:00 01:10:37:07 01:10:45:07
+* FROM CLIP NAME: 058-aaef4afca9cdf0e2.mp4
+* TO CLIP NAME: 059-afab2270a936bfe7.mp4
+* COMMENT: Img_2050-2013-04-08
+
+060  AX       V     C        00:00:08:00 00:00:08:00 01:10:45:07 01:10:45:07
+060  AX       V     D    120 00:00:00:00 00:00:15:03 01:10:45:07 01:11:00:10
+* FROM CLIP NAME: 059-afab2270a936bfe7.mp4
+* TO CLIP NAME: 060-2e48df829276dfc2.mp4
+* COMMENT: Drawings under the lamp, 2014|47
+
+061  AX       V     C        00:00:15:03 00:00:15:03 01:11:00:10 01:11:00:10
+061  AX       V     D    120 00:00:00:00 00:00:15:21 01:11:00:10 01:11:16:01
+* FROM CLIP NAME: 060-2e48df829276dfc2.mp4
+* TO CLIP NAME: 061-d853439bef596653.mp4
+* COMMENT: 'WBS Lobby V3.0' distribution rack, drawn by APK, 2014|47
+
+062  AX       V     C        00:00:15:21 00:00:15:21 01:11:16:01 01:11:16:01
+062  AX       V     D    120 00:00:00:00 00:00:13:18 01:11:16:01 01:11:29:19
+* FROM CLIP NAME: 061-d853439bef596653.mp4
+* TO CLIP NAME: 062-35b4f6f161ee2fc2.mp4
+* COMMENT: Keeping them working
+
+063  AX       V     C        00:00:13:18 00:00:13:18 01:11:29:19 01:11:29:19
+063  AX       V     D    120 00:00:00:00 00:00:13:18 01:11:29:19 01:11:43:07
+* FROM CLIP NAME: 062-35b4f6f161ee2fc2.mp4
+* TO CLIP NAME: 063-b133fd9b1701670c.mp4
+* COMMENT: 4-110 schematic with the board on top
+
+064  AX       V     C        00:00:13:18 00:00:13:18 01:11:43:07 01:11:43:07
+064  AX       V     D    120 00:00:00:00 00:00:13:18 01:11:43:07 01:11:56:25
+* FROM CLIP NAME: 063-b133fd9b1701670c.mp4
+* TO CLIP NAME: 064-77c6c3d8edb7f4f0.mp4
+* COMMENT: A console's restoration, line by line
+
+065  AX       V     C        00:00:13:18 00:00:13:18 01:11:56:25 01:11:56:25
+065  AX       V     D    120 00:00:00:00 00:00:13:18 01:11:56:25 01:12:10:13
+* FROM CLIP NAME: 064-77c6c3d8edb7f4f0.mp4
+* TO CLIP NAME: 065-791df2ba3a6d0d5d.mp4
+* COMMENT: 4-110 pre-amp HP filter schematic, drawn by DM, 1974|7
+
+066  AX       V     C        00:00:13:18 00:00:13:18 01:12:10:13 01:12:10:13
+066  AX       V     D    120 00:00:00:00 00:00:07:00 01:12:10:13 01:12:17:13
+* FROM CLIP NAME: 065-791df2ba3a6d0d5d.mp4
+* TO CLIP NAME: 066-22c37b8372afd008.mp4
+* COMMENT: Scanning days
+
+067  AX       V     C        00:00:07:00 00:00:07:00 01:12:17:13 01:12:17:13
+067  AX       V     D    120 00:00:00:00 00:00:14:02 01:12:17:13 01:12:31:15
+* FROM CLIP NAME: 066-22c37b8372afd008.mp4
+* TO CLIP NAME: 067-595203a919d8f231.mp4
+* COMMENT: Old NAB photo, captured 2017|50
+
+068  AX       V     C        00:00:14:02 00:00:14:02 01:12:31:15 01:12:31:15
+068  AX       V     D    120 00:00:00:00 00:00:12:09 01:12:31:15 01:12:43:24
+* FROM CLIP NAME: 067-595203a919d8f231.mp4
+* TO CLIP NAME: 068-bff3a0b7c961cffd.mp4
+* COMMENT: RTO racks: 'supported by the Ward Beck Systems Preservation Society', 2021|54
+
+069  AX       V     C        00:00:12:09 00:00:12:09 01:12:43:24 01:12:43:24
+069  AX       V     D    120 00:00:00:00 00:00:12:10 01:12:43:24 01:12:56:04
+* FROM CLIP NAME: 068-bff3a0b7c961cffd.mp4
+* TO CLIP NAME: 069-4a1c23b6036c5e05.mp4
+* COMMENT: M121 remote gain amplifier, scanned 2022|55
+
+070  AX       V     C        00:00:12:10 00:00:12:10 01:12:56:04 01:12:56:04
+070  AX       V     D    120 00:00:00:00 00:00:12:09 01:12:56:04 01:13:08:13
+* FROM CLIP NAME: 069-4a1c23b6036c5e05.mp4
+* TO CLIP NAME: 070-2052e9e3e7d94d22.mp4
+* COMMENT: 71050 · 20170522_122029_021 · 1971|4
+
+071  AX       V     C        00:00:12:09 00:00:12:09 01:13:08:13 01:13:08:13
+071  AX       V     D    120 00:00:00:00 00:00:10:22 01:13:08:13 01:13:19:05
+* FROM CLIP NAME: 070-2052e9e3e7d94d22.mp4
+* TO CLIP NAME: 071-256ba0797e0fd267.mp4
+* COMMENT: Sorting it all
+
+072  AX       V     C        00:00:10:22 00:00:10:22 01:13:19:05 01:13:19:05
+072  AX       V     D    120 00:00:00:00 00:00:12:00 01:13:19:05 01:13:31:05
+* FROM CLIP NAME: 071-256ba0797e0fd267.mp4
+* TO CLIP NAME: 072-b54fcd9249870b23.mp4
+* COMMENT: Extended range VU schematic, drawn by GEB, 1973|6: one of the traced drawings
+
+073  AX       V     C        00:00:12:00 00:00:12:00 01:13:31:05 01:13:31:05
+073  AX       V     D    120 00:00:00:00 00:00:09:14 01:13:31:05 01:13:40:19
+* FROM CLIP NAME: 072-b54fcd9249870b23.mp4
+* TO CLIP NAME: 073-ca0c8740cbfc9ce7.mp4
+* COMMENT: A 2021|54 scan, read and filed
+
+074  AX       V     C        00:00:09:14 00:00:09:14 01:13:40:19 01:13:40:19
+074  AX       V     D    120 00:00:00:00 00:00:12:00 01:13:40:19 01:13:52:19
+* FROM CLIP NAME: 073-ca0c8740cbfc9ce7.mp4
+* TO CLIP NAME: 074-39eba5e10bed1610.mp4
+* COMMENT: 181-02-001 · Series Pre Amplifier Schematic · 1973|6
+
+075  AX       V     C        00:00:12:00 00:00:12:00 01:13:52:19 01:13:52:19
+075  AX       V     D    120 00:00:00:00 00:00:09:15 01:13:52:19 01:14:02:04
+* FROM CLIP NAME: 074-39eba5e10bed1610.mp4
+* TO CLIP NAME: 075-0a3e2a107b584e8a.mp4
+* COMMENT: 495-02-001 · Stereo Monitor Module Schematic · 1972|5
+
+076  AX       V     C        00:00:09:15 00:00:09:15 01:14:02:04 01:14:02:04
+076  AX       V     D    120 00:00:00:00 00:00:12:00 01:14:02:04 01:14:14:04
+* FROM CLIP NAME: 075-0a3e2a107b584e8a.mp4
+* TO CLIP NAME: 076-778915c272b2a657.mp4
+* COMMENT: 712-02-104 · Test Fixture Schematic Note Binding Pest Terminals Used
+
+077  AX       V     C        00:00:12:00 00:00:12:00 01:14:14:04 01:14:14:04
+077  AX       V     D    120 00:00:00:00 00:00:10:06 01:14:14:04 01:14:24:10
+* FROM CLIP NAME: 076-778915c272b2a657.mp4
+* TO CLIP NAME: 077-1bf83370c0800e8f.mp4
+* COMMENT: The people on the drawings
+
+078  AX       V     C        00:00:10:06 00:00:10:06 01:14:24:10 01:14:24:10
+078  AX       V     D    120 00:00:00:00 00:00:13:04 01:14:24:10 01:14:37:14
+* FROM CLIP NAME: 077-1bf83370c0800e8f.mp4
+* TO CLIP NAME: 078-7b5508134c05e86d.mp4
+* COMMENT: 8-109A output amplifier: drawn by GEB, engineer MRW, 1978|11
+
+079  AX       V     C        00:00:13:04 00:00:13:04 01:14:37:14 01:14:37:14
+079  AX       V     D    120 00:00:00:00 00:00:13:03 01:14:37:14 01:14:50:17
+* FROM CLIP NAME: 078-7b5508134c05e86d.mp4
+* TO CLIP NAME: 079-e65820ba12f83726.mp4
+* COMMENT: 60-1 input transformer, drawn by R. Beck, 1967|0
+
+080  AX       V     C        00:00:13:03 00:00:13:03 01:14:50:17 01:14:50:17
+080  AX       V     D    120 00:00:00:00 00:00:13:03 01:14:50:17 01:15:03:20
+* FROM CLIP NAME: 079-e65820ba12f83726.mp4
+* TO CLIP NAME: 080-78d0bf1297fdf3d0.mp4
+* COMMENT: 70-2 · Output Transformer Type 70-2 · Drn R Beck · Iss 2 · 1967|0
+
+081  AX       V     C        00:00:13:03 00:00:13:03 01:15:03:20 01:15:03:20
+081  AX       V     D    120 00:00:00:00 00:00:12:00 01:15:03:20 01:15:15:20
+* FROM CLIP NAME: 080-78d0bf1297fdf3d0.mp4
+* TO CLIP NAME: 081-be4129a7cfae5984.mp4
+* COMMENT: TTC dispatch jackfield, drawn and engineered by Wai Keung Wong (WKW), 1995|28
+
+082  AX       V     C        00:00:12:00 00:00:12:00 01:15:15:20 01:15:15:20
+082  AX       V     D    120 00:00:00:00 00:00:11:01 01:15:15:20 01:15:26:21
+* FROM CLIP NAME: 081-be4129a7cfae5984.mp4
+* TO CLIP NAME: 082-3f9f94ad1afdb63a.mp4
+* COMMENT: 8-109-02-006 · 8-109E Booster Amplifier Schematic · drawn by Gerry E. Bell · engineered by MRW · Iss 1 · 1978|11
+
+083  AX       V     C        00:00:11:01 00:00:11:01 01:15:26:21 01:15:26:21
+083  AX       V     D    120 00:00:00:00 00:00:10:26 01:15:26:21 01:15:37:17
+* FROM CLIP NAME: 082-3f9f94ad1afdb63a.mp4
+* TO CLIP NAME: 083-8f2ff78309d7e40a.mp4
+* COMMENT: Close: do you have one?
+
+084  AX       V     C        00:00:10:26 00:00:10:26 01:15:37:17 01:15:37:17
+084  AX       V     D    120 00:00:00:00 00:00:10:25 01:15:37:17 01:15:48:12
+* FROM CLIP NAME: 083-8f2ff78309d7e40a.mp4
+* TO CLIP NAME: 084-42e3f53e0f5a6305.mp4
+* COMMENT: 'Communications in the digital world'
+
+085  AX       V     C        00:00:10:25 00:00:10:25 01:15:48:12 01:15:48:12
+085  AX       V     D    120 00:00:00:00 00:00:10:26 01:15:48:12 01:15:59:08
+* FROM CLIP NAME: 084-42e3f53e0f5a6305.mp4
+* TO CLIP NAME: 085-9d36c79061233202.mp4
+* COMMENT: Still working: WILMA's monitor section
+
+086  AX       V     C        00:00:10:26 00:00:10:26 01:15:59:08 01:15:59:08
+086  AX       V     D    120 00:00:00:00 00:00:10:26 01:15:59:08 01:16:10:04
+* FROM CLIP NAME: 085-9d36c79061233202.mp4
+* TO CLIP NAME: 086-60c3385d840ec329.mp4
+* COMMENT: Wilma · Aux and main summing
+
+087  AX       V     C        00:00:10:26 00:00:10:26 01:16:10:04 01:16:10:04
+087  AX       V     D    120 00:00:00:00 00:00:10:25 01:16:10:04 01:16:20:29
+* FROM CLIP NAME: 086-60c3385d840ec329.mp4
+* TO CLIP NAME: 087-ebd2bc266e25851c.mp4
+* COMMENT: Wilma · monitor routing
+
+088  AX       V     C        00:00:10:25 00:00:10:25 01:16:20:29 01:16:20:29
+088  AX       V     D    120 00:00:00:00 00:00:10:26 01:16:20:29 01:16:31:25
+* FROM CLIP NAME: 087-ebd2bc266e25851c.mp4
+* TO CLIP NAME: 088-b4b41826664b1054.mp4
+* COMMENT: P1010006_80 copy
+
+089  AX       V     C        00:00:10:26 00:00:10:26 01:16:31:25 01:16:31:25
+089  AX       V     D    120 00:00:00:00 00:00:10:26 01:16:31:25 01:16:42:21
+* FROM CLIP NAME: 088-b4b41826664b1054.mp4
+* TO CLIP NAME: 089-155f9dd946ffc065.mp4
+* COMMENT: Anthony Peter Kuzub
+
+090  AX       A     C        00:00:00:00 00:16:42:21 01:00:00:00 01:16:42:21
+* FROM CLIP NAME: voice.wav

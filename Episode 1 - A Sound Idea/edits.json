@@ -1,0 +1,934 @@
+{
+ "beats": {},
+ "shots": {
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg": {
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.319,
+     0.339,
+     1.532
+    ],
+    [
+     1,
+     0.433,
+     0.641,
+     1.468
+    ]
+   ]
+  },
+  "card:The bench": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     4.774
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg": {
+   "hold": 20,
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.727
+    ],
+    [
+     0.35,
+     0.359,
+     0.681,
+     2.025
+    ],
+    [
+     1,
+     0.601,
+     0.542,
+     1.466
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.833,
+     0.777,
+     2.691
+    ],
+    [
+     0.35,
+     0.587,
+     0.634,
+     0.964
+    ],
+    [
+     1,
+     0.454,
+     0.151,
+     2.447
+    ]
+   ]
+  },
+  "card:What do you do when it isn't in the catalogue?": {
+   "keys": [
+    [
+     0,
+     0.356,
+     0.718,
+     3.404
+    ],
+    [
+     1,
+     0.548,
+     0.456,
+     0.938
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg": {
+   "keys": [
+    [
+     0,
+     0.464,
+     0.303,
+     0.896
+    ],
+    [
+     0.18,
+     0.468,
+     0.3,
+     0.896
+    ],
+    [
+     1,
+     0.457,
+     0.798,
+     0.572
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/PRESS/1971 - AD - broadcaster 1971 - 003.jpg": {
+   "keys": [
+    [
+     0,
+     0.624,
+     0.154,
+     1.093
+    ],
+    [
+     0.18,
+     0.624,
+     0.154,
+     1.093
+    ],
+    [
+     1,
+     0.387,
+     0.081,
+     1.033
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.508,
+     0.161,
+     0.918
+    ],
+    [
+     0.18,
+     0.512,
+     0.28,
+     0.918
+    ],
+    [
+     1,
+     0.487,
+     0.852,
+     0.651
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg": {
+   "keys": [
+    [
+     0,
+     0.572,
+     0.626,
+     1
+    ],
+    [
+     1,
+     0.508,
+     0.456,
+     1
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.431,
+     0.427,
+     0.807,
+     -2.6
+    ],
+    [
+     0.18,
+     0.423,
+     0.338,
+     1.072,
+     5.8
+    ],
+    [
+     1,
+     0.455,
+     1.232,
+     0.763,
+     -0.1
+    ]
+   ]
+  },
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3291.jpg": {
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.411,
+     0.361,
+     1.667
+    ],
+    [
+     1,
+     0.288,
+     0.503,
+     1.331
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/PRESS/1971 - AD - broadcaster 1971 - can con.jpg": {
+   "drop": true
+  },
+  "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg": {
+   "keys": [
+    [
+     0,
+     0.49,
+     0.129,
+     0.942
+    ],
+    [
+     0.18,
+     0.494,
+     0.17,
+     1
+    ],
+    [
+     1,
+     0.591,
+     0.209,
+     1
+    ]
+   ]
+  },
+  "card:The first desks": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     4.342,
+     92.2
+    ],
+    [
+     1,
+     0.627,
+     0.353,
+     5.714,
+     87.4
+    ]
+   ],
+   "turn": 180
+  },
+  "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg": {
+   "keys": [
+    [
+     0,
+     0.651,
+     0.4,
+     0.728,
+     -89.9
+    ],
+    [
+     1,
+     0.887,
+     0.275,
+     1,
+     -95.7
+    ]
+   ]
+  },
+  "card:The 100 series: the frame everything sits in": {
+   "keys": [
+    [
+     0,
+     0.64,
+     0.226,
+     5.256
+    ],
+    [
+     1,
+     0.684,
+     0.201,
+     5.714
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - MF6.jpg": {
+   "keys": [
+    [
+     0,
+     0.481,
+     0.554,
+     0.925
+    ],
+    [
+     1,
+     0.534,
+     0.177,
+     0.861
+    ]
+   ]
+  },
+  "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg": {
+   "keys": [
+    [
+     0,
+     0.381,
+     0.691,
+     1.6
+    ],
+    [
+     0.5,
+     0.469,
+     0.429,
+     1.608
+    ],
+    [
+     1,
+     0.589,
+     0.158,
+     1
+    ]
+   ]
+  },
+  "Modules/FILTERS/M402A/1968 - M402A - P6.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.484,
+     0.48,
+     0.34
+    ],
+    [
+     1,
+     0.578,
+     0.877,
+     0.352
+    ]
+   ]
+  },
+  "Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a equalizer 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1
+    ],
+    [
+     1,
+     -0.11,
+     0.862,
+     1
+    ]
+   ]
+  },
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg": {
+   "keys": [
+    [
+     0,
+     0.7,
+     0.66,
+     1.5
+    ],
+    [
+     0.45,
+     0.378,
+     0.341,
+     1.532
+    ],
+    [
+     1,
+     0.512,
+     0.185,
+     1.468
+    ]
+   ]
+  },
+  "card:Inside the M406B": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.419,
+     0.589,
+     3.123
+    ]
+   ]
+  },
+  "Modules/DYNAMICS/M406B/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png": {
+   "keys": [
+    [
+     0,
+     0.448,
+     0.387,
+     1.5
+    ],
+    [
+     0.45,
+     0.507,
+     0.561,
+     1.525
+    ],
+    [
+     1,
+     0.235,
+     0.263,
+     5.903
+    ]
+   ]
+  },
+  "Modules/DYNAMICS/M406B/1969 - M406B - P6.jpg": {
+   "keys": [
+    [
+     0,
+     0.406,
+     0.851,
+     1.6
+    ],
+    [
+     0.5,
+     0.441,
+     0.549,
+     1.608
+    ],
+    [
+     1,
+     0.391,
+     0.207,
+     1.368
+    ]
+   ]
+  },
+  "Modules/DYNAMICS/M406B/1969 - M406B - P7.jpg": {
+   "keys": [
+    [
+     0,
+     0.789,
+     0.464,
+     0.1
+    ],
+    [
+     0.5,
+     0.484,
+     0.341,
+     0.34
+    ],
+    [
+     1,
+     0.549,
+     0.749,
+     0.352
+    ]
+   ]
+  },
+  "Modules/DYNAMICS/M406B/1969 - M406B - wbsps - module - m406b comp - front.jpg": {
+   "keys": [
+    [
+     0,
+     0.621,
+     0.88,
+     0.305
+    ],
+    [
+     0.5,
+     0.314,
+     1.303,
+     1.608
+    ],
+    [
+     1,
+     0.721,
+     0.701,
+     1.368
+    ]
+   ]
+  },
+  "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg": {
+   "keys": [
+    [
+     0,
+     0.555,
+     0.629,
+     1.5
+    ],
+    [
+     0.45,
+     0.319,
+     0.339,
+     7.716
+    ],
+    [
+     1,
+     0.487,
+     0.509,
+     1.468
+    ]
+   ]
+  },
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3296.jpg": {
+   "keys": [
+    [
+     0,
+     0.778,
+     0.531,
+     1
+    ],
+    [
+     1,
+     0.707,
+     0.392,
+     1
+    ]
+   ]
+  },
+  "card:The 600 series: amplifiers for the whole plant": {
+   "keys": [
+    [
+     0,
+     0.342,
+     1.644,
+     2.044,
+     0.8
+    ],
+    [
+     1,
+     0.52,
+     0.194,
+     2.256
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/19xx - AD - wbsps - ad - 600 series.jpg": {
+   "keys": [
+    [
+     0,
+     1.864,
+     1.208,
+     0.069
+    ],
+    [
+     0.5,
+     0.484,
+     0.48,
+     0.34
+    ],
+    [
+     1,
+     0.486,
+     0.482,
+     0.352
+    ]
+   ]
+  },
+  "card:A Sound Idea": {
+   "keys": [
+    [
+     0,
+     0.608,
+     0.489,
+     1.375,
+     -78.9
+    ],
+    [
+     1,
+     0.766,
+     0.578,
+     5.358,
+     -91.1
+    ]
+   ]
+  },
+  "card:CCBE, 1960": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.543,
+     0.386,
+     4.671
+    ]
+   ]
+  },
+  "card:Two men in a garage": {
+   "keys": [
+    [
+     0,
+     0.554,
+     0.368,
+     1.201
+    ],
+    [
+     1,
+     0.37,
+     0.779,
+     5.714
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 002.jpg": {
+   "keys": [
+    [
+     0.004,
+     0.458,
+     0.374,
+     1.115
+    ],
+    [
+     0.18,
+     0.707,
+     0.293,
+     1.901
+    ],
+    [
+     1,
+     0.388,
+     0.519,
+     0.372
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/PRESS/1967 - AD - broadcaster 1971 - 001.jpg": {
+   "keys": [
+    [
+     0,
+     0.162,
+     0.809,
+     1.24
+    ],
+    [
+     0.18,
+     0.378,
+     0.796,
+     1.24
+    ],
+    [
+     1,
+     0.489,
+     0.315,
+     0.998
+    ]
+   ]
+  },
+  "ADVERTISEMENTS/PRESS/1971 - AD - broadcaster 1971 - Cover.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.555,
+     0.515,
+     1.43
+    ],
+    [
+     1,
+     0.475,
+     0.878,
+     1.28
+    ]
+   ]
+  },
+  "card:Inside the M402A": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714
+    ],
+    [
+     1,
+     0.548,
+     0.404,
+     1.192
+    ]
+   ]
+  },
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3295.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     2.826
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.036
+    ],
+    [
+     1,
+     0.529,
+     0.476,
+     0.383
+    ]
+   ]
+  },
+  "card:Inside the M600": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     2.973
+    ],
+    [
+     1,
+     0.357,
+     0.272,
+     3.057
+    ]
+   ]
+  },
+  "Modules/AMPLIFIERS/M600/1970 - M600 - P005 - 3-1.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.636
+    ],
+    [
+     0.5,
+     0.484,
+     0.48,
+     0.34
+    ],
+    [
+     1,
+     0.486,
+     0.736,
+     0.352
+    ]
+   ]
+  },
+  "Modules/POWER/M648/1970 - M648 - IMG_0899.jpg": {
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     2.137
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.032
+    ],
+    [
+     1,
+     0.263,
+     0.912,
+     2.136
+    ]
+   ]
+  },
+  "card:The technology: their own iron, and solid-state switching": {
+   "keys": [
+    [
+     0,
+     0.804,
+     0.814,
+     1.241
+    ],
+    [
+     1,
+     0.202,
+     0.173,
+     2.667
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png": {
+   "keys": [
+    [
+     0,
+     0.537,
+     0.553,
+     1.358
+    ],
+    [
+     1,
+     0.217,
+     0.282,
+     6.978
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1967 - 80-2 - POWER TRANSFORMER TYPE 80-2 - DRN R BECK - ISS 1.png": {
+   "keys": [
+    [
+     0,
+     0.402,
+     0.406,
+     1
+    ],
+    [
+     1,
+     0.523,
+     0.537,
+     1
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png": {
+   "keys": [
+    [
+     0,
+     0.555,
+     0.398,
+     6.22
+    ],
+    [
+     0.45,
+     0.566,
+     0.576,
+     1.549
+    ],
+    [
+     1,
+     0.223,
+     0.249,
+     8.855
+    ]
+   ]
+  },
+  "PHOTOS/Drawings/1967 - 70-2 - OUTPUT TRANSFORMER TYPE 70-2 - DRN R BECK - ISS 2.png": {
+   "keys": [
+    [
+     0,
+     0.266,
+     0.601,
+     1.15
+    ],
+    [
+     1,
+     0.569,
+     0.42,
+     1.15
+    ]
+   ]
+  },
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg": {
+   "src": "Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg"
+  }
+ },
+ "order": {},
+ "add": [
+  {
+   "beat": "The clients",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_017.jpg",
+   "caption": "Ward-Beck ad: console and distribution for ABC Chicago"
+  },
+  {
+   "beat": "The first desks",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_019.jpg",
+   "caption": "Ward-Beck ad: \"The New Choice\", the M1024 TV production console"
+  },
+  {
+   "beat": "The proposal: CHCH-TV, 9 November 1972",
+   "src": "ADVERTISEMENTS/wbsps - promo - brochure 004 - 73065/1973 - AD - wbsps - promo - brochure 004 - 002.jpg",
+   "caption": "Brochure: model 73065, City TV Edmonton · 1973|6"
+  },
+  {
+   "beat": "On the move",
+   "src": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
+   "caption": "Ward-Beck ad: \"Portables are going places\", M1002 and M1203"
+  },
+  {
+   "beat": "On the move",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
+   "caption": "The Ward-Beck booth on the show floor"
+  }
+ ],
+ "recent": [
+  "triple:Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg | Modules/FILTERS/M402A/wbsps - module - m402a eq - 002.jpg | Modules/FILTERS/M402A/wbsps - promo - m402a eq - 002.jpg",
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
+  "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg",
+  "ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg",
+  "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 001.jpg",
+  "ADVERTISEMENTS/PRESS/1967 - AD - broadcaster 1971 - 001.jpg",
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
+  "card:CCBE, 1960",
+  "card:A Sound Idea",
+  "ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg",
+  "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg"
+ ]
+}

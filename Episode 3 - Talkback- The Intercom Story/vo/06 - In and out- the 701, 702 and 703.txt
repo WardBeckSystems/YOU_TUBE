@@ -1,0 +1,1 @@
+Every station in the system needs a way in and a way out. The M701 is the input preamplifier, the M702 the output amplifier, and the M703 does both, with one drawing that shows how all three are strapped. In the archive the M703 has 139 files. It shows up everywhere, from the Glenn Gould Studio to job 920002.

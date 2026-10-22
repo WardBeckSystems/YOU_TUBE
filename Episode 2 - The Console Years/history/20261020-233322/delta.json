@@ -1,0 +1,146 @@
+{
+ "duration": [
+  982.2,
+  969.767
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "card:Intercoms go digital: microCOM",
+   "n": 66,
+   "label": "Intercoms go digital: microCOM",
+   "fields": {
+    "dur": [
+     12.3,
+     9.07
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - microcom.jpg",
+   "n": 67,
+   "label": "microCOM ad",
+   "fields": {
+    "dur": [
+     12.27,
+     9.07
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/Models/M1204B/1988 - M1204B - wbsps - console - m1204b.jpg",
+   "n": 93,
+   "label": "WBS M1204B console (TVO, job 880651)",
+   "fields": {
+    "dur": [
+     14.23,
+     11.3
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 94,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     16.13,
+     13.07
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [
+  {
+   "n": 13,
+   "title": "Intercoms go digital: microCOM",
+   "was": "Alongside the consoles, Ward-Beck had been building intercom since its first CBC job, and in 1981 the intercom got a microprocessor: microCOM. That story gets its own episode, the next one.",
+   "now": "Alongside the consoles, Ward-Beck had been building intercom since its first CBC job, and in 1981 the intercom got a microprocessor: microCOM."
+  },
+  {
+   "n": 17,
+   "title": "Close: TVO and the end of the eighties",
+   "was": "Job 880651, TVOntario's M1204B, uses the familiar M450, M451, M461 and M462 cards. Fifteen years of module families, still sitting side by side in one frame. Next episode: radio, and the Renaissance.",
+   "now": "Job 880651, TVOntario's M1204B, uses the familiar M450, M451, M461 and M462 cards. Fifteen years of module families, still sitting side by side in one frame."
+  }
+ ],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "id": "broll:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-1.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-2.jpg",
+    "label": "M522",
+    "fields": {
+     "dur": [
+      28.567,
+      22.133
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMPUTERS/M526/19xx - M526 - IMG_3209.jpg | Modules/COMPUTERS/M526/19xx - M526 - IMG_3210.jpg | Modules/COMPUTERS/M526/19xx - M526 - IMG_3211.jpg",
+    "label": "M526",
+    "fields": {
+     "start": [
+      703.033,
+      696.6
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMPUTERS/M526/19xx - M526 - IMG_3212.jpg | Modules/COMPUTERS/M526/19xx - M526 - IMG_3213.jpg | Modules/COMPUTERS/M526/19xx - M526 - IMG_3216.jpg | Modules/COMPUTERS/M526/19xx - M526 - IMG_3217.jpg",
+    "label": "M526",
+    "fields": {
+     "start": [
+      748.733,
+      742.3
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMPUTERS/M5200/1985 - M5200 - 14-094-06-001 - CONTROLLER ASSEMBLY COMPONENT LAYOUT.jpg | Modules/COMPUTERS/M5200/1985 - M5200 - 14-095-02-001 - INTERFACE ASSEMBLY SCHEMATIC.jpg",
+    "label": "M5200",
+    "fields": {
+     "start": [
+      756.733,
+      750.3
+     ]
+    }
+   },
+   {
+    "id": "broll:Modules/COMPUTERS/M5200/1985 - M5200 - 14-096-06-001 - ASSEMBLY COMPONENT LAYOUT.jpg | Modules/COMPUTERS/M5200/1985 - M5200 - B 14-095-06-001 - SA14-095 - INTERFACE ASSEMBLY - COMPONENT LAYOUT.jpg | Modules/COMPUTERS/M5200/1985 - M5200 - B 14-096-02-001 - SA14-096 - DISPLAY ASSEMBLY - SCHEMATIC (2).jpg | Modules/COMPUTERS/M5200/1985 - M5200 - B 5200-02-001 - M5200 - CONTROLLER MODULE - SCHEMATIC.jpg",
+    "label": "M5200",
+    "fields": {
+     "start": [
+      812.167,
+      805.733
+     ]
+    }
+   },
+   {
+    "id": "broll:Consoles/Models/M1204/1988 - M1204 - $(KGrHqZHJ!wFBtR+el75BRbjZtu2+!~~60_57.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 001.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 002.jpg",
+    "label": "M1204",
+    "fields": {
+     "start": [
+      862.167,
+      855.733
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "16:22.2 → 16:09.8; 0 added, 0 removed, 4 changed, 0 moved, 2 chapters rewritten, V2 6 changes",
+ "at": "2026-10-20 23:33:22",
+ "stamp": "20261020-233322"
+}

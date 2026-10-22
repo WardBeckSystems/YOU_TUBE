@@ -1,0 +1,64 @@
+{
+ "_about": "The style guide for the series: one place for the settings every episode shares. The build (tools/build_series.py, tools/video.py) and the editor read it. An episode can override any part in its episode.py, e.g. STYLE = {\"mix\": {\"schematic\": 30}}. Times are seconds.",
+
+ "series": {
+  "title": "Unmistakably Ward-Beck",
+  "subtitle": "Episodes on Ward-Beck Systems, the clients who asked, and the modules they built",
+  "video_prefix": "The Ward-Beck Systems Story",
+  "author": "Anthony Peter Kuzub",
+  "sites": "WBSps.ca · WBSps.Kuzub.com"
+ },
+
+ "pace": {
+  "_about": "shot: the average picture's length; min_shot: no picture shorter; card: a title card at least; dissolve: one shot into the next; fade: from and to black at the episode's ends; lead: a chapter's pictures before its voice starts; tail: after its voice ends; words_per_minute: the voice, to plan before it is recorded; target_minutes: an episode's length",
+  "shot": 11,
+  "min_shot": 8.0,
+  "card": 7.0,
+  "dissolve": 4.0,
+  "fade": 3.0,
+  "lead": 1.5,
+  "tail": 5.0,
+  "words_per_minute": 105,
+  "target_minutes": 17.5
+ },
+
+ "camera": {
+  "_about": "pan_rate: the most of the page the camera crosses in a second; zoom_rate: the most zoom it changes in a second; max_span: no move travels further than this part of the page; people_rate: pulling out from people or a printed photo; zoom_max, zoom_min: how close it goes, and how far out past the picture's edge",
+  "pan_rate": 0.03,
+  "zoom_rate": 0.04,
+  "max_span": 0.5,
+  "people_rate": 0.15,
+  "zoom_max": 3.0,
+  "zoom_min": 0.4
+ },
+
+ "mix": {
+  "_about": "The share of each kind of picture the build pulls in from the archive (relative weights). photo: consoles, rooms and people; product: module and product photos; schematic: schematics; drawing: the other drawings (layouts, front panels, outlines, wiring); page: ads, brochures and manual pages. The pictures each beat names in its script come first, whatever their kind.",
+  "photo": 30,
+  "product": 30,
+  "schematic": 15,
+  "drawing": 10,
+  "page": 15
+ },
+
+ "look": {
+  "_about": "Colours as #rrggbb. card_darken: how much a title card's picture is darkened (percent). caption_size: the caption's type size on a 1920x1080 frame.",
+  "paper": "#f3efe4",
+  "ink": "#1c1c1c",
+  "accent": "#b0412e",
+  "panel_ground": "#141311",
+  "font": "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
+  "title_size": 150,
+  "caption_size": 26,
+  "card_darken": 38
+ },
+
+ "voice": {
+  "_about": "Piper voices in tools/.tts/voices: the narrator, and the reader for «quoted documents». length_scale: how drawn out the words are (1 is Piper's own pace; the tone stays the same); sentence_silence: seconds between sentences",
+  "narrator": "en_GB-cori-high",
+  "reader": "en_US-ryan-high",
+  "length_scale": 1.4,
+  "sentence_silence": 1.2
+ }
+}

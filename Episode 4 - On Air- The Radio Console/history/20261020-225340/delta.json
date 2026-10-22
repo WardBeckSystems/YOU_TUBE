@@ -1,0 +1,1735 @@
+{
+ "duration": [
+  620.133,
+  941.067
+ ],
+ "added": [
+  {
+   "id": "triple:Consoles/1990-1999/940444 - WBZ/1994 - 940444 - Binder spine - WBZ BOSTON - CONTROL ROOM RENAISSANCE MKI NEWS AIR STUDIO (01).jpg | Consoles/1990-1999/940376 - CKWX Radio/1994 - 940376 - Binder spine - CKWX VANCOUVER - RENAISSANCE MKII STEREO AUDIO CONSOLE (01).jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "triple",
+   "label": "940376 - CKWX Radio · 940444 - WBZ",
+   "start": 107.267
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 002.jpg | ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 005.jpg",
+   "n": 20,
+   "beat": 3,
+   "kind": "triple",
+   "label": "brochure - renaissence console",
+   "start": 194.467
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 1400-4-009.jpg",
+   "n": 32,
+   "beat": 5,
+   "kind": "pic",
+   "label": "900438 · 1400-4-009 · 1990|23",
+   "start": 313.367
+  },
+  {
+   "id": "xfade:Modules/LOGIC/M202/1979 - M202 - 202-06-001 - LOGIC LATCH MODULE CKO RUUL COMPONENT LAYOUT.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3519.jpg",
+   "n": 37,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M202: from the drawing to the module",
+   "start": 364.9
+  },
+  {
+   "id": "triple:Modules/LOGIC/M202/1979 - M202 - IMG_3521.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3523.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3525.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3526.jpg",
+   "n": 41,
+   "beat": 6,
+   "kind": "triple",
+   "label": "M202",
+   "start": 403.9
+  },
+  {
+   "id": "triple:Modules/LOGIC/M202/1979 - M202 - IMG_3528.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3529.jpg",
+   "n": 42,
+   "beat": 6,
+   "kind": "triple",
+   "label": "M202",
+   "start": 414.9
+  },
+  {
+   "id": "Consoles/1990-1999/940444 - WBZ/1994 - 940444 - DOC - Scan_20210323 (2).jpg",
+   "n": 47,
+   "beat": 7,
+   "kind": "pic",
+   "label": "940444 · Scan_20210323 (2) · 1994|27",
+   "start": 457.167
+  },
+  {
+   "id": "Consoles/1990-1999/940444 - WBZ/1994 - 940444 - DOC - 940444-03-004 - CARD TUBS NOTE REVOVE ALL BURRS AND SHARP.jpg",
+   "n": 49,
+   "beat": 7,
+   "kind": "pic",
+   "label": "940444 · 940444-03-004 · Card Tubs Note Revove All Burrs And Sharp · 1994|27",
+   "start": 477.167
+  },
+  {
+   "id": "triple:Products/METERING/MP2/19xx - MP2 - (PPM) Front.jpg | Products/METERING/MP2/19xx - MP2 - (VU) Front.jpg | Products/METERING/MP2/19xx - MP2 - 001.jpg | Products/METERING/MP2/19xx - MP2 - 002.jpg",
+   "n": 53,
+   "beat": 8,
+   "kind": "triple",
+   "label": "MP2",
+   "start": 522.067
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M8200/1993 - M8200 - 8200-02-001 - BYP ZOK RANGE.jpg | Modules/AMPLIFIERS/M8200/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg",
+   "n": 58,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "M8200: from the drawing to the module",
+   "start": 585.667
+  },
+  {
+   "id": "Modules/UNSORTED/M908/1993 - M908 - DOC - Scan_20210323.jpg",
+   "n": 73,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M908 · Scan_20210323 · 1993|26",
+   "start": 747.633
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg | ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg",
+   "n": 75,
+   "beat": 13,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 772.767
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg",
+   "n": 76,
+   "beat": 13,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 783.767
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_09.jpg",
+   "n": 80,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8205 · 2013-03-14 11_21_09 · 1995|28",
+   "start": 864.933
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_11.jpg",
+   "n": 81,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8205 · 2013-03-14 11_21_11 · 1995|28",
+   "start": 872.933
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_48.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_50.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_55.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_04.jpg",
+   "n": 82,
+   "beat": 14,
+   "kind": "triple",
+   "label": "M8205",
+   "start": 880.933
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8206/19xx - M8206 - Matrixing Audio Distribution Amplifier 003.jpg",
+   "n": 84,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8206 · Matrixing Audio Distribution Amplifier 003",
+   "start": 902.933
+  }
+ ],
+ "removed": [
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 002.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "pic",
+   "label": "Renaissance console 002"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 490-06-025 - STEREO INPUT MODULE COMPONENT LAYOUT.jpg",
+   "n": 7,
+   "beat": 2,
+   "kind": "pic",
+   "label": "900438 · 490-06-025 · Stereo Input Module Component Layout · 1990|23"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-01-001 - UODUILZ VOCULE RADIO CONSOLE AUDIQ FUNCTIONAL OUTPITC CUTPMTC.jpg",
+   "n": 8,
+   "beat": 2,
+   "kind": "pic",
+   "label": "900438 · 900438-01-001 · Uoduilz Vocule Radio Console Audiq Functional Outpitc C"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg",
+   "n": 15,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Renaisance · 14-295-06-001 · Opto-Isolator Assembly Component Layout · 1994|27"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-003 - INPUT CHANNELS 6 TO 14 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 16,
+   "beat": 3,
+   "kind": "pic",
+   "label": "900438-02-003 · Input Channels 6 To 14 Schematic · Drn Geb · Eng Geb · Iss 1 · 1"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 906-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg",
+   "n": 17,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Renaisance · 906-02-001 · Control Room Monitor Module Schematic · 1994|27"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - MIOSNW CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg",
+   "n": 25,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Renaisance · 940238-02-070 · Miosnw Control Room Monitor Module Schematic (2) · "
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg+",
+   "n": 27,
+   "beat": 4,
+   "kind": "pic",
+   "label": "14-295 opto-isolator assembly: the external mute"
+  },
+  {
+   "id": "Modules/MONITORING/M495/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg+",
+   "n": 34,
+   "beat": 5,
+   "kind": "pic",
+   "label": "M495 functional diagram: mute control and mute assign"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-04-003 - MIOINW STEREO LINE INPUT MODULE LAYOUT.jpg",
+   "n": 42,
+   "beat": 5,
+   "kind": "pic",
+   "label": "Renaisance · 940238-04-003 · Mioinw Stereo Line Input Module Layout · 1994|27"
+  },
+  {
+   "id": "xfade:Modules/LOGIC/M202/1979 - M202 - 202-02-001 - FTTVLA LOGIC LATCH MODULE SCHEMATIC.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3518.jpg",
+   "n": 45,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M202: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/LOGIC/M202/1979 - M202 - IMG_3519.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3525.jpg",
+   "n": 49,
+   "beat": 6,
+   "kind": "triple",
+   "label": "M202"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-04-004 - MIOSNW CONTROL ROOM MONITOR MODULE LAYOUT (2).jpg",
+   "n": 51,
+   "beat": 6,
+   "kind": "pic",
+   "label": "Renaisance · 940238-04-004 · Miosnw Control Room Monitor Module Layout (2) · 199"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-011 - CUE CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 54,
+   "beat": 6,
+   "kind": "pic",
+   "label": "900438-02-011 · Cue Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23"
+  },
+  {
+   "id": "Consoles/1990-1999/940444 - WBZ/1994 - 940444-01-001 - WBZ NEWS AIR STUDIO RENAISSANCE MK I FUNCTIONAL - DRN PAS - ENG SM - ISS 1.jpg+",
+   "n": 58,
+   "beat": 7,
+   "kind": "pic",
+   "label": "WBZ news air studio, Renaissance MK I functional"
+  },
+  {
+   "id": "Consoles/1990-1999/940444 - WBZ/1994 - 940444 - Binder spine - WBZ BOSTON - CONTROL ROOM RENAISSANCE MKI NEWS AIR STUDIO (01).jpg",
+   "n": 59,
+   "beat": 7,
+   "kind": "pic",
+   "label": "940444 · Binder spine · Wbz Boston · Control Room Renaissance Mki News Air Studi"
+  },
+  {
+   "id": "triple:Products/METERING/MP1/1992 - MP1 - (VU) Front.jpg | Products/METERING/MP2/19xx - MP2 - (PPM) Front.jpg",
+   "n": 63,
+   "beat": 8,
+   "kind": "triple",
+   "label": "MP1 · MP2"
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M8200/19xx - 8200-02-001 - MICROPHONE PREAMPLIFIER SCHEMATIC - ISS 2.jpg | Modules/AMPLIFIERS/M8200/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg",
+   "n": 66,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M8200: from the drawing to the module"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-023 - CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg",
+   "n": 72,
+   "beat": 10,
+   "kind": "pic",
+   "label": "Renaisance · 940444-02-023 · Control Room Monitor Module Schematic (2) · 1994|27"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-012 - METER PANEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 73,
+   "beat": 10,
+   "kind": "pic",
+   "label": "900438-02-012 · Meter Panel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-013 - OSCILLATOR SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 75,
+   "beat": 10,
+   "kind": "pic",
+   "label": "900438-02-013 · Oscillator Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-06-302 - STUDIO MONITOR MODULE COMPONENT LAYOUT.jpg",
+   "n": 76,
+   "beat": 10,
+   "kind": "pic",
+   "label": "Renaisance · 940444-06-302 · Studio Monitor Module Component Layout · 1994|27"
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-014 - INSERTION SWITCHER SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 77,
+   "beat": 10,
+   "kind": "pic",
+   "label": "900438-02-014 · Insertion Switcher Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|"
+  },
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 001.jpg+",
+   "n": 80,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Renaissance brochure cover"
+  },
+  {
+   "id": "Consoles/1990-1999/960296 - CBC REGINA/1996 - 960296-01-001 - CBC REGINA CENTRAL ELECTRONICS FUNCTIONAL - DRN DRG - ISS 1.jpg",
+   "n": 88,
+   "beat": 13,
+   "kind": "pic",
+   "label": "960296-01-001 · Cbc Regina Central Electronics Functional · Drn Drg · Iss 1 · 19"
+  },
+  {
+   "id": "Consoles/1990-1999/930420 - CBC FREDERICTON/1993 - 930420-01-002 - CBC FREDERICTON INTERCOM INTERFACE FACILITY FUNCTIONAL - DRN MGB - ENG GEB - ISS 5.jpg",
+   "n": 89,
+   "beat": 13,
+   "kind": "pic",
+   "label": "930420-01-002 · Cbc Fredericton Intercom Interface Facility Functional · Drn Mgb"
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - communications in the digital world.jpg",
+   "n": 90,
+   "beat": 13,
+   "kind": "pic",
+   "label": "'Communications in the digital world'"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg+",
+   "n": 93,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8200 transformerless preamp: 'the first of its kind'"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8205/1986 - 8205-03-003 - HEATSINK USED ON 14-147 & 14-148 PCB (M8205 & M8206 DA) - DRN J - ISS 1.png",
+   "n": 94,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8205 · 8205-03-003 · Heatsink Used On 14-147 & 14-148 Pcb (M8205 & M8206 Da) · "
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8205/1987 - 8205-03-005 - INSULATING WAFER (USED ON PCB 14-147 & 14-148) - DRN GEB - ENG GEB MAY - ISS 1.png",
+   "n": 95,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8205 · 8205-03-005 · Insulating Wafer (Used On Pcb 14-147 & 14-148) · Drn Geb ·"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8206/19xx - M8206 - Matrixing Audio Distribution Amplifier 001.jpg",
+   "n": 98,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8206 · Matrixing Audio Distribution Amplifier 001"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8206/19xx - M8206 - Matrixing Audio Distribution Amplifier 002.jpg",
+   "n": 99,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M8206 · Matrixing Audio Distribution Amplifier 002"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:On Air: The Radio Console",
+   "n": 1,
+   "label": "On Air: The Radio Console",
+   "fields": {
+    "dur": [
+     4.83,
+     10.63
+    ]
+   }
+  },
+  {
+   "id": "card:'Stands alone'",
+   "n": 2,
+   "label": "'Stands alone'",
+   "fields": {
+    "dur": [
+     4.83,
+     10.63
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
+   "n": 3,
+   "label": "'Stands alone' Renaissance-era ad",
+   "fields": {
+    "move": [
+     "push",
+     "yours"
+    ],
+    "dur": [
+     4.83,
+     10.63
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:A radio console is an intercom that mutes to a bus",
+   "n": 4,
+   "label": "A radio console is an intercom that mutes to a bus",
+   "fields": {
+    "dur": [
+     4.83,
+     8.4
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-01-002 - TIMER RESET OFF TALLY SELECTOR COM.jpg",
+   "n": 5,
+   "label": "Timer reset, tally selector",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-001 - INPUT CHANNELS 1 TO 3 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 6,
+   "label": "900438-02-001 · Input Channels 1 To 3 Schematic · drawn by Gerry E. Bell · engin",
+   "fields": {
+    "move": [
+     "reveal",
+     "yours"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "caption": [
+     "900438-02-001 · Input Channels 1 To 3 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-001 · Input Channels 1 To 3 Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-002 - INPUT CHANNELS 4 AND 5 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 7,
+   "label": "900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engi",
+   "fields": {
+    "move": [
+     "pan_r",
+     "yours"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "caption": [
+     "900438-02-002 · Input Channels 4 And 5 Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-01-001 - CHIN RADIO R1400 RADIO CONSOLE AUDIO FUNCTIONAL - DRN GEB - ENG GEB - ISS 2.jpg",
+   "n": 8,
+   "label": "CHIN Radio R1400 audio functional, Gerry E. Bell, 1990",
+   "fields": {
+    "move": [
+     "dive_b",
+     "yours"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-01-002 - CHIN RADIO R1400 RADIO CONSOLE DC FUNCTIONAL - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 9,
+   "label": "CHIN Radio R1400 DC functional: tally, timer, mute",
+   "fields": {
+    "move": [
+     "lift",
+     "settle_out"
+    ],
+    "dur": [
+     6.0,
+     8.0
+    ],
+    "keys": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/R2K/1994 - R2K - ConsoleManual2.pdf",
+   "n": 10,
+   "label": "R2K console manual: 'generates timer reset and mute control'",
+   "fields": {
+    "move": [
+     "push",
+     "yours"
+    ],
+    "dur": [
+     5.0,
+     10.17
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:One Button, Four Jobs",
+   "n": 11,
+   "label": "One Button, Four Jobs",
+   "fields": {
+    "dur": [
+     6.3,
+     12.8
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg",
+   "n": 13,
+   "label": "Renaisance · 940238-02-070 · Control Room Monitor Module Schematic (2) · 1994|27",
+   "fields": {
+    "move": [
+     "dive_b",
+     "sweep"
+    ],
+    "dur": [
+     6.3,
+     12.8
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-004 - STEREO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 14,
+   "label": "900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engin",
+   "fields": {
+    "move": [
+     "sweep",
+     "yours"
+    ],
+    "dur": [
+     6.3,
+     12.8
+    ],
+    "caption": [
+     "900438-02-004 · Stereo Output Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-080 - METER-MIX MINUS MODULE SCHEMATIC.jpg",
+   "n": 15,
+   "label": "Renaisance · 940238-02-080 · Meter-Mix Minus Module Schematic · 1994|27",
+   "fields": {
+    "beat": [
+     5,
+     3
+    ],
+    "move": [
+     "reveal_b",
+     "settle_up"
+    ],
+    "dur": [
+     4.0,
+     12.8
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940444 - WBZ/1994 - 940444-01-001 - WBZ NEWS AIR STUDIO RENAISSANCE MK I FUNCTIONAL - DRN PAS - ENG SM - ISS 1.jpg",
+   "n": 16,
+   "label": "WBZ news air studio, Renaissance Mark One functional",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940376 - CKWX Radio/1994 - 940376-01-001 - CKWX RADIO RENAISSANCE MK II FUNCTIONAL - DRN SM - ENG SM - ISS 2.jpg",
+   "n": 17,
+   "label": "CKWX Radio, Renaissance Mark Two functional",
+   "fields": {
+    "move": [
+     "lift",
+     "settle_out"
+    ],
+    "dur": [
+     6.0,
+     8.0
+    ],
+    "keys": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg",
+   "n": 18,
+   "label": "Renaissance opto-isolator assembly schematic, part of the console's control logi",
+   "fields": {
+    "move": [
+     "reveal",
+     "dive_b"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 001.jpg",
+   "n": 19,
+   "label": "Renaissance console brochure",
+   "fields": {
+    "move": [
+     "push",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The mute bus",
+   "n": 21,
+   "label": "The mute bus",
+   "fields": {
+    "dur": [
+     6.57,
+     11.23
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 8905-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg",
+   "n": 22,
+   "label": "Control room monitor module",
+   "fields": {
+    "move": [
+     "sweep",
+     "sweep_up"
+    ],
+    "dur": [
+     6.57,
+     11.2
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg",
+   "n": 23,
+   "label": "WBZ studio monitor module",
+   "fields": {
+    "dur": [
+     6.57,
+     11.23
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-268-02-001 - METERILLUMINA TION ASSEMBLY SCHEMATIC.jpg",
+   "n": 24,
+   "label": "Renaisance · 14-268-02-001 · Meterillumina Tion Assembly Schematic · 1994|27",
+   "fields": {
+    "move": [
+     "pan_r",
+     "sweep_up"
+    ],
+    "dur": [
+     6.53,
+     11.23
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/MONITORING/M495/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg",
+   "n": 25,
+   "label": "M495 stereo monitor module, 1978",
+   "fields": {
+    "dur": [
+     6.57,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the M495",
+   "n": 26,
+   "label": "Inside the M495",
+   "fields": {
+    "dur": [
+     4.03,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-007 - MONITOR SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 27,
+   "label": "900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry",
+   "fields": {
+    "move": [
+     "reveal",
+     "settle_in"
+    ],
+    "dur": [
+     6.87,
+     8.0
+    ],
+    "caption": [
+     "900438-02-007 · Monitor Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/MONITORING/M495/1975 - M495 - P003 - 2-1.jpg",
+   "n": 28,
+   "label": "The manual's circuit description page",
+   "fields": {
+    "move": [
+     "push",
+     "scroll"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/MONITORING/M495/1980 - 495-02-001 - STEREO MONITOR MODULE SCHEMATIC - DRN MRW - ENG MRW - ISS 3.jpg",
+   "n": 29,
+   "label": "M495 schematic, issue 3",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/MONITORING/M495/1975 - M495 - Stereo Monitor Module.jpg",
+   "n": 30,
+   "label": "The M495 stereo monitor module",
+   "fields": {
+    "move": [
+     "dive_b",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-005 - MONO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 31,
+   "label": "900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · enginee",
+   "fields": {
+    "beat": [
+     3,
+     5
+    ],
+    "move": [
+     "pan_r",
+     "sweep_up"
+    ],
+    "dur": [
+     6.33,
+     8.0
+    ],
+    "caption": [
+     "900438-02-005 · Mono Output Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-080 - MIOINW METER-MIX-MINUS MODULE SCHEMATIC.jpg",
+   "n": 33,
+   "label": "Renaisance · 940238-02-080 · Mioinw Meter-Mix-Minus Module Schematic · 1994|27",
+   "fields": {
+    "move": [
+     "sweep",
+     "dive_b"
+    ],
+    "dur": [
+     8.23,
+     10.6
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-006 - AUXILIARY CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 34,
+   "label": "900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineere",
+   "fields": {
+    "move": [
+     "sweep_up",
+     "reveal"
+    ],
+    "dur": [
+     4.0,
+     14.33
+    ],
+    "caption": [
+     "900438-02-006 · Auxiliary Channel Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the M202",
+   "n": 35,
+   "label": "Inside the M202",
+   "fields": {
+    "dur": [
+     6.9,
+     10.6
+    ]
+   }
+  },
+  {
+   "id": "Modules/LOGIC/M202/1979 - M202 - P002 - 1-1.jpg",
+   "n": 36,
+   "label": "M202 circuit description, page one: interlocking push-button logic",
+   "fields": {
+    "move": [
+     "push",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/LOGIC/M202/1979 - M202 - P003 - 1-2.jpg",
+   "n": 38,
+   "label": "Page two: outputs 'for control or tally purposes'",
+   "fields": {
+    "dur": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/LOGIC/M202/1979 - M202 - 202-02-001 - FTTVLA LOGIC LATCH MODULE SCHEMATIC.jpg",
+   "n": 39,
+   "label": "M202 logic latch schematic",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/LOGIC/M202/1979 - M202 - IMG_3518.jpg",
+   "n": 40,
+   "label": "Photo of an M202 module",
+   "fields": {
+    "move": [
+     "dive_b",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-008 - MONITOR SELECTOR SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 43,
+   "label": "900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered",
+   "fields": {
+    "beat": [
+     5,
+     6
+    ],
+    "move": [
+     "dive_b",
+     "pan_l"
+    ],
+    "dur": [
+     4.03,
+     8.0
+    ],
+    "caption": [
+     "900438-02-008 · Monitor Selector Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE SCHEMATIC.jpg",
+   "n": 44,
+   "label": "Renaisance · 940444-02-022 · Studio Monitor Module Schematic · 1994|27",
+   "fields": {
+    "move": [
+     "reveal",
+     "dive"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Turrets: the intercom comes into the studio",
+   "n": 45,
+   "label": "Turrets: the intercom comes into the studio",
+   "fields": {
+    "dur": [
+     7.63,
+     7.27
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/R2K/1994 - R2K - Guest Turret.pdf",
+   "n": 46,
+   "label": "R2K guest turret",
+   "fields": {
+    "dur": [
+     7.63,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "n": 48,
+   "label": "WBZ host turret front panel, 1994",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "card:The R-series",
+   "n": 50,
+   "label": "The R-series",
+   "fields": {
+    "dur": [
+     7.27,
+     10.97
+    ]
+   }
+  },
+  {
+   "id": "Consoles/Models/R1400/19xx - 1400-04-003 - RADIO CONSOLE DESK CUTOUT DETAIL - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 51,
+   "label": "R1400 radio console desk cut-out, drawn by Gerry E. Bell",
+   "fields": {
+    "move": [
+     "dive",
+     "settle_up"
+    ],
+    "dur": [
+     8.73,
+     12.87
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "xfade:Products/METERING/MP1/19xx - 8100-02-001 - TO MP4 PPM VU METER PANEL SCHEMATIC - ISS 2.jpg | Products/METERING/MP1/1992 - MP1 - (PPM) Front.jpg",
+   "n": 52,
+   "label": "MP1: from the drawing to the module",
+   "fields": {
+    "dur": [
+     8.77,
+     12.87
+    ]
+   }
+  },
+  {
+   "id": "card:The 8200 series",
+   "n": 54,
+   "label": "The 8200 series",
+   "fields": {
+    "dur": [
+     9.3,
+     13.53
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "n": 55,
+   "label": "M8200 brochure, 1989",
+   "fields": {
+    "dur": [
+     6.0,
+     22.17
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the M8200",
+   "n": 56,
+   "label": "Inside the M8200",
+   "fields": {
+    "dur": [
+     4.47,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1993 - M8200 - P005 - 3-1.jpg",
+   "n": 57,
+   "label": "M8200 circuit description, page one",
+   "fields": {
+    "move": [
+     "push",
+     "settle_out"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1993 - M8200 - P006 - 3-2.jpg",
+   "n": 59,
+   "label": "Circuit description, page two: the remote sensitivity control amplifier",
+   "fields": {
+    "move": [
+     "scroll",
+     "push"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/19xx - 8200-02-001 - MICROPHONE PREAMPLIFIER SCHEMATIC - ISS 2.jpg",
+   "n": 60,
+   "label": "M8200 schematic, issue 2",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1994 - M8200 - DOC - 94031-01-001 - SMITCHED SWTCHED OUTPUT IB-COUGH OFF SMTCHED SWITCHED OUTPUT.jpg",
+   "n": 61,
+   "label": "Centennial College drawing: M8200 with talkback and cough-off outputs",
+   "fields": {
+    "move": [
+     "lift",
+     "reveal"
+    ],
+    "dur": [
+     6.0,
+     8.0
+    ],
+    "keys": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-009 - LINE SELECTORS SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 62,
+   "label": "900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered b",
+   "fields": {
+    "beat": [
+     6,
+     10
+    ],
+    "move": [
+     "reveal",
+     "pan_r"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "caption": [
+     "900438-02-009 · Line Selectors Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-010 - TALKBACK SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 63,
+   "label": "900438-02-010 · Talkback Schematic · drawn by Gerry E. Bell · engineered by Gerr",
+   "fields": {
+    "beat": [
+     6,
+     10
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "caption": [
+     "900438-02-010 · Talkback Schematic · Drn Geb · Eng Geb · Iss 1 · 1990|23",
+     "900438-02-010 · Talkback Schematic · drawn by Gerry E. Bell · engineered by Gerry E. Bell · Iss 1 · 1990|23"
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-200 - LINE INPUT MODULE SCHEMATIC.jpg",
+   "n": 64,
+   "label": "Renaisance · 940444-02-200 · Line Input Module Schematic · 1994|27",
+   "fields": {
+    "move": [
+     "dive",
+     "settle_out"
+    ],
+    "dur": [
+     4.07,
+     17.13
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:1994: R2K and Renaissance",
+   "n": 65,
+   "label": "1994: R2K and Renaissance",
+   "fields": {
+    "dur": [
+     4.93,
+     7.37
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 2.png",
+   "n": 66,
+   "label": "WBS renaisance console · Picture 2 · 1994|27",
+   "fields": {
+    "dur": [
+     4.93,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 003.jpg",
+   "n": 67,
+   "label": "Renaissance MK I, MK II, MK III",
+   "fields": {
+    "dur": [
+     6.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 004.jpg",
+   "n": 68,
+   "label": "'So, why choose Renaissance?'",
+   "fields": {
+    "move": [
+     "figure",
+     "scroll"
+    ],
+    "dur": [
+     6.0,
+     8.0
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 4.png",
+   "n": 69,
+   "label": "Renaissance modules, R badge",
+   "fields": {
+    "move": [
+     "console_in",
+     "settle"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 1.png",
+   "n": 70,
+   "label": "WBS renaisance console · Picture 1 · 1994|27",
+   "fields": {
+    "dur": [
+     9.7,
+     15.47
+    ]
+   }
+  },
+  {
+   "id": "card:The 900-series cards",
+   "n": 71,
+   "label": "The 900-series cards",
+   "fields": {
+    "dur": [
+     10.6,
+     14.87
+    ]
+   }
+  },
+  {
+   "id": "Modules/UNSORTED/M924/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+   "n": 72,
+   "label": "M924B power supply front panel",
+   "fields": {
+    "move": [
+     "sweep",
+     "settle_up"
+    ],
+    "dur": [
+     22.77,
+     16.13
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The CBC, coast to coast to coast",
+   "n": 74,
+   "label": "The CBC, coast to coast to coast",
+   "fields": {
+    "dur": [
+     3.5,
+     9.0
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png",
+   "n": 77,
+   "label": "Minicom ad",
+   "fields": {
+    "move": [
+     "scroll",
+     "push"
+    ],
+    "dur": [
+     11.6,
+     15.1
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:The technology: losing the transformer",
+   "n": 78,
+   "label": "The technology: losing the transformer",
+   "fields": {
+    "dur": [
+     6.93,
+     44.07
+    ]
+   }
+  },
+  {
+   "id": "triple:Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_34.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_37.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_45.jpg",
+   "n": 79,
+   "label": "M8205",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M8206/19xx - M8206 - Matrixing Audio Distribution Amplifier 002.jpg | Modules/AMPLIFIERS/M8206/19xx - M8206 - Matrixing Audio Distribution Amplifier 001.jpg",
+   "n": 83,
+   "label": "M8206: from the drawing to the module",
+   "fields": {
+    "dur": [
+     5.5,
+     11.0
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 7.png",
+   "n": 85,
+   "label": "Renaissance card",
+   "fields": {
+    "move": [
+     "console_in",
+     "settle_in"
+    ],
+    "dur": [
+     4.0,
+     8.0
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Close: MK III",
+   "n": 86,
+   "label": "Close: MK III",
+   "fields": {
+    "dur": [
+     4.73,
+     7.13
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 006.jpg",
+   "n": 87,
+   "label": "Renaissance brochure",
+   "fields": {
+    "dur": [
+     4.07,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 88,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     4.03,
+     7.0
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-002 - INPUT CHANNELS 4 AND 5 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engi",
+   "was": 9,
+   "now": 7
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-01-001 - CHIN RADIO R1400 RADIO CONSOLE AUDIO FUNCTIONAL - DRN GEB - ENG GEB - ISS 2.jpg",
+   "label": "CHIN Radio R1400 audio functional, Gerry E. Bell, 1990",
+   "was": 7,
+   "now": 8
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - CONTROL ROOM MONITOR MODULE SCHEMATIC (2).jpg",
+   "label": "Renaisance · 940238-02-070 · Control Room Monitor Module Schematic (2) · 1994|27",
+   "was": 13,
+   "now": 12
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-004 - STEREO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engin",
+   "was": 12,
+   "now": 13
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-080 - METER-MIX MINUS MODULE SCHEMATIC.jpg",
+   "label": "Renaisance · 940238-02-080 · Meter-Mix Minus Module Schematic · 1994|27",
+   "was": 30,
+   "now": 14
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-007 - MONITOR SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry",
+   "was": 31,
+   "now": 25
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-005 - MONO OUTPUT CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · enginee",
+   "was": 14,
+   "now": 29
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-080 - MIOINW METER-MIX-MINUS MODULE SCHEMATIC.jpg",
+   "label": "Renaisance · 940238-02-080 · Mioinw Meter-Mix-Minus Module Schematic · 1994|27",
+   "was": 32,
+   "now": 30
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-006 - AUXILIARY CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineere",
+   "was": 29,
+   "now": 31
+  },
+  {
+   "id": "card:Inside the M202",
+   "label": "Inside the M202",
+   "was": 33,
+   "now": 32
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-008 - MONITOR SELECTOR SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered",
+   "was": 25,
+   "now": 37
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE SCHEMATIC.jpg",
+   "label": "Renaisance · 940444-02-022 · Studio Monitor Module Schematic · 1994|27",
+   "was": 40,
+   "now": 38
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-009 - LINE SELECTORS SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "label": "900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered b",
+   "was": 38,
+   "now": 52
+  }
+ ],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 003.jpg | Products/METERING/MP2/19xx - MP2 - 004.jpg | Products/METERING/MP2/19xx - MP2 - 005.jpg | Products/METERING/MP2/19xx - MP2 - 006.jpg",
+    "beat": 2,
+    "start": 31.9,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3533.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3534.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3537.jpg",
+    "beat": 2,
+    "start": 76.3,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 007.jpg | Products/METERING/MP2/19xx - MP2 - 008.jpg",
+    "beat": 3,
+    "start": 94.467,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 009.jpg | Products/METERING/MP2/19xx - MP2 - 010.jpg | Products/METERING/MP2/19xx - MP2 - Rear.jpg",
+    "beat": 3,
+    "start": 158.467,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8204/1993 - M8204 - file.jpg | Modules/AMPLIFIERS/M8204/M8204 - PXL_20201216_211548517.jpg",
+    "beat": 4,
+    "start": 205.467,
+    "label": "M8204"
+   },
+   {
+    "id": "broll:Products/PODS/POD1/1995 - POD1 - Front.jpg | Products/PODS/POD1/1995 - POD1 - Rear.jpg",
+    "beat": 5,
+    "start": 262.367,
+    "label": "POD1"
+   },
+   {
+    "id": "broll:Products/PODS/POD4/1995 - POD4 - Front.jpg | Products/PODS/POD4/1995 - POD4 - Rear.jpg",
+    "beat": 5,
+    "start": 305.367,
+    "label": "POD4"
+   },
+   {
+    "id": "broll:Products/PODS/POD5/1995 - POD5 - Front.jpg | Products/PODS/POD5/1995 - POD5 - Rear.jpg",
+    "beat": 6,
+    "start": 346.3,
+    "label": "POD5"
+   },
+   {
+    "id": "broll:Products/PODS/POD8/1995 - POD8 - Front.jpg | Products/PODS/POD8/1995 - POD8 - Rear.jpg",
+    "beat": 6,
+    "start": 395.9,
+    "label": "POD8"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8200/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.54.58 AM.png | Modules/AMPLIFIERS/M8201/19xx - M8201 - Announce Channel Control Module 001.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_19.jpg",
+    "beat": 7,
+    "start": 441.9,
+    "label": "M8200 · M8201 · M8205"
+   },
+   {
+    "id": "broll:Products/PODS/POD9/1995 - POD9 - Front.jpg | Products/PODS/POD9/1995 - POD9 - Rear.jpg",
+    "beat": 8,
+    "start": 485.367,
+    "label": "POD9"
+   },
+   {
+    "id": "broll:Products/PODS/POD2/1997 - POD2 - Front.jpg | Products/PODS/POD2/1997 - POD2 - Rear.jpg",
+    "beat": 9,
+    "start": 534.967,
+    "label": "POD2"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M495/1975 - 5-101-02-003 - 5-101B DUAL BOOSTER AMPLIFIER SCHEMATIC - DRN DM - ISS 2.jpg | Modules/MONITORING/M495/1972 - M495 - DOC - 495-02-001 - STEREO MONITOR MODULE SCHEMATIC.jpg | Modules/MONITORING/M495/1975 - M495 - 101-02-003 - ALL ICS LMGOI AND ALL DIODES.jpg | Modules/MONITORING/M495/1975 - M495 - 101-02-003 - XTERNAL CONNECTIDN.jpg",
+    "beat": 10,
+    "start": 570.667,
+    "label": "M495"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8200/1993 - M8200 - 8200-02-001 - INPU LOSS PAD LINKS.jpg | Modules/AMPLIFIERS/M8200/1993 - M8200 - 8200-06-001 - CSI NESISSN.jpg | Modules/AMPLIFIERS/M8200/1993 - M8200 - 8200-06-001 - INPUT LOSS PAD LINKS.jpg",
+    "beat": 10,
+    "start": 616.667,
+    "label": "M8200"
+   },
+   {
+    "id": "broll:Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-06-001 - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg | Consoles/1990-1999/Renaisance/1994 - Renaisance - 940238-02-070 - MIOSNW CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg",
+    "beat": 11,
+    "start": 657.8,
+    "label": "Renaisance"
+   },
+   {
+    "id": "broll:Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 490-06-025 - STEREO INPUT MODULE COMPONENT LAYOUT.jpg | Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-01-001 - UODUILZ VOCULE RADIO CONSOLE AUDIQ FUNCTIONAL OUTPITC CUTPMTC.jpg | Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-011 - CUE CHANNEL SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+    "beat": 11,
+    "start": 701.167,
+    "label": "900438 - CHIN Radio"
+   },
+   {
+    "id": "broll:Modules/UNSORTED/M924/19xx - 924-03-001 - M924A M924D POWER SUPPLY FRONT PANEL - DRN DRG - ISS 1.jpg | Modules/UNSORTED/M924/19xx - 924-03-003 - M924A POWER SUPPLY COVER - ISS 1.jpg | Modules/UNSORTED/M924/19xx - 924-03-004 - HEATSINK ANGLE - ISS 2.jpg | Modules/UNSORTED/M924/1994 - M924 - DOC - 940332-01-001 - TORPEY TIME CLOCK COMPLETE.jpg",
+    "beat": 12,
+    "start": 716.633,
+    "label": "M924"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg",
+    "beat": 13,
+    "start": 763.767,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8206/1995 - M8206 - DOC - Scan_20210323 (2).jpg | Modules/AMPLIFIERS/M8206/19xx - M8206 - DOC - 8206 brochure a.jpg | Modules/AMPLIFIERS/M8206/19xx - M8206 - DOC - 8206 brochure b.jpg | Modules/AMPLIFIERS/M8206/19xx - M8206 - DOC - 8212 brochure a.jpg",
+    "beat": 14,
+    "start": 809.867,
+    "label": "M8206"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/1986 - 8205-03-003 - HEATSINK USED ON 14-147 & 14-148 PCB (M8205 & M8206 DA) - DRN J - ISS 1.png | Modules/AMPLIFIERS/M8205/1987 - 8205-03-005 - INSULATING WAFER (USED ON PCB 14-147 & 14-148) - DRN GEB - ENG GEB MAY - ISS 1.png | Modules/AMPLIFIERS/M8205/1989 - 8205-03-004 - HANDLE P.C. BOARD PULLER USED ON D8212 FRAME - DRN J - ISS 2.png",
+    "beat": 14,
+    "start": 891.933,
+    "label": "M8205"
+   },
+   {
+    "id": "broll:Modules/MONITORING/M495/1975 - M495 - 101-02-003.jpg | Modules/MONITORING/M495/1975 - M495 - 461-03-015 - DUAL BOOSTER AMPLIFIER.jpg",
+    "beat": 15,
+    "start": 918.933,
+    "label": "M495"
+   }
+  ],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "10:20.1 → 15:41.1; 17 added, 32 removed, 71 changed, 13 moved, 0 chapters rewritten, V2 22 changes",
+ "at": "2026-10-20 22:53:40",
+ "stamp": "20261020-225340"
+}
