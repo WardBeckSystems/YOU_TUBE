@@ -30,13 +30,9 @@ sources/
 
 # Voice models and the TTS environment
 .tts/
-tools/.tts/
-tools/.models/
 *.onnx
 
 # Generated or local state
-tools/editor_data.js
-tools/.picture_looks.json
 *.log
 __pycache__/
 *.pyc

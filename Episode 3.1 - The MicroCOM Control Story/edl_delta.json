@@ -1,0 +1,426 @@
+{
+ "duration": [
+  675.833,
+  675.833
+ ],
+ "added": [
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 02 - Title and status panel (emulated).png",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "MicroCOM II Assignment Software, Release 3.2 · 1993|26",
+   "start": 14.0
+  },
+  {
+   "id": "xfade:Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg | Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "microCOM II: from the drawing to the module",
+   "start": 26.0
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "The 1988 menu: create or edit a file, then transfer it to the system",
+   "start": 45.4
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
+   "n": 7,
+   "beat": 2,
+   "kind": "pic",
+   "label": "WBS MicroCOM II racks, with the assignment computer",
+   "start": 60.333
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
+   "n": 9,
+   "beat": 3,
+   "kind": "pic",
+   "label": "From the PC to the crosspoint",
+   "start": 94.2
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 018.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Basic MicroCOM II control system, manual pp. 3-6, 3-7 · 1988|21",
+   "start": 108.633
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 016.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Central matrix: communications audio interconnect · 1988|21",
+   "start": 123.067
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 015.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "pic",
+   "label": "microCOM II · 015 · 1988|21",
+   "start": 137.5
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
+   "n": 14,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M7880 communications terminal, manual p. 2-2",
+   "start": 158.933
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 006.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Introduction: three pairs per terminal, refreshed twenty times a second",
+   "start": 170.933
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "pic",
+   "label": "microCOM II · 010 · 1988|21",
+   "start": 178.933
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 012.jpg",
+   "n": 17,
+   "beat": 4,
+   "kind": "pic",
+   "label": "microCOM II · 012 · 1988|21",
+   "start": 189.333
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
+   "n": 19,
+   "beat": 5,
+   "kind": "pic",
+   "label": "Define System: eight editors",
+   "start": 217.033
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 01 - New Configuration (emulated).png",
+   "n": 20,
+   "beat": 5,
+   "kind": "pic",
+   "label": "First run: a directory, a setup name, a size and a matrix ID",
+   "start": 234.833
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
+   "n": 22,
+   "beat": 6,
+   "kind": "pic",
+   "label": "The Matrix Index Table, with a small demonstration plant",
+   "start": 259.633
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 05 - Terminal type pick list (emulated).png",
+   "n": 23,
+   "beat": 6,
+   "kind": "pic",
+   "label": "F2: which panel is plugged into this bus",
+   "start": 277.467
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
+   "n": 25,
+   "beat": 7,
+   "kind": "pic",
+   "label": "The director's M7880: ten keys, programmed",
+   "start": 320.067
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
+   "n": 27,
+   "beat": 8,
+   "kind": "pic",
+   "label": "The plan on disk: four small files",
+   "start": 366.6
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
+   "n": 29,
+   "beat": 9,
+   "kind": "pic",
+   "label": "One block, one handshake",
+   "start": 411.533
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
+   "n": 30,
+   "beat": 9,
+   "kind": "pic",
+   "label": "Data Transfer: press Enter to upload",
+   "start": 431.533
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
+   "n": 32,
+   "beat": 10,
+   "kind": "pic",
+   "label": "The first block of an Index and Keypad upload, byte by byte",
+   "start": 478.867
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
+   "n": 34,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Three clocks: panels, frame, computer",
+   "start": 518.8
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
+   "n": 35,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Data Link Test: twelve hundred baud, N, 8, 1",
+   "start": 531.433
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
+   "n": 37,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Data Transfer: one upload per part of the plan",
+   "start": 575.733
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 017.jpg",
+   "n": 38,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Central matrix control, manual pp. 3-4, 3-5 · 1988|21",
+   "start": 590.567
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
+   "n": 40,
+   "beat": 13,
+   "kind": "pic",
+   "label": "The help file, MCOM.HLP",
+   "start": 621.967
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
+   "n": 41,
+   "beat": 13,
+   "kind": "pic",
+   "label": "MicroCOM II Assignment Software, Version 3.20",
+   "start": 638.5
+  }
+ ],
+ "removed": [
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 02 - Title and status panel (emulated).png",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "MicroCOM II Assignment Software, Release 3.2 · 1993|26"
+  },
+  {
+   "id": "xfade:2026/Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg | 2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "microCOM II: from the drawing to the module"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "The 1988 menu: create or edit a file, then transfer it to the system"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
+   "n": 7,
+   "beat": 2,
+   "kind": "pic",
+   "label": "WBS MicroCOM II racks, with the assignment computer"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
+   "n": 9,
+   "beat": 3,
+   "kind": "pic",
+   "label": "From the PC to the crosspoint"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 018.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Basic MicroCOM II control system, manual pp. 3-6, 3-7 · 1988|21"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 016.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Central matrix: communications audio interconnect · 1988|21"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 015.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "pic",
+   "label": "microCOM II · 015 · 1988|21"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
+   "n": 14,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M7880 communications terminal, manual p. 2-2"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 006.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Introduction: three pairs per terminal, refreshed twenty times a second"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "pic",
+   "label": "microCOM II · 010 · 1988|21"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 012.jpg",
+   "n": 17,
+   "beat": 4,
+   "kind": "pic",
+   "label": "microCOM II · 012 · 1988|21"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
+   "n": 19,
+   "beat": 5,
+   "kind": "pic",
+   "label": "Define System: eight editors"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 01 - New Configuration (emulated).png",
+   "n": 20,
+   "beat": 5,
+   "kind": "pic",
+   "label": "First run: a directory, a setup name, a size and a matrix ID"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
+   "n": 22,
+   "beat": 6,
+   "kind": "pic",
+   "label": "The Matrix Index Table, with a small demonstration plant"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 05 - Terminal type pick list (emulated).png",
+   "n": 23,
+   "beat": 6,
+   "kind": "pic",
+   "label": "F2: which panel is plugged into this bus"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
+   "n": 25,
+   "beat": 7,
+   "kind": "pic",
+   "label": "The director's M7880: ten keys, programmed"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
+   "n": 27,
+   "beat": 8,
+   "kind": "pic",
+   "label": "The plan on disk: four small files"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
+   "n": 29,
+   "beat": 9,
+   "kind": "pic",
+   "label": "One block, one handshake"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
+   "n": 30,
+   "beat": 9,
+   "kind": "pic",
+   "label": "Data Transfer: press Enter to upload"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
+   "n": 32,
+   "beat": 10,
+   "kind": "pic",
+   "label": "The first block of an Index and Keypad upload, byte by byte"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
+   "n": 34,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Three clocks: panels, frame, computer"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
+   "n": 35,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Data Link Test: twelve hundred baud, N, 8, 1"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
+   "n": 37,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Data Transfer: one upload per part of the plan"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1988 - microCOM II - 017.jpg",
+   "n": 38,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Central matrix control, manual pp. 3-4, 3-5 · 1988|21"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
+   "n": 40,
+   "beat": 13,
+   "kind": "pic",
+   "label": "The help file, MCOM.HLP"
+  },
+  {
+   "id": "2026/Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
+   "n": 41,
+   "beat": 13,
+   "kind": "pic",
+   "label": "MicroCOM II Assignment Software, Version 3.20"
+  }
+ ],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "11:15.8 → 11:15.8; 27 added, 27 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-10-23 07:54:45",
+ "stamp": "20261023-075445"
+}
