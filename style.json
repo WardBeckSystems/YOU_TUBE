@@ -6,7 +6,45 @@
   "subtitle": "Episodes on Ward-Beck Systems, the clients who asked, and the modules they built",
   "video_prefix": "The Ward-Beck Systems Story",
   "author": "Anthony Peter Kuzub",
-  "sites": "WBSps.ca · WBSps.Kuzub.com"
+  "sites": "WBSps.ca · WBSps.Kuzub.com",
+  "closing_sub": "{sites} · from the Ward-Beck Systems archive",
+  "footer": "Built by build_series.py from the Ward-Beck Systems archive · {sites}",
+  "overview_name": "Ward-Beck-Series"
+ },
+
+ "project": {
+  "_about": "How the series is named among the archive's paths. mount: the folder name episodes write before a series file (YOU_TUBE/Episode 1 - …); strip_prefixes: taken off a name first (names written while the series was reached through a link inside 2026/).",
+  "mount": "YOU_TUBE",
+  "strip_prefixes": ["2026/"]
+ },
+
+ "library": {
+  "_about": "The archive's own catalogues, as paths in it. drawings_db: the title-block database that says which files are drawings; people: the initials on the drawings.",
+  "drawings_db": "timelines/wbs_timeline.db",
+  "people": "timelines/people.json"
+ },
+
+ "heuristics": {
+  "_about": "How the archive's file names read; each replaces the editor's generic default (an _extra list adds to it). Regexes are Python's. year_epoch: years are written YYYY|n, n years since it. product_folders: the top folders of module and product photos. code_variant: a module code whose trailing letters are a variant. score: [regex on the upper-cased name, points] for how telling a pulled picture is. doc_name, drawn, drawing: documents and drawings by name (drawing: the camera moves of a drawing). not_photo_name, page_name: never a photo; a page (manual, brochure, price list). private: never in a cross-fade. code_folder: a folder named by a model code (its captions lead with it). console: wide subjects the camera starts wide on. generic_names_extra: words that make a name say nothing; caption_skip_extra: tokens a caption leaves out; not_names_extra, stop_caps_extra: never a name or a call sign to cut on; suggest_stop_extra: words the picture suggestions ignore.",
+  "year_epoch": 1967,
+  "product_folders": ["Modules", "Products"],
+  "code_variant": "^M\\d+[A-Z]+$",
+  "score": [[" - DRN |FUNCTIONAL|SCHEMATIC|FRONT PANEL|LAYOUT|OUTLINE", 3],
+            ["IMG_|PROMO|WBSPS - (MODULE|CONSOLE)|PICTURE|FRONT|PHOTO|WARD BECK SYSTEMS", 3],
+            ["PRICE LIST", -2], [" - DOC - ", -1], [" - P\\d+ - ", -1]],
+  "doc_name": "SCHEMATIC|FUNCTIONAL|FRONT PANEL|LAYOUT|OUTLINE|WIRING|DIAGRAM| - DRN | - DOC - |SPEC SHEET|INFORMATION SHEET|BROCHURE|MANUAL|OPTION FOR|\\b\\d{2,4}-0[1-9]-\\d{3}\\b",
+  "drawn": "LAYOUT|OUTLINE|FRONT PANEL|WIRING|DIAGRAM|FUNCTIONAL| - DRN |\\b\\d{2,4}-0[1-9]-\\d{3}\\b",
+  "drawing": "SCHEMATIC|FUNCTIONAL|LAYOUT|OUTLINE|WIRING|DIAGRAM|FRONT PANEL| - DRN |\\b\\d{2,4}-0[1-9]-\\d{3}\\b",
+  "not_photo_name": " - P\\d+[ .]|_small|^\\d+px-|PRICE|\\bTOC\\b|COVER",
+  "page_name": " - P\\d+[ .]|BROCHURE|MANUAL|PRICE|COVER",
+  "private": "(?i)wbsPS-NOT UPLOADED|\\.(eml|msg)$",
+  "code_folder": "^[A-Z]{1,3}\\d|^micro",
+  "console": "Consoles/|console|Renaissance|L3242|L2042|M1204|M2406|M2484|M1002|M1022|M1025|M1026|baby Beck|Green Giant|Ash and Wood",
+  "generic_names_extra": ["wbs", "wbsps"],
+  "caption_skip_extra": ["AD", "wbsps", "WBSPS"],
+  "not_names_extra": ["Ward", "Beck"],
+  "stop_caps_extra": ["WBS", "WBSPS"],
+  "suggest_stop_extra": ["wbsps", "wbs"]
  },
 
  "pace": {
