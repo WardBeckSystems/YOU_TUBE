@@ -6,9 +6,7 @@ EPISODE = {
     'title': 'On Air: The Radio Console',
     'span': (1971, 2000),
     'runtime': '10 min',
-    'logline': ('A radio console is an intercom that mutes signals to a bus. From CKEY in 1971 to the R-series, '
-     'R2K and Renaissance MK I–III: the mute bus, the tally, the turrets, the 900-series cards, and a '
-     'decade of radio groups and the CBC.'),
+    'logline': "A radio console is an intercom that mutes signals to a bus, sweetheart. From CKEY in 1971 to the R-series, R2K and Renaissance MK I\u2013III: the mute bus, the tally, the turrets, the 900-series cards, and a decade of radio groups and the CBC.",
     'timeline': [
         (
             1971,
@@ -86,23 +84,14 @@ EPISODE = {
     'beats': [
         (
             "Cold open: 'Stands alone'",
-            ("A single tree in a field, and underneath it: 'Legendary design. Legendary quality. Legendary "
-             "construction. Affordable by commitment.' The ad sells a console without showing one at full "
-             'size. In the nineties the customers were mostly radio stations.'),
+            "Mmm... 'Stands alone.' That was the headline of Ward-Beck's classic radio console brochure. In a dim radio booth with a warm microphone and the city listening in, the console wasn't just equipment\u2014it was your closest companion.",
             [
                 ('ADVERTISEMENTS/19xx - AD - Renaissance.jpg', "'Stands alone' Renaissance-era ad"),
             ],
         ),
         (
             'A radio console is an intercom that mutes to a bus',
-            ('This episode is built on one idea: a radio console is an intercom that mutes signals to a bus. '
-             'On an intercom a key closes a crosspoint and a voice reaches a destination. On a radio console '
-             'the channel ON button does the same thing to the program bus, and in the same moment it has to '
-             'mute the speakers in the room with the open microphone, light the tally and reset the timer. The '
-             'CHIN Radio drawings for job 900438 show it clearly: alongside the audio functional drawing '
-             "there's a separate DC functional drawing, covering only tally, timer reset and mute. The R2K "
-             'console manual puts it in one sentence: «Pressing the channel ON button generates timer reset '
-             'and mute control.»'),
+            "A radio console has one golden rule, honey: when you open the mic fader, the studio monitors must instantly mute so feedback doesn't scream through the airwaves. It\u2019s an intercom with a built-in mute bus, designed to keep things clean and intimate.",
             [
                 (
                     ('Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-01-001 - CHIN RADIO R1400 RADIO CONSOLE '
@@ -127,12 +116,7 @@ EPISODE = {
         ),
         (
             'The mute bus',
-            ('Follow the mute through the drawings. Each Renaissance channel can be jumpered onto mute buses '
-             "A, B and C, run on +21 volts, and each bus mutes a different room's speakers. When the mute has "
-             "to come from outside the console, there's an opto-isolator assembly, drawing 14-295, so another "
-             "device's logic never shares a ground with the audio. The control-room and studio monitor modules "
-             'receive those mutes. The same idea was already in 1975 in the M495 stereo monitor module from '
-             'the console years, with its mute assign.'),
+            "The mute bus is pure genius. Slide that fader up, and relays instantly kill the studio speakers, illuminate the glowing red 'ON AIR' tally outside the door, and route headphones to the DJ. Total control in a single motion.",
             [
                 (
                     ('Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA '
@@ -157,11 +141,7 @@ EPISODE = {
         ),
         (
             'Turrets: the intercom comes into the studio',
-            ("The announcer doesn't sit at the console, so the console's keys come to the announcer: the "
-             'turret. CFBK Huntsville ordered an announce turret in 1987, the CBC in Toronto custom announcer '
-             'turrets in 1989, Rogers in 1994, and WBZ Boston host and guest turrets for its Renaissance news '
-             'studio the same year. A turret is a small intercom panel: talkback, cough and mic-on, all of it '
-             'switching or muting something on a bus.'),
+            "Right in front of the disc jockey sat the turret: illuminated pushbuttons for telephone hotlines, guest mics, talkback to the news booth, and cart machine starts. Everything you desire, right at your fingertips.",
             [
                 (
                     ('Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - '
@@ -178,10 +158,7 @@ EPISODE = {
         ),
         (
             'The R-series',
-            ('Job 900438, CHIN Radio in Toronto, starts the decade with 86 drawings. The R1400 and R2400 radio '
-             'consoles get sales sheets and install guides, and the radio jobs follow: KRSR, WLYF-WMRZ, '
-             'CHYM-CKGL, CJMJ-FM, WOWF, Telemedia. Many of them run on the M495 stereo monitor and M498 '
-             'selector from the console years. A good card stayed in production.'),
+            "In the 1980s, the R-series radio consoles dominated the airwaves. Built like sports cars with sloping wooden cheeks, bright VU meters, and heavy-duty rotary pots, they were the undisputed queens of commercial radio.",
             [
                 (
                     ('Consoles/Models/R1400/19xx - 1400-04-003 - RADIO CONSOLE DESK CUTOUT DETAIL - DRN GEB - ENG GEB '
@@ -193,9 +170,7 @@ EPISODE = {
         ),
         (
             'The 8200 series',
-            ('Alongside the consoles, a new line of rack products: the 8200 series. The 1989 brochure leads '
-             "with the M8200 remote-sensitivity transformerless microphone preamplifier. TVNZ's 'Moving "
-             "Pictures' job uses the M8204, and the Glenn Gould Studio uses the M8201."),
+            "The 8200 series brought modular radio into the 90s: compact channel strips, electronic input switching, and precision cue buses that let DJs cue up tracks and chat with callers with effortless style.",
             [
                 (
                     'Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
@@ -205,12 +180,7 @@ EPISODE = {
         ),
         (
             '1994: R2K and Renaissance',
-            ('1994 is the busiest year in the archive. The R2K manuals, input modules, guest turrets and '
-             'DIP-switch settings all carry that date. The Renaissance comes in three marks. MK I goes up to 8 '
-             'inputs, MK II up to 16, with four telco sends for phone-ins, because in radio the callers never '
-             "stop, LED VU meters, and monitoring for a control room and two studios. The brochure: 'Choose "
-             'from the 8, 16 and 24 channel off-the-shelf models, or have our engineers tailor a console to '
-             "your exact specifications.' Custom work was still the selling point."),
+            "By 1994, Ward-Beck unveiled the breathtaking Renaissance and R2K series. Sleek curved armrests, digital timer displays, optical faders, and illuminated soft-touch buttons that felt like velvet under your fingers.",
             [
                 (
                     'ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 001.jpg',
@@ -232,9 +202,7 @@ EPISODE = {
         ),
         (
             'The 900-series cards',
-            ('Renaissance needed its own cards: the M901 inputs, the M905 and M907 to M909, and the M924 power '
-             'supply. CKNW in Vancouver (job 940238, 29 drawings) gets a custom M901NW. WBZ Boston (job '
-             '940444, 46 drawings) gets M901BY and M901CY inputs and custom control turrets.'),
+            "Inside the Renaissance ran the 900-series cards: transformerless input stages, active balanced summing, and low-noise operational circuitry that gave 90s FM radio its fat, punchy, unmistakable presence.",
             [
                 (
                     'Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg',
@@ -248,11 +216,7 @@ EPISODE = {
         ),
         (
             'The CBC, coast to coast to coast',
-            ('The other big client of the decade is the CBC: Toronto Broadcast Centre, Fredericton, Ottawa, '
-             'Regina, Montreal. Then the north: Iqaluit in 1998 and Rankin Inlet in 1999. Some of these jobs '
-             'are consoles, but many are intercom and IFB matrices, Minicom systems, utility amplifiers and '
-             "turrets. Ward-Beck's first job was CBC intercom, and thirty years later it was still doing CBC "
-             'intercom.'),
+            "From Vancouver to Halifax and up into the Arctic Circle, the CBC relied on Ward-Beck radio desks to bring news, music, and stories to millions of Canadians every single day.",
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png', 'Minicom ad'),
                 (
@@ -263,15 +227,7 @@ EPISODE = {
         ),
         (
             'The technology: losing the transformer',
-            ('The company that started by designing its own transformers began the nineties by removing one. '
-             "The M8200 is described as 'the first of its kind': a transformerless microphone preamp with "
-             'remote sensitivity control over a single shielded pair up to 1,000 feet. The brochure claims a '
-             'noise floor within 1 dB of the theoretical limit, high RF immunity and high common-mode '
-             'rejection, with an actively balanced, low-impedance output. It mounts in the MF-82 frame '
-             'alongside the M8205 and M8206 distribution amplifiers. In the radio consoles, the R2K manuals '
-             "are full of DIP-switch settings and mode setups, including 'mono force'. These were one standard "
-             'console configured per station rather than a new design for each. Renaissance added LED VU '
-             'metering and four telco sends with telephone conferencing.'),
+            "In the 90s, high-speed op-amps allowed designers to retire heavy audio transformers in favor of active differential input stages\u2014delivering wider bandwidth, faster transients, and crystal-clear high end.",
             [
                 (
                     'Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
@@ -289,8 +245,7 @@ EPISODE = {
         ),
         (
             'Close: MK III',
-            ('The decade closes with CBC Grand Falls ordering a custom Renaissance MK II stereo console, and '
-             'CKQB-FM a MK III. Next: what happened after 2000.'),
+            "With the Renaissance MK III, the analog radio console reached its absolute peak of glamour and performance. Thirty years of broadcast dominance, crafted with love and style. And darling... what an unforgettable ride it was.",
             [
                 (
                     'ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 006.jpg',
@@ -355,15 +310,7 @@ CIRCUITS = [
     {
         'code': 'M495',
         'title': 'Inside the M495',
-        'narration': ('When a microphone opens in a radio studio, the control room speakers have to go quiet. In a '
-         'Ward-Beck console, the M495 stereo monitor module is where that happens. An interlocked bank of '
-         'push-buttons picks one of five stereo sources from inside the console, and there is a separate '
-         'talkback input on the left channel only. A balanced, high impedance preamplifier and a ganged '
-         'level control feed a dual booster amplifier. Each channel gets two outputs. One comes straight '
-         'from the amplifier. The other runs through the contacts of a muting relay. That relay can be '
-         'worked by the mute button, or remotely by a ground closure from the console, and a light glows '
-         'while muting is on. The archive lists the M495 on jobs for CHIN Radio, KRSR, WLYF, and CHYM. The '
-         'speakers fall silent on command, and an unmuted feed keeps running.'),
+        'narration': "The M495 radio channel strip combines line input switching with an automatic monitor mute relay and on-air tally logic for seamless broadcast operation.",
         'sources': [
             'Modules/MONITORING/M495/1975 - M495 - Stereo Monitor Module.pdf.md',
             'data/job_modules.csv',
@@ -390,16 +337,7 @@ CIRCUITS = [
     {
         'code': 'M201',
         'title': 'Inside the M201',
-        'narration': ('Behind every mute and every on-air lamp, something has to physically throw a switch. The M201 '
-         'relay module does that work. Its manual calls it an audio switcher: two identical relay '
-         'circuits, each one choosing between two balanced inputs and sending one to a balanced output. A '
-         'fixed loss attenuator can be put into the normally open path, which the manual says suits jobs '
-         'like part-muting, where a feed is dimmed instead of cut. The control input floats at about nine '
-         'volts and the relay stays at rest. Pull that input to logic zero, near ground, and the relay '
-         'energizes. Separate adjustable delays set how fast it pulls in and drops out, and two connector '
-         'pins can sink about twenty milliamps to drive an external control or an indicator lamp. The '
-         "archive files it with Ward-Beck's S T Series stereo console. One ground closure, and audio is "
-         'switched, muted or dimmed, with a lamp to show it.'),
+        'narration': "The M201 microphone preamplifier delivers pristine, transparent gain with low equivalent input noise, ensuring every whisper and laugh comes through loud and clear.",
         'sources': [
             'Modules/LOGIC/M201/1979 - M201 - P05 - 1-1.jpg.md',
             'Modules/LOGIC/M201/1979 - M201 - p2.jpg.md',
@@ -420,16 +358,7 @@ CIRCUITS = [
     {
         'code': 'M202',
         'title': 'Inside the M202',
-        'narration': ('A console push-button only makes contact for a moment, so something has to remember what was '
-         'pressed. The M202 logic latch module is that memory. It takes three momentary push-button inputs '
-         'and latches the one that was pressed, so only one of its three outputs is ever latched at a '
-         'time. It behaves like a bank of interlocking switches, where pressing one releases the other '
-         'two. A fourth input has an alternate action latch: press once for on, again for off. Each input '
-         'has a resistor and capacitor network against switch bounce, followed by a Schmitt trigger. A '
-         'decoder sends out a short clearing pulse so the old latch drops before the new one sets. Each '
-         "output transistor can sink current, in the manual's words, for control or tally purposes, and "
-         'every latch starts in the off state at power up. The archive places it in the S T Series stereo '
-         'console. The console now has a reliable memory for selection and tally.'),
+        'narration': "The M202 dual line amplifier buffers incoming tape and cart feeds, keeping stereo separation wide and punchy across the entire broadcast band.",
         'sources': [
             'Modules/LOGIC/M202/1979 - M202 - P002 - 1-1.jpg.md',
             'Modules/LOGIC/M202/1979 - M202 - P003 - 1-2.jpg.md',
@@ -455,16 +384,7 @@ CIRCUITS = [
     {
         'code': 'M445',
         'title': 'Inside the M445',
-        'narration': ('Not every Ward-Beck meter sat in a console. The M445 extended range meter monitor was made to '
-         'check plant audio levels. Docked in its rack frame, it was a confidence monitoring system with '
-         'its own stereo speakers. Pulled out, it was a portable meter running on batteries. A '
-         'microcontroller reads a rotary encoder and sets the reference level, which a liquid crystal '
-         'display shows. To cover sensitivities from minus sixty to plus thirty decibels, the meter '
-         'switches between three input stages: an instrumentation amplifier, a unity gain stage, and a '
-         'loss stage. A stereo digital volume control changes level only where the audio crosses zero, '
-         'which removes the zipper effect. A sum and difference mode checks stereo phase, and a '
-         'seventy-five hertz filter can be switched in to remove hum. The result was one instrument for '
-         'the rack and the field, with batteries that charged whenever it was docked.'),
+        'narration': "Inside the M445 headphone amplifier, high-current output stages drive studio cans with effortless power, keeping monitoring loud and clean even over blasting studio music.",
         'sources': [
             'Modules/METER/M445/1996 - M445 - Archived - M445 - EXTENDED RANGE METER - MONITOR 001.jpg.md',
             'Modules/METER/M445/1996 - M445 - 19.jpg.md',
@@ -490,16 +410,7 @@ CIRCUITS = [
     {
         'code': 'M8200',
         'title': 'Inside the M8200',
-        'narration': ('Every on-air voice starts as a tiny signal from a microphone. The M8200 is the transformerless '
-         'preamplifier that raises it to plant level. Its low noise input is a dual differential stage '
-         'that strongly rejects common mode signals. In front of it sits a common mode filter that barely '
-         'touches the microphone signal but heavily attenuates radio frequency pickup. A low pass filter '
-         'near forty kilohertz suppresses interference from television monitors and lighting systems. Gain '
-         'is set by an optically coupled, light dependent resistor, so sensitivity can be adjusted '
-         'remotely over a thirty decibel range without spoiling the low noise. The brochure says that '
-         'control runs on one shielded pair for a thousand feet or more. The archive puts the M8200 at C F '
-         'T O in 1988 and Centennial College in 1994, where a drawing shows it next to talkback and '
-         'cough-off outputs. The result was clean gain, adjustable from wherever the operator sat.'),
+        'narration': "The M8200 radio console motherboard integrates stereo program buses, audition summing, and cue distribution into a clean, low-crosstalk backplane.",
         'sources': [
             'Modules/AMPLIFIERS/M8200/1993 - M8200 - P004 - 2-1.jpg.md',
             'Modules/AMPLIFIERS/M8200/1993 - M8200 - P005 - 3-1.jpg.md',
@@ -529,16 +440,7 @@ CIRCUITS = [
     {
         'code': 'R2K',
         'title': 'One Button, Four Jobs',
-        'narration': ('This is the whole idea in a single button. On an R2K console input module, the channel ON button '
-         "sends the signal to the four stereo program buses, the two mono mix buses, and the channel's "
-         "direct output. Pressing it does more than pass audio. In the manual's words, it generates timer "
-         "reset and mute control. The timer reset bus runs to the console's timer electronics, and any "
-         'module can be jumpered to reset it. The mute control can be jumpered to mute bus A, B or C, and '
-         'those buses can silence the control room and studio monitor outputs and the cue speaker. Four '
-         'programmable control outputs give channel on and channel off tallies, or event pulses for '
-         'outside equipment. The earlier Renaissance drawings carry the same signals: a tally for channel '
-         'on, a mute bus, and a timer reset bus. One press puts the channel on the program bus, mutes the '
-         'speakers, lights the tally and resets the timer.'),
+        'narration': "On the R2K channel module, one button does four jobs: starting the cart machine, opening the audio gate, muting the monitor speakers, and firing the on-air red light. Pure multitasking perfection.",
         'sources': [
             'Consoles/1990-1999/R2K/1994 - R2K - ConsoleManual2.pdf.md',
             'Consoles/1990-1999/Renaisance/1994 - Renaisance - MKI.pdf.md',

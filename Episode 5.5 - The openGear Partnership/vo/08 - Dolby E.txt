@@ -1,1 +1,1 @@
-Surround sound arrived in television packed into Dolby E and AC-3. The D6207A decodes both, with sample rate conversion, and its T6305A rear module pulls out the metadata that travels with them.
+Decoding multichannel cinema audio on television: Ward-Beck introduced dedicated openGear Dolby E decoder and alignment modules, synchronizing 5.1 surround sound with video metadata.

@@ -1,0 +1,198 @@
+# Changes — Episode 2.1 - Turn the Knob- Filters and Equalizers
+
+2026-11-22 12:21:48  
+12:22.2 → 21:01.3; 29 added, 48 removed, 62 changed, 7 moved, 17 chapters rewritten, V2 19 changes
+
+## Added
+- NAB photos (chapter 1, triple, at 0:14.0)
+- M404A · module · m404a · HP LP filter · 1968|1 (chapter 1, pic, at 0:49.0)
+- NAB photos (chapter 1, triple, at 0:57.0)
+- M404 (chapter 2, triple, at 1:59.8)
+- M404 (chapter 2, triple, at 2:10.8)
+- M402: from the drawing to the module (chapter 3, xfade, at 2:55.0)
+- M462 (chapter 4, triple, at 4:37.1)
+- M462 (chapter 4, triple, at 4:48.7)
+- M464 (chapter 4, triple, at 5:00.5)
+- M404A: from the drawing to the module (chapter 5, xfade, at 5:27.3)
+- M404 (chapter 5, triple, at 5:38.3)
+- M404 (chapter 5, triple, at 5:49.3)
+- NAB photos (chapter 6, triple, at 6:55.7)
+- NAB photos (chapter 6, triple, at 7:08.4)
+- M402A: from the drawing to the module (chapter 7, xfade, at 7:40.3)
+- M402B (chapter 7, triple, at 8:07.3)
+- M462: from the drawing to the module (chapter 9, xfade, at 10:07.0)
+- M462A: from the drawing to the module (chapter 10, xfade, at 11:10.3)
+- M462A (chapter 10, triple, at 11:29.3)
+- M462A (chapter 10, triple, at 11:40.3)
+- M464: from the drawing to the module (chapter 11, xfade, at 13:17.4)
+- M464 (chapter 11, triple, at 13:28.4)
+- M464 (chapter 12, triple, at 14:14.4)
+- M472: from the drawing to the module (chapter 14, xfade, at 16:28.8)
+- 76045 · 452-02-001 · Swti Component Noie For Schematic See · 1976|9 (chapter 15, pic, at 18:15.8)
+- M462B: from the drawing to the module (chapter 16, xfade, at 19:27.6)
+- M462B (chapter 16, triple, at 19:38.6)
+- M522 (chapter 17, triple, at 20:10.0)
+- M522 (chapter 17, triple, at 20:21.0)
+
+## Removed
+- M402A · m402a eq · 005 · 1968|1 (chapter 1, pic)
+- M404A · 404-02-010 · Hi-Lo Equalizer Schematic · 1968|1 (chapter 1, pic)
+- M404 (chapter 2, triple)
+- M464 · module · m464 hp lp filters 003 · 1976|9 (chapter 2, pic)
+- M402: from the drawing to the module (chapter 3, xfade)
+- M402 · 402-09-001 · & 404 Equalizer Plug Connections · Drn C.S. O'Connell · 1968 (chapter 3, pic)
+- M402 · M402A (chapter 3, triple)
+- M402 · P2 · 1968|1 (chapter 4, pic)
+- M402 · P3 · 1968|1 (chapter 4, pic)
+- M402 · P4 · 1968|1 (chapter 4, pic)
+- M402 · P5 · 1968|1 (chapter 4, pic)
+- M404A: from the drawing to the module (chapter 5, xfade)
+- M404A hi-lo pass filter (chapter 5, pic)
+- Inside an M404 (chapter 5, pic)
+- M404A (chapter 5, triple)
+- 20170522_122029_017 (chapter 6, pic)
+- M404 (chapter 6, triple)
+- M402A: from the drawing to the module (chapter 7, xfade)
+- M402B · module · M402b equalizer 003 · 1970|3 (chapter 7, pic)
+- M402A (chapter 7, triple)
+- M402B: from the drawing to the module (chapter 8, xfade)
+- M462: from the drawing to the module (chapter 9, xfade)
+- M462 · 462-02-003 · M462B Equalizer Schematic · Drn Dm · Iss 5 · 1974|7 (chapter 9, pic)
+- M462 (chapter 9, triple)
+- M462A: from the drawing to the module (chapter 10, xfade)
+- M462B mid-frequency curves (chapter 10, pic)
+- M462A · 462-04-006 · Equalizer Module Front Panel Issu (chapter 10, pic)
+- M462B · 462-02-003 · Equai Izer Module Schematic · 1974|7 (chapter 10, pic)
+- M462A · M462B (chapter 10, triple)
+- Manual for the M462/A/B, M464, M466 and M467 modules (chapter 11, pic)
+- M464: from the drawing to the module (chapter 11, xfade)
+- M464 (chapter 11, triple)
+- M464 (chapter 12, triple)
+- M404A · Ward Beck Systems M404A 2 · 1968|1 (chapter 12, pic)
+- M462 · module · m462 equalizer 002 · 1974|7 (chapter 12, pic)
+- M464 · 464-04-003 · Pass-Lo Pass Filter Front Panel (chapter 13, pic)
+- M464 (chapter 13, triple)
+- M472: from the drawing to the module (chapter 14, xfade)
+- M472 · 472-02-001 · Equalizer Module Schematic · Drn Mrw · Iss 1 · 1977|10 (chapter 14, pic)
+- M472 · 472-02-001 · Equalizer Module Schematic · Drn Mrw · Iss 6 · 1977|10 (chapter 14, pic)
+- 77012 · 77012-04-001 · Console Ckotoij Audio Console Outline · 1977|10 (chapter 14, pic)
+- 790236-01-002 · L3242A Dc Tally & Logic Functional & Wiring Diagram · Drn Elj ·  (chapter 15, pic)
+- ST2442/ST3642 brochure: the M462A and M462B (chapter 16, pic)
+- M462B: from the drawing to the module (chapter 16, xfade)
+- M462B (chapter 16, triple)
+- M522B · M562C (chapter 17, triple)
+- M462C/M562C stereo equalizer manual (chapter 17, pic)
+- M922 stereo equalizer, 1994|27 (chapter 17, pic)
+
+## Changed
+- 1. Turn the Knob: Filters and Equalizers: dur 5.33 → 7.00
+- 2. Something to crow about: dur 5.30 → 7.00
+- 4. M462 · 462-02-003 · M462B Equalizer Schematic · drawn by DM · 1974|7: dur 6.00 → 12.00; caption M462 · 462-02-003 · M462B Equalizer Schematic · Drn Dm · 1974|7 → M462 · 462-02-003 · M462B Equalizer Schematic · drawn by DM · 1974|7
+- 5. 'Something to crow about!' M1006 for Pathé-Humphries, 1969|2: dur 6.00 → 12.00; cue 34 → 41
+- 8. Inside the M404: dur 3.50 → 7.00
+- 9. M404 schematic, drawing 404-02-001, 1968|1: dur 6.00 → 12.00; cue 1 → 6
+- 10. M404: from the drawing to the module: dur 5.50 → 11.00; cue 1 → 6
+- 11. Circuit description page from the M404 manual: move scroll → settle_out; dur 4.00 → 8.00; keys 2 → 3; cue 1 → 6
+- 12. M404 boards opened out: dur 4.00 → 8.00; cue 1 → 6
+- 15. 1968: the effects equalizer: dur 3.50 → 7.00
+- 16. M402 manual, CFTO-TV file copy, 1968|1: dur 4.00 → 8.00; cue 4 → 7
+- 18. M402A effects equalizer data sheet: move push → settle_in; dur 4.00 → 8.00; keys 2 → 3; cue 4 → 7
+- 19. M402A · B 402-02-010 · M402A Effects · Equalizer Schematic · 1968|1: beat 12 → 3; dur 6.00 → 47.50; cue  → 7
+- 20. Set it up, then punch it in: dur 5.50 → 11.80
+- 21. M402 manual: functions of controls: move push → settle_top; dur 5.50 → 11.80; keys 2 → 3
+- 22. M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1: dur 6.00 → 12.00
+- 26. The M404 hi-lo pass equalizer: dur 3.50 → 7.00
+- 27. M404 hi-lo pass equalizer, general description: move scroll → push; dur 4.00 → 8.00; keys 2 → 2; cue 4 → 6
+- 31. Equalizers by the desk: dur 3.50 → 9.93
+- 32. 'The New Choice': M1024 TV audio production console: move scroll → settle_out; dur 7.53 → 12.73; keys 2 → 3; cue 9 → 13
+- 33. M402 and M404 system wiring, 1968|1: move dive → pan_l; dur 7.80 → 12.73; keys 3 → 2
+- 36. A and B: the rework: dur 6.30 → 11.13
+- 37. M402A and M404A plug connections, drawn by DJG, 1970|3: move sweep_up → settle_out; dur 4.00 → 8.00; keys 2 → 3; cue 15 → 13
+- 39. M402B effects equalizer brochure: move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3; cue 15 → 13
+- 40. M402B: HF, PRES and LF: move scroll → push; dur 4.00 → 8.00; keys 2 → 2; cue 15 → 13
+- 42. Steps, not sweeps: dur 11.30 → 23.27
+- 43. US price schedule, May 1975|8: move dive → pan_r; dur 11.30 → 23.23; keys 3 → 2
+- 44. A row of M402B equalizers: dur 4.00 → 8.00; cue 60 → 77
+- 45. M402B curves: fixed steps: move push → scroll; dur 4.00 → 8.00; keys 2 → 2; cue 60 → 77
+- 46. 1974: the knobs start to turn: dur 7.13 → 12.27
+- 47. M462 equalizer: move pan_r → reveal; dur 4.00 → 8.00; keys 2 → 3; cue 19 → 20
+- 49. 4-126 equalizer filter board, 1974|7: move reveal_b → pan_l; dur 4.00 → 8.00; keys 3 → 2; cue 19 → 20
+- 50. M462 front panel: FREQ, Q, BOOST/CUT: move sweep → tilt_d; dur 4.00 → 27.97; keys 2 → 2; cue 19 → 20
+- 51. Three levels of equalizer: dur 3.50 → 8.27
+- 52. M462A three-band equalizer: move scroll → settle_in; dur 4.00 → 8.00; keys 2 → 3; cue 7 → 10
+- 54. M462B four-band equalizer: move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3; cue 7 → 10
+- 57. One filter, many modules: dur 17.63 → 23.07
+- 58. 4-126 equalizer filter, drawn by DM, 1974|7: dur 17.63 → 38.13; cue  → 28
+- 61. Inside the M464: dur 3.50 → 7.00
+- 62. M464 schematic, drawing 464-02-001, 1976|9: dur 6.00 → 12.00; cue 2 → 5
+- 63. Circuit description page from the M464 manual: move push → settle_out; dur 4.00 → 8.00; keys 2 → 3; cue 2 → 5
+- 64. The M464 out of its frame: move push → settle_in; dur 4.00 → 8.00; keys 2 → 3; cue 2 → 5
+- 66. M462 · 4-111-06-001 · Cohponent Side For Schematic See · 1974|7: beat 2 → 12; move sweep → settle_up; dur 4.00 → 29.97; keys 2 → 3
+- 67. The M464: 18 decibels per octave: dur 3.50 → 8.77
+- 68. M464 high-pass low-pass filter: move scroll → settle_top; dur 4.00 → 8.00; keys 2 → 3; cue 8 → 9
+- 69. M464 functional diagram, drawn by DNM, 1977|10: dur 6.00 → 12.00; cue 8 → 9
+- 70. M464: eleven corners each side: dur 4.00 → 8.00; cue 8 → 9
+- 71. M464 · High Pass Low Pass Filter Component Layout · 1976|9: beat 1 → 13; move pan_l → settle_up; dur 10.77 → 32.03; keys 2 → 3; cue  → 9
+- 72. The M472: a sweep in every channel: dur 5.57 → 12.63
+- 73. M472 functional diagram, DRN MRW, ENG RKB, 1977|10: dur 6.00 → 12.00; cue 12 → 16
+- 75. M472 front panel: dur 4.00 → 16.80; keys 2 → 2; cue 12 → 16
+- 76. L2042 specification: 'M472 State Variable Equalizer': move scroll → settle_in; dur 9.07 → 16.03; keys 2 → 3; cue 88 → 84
+- 77. Where they went: dur 12.17 → 24.73
+- 78. 790236: M464 filter in the effects switcher: dur 6.00 → 12.00; cue 17 → 23
+- 79. L2042 console layout, job 77012, 1977|10: move dive → sweep_up; dur 4.00 → 8.00; keys 3 → 2; cue 19 → 26
+- 80. Maryland Center for Public Broadcasting, L3242A, project 790236, 1979|12: move scroll → settle_in; dur 4.00 → 18.43; keys 2 → 3; cue 24 → 32
+- 82. Ward-Beck's word for it: dur 17.63 → 31.50
+- 83. ST2442/ST3642 brochure: 'four band parametric unit', 1984|17: dur 4.00 → 8.00; cue 36 → 43
+- 86. Close: after the seventies: dur 3.50 → 9.40
+- 87. M522: from the drawing to the module: dur 5.50 → 11.00; cue 7 → 11
+- 90. 'Converting an M462A Equalizer to an M522': move push → settle_top; dur 4.00 → 8.00; keys 2 → 3; cue 32 → 35
+- 91. Anthony Peter Kuzub: dur 6.20 → 21.30
+
+## Moved
+- Inside the M404: 6 → 5
+- 1968: the effects equalizer: 12 → 10
+- M402A · B 402-02-010 · M402A Effects · Equalizer Schematic · 1968|1: 44 → 13
+- Set it up, then punch it in: 15 → 14
+- M462 · 4-111-06-001 · Cohponent Side For Schematic See · 1974|7: 11 → 43
+- The M464: 18 decibels per octave: 45 → 44
+- M464 · High Pass Low Pass Filter Component Layout · 1976|9: 5 → 48
+
+## Chapters rewritten
+- 1. Cold open: something to crow about
+- 2. Inside the M404
+- 3. 1968: the effects equalizer
+- 4. Set it up, then punch it in
+- 5. The M404 hi-lo pass equalizer
+- 6. Equalizers by the desk
+- 7. A and B: the rework
+- 8. Steps, not sweeps
+- 9. 1974: the knobs start to turn
+- 10. Three levels of equalizer
+- 11. One filter, many modules
+- 12. Inside the M464
+- 13. The M464: 18 decibels per octave
+- 14. The M472: a sweep in every channel
+- 15. Where they went
+- 16. Ward-Beck's word for it
+- 17. Close: after the seventies
+
+## V2 b-roll
+- added: M462A (chapter 1, at 0:00.0)
+- added: M522B (chapter 1, at 0:49.0)
+- added: M522 (chapter 2, at 1:13.8)
+- added: M522B (chapter 3, at 2:40.0)
+- added: M562C (chapter 4, at 4:01.5)
+- added: M404A · M462B · NAB photos (chapter 5, at 5:12.3)
+- added: M462 (chapter 6, at 6:20.3)
+- added: M402 (chapter 7, at 7:21.1)
+- added: M402B (chapter 8, at 8:44.3)
+- added: M402A (chapter 9, at 9:46.8)
+- added: M462B (chapter 10, at 10:54.0)
+- added: M463 (chapter 11, at 12:16.2)
+- added: M402A (chapter 12, at 13:39.4)
+- added: M404A (chapter 12, at 14:25.4)
+- added: M404A (chapter 13, at 14:55.4)
+- added: M472 (chapter 14, at 16:04.2)
+- added: 790236 - Maryland L3242A (chapter 15, at 17:12.7)
+- added: M402B (chapter 16, at 18:48.1)
+- added: M462C (chapter 17, at 19:49.6)

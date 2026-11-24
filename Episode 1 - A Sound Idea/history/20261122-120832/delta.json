@@ -1,0 +1,125 @@
+{
+ "duration": [
+  944.833,
+  944.833
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-01.png",
+   "n": 75,
+   "label": "CHCH-TV proposal, Ward-Beck Systems Ltd.",
+   "fields": {
+    "move": [
+     "settle_top",
+     "settle_in"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-03.png",
+   "n": 76,
+   "label": "R. W. Ward to Mr. W. Jeynes, 9 November 1972",
+   "fields": {
+    "move": [
+     "push",
+     "settle_top"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-04.png",
+   "n": 77,
+   "label": "'well proven design currently in operation throughout the world'",
+   "fields": {
+    "move": [
+     "settle_out",
+     "push"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-06.png",
+   "n": 78,
+   "label": "Penny & Giles, Clare-Pendar, Weston and Simpson",
+   "fields": {
+    "move": [
+     "settle_top",
+     "settle_out"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-07.png",
+   "n": 79,
+   "label": "'guarantee superior performance in the Hamilton environment'",
+   "fields": {
+    "move": [
+     "scroll",
+     "settle_top"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-08.png",
+   "n": 80,
+   "label": "'a full-length padded vinyl armrest' and $49,250",
+   "fields": {
+    "move": [
+     "settle_top",
+     "scroll"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-09.png",
+   "n": 81,
+   "label": "Five weeks, eighteen weeks, 20/70/10",
+   "fields": {
+    "move": [
+     "settle_in",
+     "push"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "15:44.8 → 15:44.8; 0 added, 0 removed, 7 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-22 12:08:32",
+ "stamp": "20261122-120832"
+}

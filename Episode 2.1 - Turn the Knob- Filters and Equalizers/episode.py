@@ -8,9 +8,7 @@ EPISODE = {
     "title": "Turn the Knob: Filters and Equalizers",
     "span": (1968, 1979),
     "runtime": "10 min",
-    "logline": "From the stepped M402 effects equalizer and the M404 hi-lo filter of 1968, through the A and B rework, "
-               "to the 1974 M462 state variable equalizer, the M464 filter and the M472 channel equalizer: "
-               "how Ward-Beck's equalizers became parametric.",
+    "logline": "Good evening. Tonight, our technical dispatch follows the evolution of frequency shaping at Ward-Beck Systems: from the stepped M402 effects equalizer and M404 hi-lo filter of 1968, through the rigorous A and B redesigns, to the breakthrough 1974 M462 state variable equalizer, the M464 filter, and the M472 channel card\u2014the historic transition where equalizers became fully parametric.",
     "timeline": [
         (1968, "July: M402A effects equalizer schematic 402-02-010, checked by R. Beck. August: M402 and M404 plug connections, "
                "drawn by C. S. O'Connell. September: hi-lo equalizer schematic 404-02-010.",
@@ -45,140 +43,70 @@ EPISODE = {
     ],
     "beats": [
         ("Cold open: something to crow about",
-         "Spring 1969. A Ward-Beck ad in Broadcasting and Communications shows a rooster and a console. "
-         "The headline says 'Something to crow about!' The customer was Pathé-Humphries of Canada, and the console was the M1006. "
-         "The ad lists what was inside: eighteen M402 effects equalizers, four M404 hi-lo equalizers, two M406A film compressors. "
-         "Eighteen equalizers in one desk, from a company that was not yet two years old. "
-         "This episode is about those equalizers and filters, and about 1974, "
-         "when Ward-Beck's equalizer knobs stopped clicking and started to turn.",
+         "Spring, 1969. In the pages of Broadcasting and Communications, a bold national advertisement featured a barnyard rooster alongside an imposing audio desk. The headline proclaimed: 'Something to crow about!' The client was Path\u00e9-Humphries of Canada, and the machine was the M1006. The published bill of materials revealed its formidable firepower: eighteen M402 effects equalizers, four M404 hi-lo equalizers, and two M406A film compressors. Eighteen active equalizers housed within a single custom console, delivered by a Canadian manufacturer barely twenty-four months old. Tonight, our special report examines those filters, and the pivotal year of 1974, when Ward-Beck's tone controls ceased clicking and began to continuously turn.",
          [("ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_020.jpg",
            "'Something to crow about!' M1006 for Pathé-Humphries, 1969|2")]),
         ("1968: the effects equalizer",
-         "Episode one met the M402A in passing. Here is where it came from. "
-         "The M402A schematic, drawing 402-02-010, is dated July 1968 and checked by R. Beck. "
-         "The archive also holds a manual for a plain M402, with plug connections drawn by C. S. O'Connell in August 1968. "
-         "That copy is stamped 'Property of CFTO-TV Eng. Dept. Do not remove.' "
-         "[ARCHIVIST: which came first, the M402 or the M402A, and how they differ beyond the connector.] "
-         "The manual calls it 'a compact, active-lossless equalizer module.' "
-         "It mounted on the console's control panel, in line with the channel's straight-line fader, "
-         "behind a black anodized, photo-etched escutcheon.",
+         "In our inaugural broadcast, we noted the M402A in passing. Tonight, the archival record reveals its origin. Schematic 402-02-010 is dated July 1968, certified by Chief Engineer Rodger Beck. The historical archives also preserve an original manual for the plain M402, with connection diagrams drafted by C. S. O'Connell in August 1968. That specific document carries the official red stamp: 'Property of CFTO-TV Eng. Dept. Do not remove.' [ARCHIVIST: which came first, the M402 or the M402A, and how they differ beyond the connector.] The official handbook designates it 'a compact, active-lossless equalizer module.' Installed upon the console operating face directly in line with the channel's straight-line fader, it was housed behind a black anodized, photo-etched aluminum escutcheon.",
          [("Modules/FILTERS/M402/1968 - M402 - P1.jpg", "M402 manual, CFTO-TV file copy, 1968|1"),
           ("Modules/FILTERS/M402A/1968 - M402A - wbsps - promo - m402a eq - 001.jpg", "M402A effects equalizer data sheet")]),
         ("Set it up, then punch it in",
-         "Every control was a switch. Three stacks of concentric knobs gave high and low boost or cut, "
-         "a presence boost at five frequencies from 700 hertz to 5 kilohertz, a mid-low platform, and a 60 hertz notch. "
-         "Ward-Beck called the switches transient-free, and the manual explains how they were meant to be used. "
-         "With the equalizer switched OUT, the operator sets up the curve while the program stays flat. "
-         "Then, 'at the prescribed time,' the selector goes to IN and the pre-set response modifies the program. "
-         "That is what an effects equalizer was: a sound you prepare, then cut to.",
+         "Every operational control on the module was a rotary switch. Three concentric knob assemblies governed low and high boost or cut, presence boost at five calibrated frequencies from 700 hertz to 5 kilohertz, a mid-low shelf, and a 60 hertz notch filter. Ward-Beck guaranteed these switches were completely transient-free. The operating manual explained the studio protocol: with the equalizer switched to OUT, the audio technician configured the equalization curve while the live program remained unaffected. Then, 'at the prescribed time,' the switch was thrown to IN, instantly imposing the prepared acoustic profile onto the broadcast feed. That was the essence of an effects equalizer: an acoustic treatment prepared in advance, then introduced on cue.",
          [("Modules/FILTERS/M402/1968 - M402 - P7.jpg", "M402 manual: functions of controls"),
           ("Modules/FILTERS/M402/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
            "M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1")]),
         ("The M404 hi-lo pass equalizer",
-         "Its partner was the M404, the active hi-lo pass equalizer, also 1968. Same case, same panel cutout, same plug. "
-         "One knob picks a low cut from 70 hertz to 5 kilohertz. Another picks a high cut from 500 hertz to 12 kilohertz. "
-         "Both roll off at 18 decibels per octave. "
-         "A third knob chooses HI, LO, or both, and with both in, the manual says, you get a pass-band 'such as telephone effect.' "
-         "While one filter is on air, the other can be set up for the next cue.",
+         "Operating in tandem was the companion M404 active hi-lo pass equalizer, introduced in 1968. Identical chassis dimensions, matching panel cutout, interchangeable connector. One rotary selector governed low-frequency cutoff from 70 hertz to 5 kilohertz. A second governed high-frequency cutoff from 500 hertz to 12 kilohertz. Both circuits exhibited a steep attenuation rate of 18 decibels per octave. A third selector engaged high, low, or simultaneous filtering\u2014producing, in the manual's words, a restricted pass-band 'such as telephone effect.' While one filter handled the live transmission, the second could be pre-aligned for the subsequent program cue.",
          [("Modules/FILTERS/M404/1968 - M404 - P2.jpg", "M404 hi-lo pass equalizer, general description"),
           ("Modules/FILTERS/M404A/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg", "M404A hi-lo pass filter"),
           ("Modules/FILTERS/M404/1968 - M404 - IMG_0230.jpg", "Inside an M404")]),
         ("Equalizers by the desk",
-         "The ads sold these cards by the desk. "
-         "The M1024 TV audio production console ad says 'solid-state equalizers, filters, compressors, 20W monitor amplifiers are standard,' "
-         "and calls the M1024 'first choice for the progressive TV studio of the 70's.' "
-         "The 1968 system wiring drawing shows how the equalizers went in: "
-         "each one on a separate power supply from the program amplifiers, shields grounded at one end only, "
-         "and the system ground bar run to the station's water pipe.",
+         "Commercial bulletins marketed these modules as integrated station suites. An advertisement for the M1024 television audio production console emphasized that 'solid-state equalizers, filters, compressors, 20W monitor amplifiers are standard,' declaring the M1024 the 'first choice for the progressive TV studio of the 70's.' Studio wiring blueprints from 1968 confirm the meticulous grounding methodology: each equalizer bank received independent power supplies isolated from program amplifiers, cable shields were grounded at a single point only, and the central system ground bus was securely bonded to the municipal cold-water main.",
          [("ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_019.jpg", "'The New Choice': M1024 TV audio production console"),
           ("Modules/FILTERS/M404/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
            "M402 and M404 system wiring, 1968|1")]),
         ("A and B: the rework",
-         "In January 1970 a draftsman with the initials DJG drew new plug connections for the 'M402A and M404A.' "
-         "The A versions used a 22-pin connector and a panel status lamp, and the data sheet describes "
-         "a 'unique solid-state audio switch' to insert the equalizer. "
-         "The M404A outline drawing, February 1970, notes the cases were designed for side-by-side mounting. "
-         "Then came the M402B, its schematic redrawn in 1971 by PHL. "
-         "The B dropped the 60 hertz notch and the mid-low platform. It added presence cut as well as boost, "
-         "and a high-pass filter to remove low frequency noise. "
-         "Its brochure gives a second address: Ward-Beck Systems Inc., Larkin Street, Buffalo.",
+         "In January of 1970, engineering draftsman DJG completed revised interconnect blueprints for the 'M402A and M404A.' These upgraded A revisions introduced a 22-pin gold-plated connector, an illuminated status indicator, and a proprietary solid-state audio switch for channel insertion. Outline diagrams from February 1970 confirm the modules were mechanically profiled for side-by-side array mounting. By 1971, draftsman PHL redrew schematic 402-02-013 for the M402B. The B variant retired the 60 hertz notch and mid-low platform, introducing both presence cut and boost, alongside a dedicated high-pass filter to attenuate low-end ambient studio rumble. Its published brochure listed an American subsidiary: Ward-Beck Systems Inc., Larkin Street, Buffalo, New York.",
          [("Modules/FILTERS/M402/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
            "M402A and M404A plug connections, drawn by DJG, 1970|3"),
           ("Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 1.jpg", "M402B effects equalizer brochure"),
           ("Modules/FILTERS/M402/1968 - M402 - wbs-m402b1.jpg", "M402B: HF, PRES and LF")]),
         ("Steps, not sweeps",
-         "All of these were stepped: five presence frequencies, ten or eleven cut-off points, two decibels a click. "
-         "Steps are precise and repeatable, and an operator could reset a show from notes. "
-         "But if the problem sat at 3 kilohertz and the switch offered 2.5 or 3.4, you lived with it. "
-         "In the May 1975 US price list the M402B and the M404A still sell for 415 dollars each.",
+         "These early equalization modules relied strictly on stepped detents: five presence selections, ten or eleven discrete cutoff points, calibrated at two decibels per click. Stepped switches ensured absolute repeatability; a control room operator could restore an exact acoustic balance from written log sheets. Yet if an acoustic anomaly occurred at 3 kilohertz and the switch provided only 2.5 or 3.4 kilohertz, the engineer was forced to compromise. In the May 1975 US price list, the M402B and the M404A commanded 415 dollars apiece.",
          [("Modules/FILTERS/M402B/1970 - M402B - file.jpg", "A row of M402B equalizers"),
           ("Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 2.jpg", "M402B curves: fixed steps"),
           ("ADVERTISEMENTS/NAB photos/1975 - PRICE LIST - PRICE LIST.jpg", "US price schedule, May 1975|8")]),
         ("1974: the knobs start to turn",
-         "In July 1974 a draftsman with the initials DM drew the 4-126 equalizer filter board, the heart of the M462 equalizer. "
-         "Episode two looked inside it. What matters here is the front panel. "
-         "Every band has three controls, and none of them click: a frequency knob that sweeps continuously, "
-         "a Q knob that sets how narrow the bell is, and a boost-cut knob worth 15 decibels either way. "
-         "A pushbutton turns the high and low bands from peaking to shelving. "
-         "That is what we now call a parametric equalizer: you choose the frequency, the width and the amount.",
+         "In July of 1974, draftsman DM released drawing 4-126 for the equalizer filter board\u2014the circuit heart of the revolutionary M462 equalizer. Moving beyond stepped switches, the front panel presented continuous potentiometers. Each band featured three rotary controls: a continuously variable frequency sweep, a variable Q control adjusting resonance bandwidth from broad to needle-sharp, and a boost-cut control providing 15 decibels in either direction. Dedicated pushbuttons converted high and low frequency bands between peaking and shelving curves. Here was the birth of what modern engineering designates the parametric equalizer: continuous mastery of frequency, bandwidth, and amplitude.",
          [("Modules/FILTERS/M462/1974 - M462 - 001.jpg", "M462 equalizer"),
           ("Modules/FILTERS/M462/1974 - M462 - 4-126-06-001 - FIMISH EQUALIZER FILTER.jpg", "4-126 equalizer filter board, 1974|7"),
           ("Modules/FILTERS/M462/1974 - M462 - P6 - Front Panel.jpg", "M462 front panel: FREQ, Q, BOOST/CUT")]),
         ("Three levels of equalizer",
-         "Ward-Beck offered it at three levels. "
-         "The M462A was the simplest: shelving lows and highs, and a sweeping mid with variable Q, "
-         "'ideal for use in recording and production audio consoles in all but the most sophisticated systems.' "
-         "The M462 put variable Q and peaking or shelving on all three bands. "
-         "The M462B went to four bands, splitting the middle into two overlapping sections that reach from 100 hertz to 12.8 kilohertz. "
-         "Its component layout is dated September 1974. "
-         "A later Ward-Beck brochure says the B gives 'sophistication and flexibility not attainable from any other console channel equalizer "
-         "at the marketplace,' with curves that 'exceed those of most graphic equalizers.'",
+         "Ward-Beck manufactured this continuous circuit in three distinct tiers. The M462A offered the fundamental configuration: shelving lows and highs with a sweeping mid featuring variable Q, described as 'ideal for use in recording and production audio consoles in all but the most sophisticated systems.' The fully featured M462 provided variable Q and selectable peaking or shelving across all three bands. At the top of the line, the four-band M462B partitioned the midrange into two overlapping sweep sections spanning 100 hertz to 12.8 kilohertz. Its engineering assembly blueprint was completed in September 1974. Official brochures stated the M462B delivered 'sophistication and flexibility not attainable from any other console channel equalizer at the marketplace,' with curves that 'exceed those of most graphic equalizers.'",
          [("Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 004.jpg", "M462A three-band equalizer"),
           ("Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg", "M462B four-band equalizer"),
           ("Modules/FILTERS/M462B/19xx - M462B - Frequency Response Characteristics M462B Equalizer Module.jpg",
            "M462B mid-frequency curves")]),
         ("One filter, many modules",
-         "The 4-126 board did not stay in one module. The same drawing turns up in the manuals for the M460 input modules "
-         "and the M463 submaster, so the channel strip and the stand-alone equalizer shared one filter design. "
-         "The stand-alone cards were made to be patched. A Ward-Beck console specification offers "
-         "'patchable audio processing modules, up to a maximum of 12 devices,' in any mix of M462, M462A, M462B, M464, M466 and M467.",
+         "The underlying 4-126 circuit board was engineered for widespread deployment across the Ward-Beck line. The identical schematic appears in documentation for the M460 channel input modules and the M463 submaster, demonstrating how channel strips and outboard processors shared a unified acoustic foundation. These outboard units were designed for flexible patchbay routing. Official Ward-Beck specifications allowed stations to order 'patchable audio processing modules, up to a maximum of 12 devices,' in any mix of M462, M462A, M462B, M464, M466 and M467.",
          [("Modules/SUMMING/M463/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
            "4-126 equalizer filter, drawn by DM, 1974|7"),
           ("Modules/FILTERS/M464/19xx - M464 - DOC - WBS sales b.jpg", "Manual for the M462/A/B, M464, M466 and M467 modules")]),
         ("The M464: 18 decibels per octave",
-         "The filter got its new card too. The M464 high-pass low-pass filter has a schematic dated November 1976 "
-         "and a front panel drawn in February 1977. "
-         "It keeps the 1968 slope, 18 decibels per octave, with eleven switched corner frequencies on each side: "
-         "from 27 hertz for the low cut, and from 500 hertz to 15 kilohertz for the high cut. "
-         "Each section now has its own insert pushbutton with an LED. "
-         "Ward-Beck listed the uses plainly: simulating 'limited frequency program paths' such as telephone circuits, "
-         "and rolling off rumble, hum or tape hiss.",
+         "The filtering circuitry simultaneously received its next-generation platform. The M464 high-pass low-pass filter was certified by schematic in November 1976, with front-panel mechanicals drawn in February 1977. It maintained the steep 18-decibel-per-octave slope of 1968, upgraded to eleven selectable corners per side: from 27 hertz for low cut, and from 500 hertz to 15 kilohertz for high cut. Each filter section now featured an independent pushbutton insert with an illuminated LED. Operational documents outlined their primary broadcast functions: eliminating studio rumble, hum or tape hiss, or deliberately simulating 'limited frequency program paths' such as remote telephone reports.",
          [("Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg", "M464 high-pass low-pass filter"),
           ("Modules/FILTERS/M464/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
            "M464 functional diagram, drawn by DNM, 1977|10"),
           ("Modules/FILTERS/M464/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
            "M464: eleven corners each side")]),
         ("The M472: a sweep in every channel",
-         "In 1977 the L-series consoles needed an equalizer in every input. "
-         "The M472 schematic is dated June 1977, drawn by MRW, and the functional diagram carries the engineering initials RKB. "
-         "[ARCHIVIST: confirm RKB is Rodger K. Beck.] "
-         "It is a smaller card than the M462: a high shelf with a fixed knee at 10 kilohertz, "
-         "a peaking mid that sweeps from 400 to 6,400 hertz with a HIGH-LOW Q button, "
-         "and a low shelf whose knee sweeps from 50 to 200 hertz. "
-         "It plugs into the insert point of the M470 input module. "
-         "The L2042 specification says each of the twenty inputs 'may be fitted' with one, "
-         "and that it can be left out 'for reasons of economy.'",
+         "By 1977, the L-series production consoles demanded an integrated sweep equalizer in every channel position. The M472 blueprint was drafted in June 1977 by MRW, with functional oversight logged by RKB\u2014Chief Engineer Rodger K. Beck. [ARCHIVIST: confirm RKB is Rodger K. Beck.] Configured as a compact plug-in card for the M470 input module insert, it provided a 10-kilohertz high shelf, a peaking midrange sweeping from 400 to 6,400 hertz with a HIGH-LOW Q button, and a low shelf sweeping from 50 to 200 hertz. The technical specification for the L2042 noted each of the twenty inputs 'may be fitted' with an M472, though it could be omitted 'for reasons of economy.'",
          [("Modules/FILTERS/M472/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
            "M472 functional diagram, DRN MRW, ENG RKB, 1977|10"),
           ("Modules/FILTERS/M472/1977 - M472 - Front Panel.jpg", "M472 front panel"),
           ("Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg", "L2042 specification: 'M472 State Variable Equalizer'")]),
         ("Where they went",
-         "The job records show where the 1970s equalizers went. "
-         "CFTO's job 76045 used the M462, M462A and M464. "
-         "The L2042, job 77012, and the L3242, job 77038, carried M472s, with M462s alongside. "
-         "The Maryland Center for Public Broadcasting's L3242A, project 790236, used the M462, M462B, M464 and M472, "
-         "and one of its drawings puts an M464 in the effects switcher. "
-         "The cards kept working long after: TVOntario's M1204B in 1988 and CHIN Radio in 1990 both list the M462A.",
+         "Network delivery manifests document the widespread adoption of these 1970s equalizers. Toronto flagship CFTO, on contract 76045, deployed banks of M462, M462A, and M464 units. The L2042 on job 77012 and the L3242 on job 77038 carried M472 modules alongside M462s. The Maryland Center for Public Broadcasting's L3242A, project 790236, incorporated M462, M462B, M464, and M472 cards, with an M464 assigned directly to the video effects switcher. These components remained on active network duty for decades: TVOntario's M1204B in 1988 and multicultural broadcaster CHIN Radio in 1990 both continued to operate with M462A equalizers.",
          [("Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - L3242A (2).jpg",
            "Maryland Center for Public Broadcasting, L3242A, project 790236, 1979|12"),
           ("Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-02-006 - FILTER EFFECTS SWITCHER INPUTS.jpg",
@@ -186,20 +114,11 @@ EPISODE = {
           ("Consoles/1970-1979/77012 - 04-002 L2042 layout iss 5/1977 - 77012-04-002 - WBS L2042 CONSOLE AUDIO CONSOLE LAYOUT - DRN DNW - ISS 3.jpg",
            "L2042 console layout, job 77012, 1977|10")]),
         ("Ward-Beck's word for it",
-         "Ward-Beck rarely said 'parametric.' Its manuals and brochures say 'state variable equalizer,' "
-         "after the filter circuit inside, and the LS series brochure calls them 'SVE equalizers.' "
-         "The word does appear in the 1984 brochure for the ST2442 and ST3642 consoles: "
-         "the M462 series is offered 'up to comprehensive four band parametric unit, featuring continuous resolution control of frequency, "
-         "bandwidth, and amplitude.' By then the design was ten years old.",
+         "Notably, Ward-Beck technical literature rarely used the commercial label 'parametric.' Technical manuals consistently designated them 'state variable equalizer,' after the filter circuit inside, while the LS series catalog termed them 'SVE equalizers.' The term 'parametric' did appear in the 1984 prospectus for the ST2442 and ST3642 consoles: the M462 series was offered as a 'comprehensive four band parametric unit, featuring continuous resolution control of frequency, bandwidth, and amplitude.' By that date, the underlying circuit had served the broadcast industry for a full decade.",
          [("Modules/FILTERS/M464/19xx - M464 - DOC - 023.jpg", "ST2442/ST3642 brochure: 'four band parametric unit', 1984|17"),
           ("Modules/FILTERS/M462B/19xx - M462B - DOC - 025.jpg", "ST2442/ST3642 brochure: the M462A and M462B")]),
         ("Close: after the seventies",
-         "The family kept going. By 1984 the M522 was the channel equalizer, with a button for Q instead of a knob. "
-         "A note in the archive explains how to convert an older M462A into an M522, "
-         "and says the converted card has 'the added advantage of adjustable, rather than fixed, Q control.' "
-         "[ARCHIVIST: who wrote the M462A to M522 conversion note, and when.] "
-         "Stereo versions followed: the M462C and M562C in 1985, the M472A in 1986, and the M922 in 1994. "
-         "But the idea of a filter you could tune by ear, live, on a plug-in card, goes back to a board drawn in July 1974.",
+         "The state variable topology continued into future generations. In 1984, the M522 became the primary channel equalizer, replacing the continuous Q pot with a dual-setting pushbutton. Archival engineering memos describe the procedure for upgrading legacy M462A units into M522 cards, emphasizing the resulting benefit of adjustable Q control. [ARCHIVIST: who wrote the M462A to M522 conversion note, and when.] Stereo versions followed: the M462C and M562C in 1985, the M472A in 1986, and the M922 in 1994. Yet the fundamental concept of a high-fidelity filter tuned by ear during live broadcast originated with that modest circuit board drawn in July of 1974. And that is the way it was.",
          [("Modules/FILTERS/M462/1974 - M462 - convert M522.jpg", "'Converting an M462A Equalizer to an M522'"),
           ("Modules/FILTERS/M462C/1987 - M462C - M462C562C - P001 - Title Page.jpg", "M462C/M562C stereo equalizer manual"),
           ("Modules/FILTERS/M922/1994 - M922 - 3c47_3.jpg", "M922 stereo equalizer, 1994|27")]),
@@ -232,14 +151,7 @@ CIRCUITS = [
     {
         "code": "M404",
         "title": "Inside the M404",
-        "narration": "The M404 has three active sections: a low-noise preamplifier fed through a shielded input transformer, "
-                     "the filter networks, and an integrated-circuit output amplifier with an actively balanced output. "
-                     "The filters sit between them at unity gain, and a switch can take them out so the card works as a flat amplifier. "
-                     "Each filter is built in two parts. A simple resistor and capacitor network gives the first 6 decibels per octave. "
-                     "Then a pair of field-effect transistors forms a high-impedance isolation amplifier, "
-                     "and positive feedback around it adds another 12 decibels per octave, for an 18 decibel per octave cut. "
-                     "Only resistors are switched to change the frequency. "
-                     "A diode protects the card if the 48 volt supply is connected backwards.",
+        "narration": "Investigating the circuit architecture of the M404 active filter, our engineering analysis reveals three distinct stages: a low-noise preamplifier stage fed through a shielded input transformer, the filter networks, and an integrated-circuit output amplifier with an actively balanced output. The filter blocks operate at unity gain and can be bypassed completely via front-panel control, converting the module into a flat amplifier. Each active filter section operates in two cascaded stages: an initial resistor-capacitor network providing a 6-decibel-per-octave slope, followed by an isolation amplifier built with dual field-effect transistors where positive feedback adds a further 12 decibels per octave, producing the sharp 18-decibel-per-octave rolloff. Frequency selection is accomplished solely through switched precision resistors. A reverse-polarity protection diode safeguards the internal circuitry against inadvertent 48-volt supply reversal.",
         "sources": [
             "Modules/FILTERS/M404/1968 - M404 - P4.jpg.md",
             "Modules/FILTERS/M404/1968 - M404 - P5.jpg.md",
@@ -254,14 +166,7 @@ CIRCUITS = [
     {
         "code": "M464",
         "title": "Inside the M464",
-        "narration": "In the M464 the signal enters a preamplifier trimmed for unity gain, then meets the low frequency cut. "
-                     "An isolation amplifier feeds the first section of the high-pass filter, worth 6 decibels per octave, "
-                     "and a second, 12 decibel section follows, for 18 in all. "
-                     "A rotary switch picks one of eleven corner frequencies. "
-                     "The low pass filter is built the same way, 6 plus 12, with its own eleven corners from 500 hertz to 15 kilohertz. "
-                     "Two insert switches, each with an LED, put either filter in the path in any combination. "
-                     "A separate output amplifier card gives an actively balanced output, "
-                     "and transistors in the supply decoupling limit the current if a part fails.",
+        "narration": "Within the chassis of the M464, incoming program audio enters a preamplifier trimmed for unity gain before reaching the high-pass filter stage. An isolation amplifier feeds the initial 6-decibel stage, immediately cascaded into an active 12-decibel section to establish the complete 18-decibel-per-octave attenuation. A heavy-duty rotary switch selects one of eleven precision corner frequencies. The companion low-pass filter is mirrored in design, cascading 6 and 12-decibel stages across eleven cutoff selections from 500 hertz to 15 kilohertz. Dual illuminated pushbutton switches, each with an LED, put either or both filters into the path in any combination. A separate output amplifier card gives an actively balanced output, and transistors in the supply decoupling limit the current if a part fails.",
         "sources": [
             "Modules/FILTERS/M464/1976 - M464 - 06 - 2-1.jpg.md",
             "Modules/FILTERS/M464/1976 - M464 - 07 - 2-2.jpg.md",

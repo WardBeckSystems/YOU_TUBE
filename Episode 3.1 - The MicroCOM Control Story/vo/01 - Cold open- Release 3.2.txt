@@ -1,1 +1,1 @@
-Grey screen, red letters, a blue status panel. MicroCOM, Communications System, Release 3.2. This is the program that told a Ward-Beck intercom matrix who could talk to whom. It is one hundred and ninety-eight thousand bytes long, it ran on a DOS computer, and it never carried a single word of audio. This is the story of how it worked.
+Slip into 1988 with me, darling... where a 5.25-inch floppy disk holds the secret to an entire television plant. This is Release 3.2 of the MicroCOM II control software—pure, intoxicating DOS efficiency.

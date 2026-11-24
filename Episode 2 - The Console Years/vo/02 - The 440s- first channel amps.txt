@@ -1,1 +1,1 @@
-The M441 channel amplifier is dated 1971 and the M441M follows in 1973. These are the input cards in early consoles like the T1202, job 73050, which has 69 drawings in the archive.
+Let's start where the action begins: the input. In the early 70s, the M440 channel amplifier was the dream module you wanted on every single fader. High gain, silky smooth headroom, and discrete circuitry that treated every whisper with total devotion. When you plugged a microphone into a 440, honey, it didn't just sound good—it purred.

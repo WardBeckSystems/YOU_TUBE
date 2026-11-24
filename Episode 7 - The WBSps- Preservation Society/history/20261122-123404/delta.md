@@ -1,0 +1,138 @@
+# Changes — Episode 7 - The WBSps- Preservation Society
+
+2026-11-22 12:34:04  
+20:02.8 → 0:00.0; 0 added, 70 removed, 18 changed, 0 moved, 19 chapters rewritten, V2 19 changes
+
+## Removed
+- Every module pulled and packed: the crew and the snakes, May 2003|36 (chapter 1, pic)
+- Off the truck, still in its poly, May 14, 2003|36 (chapter 1, pic)
+- Tony on the frame, the day it moved in, May 14, 2003|36 (chapter 2, pic)
+- Tony's console and rack, from his members page (chapter 2, pic)
+- Set up and wired, May 19, 2003|36 (chapter 2, pic)
+- M624 power supply panel on the Regina console (chapter 2, pic)
+- ADVERTISEMENTS (chapter 3, triple)
+- M466 compressor-limiter manual: fifty pages, scanned August 2003|36 (chapter 3, pic)
+- M466: from the drawing to the module (chapter 3, xfade)
+- M466 (chapter 3, triple)
+- M468N assign module schematic, drawn by ELJ, 1976|9 (chapter 4, pic)
+- B 70-8 · Output Transformer Type 70-8 · drawn by Eugene L. Johnson · Iss 1 · 197 (chapter 4, pic)
+- M468: from the drawing to the module (chapter 4, xfade)
+- M470E functional diagram, engineer ELJ, 1984|17 (chapter 4, pic)
+- Wayne Barron's console, from his members page (chapter 5, pic)
+- reBECKa: Lenny Milne's L2042, from his members page (chapter 5, pic)
+- 1980-1989 (chapter 5, triple)
+- Frank Harrington, from his members page (chapter 5, pic)
+- Dave Thomas's console, before it was taken apart, from his members page (chapter 6, pic)
+- Racked M461 mic preamp, from the old site's rack-mounting page (chapter 6, pic)
+- WardBeck24x6x2 (chapter 6, pic)
+- Racked pair of M460 modules, from Dave's members page (chapter 6, pic)
+- Racked modules, from the old site's rack-mounting page (chapter 7, pic)
+- L3242, from the old site's consoles page (chapter 7, pic)
+- 71050 · 20170522_122029_021 · 1971|4 (chapter 7, pic)
+- NAB photos (chapter 7, triple)
+- Posted to the forum: a Ward-Beck desk and the people around it (chapter 8, pic)
+- ADVERTISEMENTS (chapter 8, triple)
+- ADVERTISEMENTS (chapter 8, triple)
+- 'We've moved': Ward-Beck's change-of-address card (chapter 9, pic)
+- 'Made to Measure!': from the site's history pictures (chapter 9, pic)
+- ad · 600 series (chapter 9, pic)
+- Binder spine: CTV 48 x 48 MicroCOM II, project 910251, photographed 2013|46 (chapter 10, pic)
+- Photos (chapter 10, triple)
+- Photos (chapter 10, triple)
+- Photos (chapter 11, triple)
+- Photos (chapter 11, triple)
+- Antoinette, a WBSps project, 2009|42 (chapter 12, pic)
+- Laced harnesses (chapter 12, pic)
+- Antoinette - WBSps project (chapter 12, triple)
+- Antoinette - WBSps project (chapter 12, triple)
+- A console's restoration, line by line (chapter 13, pic)
+- 4-110 pre-amp HP filter schematic, drawn by DM, 1974|7 (chapter 13, pic)
+- Old NAB photo, captured 2017|50 (chapter 14, pic)
+- NAB photos (chapter 14, triple)
+- NAB photos (chapter 14, triple)
+- RTO-144 issue 1: card edge, QTP-A and QTP-B (chapter 15, pic)
+- RTO-144 connection sheets, module by module (chapter 15, pic)
+- Dual M460A in an RTO rack, 2020|53 (chapter 15, pic)
+- M460A on the RTO-144: every pin of the card edge (chapter 15, pic)
+- Extended range VU schematic, drawn by GEB, 1973|6: one of the traced drawings (chapter 16, pic)
+- A 2021|54 scan, read and filed (chapter 16, pic)
+- 181-02-001 · Series Pre Amplifier Schematic · 1973|6 (chapter 16, pic)
+- 495-02-001 · Stereo Monitor Module Schematic · 1972|5 (chapter 16, pic)
+- WBSps.ca, volume 2026|59 (chapter 17, pic)
+- Archive search (chapter 17, pic)
+- Everything Finder (chapter 17, pic)
+- Products (chapter 17, pic)
+- The M460A page, with its circuit (chapter 17, pic)
+- Consoles, by decade (chapter 17, pic)
+- Module simulator: M441M (chapter 17, pic)
+- 8-109A output amplifier: drawn by GEB, engineer MRW, 1978|11 (chapter 18, pic)
+- 60-1 input transformer, drawn by R. Beck, 1967|0 (chapter 18, pic)
+- TTC dispatch jackfield, drawn and engineered by Wai Keung Wong (WKW), 1995|28 (chapter 18, pic)
+- 8-109-02-006 · 8-109E Booster Amplifier Schematic · drawn by Gerry E. Bell · eng (chapter 18, pic)
+- 'Communications in the digital world' (chapter 19, pic)
+- A Ward-Beck console under the WBS banner (chapter 19, pic)
+- Still working: WILMA's monitor section (chapter 19, pic)
+- Wilma · Aux and main summing (chapter 19, pic)
+- Anthony Peter Kuzub (chapter 19, card)
+
+## Changed
+- 1. The WBSps: Preservation Society: dur 7.43 → 0
+- 2. A kid with a console: dur 7.00 → 0
+- 3. August 2003: the box from Toronto: dur 25.90 → 0
+- 4. The engineer who kept the files: dur 7.00 → 0; keys 2 → 2
+- 5. The members: dur 12.63 → 0
+- 6. Dr. Beck: dur 7.00 → 0; keys 2 → 2
+- 7. Racked, parted out, rescued: dur 11.00 → 0
+- 8. The forum: dur 13.50 → 0
+- 9. Permission, 2009: dur 12.17 → 0
+- 10. Back at Ward-Beck: dur 17.27 → 0
+- 11. WBSps projects: Antoinette and WSVN: dur 9.23 → 0; keys 2 → 2
+- 12. Keeping them working: dur 17.67 → 0
+- 13. Scanning days: dur 7.00 → 0
+- 14. The module arranger: RTO-144: dur 18.77 → 0; keys 2 → 2
+- 15. Sorting it all: dur 12.67 → 0
+- 16. A tour of the new site: dur 8.13 → 0; keys 2 → 2
+- 17. The people on the drawings: dur 10.37 → 0
+- 18. Close: do you have one?: dur 12.93 → 0
+
+## Chapters rewritten
+- 1. Cold open: it rained on the way to Regina
+- 2. A kid with a console
+- 3. August 2003: the box from Toronto
+- 4. The engineer who kept the files
+- 5. The members
+- 6. Dr. Beck
+- 7. Racked, parted out, rescued
+- 8. The forum
+- 9. Permission, 2009
+- 10. The domain that lapsed
+- 11. Back at Ward-Beck
+- 12. WBSps projects: Antoinette and WSVN
+- 13. Keeping them working
+- 14. Scanning days
+- 15. The module arranger: RTO-144
+- 16. Sorting it all
+- 17. A tour of the new site
+- 18. The people on the drawings
+- 19. Close: do you have one?
+
+## V2 b-roll
+- removed: NAB photos
+- removed: M466 · POD22A
+- removed: M466
+- removed: M470
+- removed: 1980-1989 · ADVERTISEMENTS
+- removed: M470
+- removed: M470
+- removed: ADVERTISEMENTS
+- removed: M468
+- removed: M468
+- removed: Antoinette - WBSps project
+- removed: Drawings
+- removed: M468
+- removed: Drawings
+- removed: Drawings
+- removed: Drawings
+- removed: Drawings
+- removed: Drawings · wbs 001
+- removed: Ian · Mark · POD22A · Photos

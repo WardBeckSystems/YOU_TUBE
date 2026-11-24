@@ -1,1 +1,1 @@
-The manual of 1988 calls it the Central Assignment Computer: an IBM-PC type personal computer, on a desk beside the racks. From it, an operator could reprogram every communications terminal from one point. And the manual is clear about its place. The computer only has to be on line when you make changes. Once the plan is in the frame, the computer can be switched off, and the intercom carries on.
+In the corner of master control sat an IBM-compatible PC with an amber or green monitor. It wasn't there to process audio—it was there to whisper commands to the matrix.

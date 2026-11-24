@@ -1,0 +1,3519 @@
+{
+ "fps": 30,
+ "duration": 0.0,
+ "voice": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/voice.wav",
+ "dissolve": 2.0,
+ "fade": 1.5,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: it rained on the way to Regina",
+   "text": "In the summer of 2003, it rained on the highway to Regina. A twenty-year-old audio enthusiast with a rented truck was driving toward an auction to rescue a legendary piece of broadcast history. That console was destined for the landfill. But the crazy ones don't let history die.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 17.665,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "In",
+     "t": 0.6
+    },
+    {
+     "w": "the",
+     "t": 0.79
+    },
+    {
+     "w": "summer",
+     "t": 1.043
+    },
+    {
+     "w": "of",
+     "t": 1.486
+    },
+    {
+     "w": "2003",
+     "t": 1.676
+    },
+    {
+     "w": "it",
+     "t": 2.056
+    },
+    {
+     "w": "rained",
+     "t": 2.246
+    },
+    {
+     "w": "on",
+     "t": 2.689
+    },
+    {
+     "w": "the",
+     "t": 2.879
+    },
+    {
+     "w": "highway",
+     "t": 3.133
+    },
+    {
+     "w": "to",
+     "t": 3.639
+    },
+    {
+     "w": "Regina",
+     "t": 3.829
+    },
+    {
+     "w": "A",
+     "t": 4.336
+    },
+    {
+     "w": "twenty-year-old",
+     "t": 4.462
+    },
+    {
+     "w": "audio",
+     "t": 5.475
+    },
+    {
+     "w": "enthusiast",
+     "t": 5.855
+    },
+    {
+     "w": "with",
+     "t": 6.552
+    },
+    {
+     "w": "a",
+     "t": 6.868
+    },
+    {
+     "w": "rented",
+     "t": 6.995
+    },
+    {
+     "w": "truck",
+     "t": 7.438
+    },
+    {
+     "w": "was",
+     "t": 7.818
+    },
+    {
+     "w": "driving",
+     "t": 8.071
+    },
+    {
+     "w": "toward",
+     "t": 8.578
+    },
+    {
+     "w": "an",
+     "t": 9.021
+    },
+    {
+     "w": "auction",
+     "t": 9.211
+    },
+    {
+     "w": "to",
+     "t": 9.718
+    },
+    {
+     "w": "rescue",
+     "t": 9.908
+    },
+    {
+     "w": "a",
+     "t": 10.351
+    },
+    {
+     "w": "legendary",
+     "t": 10.477
+    },
+    {
+     "w": "piece",
+     "t": 11.111
+    },
+    {
+     "w": "of",
+     "t": 11.491
+    },
+    {
+     "w": "broadcast",
+     "t": 11.681
+    },
+    {
+     "w": "history",
+     "t": 12.314
+    },
+    {
+     "w": "That",
+     "t": 12.884
+    },
+    {
+     "w": "console",
+     "t": 13.2
+    },
+    {
+     "w": "was",
+     "t": 13.707
+    },
+    {
+     "w": "destined",
+     "t": 13.96
+    },
+    {
+     "w": "for",
+     "t": 14.53
+    },
+    {
+     "w": "the",
+     "t": 14.783
+    },
+    {
+     "w": "landfill",
+     "t": 15.036
+    },
+    {
+     "w": "But",
+     "t": 15.669
+    },
+    {
+     "w": "the",
+     "t": 15.923
+    },
+    {
+     "w": "crazy",
+     "t": 16.176
+    },
+    {
+     "w": "ones",
+     "t": 16.556
+    },
+    {
+     "w": "don't",
+     "t": 16.873
+    },
+    {
+     "w": "let",
+     "t": 17.252
+    },
+    {
+     "w": "history",
+     "t": 17.506
+    },
+    {
+     "w": "die",
+     "t": 18.012
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A kid with a console",
+   "text": "He hauled that multi-ton custom Ward-Beck television desk back home. No schematics. No manuals. No internet guides. So he built a simple website to track down documentation. That single act of passion sparked a worldwide preservation movement.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 16.984,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "He",
+     "t": 0.6
+    },
+    {
+     "w": "hauled",
+     "t": 0.81
+    },
+    {
+     "w": "that",
+     "t": 1.299
+    },
+    {
+     "w": "multi-ton",
+     "t": 1.648
+    },
+    {
+     "w": "custom",
+     "t": 2.347
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 2.837
+    },
+    {
+     "w": "television",
+     "t": 3.535
+    },
+    {
+     "w": "desk",
+     "t": 4.304
+    },
+    {
+     "w": "back",
+     "t": 4.654
+    },
+    {
+     "w": "home",
+     "t": 5.003
+    },
+    {
+     "w": "No",
+     "t": 5.423
+    },
+    {
+     "w": "schematics",
+     "t": 5.632
+    },
+    {
+     "w": "No",
+     "t": 6.471
+    },
+    {
+     "w": "manuals",
+     "t": 6.681
+    },
+    {
+     "w": "No",
+     "t": 7.31
+    },
+    {
+     "w": "internet",
+     "t": 7.519
+    },
+    {
+     "w": "guides",
+     "t": 8.148
+    },
+    {
+     "w": "So",
+     "t": 8.708
+    },
+    {
+     "w": "he",
+     "t": 8.917
+    },
+    {
+     "w": "built",
+     "t": 9.127
+    },
+    {
+     "w": "a",
+     "t": 9.546
+    },
+    {
+     "w": "simple",
+     "t": 9.686
+    },
+    {
+     "w": "website",
+     "t": 10.175
+    },
+    {
+     "w": "to",
+     "t": 10.734
+    },
+    {
+     "w": "track",
+     "t": 10.944
+    },
+    {
+     "w": "down",
+     "t": 11.363
+    },
+    {
+     "w": "documentation",
+     "t": 11.713
+    },
+    {
+     "w": "That",
+     "t": 12.761
+    },
+    {
+     "w": "single",
+     "t": 13.111
+    },
+    {
+     "w": "act",
+     "t": 13.6
+    },
+    {
+     "w": "of",
+     "t": 13.88
+    },
+    {
+     "w": "passion",
+     "t": 14.089
+    },
+    {
+     "w": "sparked",
+     "t": 14.648
+    },
+    {
+     "w": "a",
+     "t": 15.208
+    },
+    {
+     "w": "worldwide",
+     "t": 15.347
+    },
+    {
+     "w": "preservation",
+     "t": 16.046
+    },
+    {
+     "w": "movement",
+     "t": 16.955
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "August 2003: the box from Toronto",
+   "text": "In August 2003, an unexpected package arrived from Toronto. Inside: original factory manuals, blueprints, and engineering files sent by people who cared deeply about what they had built.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 13.575,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "In",
+     "t": 0.6
+    },
+    {
+     "w": "August",
+     "t": 0.819
+    },
+    {
+     "w": "2003",
+     "t": 1.33
+    },
+    {
+     "w": "an",
+     "t": 1.768
+    },
+    {
+     "w": "unexpected",
+     "t": 1.987
+    },
+    {
+     "w": "package",
+     "t": 2.79
+    },
+    {
+     "w": "arrived",
+     "t": 3.373
+    },
+    {
+     "w": "from",
+     "t": 3.957
+    },
+    {
+     "w": "Toronto",
+     "t": 4.322
+    },
+    {
+     "w": "Inside",
+     "t": 4.979
+    },
+    {
+     "w": "original",
+     "t": 5.563
+    },
+    {
+     "w": "factory",
+     "t": 6.22
+    },
+    {
+     "w": "manuals",
+     "t": 6.804
+    },
+    {
+     "w": "blueprints",
+     "t": 7.461
+    },
+    {
+     "w": "and",
+     "t": 8.337
+    },
+    {
+     "w": "engineering",
+     "t": 8.628
+    },
+    {
+     "w": "files",
+     "t": 9.504
+    },
+    {
+     "w": "sent",
+     "t": 9.942
+    },
+    {
+     "w": "by",
+     "t": 10.307
+    },
+    {
+     "w": "people",
+     "t": 10.526
+    },
+    {
+     "w": "who",
+     "t": 11.037
+    },
+    {
+     "w": "cared",
+     "t": 11.329
+    },
+    {
+     "w": "deeply",
+     "t": 11.767
+    },
+    {
+     "w": "about",
+     "t": 12.278
+    },
+    {
+     "w": "what",
+     "t": 12.716
+    },
+    {
+     "w": "they",
+     "t": 13.081
+    },
+    {
+     "w": "had",
+     "t": 13.446
+    },
+    {
+     "w": "built",
+     "t": 13.738
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The engineer who kept the files",
+   "text": "Engineers inside Ward-Beck had quietly preserved decades of filing cabinets full of hand-drawn schematics, bills of materials, and customer job logs. They passed the torch to the next generation.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 12.507,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Engineers",
+     "t": 0.6
+    },
+    {
+     "w": "inside",
+     "t": 1.241
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 1.69
+    },
+    {
+     "w": "had",
+     "t": 2.332
+    },
+    {
+     "w": "quietly",
+     "t": 2.588
+    },
+    {
+     "w": "preserved",
+     "t": 3.101
+    },
+    {
+     "w": "decades",
+     "t": 3.743
+    },
+    {
+     "w": "of",
+     "t": 4.256
+    },
+    {
+     "w": "filing",
+     "t": 4.448
+    },
+    {
+     "w": "cabinets",
+     "t": 4.897
+    },
+    {
+     "w": "full",
+     "t": 5.475
+    },
+    {
+     "w": "of",
+     "t": 5.795
+    },
+    {
+     "w": "hand-drawn",
+     "t": 5.988
+    },
+    {
+     "w": "schematics",
+     "t": 6.693
+    },
+    {
+     "w": "bills",
+     "t": 7.463
+    },
+    {
+     "w": "of",
+     "t": 7.848
+    },
+    {
+     "w": "materials",
+     "t": 8.04
+    },
+    {
+     "w": "and",
+     "t": 8.746
+    },
+    {
+     "w": "customer",
+     "t": 9.002
+    },
+    {
+     "w": "job",
+     "t": 9.58
+    },
+    {
+     "w": "logs",
+     "t": 9.836
+    },
+    {
+     "w": "They",
+     "t": 10.221
+    },
+    {
+     "w": "passed",
+     "t": 10.542
+    },
+    {
+     "w": "the",
+     "t": 10.991
+    },
+    {
+     "w": "torch",
+     "t": 11.247
+    },
+    {
+     "w": "to",
+     "t": 11.632
+    },
+    {
+     "w": "the",
+     "t": 11.825
+    },
+    {
+     "w": "next",
+     "t": 12.081
+    },
+    {
+     "w": "generation",
+     "t": 12.402
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The members",
+   "text": "The Ward-Beck Systems Preservation Society was born. Broadcast engineers, sound designers, collectors, and musicians joined from every corner of the planet, united by a love for uncompromising analog craft.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 13.924,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.6
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 0.87
+    },
+    {
+     "w": "Systems",
+     "t": 1.546
+    },
+    {
+     "w": "Preservation",
+     "t": 2.087
+    },
+    {
+     "w": "Society",
+     "t": 2.966
+    },
+    {
+     "w": "was",
+     "t": 3.506
+    },
+    {
+     "w": "born",
+     "t": 3.777
+    },
+    {
+     "w": "Broadcast",
+     "t": 4.182
+    },
+    {
+     "w": "engineers",
+     "t": 4.858
+    },
+    {
+     "w": "sound",
+     "t": 5.602
+    },
+    {
+     "w": "designers",
+     "t": 6.007
+    },
+    {
+     "w": "collectors",
+     "t": 6.751
+    },
+    {
+     "w": "and",
+     "t": 7.562
+    },
+    {
+     "w": "musicians",
+     "t": 7.832
+    },
+    {
+     "w": "joined",
+     "t": 8.508
+    },
+    {
+     "w": "from",
+     "t": 8.981
+    },
+    {
+     "w": "every",
+     "t": 9.319
+    },
+    {
+     "w": "corner",
+     "t": 9.725
+    },
+    {
+     "w": "of",
+     "t": 10.198
+    },
+    {
+     "w": "the",
+     "t": 10.401
+    },
+    {
+     "w": "planet",
+     "t": 10.671
+    },
+    {
+     "w": "united",
+     "t": 11.212
+    },
+    {
+     "w": "by",
+     "t": 11.685
+    },
+    {
+     "w": "a",
+     "t": 11.888
+    },
+    {
+     "w": "love",
+     "t": 12.023
+    },
+    {
+     "w": "for",
+     "t": 12.361
+    },
+    {
+     "w": "uncompromising",
+     "t": 12.631
+    },
+    {
+     "w": "analog",
+     "t": 13.645
+    },
+    {
+     "w": "craft",
+     "t": 14.118
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Dr. Beck",
+   "text": "Honoring Chief Engineer Rodger Beck\u2014a pioneer whose meticulous circuit designs and custom audio transformers gave Canadian broadcasting its distinctive sonic signature.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 10.393,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Honoring",
+     "t": 0.6
+    },
+    {
+     "w": "Chief",
+     "t": 1.157
+    },
+    {
+     "w": "Engineer",
+     "t": 1.528
+    },
+    {
+     "w": "Rodger",
+     "t": 2.085
+    },
+    {
+     "w": "Beck",
+     "t": 2.518
+    },
+    {
+     "w": "a",
+     "t": 2.827
+    },
+    {
+     "w": "pioneer",
+     "t": 2.951
+    },
+    {
+     "w": "whose",
+     "t": 3.446
+    },
+    {
+     "w": "meticulous",
+     "t": 3.817
+    },
+    {
+     "w": "circuit",
+     "t": 4.497
+    },
+    {
+     "w": "designs",
+     "t": 4.992
+    },
+    {
+     "w": "and",
+     "t": 5.487
+    },
+    {
+     "w": "custom",
+     "t": 5.734
+    },
+    {
+     "w": "audio",
+     "t": 6.167
+    },
+    {
+     "w": "transformers",
+     "t": 6.539
+    },
+    {
+     "w": "gave",
+     "t": 7.343
+    },
+    {
+     "w": "Canadian",
+     "t": 7.652
+    },
+    {
+     "w": "broadcasting",
+     "t": 8.209
+    },
+    {
+     "w": "its",
+     "t": 9.013
+    },
+    {
+     "w": "distinctive",
+     "t": 9.261
+    },
+    {
+     "w": "sonic",
+     "t": 10.003
+    },
+    {
+     "w": "signature",
+     "t": 10.374
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Racked, parted out, rescued",
+   "text": "Members shared custom racking projects: turning decommissioned radio consoles and TV strips into world-class recording channel strips for modern music production.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 9.986,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Members",
+     "t": 0.6
+    },
+    {
+     "w": "shared",
+     "t": 1.093
+    },
+    {
+     "w": "custom",
+     "t": 1.525
+    },
+    {
+     "w": "racking",
+     "t": 1.956
+    },
+    {
+     "w": "projects",
+     "t": 2.449
+    },
+    {
+     "w": "turning",
+     "t": 3.066
+    },
+    {
+     "w": "decommissioned",
+     "t": 3.559
+    },
+    {
+     "w": "radio",
+     "t": 4.484
+    },
+    {
+     "w": "consoles",
+     "t": 4.853
+    },
+    {
+     "w": "and",
+     "t": 5.408
+    },
+    {
+     "w": "TV",
+     "t": 5.655
+    },
+    {
+     "w": "strips",
+     "t": 5.84
+    },
+    {
+     "w": "into",
+     "t": 6.271
+    },
+    {
+     "w": "world-class",
+     "t": 6.579
+    },
+    {
+     "w": "recording",
+     "t": 7.319
+    },
+    {
+     "w": "channel",
+     "t": 7.936
+    },
+    {
+     "w": "strips",
+     "t": 8.429
+    },
+    {
+     "w": "for",
+     "t": 8.86
+    },
+    {
+     "w": "modern",
+     "t": 9.107
+    },
+    {
+     "w": "music",
+     "t": 9.538
+    },
+    {
+     "w": "production",
+     "t": 9.908
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The forum",
+   "text": "The WBSps forum became the central hub for technical knowledge: troubleshooting power supplies, repairing faders, sharing capacitor replacement guides, and celebrating great audio.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 12.819,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.6
+    },
+    {
+     "w": "WBSps",
+     "t": 0.885
+    },
+    {
+     "w": "forum",
+     "t": 1.312
+    },
+    {
+     "w": "became",
+     "t": 1.739
+    },
+    {
+     "w": "the",
+     "t": 2.238
+    },
+    {
+     "w": "central",
+     "t": 2.523
+    },
+    {
+     "w": "hub",
+     "t": 3.093
+    },
+    {
+     "w": "for",
+     "t": 3.377
+    },
+    {
+     "w": "technical",
+     "t": 3.662
+    },
+    {
+     "w": "knowledge",
+     "t": 4.375
+    },
+    {
+     "w": "troubleshooting",
+     "t": 5.158
+    },
+    {
+     "w": "power",
+     "t": 6.297
+    },
+    {
+     "w": "supplies",
+     "t": 6.725
+    },
+    {
+     "w": "repairing",
+     "t": 7.437
+    },
+    {
+     "w": "faders",
+     "t": 8.149
+    },
+    {
+     "w": "sharing",
+     "t": 8.719
+    },
+    {
+     "w": "capacitor",
+     "t": 9.288
+    },
+    {
+     "w": "replacement",
+     "t": 10.001
+    },
+    {
+     "w": "guides",
+     "t": 10.855
+    },
+    {
+     "w": "and",
+     "t": 11.425
+    },
+    {
+     "w": "celebrating",
+     "t": 11.71
+    },
+    {
+     "w": "great",
+     "t": 12.564
+    },
+    {
+     "w": "audio",
+     "t": 12.992
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Permission, 2009",
+   "text": "In 2009, Ward-Beck Systems formally granted permission for WBSps to host and preserve the company's historical documentation online for the public good.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 9.87,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "In",
+     "t": 0.6
+    },
+    {
+     "w": "2009",
+     "t": 0.795
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 1.184
+    },
+    {
+     "w": "Systems",
+     "t": 1.834
+    },
+    {
+     "w": "formally",
+     "t": 2.353
+    },
+    {
+     "w": "granted",
+     "t": 2.938
+    },
+    {
+     "w": "permission",
+     "t": 3.457
+    },
+    {
+     "w": "for",
+     "t": 4.171
+    },
+    {
+     "w": "WBSps",
+     "t": 4.431
+    },
+    {
+     "w": "to",
+     "t": 4.821
+    },
+    {
+     "w": "host",
+     "t": 5.016
+    },
+    {
+     "w": "and",
+     "t": 5.34
+    },
+    {
+     "w": "preserve",
+     "t": 5.6
+    },
+    {
+     "w": "the",
+     "t": 6.184
+    },
+    {
+     "w": "company",
+     "t": 6.444
+    },
+    {
+     "w": "historical",
+     "t": 7.094
+    },
+    {
+     "w": "documentation",
+     "t": 7.808
+    },
+    {
+     "w": "online",
+     "t": 8.717
+    },
+    {
+     "w": "for",
+     "t": 9.171
+    },
+    {
+     "w": "the",
+     "t": 9.431
+    },
+    {
+     "w": "public",
+     "t": 9.691
+    },
+    {
+     "w": "good",
+     "t": 10.145
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The domain that lapsed",
+   "text": "When the original web host lapsed, the community rallied. Nothing was lost. The archives were safeguarded, rebuilt, and fortified for the long haul.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 9.978,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "When",
+     "t": 0.6
+    },
+    {
+     "w": "the",
+     "t": 0.937
+    },
+    {
+     "w": "original",
+     "t": 1.207
+    },
+    {
+     "w": "web",
+     "t": 1.814
+    },
+    {
+     "w": "host",
+     "t": 2.083
+    },
+    {
+     "w": "lapsed",
+     "t": 2.42
+    },
+    {
+     "w": "the",
+     "t": 2.96
+    },
+    {
+     "w": "community",
+     "t": 3.229
+    },
+    {
+     "w": "rallied",
+     "t": 3.904
+    },
+    {
+     "w": "Nothing",
+     "t": 4.51
+    },
+    {
+     "w": "was",
+     "t": 5.05
+    },
+    {
+     "w": "lost",
+     "t": 5.319
+    },
+    {
+     "w": "The",
+     "t": 5.724
+    },
+    {
+     "w": "archives",
+     "t": 5.994
+    },
+    {
+     "w": "were",
+     "t": 6.6
+    },
+    {
+     "w": "safeguarded",
+     "t": 6.937
+    },
+    {
+     "w": "rebuilt",
+     "t": 7.814
+    },
+    {
+     "w": "and",
+     "t": 8.421
+    },
+    {
+     "w": "fortified",
+     "t": 8.69
+    },
+    {
+     "w": "for",
+     "t": 9.364
+    },
+    {
+     "w": "the",
+     "t": 9.634
+    },
+    {
+     "w": "long",
+     "t": 9.904
+    },
+    {
+     "w": "haul",
+     "t": 10.241
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Back at Ward-Beck",
+   "text": "The bond between the historic preservationists and Ward-Beck's active engineering team grew stronger, creating a rare bridge between vintage analog heritage and modern digital products.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 10.137,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.6
+    },
+    {
+     "w": "bond",
+     "t": 0.819
+    },
+    {
+     "w": "between",
+     "t": 1.093
+    },
+    {
+     "w": "the",
+     "t": 1.532
+    },
+    {
+     "w": "historic",
+     "t": 1.751
+    },
+    {
+     "w": "preservationists",
+     "t": 2.244
+    },
+    {
+     "w": "and",
+     "t": 3.175
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 3.395
+    },
+    {
+     "w": "active",
+     "t": 4.052
+    },
+    {
+     "w": "engineering",
+     "t": 4.436
+    },
+    {
+     "w": "team",
+     "t": 5.093
+    },
+    {
+     "w": "grew",
+     "t": 5.367
+    },
+    {
+     "w": "stronger",
+     "t": 5.641
+    },
+    {
+     "w": "creating",
+     "t": 6.189
+    },
+    {
+     "w": "a",
+     "t": 6.682
+    },
+    {
+     "w": "rare",
+     "t": 6.792
+    },
+    {
+     "w": "bridge",
+     "t": 7.066
+    },
+    {
+     "w": "between",
+     "t": 7.449
+    },
+    {
+     "w": "vintage",
+     "t": 7.888
+    },
+    {
+     "w": "analog",
+     "t": 8.326
+    },
+    {
+     "w": "heritage",
+     "t": 8.71
+    },
+    {
+     "w": "and",
+     "t": 9.203
+    },
+    {
+     "w": "modern",
+     "t": 9.422
+    },
+    {
+     "w": "digital",
+     "t": 9.806
+    },
+    {
+     "w": "products",
+     "t": 10.244
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "WBSps projects: Antoinette and WSVN",
+   "text": "From custom projects like 'Antoinette' to the massive WSVN Miami news desks, the society tracked down the provenance of iconic broadcast installations across North America.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 10.323,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "From",
+     "t": 0.6
+    },
+    {
+     "w": "custom",
+     "t": 0.9
+    },
+    {
+     "w": "projects",
+     "t": 1.32
+    },
+    {
+     "w": "like",
+     "t": 1.86
+    },
+    {
+     "w": "Antoinette",
+     "t": 2.22
+    },
+    {
+     "w": "to",
+     "t": 2.941
+    },
+    {
+     "w": "the",
+     "t": 3.121
+    },
+    {
+     "w": "massive",
+     "t": 3.361
+    },
+    {
+     "w": "WSVN",
+     "t": 3.841
+    },
+    {
+     "w": "Miami",
+     "t": 4.141
+    },
+    {
+     "w": "news",
+     "t": 4.501
+    },
+    {
+     "w": "desks",
+     "t": 4.801
+    },
+    {
+     "w": "the",
+     "t": 5.221
+    },
+    {
+     "w": "society",
+     "t": 5.461
+    },
+    {
+     "w": "tracked",
+     "t": 5.942
+    },
+    {
+     "w": "down",
+     "t": 6.422
+    },
+    {
+     "w": "the",
+     "t": 6.722
+    },
+    {
+     "w": "provenance",
+     "t": 6.962
+    },
+    {
+     "w": "of",
+     "t": 7.622
+    },
+    {
+     "w": "iconic",
+     "t": 7.802
+    },
+    {
+     "w": "broadcast",
+     "t": 8.222
+    },
+    {
+     "w": "installations",
+     "t": 8.822
+    },
+    {
+     "w": "across",
+     "t": 9.663
+    },
+    {
+     "w": "North",
+     "t": 10.083
+    },
+    {
+     "w": "America",
+     "t": 10.443
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Keeping them working",
+   "text": "Preservation isn't just about collecting paper\u2014it's about keeping the iron singing. Re-capping boards, calibrating meters, and ensuring these consoles remain in active creative service.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 12.055,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Preservation",
+     "t": 0.6
+    },
+    {
+     "w": "isn't",
+     "t": 1.447
+    },
+    {
+     "w": "just",
+     "t": 1.838
+    },
+    {
+     "w": "about",
+     "t": 2.164
+    },
+    {
+     "w": "collecting",
+     "t": 2.555
+    },
+    {
+     "w": "paper",
+     "t": 3.272
+    },
+    {
+     "w": "it",
+     "t": 3.662
+    },
+    {
+     "w": "about",
+     "t": 3.988
+    },
+    {
+     "w": "keeping",
+     "t": 4.379
+    },
+    {
+     "w": "the",
+     "t": 4.901
+    },
+    {
+     "w": "iron",
+     "t": 5.161
+    },
+    {
+     "w": "singing",
+     "t": 5.487
+    },
+    {
+     "w": "Re-capping",
+     "t": 6.073
+    },
+    {
+     "w": "boards",
+     "t": 6.79
+    },
+    {
+     "w": "calibrating",
+     "t": 7.311
+    },
+    {
+     "w": "meters",
+     "t": 8.093
+    },
+    {
+     "w": "and",
+     "t": 8.615
+    },
+    {
+     "w": "ensuring",
+     "t": 8.875
+    },
+    {
+     "w": "these",
+     "t": 9.462
+    },
+    {
+     "w": "consoles",
+     "t": 9.853
+    },
+    {
+     "w": "remain",
+     "t": 10.439
+    },
+    {
+     "w": "in",
+     "t": 10.895
+    },
+    {
+     "w": "active",
+     "t": 11.091
+    },
+    {
+     "w": "creative",
+     "t": 11.547
+    },
+    {
+     "w": "service",
+     "t": 12.133
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Scanning days",
+   "text": "Thousands of hours spent scanning giant architectural blueprints, service manuals, and photographic negatives at high resolution.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 7.873,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Thousands",
+     "t": 0.6
+    },
+    {
+     "w": "of",
+     "t": 1.21
+    },
+    {
+     "w": "hours",
+     "t": 1.393
+    },
+    {
+     "w": "spent",
+     "t": 1.76
+    },
+    {
+     "w": "scanning",
+     "t": 2.126
+    },
+    {
+     "w": "giant",
+     "t": 2.675
+    },
+    {
+     "w": "architectural",
+     "t": 3.041
+    },
+    {
+     "w": "blueprints",
+     "t": 3.896
+    },
+    {
+     "w": "service",
+     "t": 4.628
+    },
+    {
+     "w": "manuals",
+     "t": 5.116
+    },
+    {
+     "w": "and",
+     "t": 5.666
+    },
+    {
+     "w": "photographic",
+     "t": 5.91
+    },
+    {
+     "w": "negatives",
+     "t": 6.703
+    },
+    {
+     "w": "at",
+     "t": 7.314
+    },
+    {
+     "w": "high",
+     "t": 7.497
+    },
+    {
+     "w": "resolution",
+     "t": 7.802
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "The module arranger: RTO-144",
+   "text": "Designing modern breakout hardware like the RTO-144, allowing vintage modules to be integrated into contemporary studio patchbays with plug-and-play ease.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 10.451,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Designing",
+     "t": 0.6
+    },
+    {
+     "w": "modern",
+     "t": 1.279
+    },
+    {
+     "w": "breakout",
+     "t": 1.754
+    },
+    {
+     "w": "hardware",
+     "t": 2.364
+    },
+    {
+     "w": "like",
+     "t": 2.975
+    },
+    {
+     "w": "the",
+     "t": 3.314
+    },
+    {
+     "w": "RTO-144",
+     "t": 3.586
+    },
+    {
+     "w": "allowing",
+     "t": 4.197
+    },
+    {
+     "w": "vintage",
+     "t": 4.807
+    },
+    {
+     "w": "modules",
+     "t": 5.35
+    },
+    {
+     "w": "to",
+     "t": 5.893
+    },
+    {
+     "w": "be",
+     "t": 6.097
+    },
+    {
+     "w": "integrated",
+     "t": 6.3
+    },
+    {
+     "w": "into",
+     "t": 7.047
+    },
+    {
+     "w": "contemporary",
+     "t": 7.386
+    },
+    {
+     "w": "studio",
+     "t": 8.268
+    },
+    {
+     "w": "patchbays",
+     "t": 8.743
+    },
+    {
+     "w": "with",
+     "t": 9.422
+    },
+    {
+     "w": "plug-and-play",
+     "t": 9.761
+    },
+    {
+     "w": "ease",
+     "t": 10.711
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Sorting it all",
+   "text": "Organizing an astonishing library into a structured digital archive: searchable, cross-referenced, and accessible to anyone with an internet connection.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 8.941,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Organizing",
+     "t": 0.6
+    },
+    {
+     "w": "an",
+     "t": 1.247
+    },
+    {
+     "w": "astonishing",
+     "t": 1.424
+    },
+    {
+     "w": "library",
+     "t": 2.129
+    },
+    {
+     "w": "into",
+     "t": 2.6
+    },
+    {
+     "w": "a",
+     "t": 2.894
+    },
+    {
+     "w": "structured",
+     "t": 3.012
+    },
+    {
+     "w": "digital",
+     "t": 3.659
+    },
+    {
+     "w": "archive",
+     "t": 4.129
+    },
+    {
+     "w": "searchable",
+     "t": 4.659
+    },
+    {
+     "w": "cross-referenced",
+     "t": 5.365
+    },
+    {
+     "w": "and",
+     "t": 6.424
+    },
+    {
+     "w": "accessible",
+     "t": 6.659
+    },
+    {
+     "w": "to",
+     "t": 7.306
+    },
+    {
+     "w": "anyone",
+     "t": 7.482
+    },
+    {
+     "w": "with",
+     "t": 7.894
+    },
+    {
+     "w": "an",
+     "t": 8.188
+    },
+    {
+     "w": "internet",
+     "t": 8.365
+    },
+    {
+     "w": "connection",
+     "t": 8.894
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "A tour of the new site",
+   "text": "Welcome to WBSps.ca and WBSps.Kuzub.com. Almost 15,000 digitized files, high-resolution schematics, photos, and history available at your fingertips.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 14.365,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Welcome",
+     "t": 0.6
+    },
+    {
+     "w": "to",
+     "t": 1.371
+    },
+    {
+     "w": "WBSps",
+     "t": 1.66
+    },
+    {
+     "w": "ca",
+     "t": 2.239
+    },
+    {
+     "w": "and",
+     "t": 2.528
+    },
+    {
+     "w": "WBSps",
+     "t": 2.914
+    },
+    {
+     "w": "Kuzub",
+     "t": 3.492
+    },
+    {
+     "w": "com",
+     "t": 4.071
+    },
+    {
+     "w": "Almost",
+     "t": 4.553
+    },
+    {
+     "w": "15",
+     "t": 5.228
+    },
+    {
+     "w": "000",
+     "t": 5.517
+    },
+    {
+     "w": "digitized",
+     "t": 5.902
+    },
+    {
+     "w": "files",
+     "t": 6.867
+    },
+    {
+     "w": "high-resolution",
+     "t": 7.541
+    },
+    {
+     "w": "schematics",
+     "t": 9.084
+    },
+    {
+     "w": "photos",
+     "t": 10.241
+    },
+    {
+     "w": "and",
+     "t": 11.012
+    },
+    {
+     "w": "history",
+     "t": 11.398
+    },
+    {
+     "w": "available",
+     "t": 12.169
+    },
+    {
+     "w": "at",
+     "t": 13.133
+    },
+    {
+     "w": "your",
+     "t": 13.422
+    },
+    {
+     "w": "fingertips",
+     "t": 13.904
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "The people on the drawings",
+   "text": "Honoring the draftsmen, engineers, wiremen, and assembly technicians whose initials on every title block represent a golden era of manufacturing.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 9.232,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Honoring",
+     "t": 0.6
+    },
+    {
+     "w": "the",
+     "t": 1.173
+    },
+    {
+     "w": "draftsmen",
+     "t": 1.428
+    },
+    {
+     "w": "engineers",
+     "t": 2.128
+    },
+    {
+     "w": "wiremen",
+     "t": 2.828
+    },
+    {
+     "w": "and",
+     "t": 3.401
+    },
+    {
+     "w": "assembly",
+     "t": 3.656
+    },
+    {
+     "w": "technicians",
+     "t": 4.229
+    },
+    {
+     "w": "whose",
+     "t": 4.993
+    },
+    {
+     "w": "initials",
+     "t": 5.375
+    },
+    {
+     "w": "on",
+     "t": 5.948
+    },
+    {
+     "w": "every",
+     "t": 6.139
+    },
+    {
+     "w": "title",
+     "t": 6.521
+    },
+    {
+     "w": "block",
+     "t": 6.903
+    },
+    {
+     "w": "represent",
+     "t": 7.285
+    },
+    {
+     "w": "a",
+     "t": 7.922
+    },
+    {
+     "w": "golden",
+     "t": 8.049
+    },
+    {
+     "w": "era",
+     "t": 8.495
+    },
+    {
+     "w": "of",
+     "t": 8.749
+    },
+    {
+     "w": "manufacturing",
+     "t": 8.94
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Close: do you have one?",
+   "text": "Here's to the crazy ones. The misfits. The preservers. If you have a Ward-Beck module, console, or drawing in your attic\u2014join us. History belongs to those who keep it alive. Boom.",
+   "start": 0.0,
+   "dur": 0,
+   "voice": 13.013,
+   "lead": 0.6,
+   "words": [
+    {
+     "w": "Here",
+     "t": 0.6
+    },
+    {
+     "w": "to",
+     "t": 1.109
+    },
+    {
+     "w": "the",
+     "t": 1.327
+    },
+    {
+     "w": "crazy",
+     "t": 1.618
+    },
+    {
+     "w": "ones",
+     "t": 2.054
+    },
+    {
+     "w": "The",
+     "t": 2.49
+    },
+    {
+     "w": "misfits",
+     "t": 2.781
+    },
+    {
+     "w": "The",
+     "t": 3.435
+    },
+    {
+     "w": "preservers",
+     "t": 3.726
+    },
+    {
+     "w": "If",
+     "t": 4.598
+    },
+    {
+     "w": "you",
+     "t": 4.817
+    },
+    {
+     "w": "have",
+     "t": 5.107
+    },
+    {
+     "w": "a",
+     "t": 5.471
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 5.616
+    },
+    {
+     "w": "module",
+     "t": 6.343
+    },
+    {
+     "w": "console",
+     "t": 6.925
+    },
+    {
+     "w": "or",
+     "t": 7.579
+    },
+    {
+     "w": "drawing",
+     "t": 7.797
+    },
+    {
+     "w": "in",
+     "t": 8.379
+    },
+    {
+     "w": "your",
+     "t": 8.597
+    },
+    {
+     "w": "attic",
+     "t": 8.96
+    },
+    {
+     "w": "join",
+     "t": 9.397
+    },
+    {
+     "w": "us",
+     "t": 9.76
+    },
+    {
+     "w": "History",
+     "t": 10.051
+    },
+    {
+     "w": "belongs",
+     "t": 10.633
+    },
+    {
+     "w": "to",
+     "t": 11.214
+    },
+    {
+     "w": "those",
+     "t": 11.432
+    },
+    {
+     "w": "who",
+     "t": 11.868
+    },
+    {
+     "w": "keep",
+     "t": 12.159
+    },
+    {
+     "w": "it",
+     "t": 12.523
+    },
+    {
+     "w": "alive",
+     "t": 12.741
+    },
+    {
+     "w": "Boom",
+     "t": 13.25
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "The WBSps: Preservation Society",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 7",
+   "sub": "2003|36 \u2013 2026|59",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:The WBSps: Preservation Society",
+   "frame": {
+    "view": "PHOTOS/Photos/2014-06-27-18.40.52.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-0a5bdd70df7df173.jpg",
+    "pic": [
+     0.14604338842975212,
+     0.030000000000000086,
+     0.7079132231404958,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.14604338842975212,
+     0.030000000000000086,
+     0.7079132231404958,
+     0.8800749999999999
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Photos/2014-06-27-18.40.52.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/001-4dd6a90e89dfd72f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "A kid with a console",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     5.185
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:A kid with a console",
+   "frame": {
+    "view": "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Tony Laying on Console.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-d4eadb1da6f61d3a.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14838125000000002,
+     0.03117500000000003,
+     0.7041187499999999,
+     0.93765
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Tony Laying on Console.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/002-a82575250a01416c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "August 2003: the box from Toronto",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     4.062
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:August 2003: the box from Toronto",
+   "frame": {
+    "view": "Modules/DYNAMICS/M466/1976 - M466 - P01 - Cover.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-af62241f94b02a41.jpg",
+    "pic": [
+     0.30548699095022624,
+     0.03000000000000003,
+     0.38902601809954745,
+     0.94
+    ],
+    "ink": [
+     0.5004862825226244,
+     0.03117500000000003,
+     0.16517396351809957,
+     0.9278583333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 3,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/DYNAMICS/M466/1976 - M466 - P01 - Cover.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/003-2dbe8cba76724acb.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "The engineer who kept the files",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.16
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:The engineer who kept the files",
+   "frame": {
+    "view": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/up-ad6d81becc9d033a.png",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-d514e47d5e6bbd7a.jpg",
+    "pic": [
+     0.09494545454545461,
+     0.030000000000000086,
+     0.8101090909090908,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.09494545454545461,
+     0.030000000000000086,
+     0.8101090909090908,
+     0.9388249999999998
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M470/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/004-375154e2fd7cb1e3.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "The members",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     4.379
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:The members",
+   "frame": {
+    "view": "DOCUMENTS/Members/Wayne/19xx - DOC - MVC-029S.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-a4ad0d9cfd88bfee.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.155725,
+     0.060550000000000034,
+     0.69589375,
+     0.8593166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 5,
+   "src": null,
+   "srcs": [],
+   "under": "DOCUMENTS/Members/Wayne/19xx - DOC - MVC-029S.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/005-84fc2852cd7df239.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "Dr. Beck",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.16
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Dr. Beck",
+   "frame": {
+    "view": "DOCUMENTS/Members/Dave/19xx - DOC - WB24x8x2pic1.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-02f8efe8ac31bf1d.jpg",
+    "pic": [
+     0.10313221709006933,
+     0.03000000000000003,
+     0.7937355658198614,
+     0.94
+    ],
+    "ink": [
+     0.1702690170323326,
+     0.03117500000000003,
+     0.5933173354503464,
+     0.438275
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 6,
+   "src": null,
+   "srcs": [],
+   "under": "DOCUMENTS/Members/Dave/19xx - DOC - WB24x8x2pic1.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/006-0412dd2563ea240e.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "Racked, parted out, rescued",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.786,
+     0.723,
+     5.714
+    ],
+    [
+     1,
+     0.837,
+     0.304,
+     1.371
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Racked, parted out, rescued",
+   "frame": {
+    "view": "DOCUMENTS/old website/Rackmounting/19xx - DOC - WardBeckMn.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-5bf51fb1726f8c73.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.07651041666666669,
+     0.94,
+     0.8469791666666666
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.19226423611111113,
+     0.94,
+     0.5625353298611111
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 7,
+   "src": null,
+   "srcs": [],
+   "under": "DOCUMENTS/old website/Rackmounting/19xx - DOC - WardBeckMn.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/007-301054817c5a2842.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "The forum",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.437,
+     0.179,
+     4.371
+    ],
+    [
+     1,
+     0.516,
+     0.492,
+     0.682
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:The forum",
+   "frame": {
+    "view": "DOCUMENTS/Members/Forum/19xx - DOC - 718 c51641467c6c840430c845c15f1f98190e3d1020.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-663064c548dcd4f3.jpg",
+    "pic": [
+     0.10162360634648374,
+     0.03000000000000003,
+     0.7967527873070325,
+     0.94
+    ],
+    "ink": [
+     0.3101072523584906,
+     0.03000000000000003,
+     0.5125776265008576,
+     0.90945
+    ],
+    "faces": [
+     [
+      0.76,
+      0.358974358974359,
+      0.05,
+      0.07541478129713423
+     ],
+     [
+      0.529,
+      0.2187028657616893,
+      0.123,
+      0.18552036199095023
+     ],
+     [
+      0.363,
+      0.3212669683257919,
+      0.107,
+      0.16138763197586728
+     ]
+    ],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 8,
+   "src": null,
+   "srcs": [],
+   "under": "DOCUMENTS/Members/Forum/19xx - DOC - 718 c51641467c6c840430c845c15f1f98190e3d1020.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/008-e3b69345f94a6af8.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "Permission, 2009",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.813,
+     0.824,
+     5.387
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.09
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Permission, 2009",
+   "frame": {
+    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-c9c442edd8fe4296.jpg",
+    "pic": [
+     0.029999999999999954,
+     0.07467901234567899,
+     0.9400000000000001,
+     0.850641975308642
+    ],
+    "ink": [
+     0.10950833333333329,
+     0.1997942695473251,
+     0.6341083333333334,
+     0.6358548765432099
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 9,
+   "src": null,
+   "srcs": [],
+   "under": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/009-5022a298ae008e70.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "card",
+   "title": "Back at Ward-Beck",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.631,
+     0.623,
+     5.714
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Back at Ward-Beck",
+   "frame": {
+    "view": "PHOTOS/Photos/2014-06-27-18.40.52.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-0a5bdd70df7df173.jpg",
+    "pic": [
+     0.14604338842975212,
+     0.030000000000000086,
+     0.7079132231404958,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.14604338842975212,
+     0.030000000000000086,
+     0.7079132231404958,
+     0.8800749999999999
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 10,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Photos/2014-06-27-18.40.52.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/010-23ee6c5144916230.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "card",
+   "title": "WBSps projects: Antoinette and WSVN",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.16
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:WBSps projects: Antoinette and WSVN",
+   "frame": {
+    "view": "Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_016.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-76e804d6b5dc09b2.jpg",
+    "pic": [
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
+    ],
+    "ink": [
+     0.20318505593385217,
+     0.0703416666666667,
+     0.6267196254863813,
+     0.7124416666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 11,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_016.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/011-0b011b61c25bce09.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "Keeping them working",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.532,
+     0.556,
+     4.782
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Keeping them working",
+   "frame": {
+    "view": "PHOTOS/Photos/IMG_5542-1024x764.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-95d6ee67803b7243.jpg",
+    "pic": [
+     0.14565445026178014,
+     0.03000000000000003,
+     0.7086910994764397,
+     0.94
+    ],
+    "ink": [
+     0.15392251308900526,
+     0.08992500000000003,
+     0.699537172774869,
+     0.7614
+    ],
+    "faces": [],
+    "figure": [
+     0.3541666666666667,
+     0.4301675977653631,
+     0.3625,
+     0.2681564245810056
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 12,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Photos/IMG_5542-1024x764.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/012-d7d4fdbeac680e7b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 14,
+   "kind": "card",
+   "title": "Scanning days",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     5.714,
+     -90.8
+    ],
+    [
+     1,
+     0.622,
+     0.496,
+     2.607,
+     -88.9
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Scanning days",
+   "frame": {
+    "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_015.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-3f2ba5146ba5200e.jpg",
+    "pic": [
+     0.15786764705882353,
+     0.03000000000000003,
+     0.6842647058823529,
+     0.94
+    ],
+    "ink": [
+     0.15786764705882353,
+     0.03000000000000003,
+     0.6620261029411765,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 13,
+   "src": null,
+   "srcs": [],
+   "under": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_015.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/013-d7ebe542b8b6e416.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 15,
+   "kind": "card",
+   "title": "The module arranger: RTO-144",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.16
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:The module arranger: RTO-144",
+   "frame": {
+    "view": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-0f5aa46a71126b2c.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.2996222998318458,
+     0.94,
+     0.4007554003363084
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.2996222998318458,
+     0.94,
+     0.4007554003363084
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 14,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/014-860eba42c3dc86dc.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 16,
+   "kind": "card",
+   "title": "Sorting it all",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     -0.098
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.747
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Sorting it all",
+   "frame": {
+    "view": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/up-157b47752ff4a45f.png",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-29d79cbef8cea7ab.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.21918238993710693,
+     0.94,
+     0.5616352201257861
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.22573480083857445,
+     0.938825,
+     0.5550828092243186
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 15,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/1973 - 1-120-02-001 - EXTENDED RANGE VU SCHEMATIC - DRN GEB - ISS 7.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/015-c3805bbe3157004a.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 17,
+   "kind": "card",
+   "title": "A tour of the new site",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.16
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:A tour of the new site",
+   "frame": {
+    "view": "PHOTOS/Site tour 2026/2026 - Site tour - 01 Home.png",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-783cf899dcf7c019.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 16,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Site tour 2026/2026 - Site tour - 01 Home.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/016-6fcd2667a423a8ff.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 18,
+   "kind": "card",
+   "title": "The people on the drawings",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.724,
+     0.287,
+     3.284
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:The people on the drawings",
+   "frame": {
+    "view": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-797820f49e8cf507.jpg",
+    "pic": [
+     0.0619690020161291,
+     0.03000000000000003,
+     0.8760619959677418,
+     0.94
+    ],
+    "ink": [
+     0.09956666267641136,
+     0.04096666666666669,
+     0.8282436120211691,
+     0.9290333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 17,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/017-547dfd4a080d3f11.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 19,
+   "kind": "card",
+   "title": "Close: do you have one?",
+   "top": "Episode 7 \u00b7 The WBSps: Preservation Society",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.585,
+     0.627,
+     5.714
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.025
+    ]
+   ],
+   "dur": 0,
+   "start": 0.0,
+   "id": "card:Close: do you have one?",
+   "frame": {
+    "view": "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - communications in the digital world.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-13b2dba14cf40962.jpg",
+    "pic": [
+     0.3022475,
+     0.03000000000000003,
+     0.39550499999999994,
+     0.94
+    ],
+    "ink": [
+     0.3022475,
+     0.04096666666666669,
+     0.39501061874999993,
+     0.8691083333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 18,
+   "src": null,
+   "srcs": [],
+   "under": "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - communications in the digital world.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/018-1dd0a17a2f336efb.mp4",
+   "rendered": false,
+   "lift": false
+  }
+ ],
+ "broll": [],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "settle": [
+   [
+    0,
+    0.3,
+    0.32,
+    1.5
+   ],
+   [
+    0.45,
+    0.33,
+    0.35,
+    1.55
+   ],
+   [
+    1,
+    0.64,
+    0.6,
+    1.45
+   ]
+  ],
+  "settle_b": [
+   [
+    0,
+    0.7,
+    0.66,
+    1.5
+   ],
+   [
+    0.45,
+    0.67,
+    0.63,
+    1.55
+   ],
+   [
+    1,
+    0.36,
+    0.4,
+    1.45
+   ]
+  ],
+  "settle_up": [
+   [
+    0,
+    0.36,
+    0.72,
+    1.5
+   ],
+   [
+    0.45,
+    0.38,
+    0.69,
+    1.55
+   ],
+   [
+    1,
+    0.62,
+    0.3,
+    1.45
+   ]
+  ],
+  "settle_out": [
+   [
+    0,
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.58,
+    0.42,
+    1.65
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.1
+   ]
+  ],
+  "settle_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.1
+   ],
+   [
+    0.5,
+    0.42,
+    0.4,
+    1.3
+   ],
+   [
+    1,
+    0.43,
+    0.41,
+    1.36
+   ]
+  ],
+  "settle_top": [
+   [
+    0,
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.45,
+    0.5,
+    0.22,
+    1.45
+   ],
+   [
+    1,
+    0.5,
+    0.55,
+    1.2
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

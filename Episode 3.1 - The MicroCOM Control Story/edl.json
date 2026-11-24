@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 675.833,
+ "duration": 301.867,
  "voice": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/voice.wav",
  "dissolve": 4.0,
  "fade": 3.0,
@@ -8,1693 +8,919 @@
   {
    "n": 1,
    "title": "Cold open: Release 3.2",
-   "text": "Grey screen, red letters, a blue status panel. MicroCOM, Communications System, Release 3.2. This is the program that told a Ward-Beck intercom matrix who could talk to whom. It is one hundred and ninety-eight thousand bytes long, it ran on a DOS computer, and it never carried a single word of audio. This is the story of how it worked.",
+   "text": "Slip into 1988 with me, darling... where a 5.25-inch floppy disk holds the secret to an entire television plant. This is Release 3.2 of the MicroCOM II control software\u2014pure, intoxicating DOS efficiency.",
    "start": 0.0,
-   "dur": 38.4,
-   "voice": 33.4,
+   "dur": 26.0,
+   "voice": 20.93,
    "lead": 1.5,
    "words": [
     {
-     "w": "Grey",
+     "w": "Slip",
      "t": 1.5
     },
     {
-     "w": "screen",
-     "t": 1.996
+     "w": "into",
+     "t": 2.016
     },
     {
-     "w": "red",
-     "t": 2.788
+     "w": "1988",
+     "t": 2.531
     },
     {
-     "w": "letters",
-     "t": 3.185
+     "w": "with",
+     "t": 3.047
+    },
+    {
+     "w": "me",
+     "t": 3.562
+    },
+    {
+     "w": "darling",
+     "t": 3.974
+    },
+    {
+     "w": "where",
+     "t": 5.109
     },
     {
      "w": "a",
-     "t": 4.077
+     "t": 5.727
     },
     {
-     "w": "blue",
-     "t": 4.275
+     "w": "5",
+     "t": 5.933
     },
     {
-     "w": "status",
-     "t": 4.771
+     "w": "25-inch",
+     "t": 6.14
     },
     {
-     "w": "panel",
-     "t": 5.464
+     "w": "floppy",
+     "t": 6.964
     },
     {
-     "w": "MicroCOM",
-     "t": 6.158
+     "w": "disk",
+     "t": 7.686
     },
     {
-     "w": "Communications",
-     "t": 7.149
-    },
-    {
-     "w": "System",
-     "t": 8.636
-    },
-    {
-     "w": "Release",
-     "t": 9.429
-    },
-    {
-     "w": "3",
-     "t": 10.222
-    },
-    {
-     "w": "2",
-     "t": 10.42
-    },
-    {
-     "w": "This",
-     "t": 10.717
-    },
-    {
-     "w": "is",
-     "t": 11.213
+     "w": "holds",
+     "t": 8.202
     },
     {
      "w": "the",
-     "t": 11.51
+     "t": 8.82
     },
     {
-     "w": "program",
-     "t": 11.906
-    },
-    {
-     "w": "that",
-     "t": 12.699
-    },
-    {
-     "w": "told",
-     "t": 13.195
-    },
-    {
-     "w": "a",
-     "t": 13.69
-    },
-    {
-     "w": "Ward-Beck",
-     "t": 13.889
-    },
-    {
-     "w": "intercom",
-     "t": 14.88
-    },
-    {
-     "w": "matrix",
-     "t": 15.772
-    },
-    {
-     "w": "who",
-     "t": 16.465
-    },
-    {
-     "w": "could",
-     "t": 16.862
-    },
-    {
-     "w": "talk",
-     "t": 17.456
+     "w": "secret",
+     "t": 9.233
     },
     {
      "w": "to",
-     "t": 17.952
+     "t": 9.954
     },
     {
-     "w": "whom",
-     "t": 18.249
+     "w": "an",
+     "t": 10.264
     },
     {
-     "w": "It",
-     "t": 18.844
+     "w": "entire",
+     "t": 10.573
     },
     {
-     "w": "is",
-     "t": 19.141
+     "w": "television",
+     "t": 11.295
     },
     {
-     "w": "one",
-     "t": 19.439
-    },
-    {
-     "w": "hundred",
-     "t": 19.835
-    },
-    {
-     "w": "and",
-     "t": 20.628
-    },
-    {
-     "w": "ninety-eight",
-     "t": 21.024
-    },
-    {
-     "w": "thousand",
-     "t": 22.313
-    },
-    {
-     "w": "bytes",
-     "t": 23.205
-    },
-    {
-     "w": "long",
-     "t": 23.799
-    },
-    {
-     "w": "it",
-     "t": 24.394
-    },
-    {
-     "w": "ran",
-     "t": 24.691
-    },
-    {
-     "w": "on",
-     "t": 25.088
-    },
-    {
-     "w": "a",
-     "t": 25.385
-    },
-    {
-     "w": "DOS",
-     "t": 25.583
-    },
-    {
-     "w": "computer",
-     "t": 25.98
-    },
-    {
-     "w": "and",
-     "t": 26.971
-    },
-    {
-     "w": "it",
-     "t": 27.367
-    },
-    {
-     "w": "never",
-     "t": 27.665
-    },
-    {
-     "w": "carried",
-     "t": 28.259
-    },
-    {
-     "w": "a",
-     "t": 29.052
-    },
-    {
-     "w": "single",
-     "t": 29.25
-    },
-    {
-     "w": "word",
-     "t": 29.944
-    },
-    {
-     "w": "of",
-     "t": 30.44
-    },
-    {
-     "w": "audio",
-     "t": 30.737
+     "w": "plant",
+     "t": 12.429
     },
     {
      "w": "This",
-     "t": 31.431
+     "t": 13.15
     },
     {
      "w": "is",
-     "t": 31.926
+     "t": 13.666
     },
     {
-     "w": "the",
-     "t": 32.224
+     "w": "Release",
+     "t": 13.975
     },
     {
-     "w": "story",
-     "t": 32.62
+     "w": "3",
+     "t": 14.8
+    },
+    {
+     "w": "2",
+     "t": 15.006
     },
     {
      "w": "of",
-     "t": 33.215
+     "t": 15.212
     },
     {
-     "w": "how",
-     "t": 33.512
+     "w": "the",
+     "t": 15.522
     },
     {
-     "w": "it",
-     "t": 33.908
+     "w": "MicroCOM",
+     "t": 15.934
     },
     {
-     "w": "worked",
-     "t": 34.206
+     "w": "II",
+     "t": 16.862
+    },
+    {
+     "w": "control",
+     "t": 17.171
+    },
+    {
+     "w": "software",
+     "t": 17.996
+    },
+    {
+     "w": "pure",
+     "t": 18.924
+    },
+    {
+     "w": "intoxicating",
+     "t": 19.543
+    },
+    {
+     "w": "DOS",
+     "t": 20.883
+    },
+    {
+     "w": "efficiency",
+     "t": 21.295
     }
    ]
   },
   {
    "n": 2,
    "title": "The computer in the corner",
-   "text": "The manual of 1988 calls it the Central Assignment Computer: an IBM-PC type personal computer, on a desk beside the racks. From it, an operator could reprogram every communications terminal from one point. And the manual is clear about its place. The computer only has to be on line when you make changes. Once the plan is in the frame, the computer can be switched off, and the intercom carries on.",
-   "start": 38.4,
-   "dur": 41.36666666666667,
-   "voice": 36.36,
+   "text": "In the corner of master control sat an IBM-compatible PC with an amber or green monitor. It wasn't there to process audio\u2014it was there to whisper commands to the matrix.",
+   "start": 26.0,
+   "dur": 19.533333333333335,
+   "voice": 14.532,
    "lead": 1.5,
    "words": [
     {
-     "w": "The",
+     "w": "In",
      "t": 1.5
     },
     {
-     "w": "manual",
-     "t": 1.865
+     "w": "the",
+     "t": 1.758
+    },
+    {
+     "w": "corner",
+     "t": 2.102
     },
     {
      "w": "of",
-     "t": 2.502
+     "t": 2.704
     },
     {
-     "w": "1988",
-     "t": 2.776
+     "w": "master",
+     "t": 2.962
     },
     {
-     "w": "calls",
-     "t": 3.231
+     "w": "control",
+     "t": 3.564
     },
     {
-     "w": "it",
-     "t": 3.778
-    },
-    {
-     "w": "the",
-     "t": 4.052
-    },
-    {
-     "w": "Central",
-     "t": 4.416
-    },
-    {
-     "w": "Assignment",
-     "t": 5.145
-    },
-    {
-     "w": "Computer",
-     "t": 6.148
+     "w": "sat",
+     "t": 4.252
     },
     {
      "w": "an",
-     "t": 7.059
+     "t": 4.596
     },
     {
-     "w": "IBM-PC",
-     "t": 7.332
+     "w": "IBM-compatible",
+     "t": 4.854
     },
     {
-     "w": "type",
-     "t": 7.97
+     "w": "PC",
+     "t": 6.143
     },
     {
-     "w": "personal",
-     "t": 8.426
-    },
-    {
-     "w": "computer",
-     "t": 9.246
-    },
-    {
-     "w": "on",
-     "t": 10.157
-    },
-    {
-     "w": "a",
-     "t": 10.431
-    },
-    {
-     "w": "desk",
-     "t": 10.613
-    },
-    {
-     "w": "beside",
-     "t": 11.068
-    },
-    {
-     "w": "the",
-     "t": 11.706
-    },
-    {
-     "w": "racks",
-     "t": 12.071
-    },
-    {
-     "w": "From",
-     "t": 12.709
-    },
-    {
-     "w": "it",
-     "t": 13.164
+     "w": "with",
+     "t": 6.401
     },
     {
      "w": "an",
-     "t": 13.529
+     "t": 6.831
     },
     {
-     "w": "operator",
-     "t": 13.802
+     "w": "amber",
+     "t": 7.089
     },
     {
-     "w": "could",
-     "t": 14.622
+     "w": "or",
+     "t": 7.605
     },
     {
-     "w": "reprogram",
-     "t": 15.169
+     "w": "green",
+     "t": 7.863
     },
     {
-     "w": "every",
-     "t": 16.08
+     "w": "monitor",
+     "t": 8.379
     },
     {
-     "w": "communications",
-     "t": 16.627
+     "w": "It",
+     "t": 9.153
     },
     {
-     "w": "terminal",
-     "t": 17.994
+     "w": "wasn't",
+     "t": 9.411
     },
     {
-     "w": "from",
-     "t": 18.814
-    },
-    {
-     "w": "one",
-     "t": 19.27
-    },
-    {
-     "w": "point",
-     "t": 19.634
-    },
-    {
-     "w": "And",
-     "t": 20.272
-    },
-    {
-     "w": "the",
-     "t": 20.637
-    },
-    {
-     "w": "manual",
-     "t": 21.001
-    },
-    {
-     "w": "is",
-     "t": 21.639
-    },
-    {
-     "w": "clear",
-     "t": 21.913
-    },
-    {
-     "w": "about",
-     "t": 22.459
-    },
-    {
-     "w": "its",
-     "t": 23.006
-    },
-    {
-     "w": "place",
-     "t": 23.371
-    },
-    {
-     "w": "The",
-     "t": 24.009
-    },
-    {
-     "w": "computer",
-     "t": 24.373
-    },
-    {
-     "w": "only",
-     "t": 25.193
-    },
-    {
-     "w": "has",
-     "t": 25.649
+     "w": "there",
+     "t": 10.013
     },
     {
      "w": "to",
-     "t": 26.013
+     "t": 10.529
     },
     {
-     "w": "be",
-     "t": 26.287
+     "w": "process",
+     "t": 10.787
     },
     {
-     "w": "on",
-     "t": 26.56
+     "w": "audio",
+     "t": 11.475
     },
     {
-     "w": "line",
-     "t": 26.834
+     "w": "it",
+     "t": 11.991
     },
     {
-     "w": "when",
-     "t": 27.289
+     "w": "was",
+     "t": 12.249
     },
     {
-     "w": "you",
-     "t": 27.745
+     "w": "there",
+     "t": 12.593
     },
     {
-     "w": "make",
-     "t": 28.109
+     "w": "to",
+     "t": 13.109
     },
     {
-     "w": "changes",
-     "t": 28.565
+     "w": "whisper",
+     "t": 13.367
     },
     {
-     "w": "Once",
-     "t": 29.385
+     "w": "commands",
+     "t": 14.055
     },
     {
-     "w": "the",
-     "t": 29.841
-    },
-    {
-     "w": "plan",
-     "t": 30.205
-    },
-    {
-     "w": "is",
-     "t": 30.661
-    },
-    {
-     "w": "in",
-     "t": 30.934
+     "w": "to",
+     "t": 14.829
     },
     {
      "w": "the",
-     "t": 31.208
+     "t": 15.087
     },
     {
-     "w": "frame",
-     "t": 31.572
-    },
-    {
-     "w": "the",
-     "t": 32.21
-    },
-    {
-     "w": "computer",
-     "t": 32.575
-    },
-    {
-     "w": "can",
-     "t": 33.395
-    },
-    {
-     "w": "be",
-     "t": 33.759
-    },
-    {
-     "w": "switched",
-     "t": 34.033
-    },
-    {
-     "w": "off",
-     "t": 34.853
-    },
-    {
-     "w": "and",
-     "t": 35.309
-    },
-    {
-     "w": "the",
-     "t": 35.673
-    },
-    {
-     "w": "intercom",
-     "t": 36.038
-    },
-    {
-     "w": "carries",
-     "t": 36.858
-    },
-    {
-     "w": "on",
-     "t": 37.587
+     "w": "matrix",
+     "t": 15.43
     }
    ]
   },
   {
    "n": 3,
    "title": "What was in the frame",
-   "text": "At the other end of the cable was the frame. Its audio switches are blocks of twenty-four inputs by twenty-four outputs, built from M724B modules: twenty-four solid-state switches on each output bus. M771 latches hold which switches are closed. Above them sit M8506 matrix controllers, sixteen-bit microcontrollers running at sixteen megahertz, joined by an internal sixteen-bit bus. M8502 and M8504 cards each look after twenty-four panels. One more card, the M8504-1, is the PC controller: the only part of the frame that ever hears from the computer. What has been set up is kept in electrically erasable memory, so after a power cut the system restarts in seconds, with no batteries and no computer.",
-   "start": 79.767,
-   "dur": 72.16666666666667,
-   "voice": 67.181,
+   "text": "Across the room stood the MicroCOM II frame, packed with microcontrollers and analog crosspoints. Once the PC uploaded the plan, honey, the frame took over and ran the entire show completely on its own.",
+   "start": 45.533,
+   "dur": 23.8,
+   "voice": 18.805,
    "lead": 1.5,
    "words": [
     {
-     "w": "At",
+     "w": "Across",
      "t": 1.5
     },
     {
      "w": "the",
-     "t": 1.787
+     "t": 2.152
     },
     {
-     "w": "other",
-     "t": 2.169
+     "w": "room",
+     "t": 2.524
     },
     {
-     "w": "end",
-     "t": 2.742
-    },
-    {
-     "w": "of",
-     "t": 3.125
+     "w": "stood",
+     "t": 2.989
     },
     {
      "w": "the",
-     "t": 3.411
+     "t": 3.548
     },
     {
-     "w": "cable",
-     "t": 3.794
+     "w": "MicroCOM",
+     "t": 3.92
     },
     {
-     "w": "was",
-     "t": 4.367
-    },
-    {
-     "w": "the",
-     "t": 4.749
+     "w": "II",
+     "t": 4.758
     },
     {
      "w": "frame",
-     "t": 5.131
+     "t": 5.038
     },
     {
-     "w": "Its",
-     "t": 5.8
-    },
-    {
-     "w": "audio",
-     "t": 6.183
-    },
-    {
-     "w": "switches",
-     "t": 6.756
-    },
-    {
-     "w": "are",
-     "t": 7.616
-    },
-    {
-     "w": "blocks",
-     "t": 7.998
-    },
-    {
-     "w": "of",
-     "t": 8.667
-    },
-    {
-     "w": "twenty-four",
-     "t": 8.954
-    },
-    {
-     "w": "inputs",
-     "t": 10.101
-    },
-    {
-     "w": "by",
-     "t": 10.77
-    },
-    {
-     "w": "twenty-four",
-     "t": 11.056
-    },
-    {
-     "w": "outputs",
-     "t": 12.203
-    },
-    {
-     "w": "built",
-     "t": 13.063
-    },
-    {
-     "w": "from",
-     "t": 13.637
-    },
-    {
-     "w": "M724B",
-     "t": 14.114
-    },
-    {
-     "w": "modules",
-     "t": 14.688
-    },
-    {
-     "w": "twenty-four",
-     "t": 15.548
-    },
-    {
-     "w": "solid-state",
-     "t": 16.695
-    },
-    {
-     "w": "switches",
-     "t": 17.841
-    },
-    {
-     "w": "on",
-     "t": 18.701
-    },
-    {
-     "w": "each",
-     "t": 18.988
-    },
-    {
-     "w": "output",
-     "t": 19.466
-    },
-    {
-     "w": "bus",
-     "t": 20.135
-    },
-    {
-     "w": "M771",
-     "t": 20.613
-    },
-    {
-     "w": "latches",
-     "t": 21.091
-    },
-    {
-     "w": "hold",
-     "t": 21.855
-    },
-    {
-     "w": "which",
-     "t": 22.333
-    },
-    {
-     "w": "switches",
-     "t": 22.906
-    },
-    {
-     "w": "are",
-     "t": 23.766
-    },
-    {
-     "w": "closed",
-     "t": 24.149
-    },
-    {
-     "w": "Above",
-     "t": 24.913
-    },
-    {
-     "w": "them",
-     "t": 25.487
-    },
-    {
-     "w": "sit",
-     "t": 25.964
-    },
-    {
-     "w": "M8506",
-     "t": 26.347
-    },
-    {
-     "w": "matrix",
-     "t": 26.92
-    },
-    {
-     "w": "controllers",
-     "t": 27.589
-    },
-    {
-     "w": "sixteen-bit",
-     "t": 28.831
-    },
-    {
-     "w": "microcontrollers",
-     "t": 29.978
-    },
-    {
-     "w": "running",
-     "t": 31.603
-    },
-    {
-     "w": "at",
-     "t": 32.367
-    },
-    {
-     "w": "sixteen",
-     "t": 32.654
-    },
-    {
-     "w": "megahertz",
-     "t": 33.418
-    },
-    {
-     "w": "joined",
-     "t": 34.469
-    },
-    {
-     "w": "by",
-     "t": 35.138
-    },
-    {
-     "w": "an",
-     "t": 35.425
-    },
-    {
-     "w": "internal",
-     "t": 35.712
-    },
-    {
-     "w": "sixteen-bit",
-     "t": 36.572
-    },
-    {
-     "w": "bus",
-     "t": 37.719
-    },
-    {
-     "w": "M8502",
-     "t": 38.196
-    },
-    {
-     "w": "and",
-     "t": 38.77
-    },
-    {
-     "w": "M8504",
-     "t": 39.152
-    },
-    {
-     "w": "cards",
-     "t": 39.725
-    },
-    {
-     "w": "each",
-     "t": 40.299
-    },
-    {
-     "w": "look",
-     "t": 40.777
-    },
-    {
-     "w": "after",
-     "t": 41.255
-    },
-    {
-     "w": "twenty-four",
-     "t": 41.828
-    },
-    {
-     "w": "panels",
-     "t": 42.975
-    },
-    {
-     "w": "One",
-     "t": 43.739
-    },
-    {
-     "w": "more",
-     "t": 44.121
-    },
-    {
-     "w": "card",
-     "t": 44.599
-    },
-    {
-     "w": "the",
-     "t": 45.173
-    },
-    {
-     "w": "M8504-1",
-     "t": 45.555
-    },
-    {
-     "w": "is",
-     "t": 46.415
-    },
-    {
-     "w": "the",
-     "t": 46.702
-    },
-    {
-     "w": "PC",
-     "t": 47.084
-    },
-    {
-     "w": "controller",
-     "t": 47.371
-    },
-    {
-     "w": "the",
-     "t": 48.517
-    },
-    {
-     "w": "only",
-     "t": 48.9
-    },
-    {
-     "w": "part",
-     "t": 49.377
-    },
-    {
-     "w": "of",
-     "t": 49.855
-    },
-    {
-     "w": "the",
-     "t": 50.142
-    },
-    {
-     "w": "frame",
-     "t": 50.524
-    },
-    {
-     "w": "that",
-     "t": 51.098
-    },
-    {
-     "w": "ever",
-     "t": 51.575
-    },
-    {
-     "w": "hears",
-     "t": 52.053
-    },
-    {
-     "w": "from",
-     "t": 52.627
-    },
-    {
-     "w": "the",
-     "t": 53.104
-    },
-    {
-     "w": "computer",
-     "t": 53.487
-    },
-    {
-     "w": "What",
-     "t": 54.442
-    },
-    {
-     "w": "has",
-     "t": 54.92
-    },
-    {
-     "w": "been",
-     "t": 55.302
-    },
-    {
-     "w": "set",
-     "t": 55.78
-    },
-    {
-     "w": "up",
-     "t": 56.162
-    },
-    {
-     "w": "is",
-     "t": 56.449
-    },
-    {
-     "w": "kept",
-     "t": 56.736
-    },
-    {
-     "w": "in",
-     "t": 57.214
-    },
-    {
-     "w": "electrically",
-     "t": 57.5
-    },
-    {
-     "w": "erasable",
-     "t": 58.743
-    },
-    {
-     "w": "memory",
-     "t": 59.603
-    },
-    {
-     "w": "so",
-     "t": 60.367
-    },
-    {
-     "w": "after",
-     "t": 60.654
-    },
-    {
-     "w": "a",
-     "t": 61.227
-    },
-    {
-     "w": "power",
-     "t": 61.418
-    },
-    {
-     "w": "cut",
-     "t": 61.992
-    },
-    {
-     "w": "the",
-     "t": 62.374
-    },
-    {
-     "w": "system",
-     "t": 62.756
-    },
-    {
-     "w": "restarts",
-     "t": 63.425
-    },
-    {
-     "w": "in",
-     "t": 64.285
-    },
-    {
-     "w": "seconds",
-     "t": 64.572
+     "w": "packed",
+     "t": 5.689
     },
     {
      "w": "with",
-     "t": 65.432
+     "t": 6.341
     },
     {
-     "w": "no",
-     "t": 65.91
-    },
-    {
-     "w": "batteries",
-     "t": 66.197
+     "w": "microcontrollers",
+     "t": 6.806
     },
     {
      "w": "and",
-     "t": 67.152
+     "t": 8.389
     },
     {
-     "w": "no",
-     "t": 67.535
+     "w": "analog",
+     "t": 8.761
     },
     {
-     "w": "computer",
-     "t": 67.821
+     "w": "crosspoints",
+     "t": 9.413
+    },
+    {
+     "w": "Once",
+     "t": 10.623
+    },
+    {
+     "w": "the",
+     "t": 11.089
+    },
+    {
+     "w": "PC",
+     "t": 11.461
+    },
+    {
+     "w": "uploaded",
+     "t": 11.74
+    },
+    {
+     "w": "the",
+     "t": 12.578
+    },
+    {
+     "w": "plan",
+     "t": 12.951
+    },
+    {
+     "w": "honey",
+     "t": 13.509
+    },
+    {
+     "w": "the",
+     "t": 14.161
+    },
+    {
+     "w": "frame",
+     "t": 14.533
+    },
+    {
+     "w": "took",
+     "t": 15.092
+    },
+    {
+     "w": "over",
+     "t": 15.557
+    },
+    {
+     "w": "and",
+     "t": 16.023
+    },
+    {
+     "w": "ran",
+     "t": 16.395
+    },
+    {
+     "w": "the",
+     "t": 16.767
+    },
+    {
+     "w": "entire",
+     "t": 17.14
+    },
+    {
+     "w": "show",
+     "t": 17.791
+    },
+    {
+     "w": "completely",
+     "t": 18.257
+    },
+    {
+     "w": "on",
+     "t": 19.281
+    },
+    {
+     "w": "its",
+     "t": 19.56
+    },
+    {
+     "w": "own",
+     "t": 19.933
     }
    ]
   },
   {
    "n": 4,
    "title": "The panels keep talking",
-   "text": "Every M7880 panel needs only three pairs of wires: audio in, audio out, and data. The data pair is a balanced RS-422 line that can run two kilometres. Over it, the frame and the panels exchange crosspoint data about twenty times a second, all day long. Each panel has ten keys with four-character displays, and a keypad with eighteen prefix codes, primary in red and secondary in blue. A new panel plugged in simply learns the current setup from the frame.",
-   "start": 151.933,
-   "dur": 49.4,
-   "voice": 44.255,
+   "text": "Even if you yanked the computer's plug right in the middle of a live broadcast, the intercom panels never skipped a beat. Talk about confidence and stamina!",
+   "start": 69.333,
+   "dur": 21.033333333333335,
+   "voice": 13.081,
    "lead": 1.5,
    "words": [
     {
-     "w": "Every",
+     "w": "Even",
      "t": 1.5
     },
     {
-     "w": "M7880",
-     "t": 2.082
+     "w": "if",
+     "t": 1.919
     },
     {
-     "w": "panel",
-     "t": 2.665
+     "w": "you",
+     "t": 2.171
     },
     {
-     "w": "needs",
-     "t": 3.247
+     "w": "yanked",
+     "t": 2.506
     },
     {
-     "w": "only",
-     "t": 3.829
+     "w": "the",
+     "t": 3.093
     },
     {
-     "w": "three",
-     "t": 4.314
+     "w": "computer",
+     "t": 3.429
     },
     {
-     "w": "pairs",
-     "t": 4.897
+     "w": "plug",
+     "t": 4.351
+    },
+    {
+     "w": "right",
+     "t": 4.77
+    },
+    {
+     "w": "in",
+     "t": 5.273
+    },
+    {
+     "w": "the",
+     "t": 5.525
+    },
+    {
+     "w": "middle",
+     "t": 5.86
     },
     {
      "w": "of",
-     "t": 5.479
-    },
-    {
-     "w": "wires",
-     "t": 5.77
-    },
-    {
-     "w": "audio",
-     "t": 6.45
-    },
-    {
-     "w": "in",
-     "t": 7.032
-    },
-    {
-     "w": "audio",
-     "t": 7.42
-    },
-    {
-     "w": "out",
-     "t": 8.002
-    },
-    {
-     "w": "and",
-     "t": 8.488
-    },
-    {
-     "w": "data",
-     "t": 8.876
-    },
-    {
-     "w": "The",
-     "t": 9.458
-    },
-    {
-     "w": "data",
-     "t": 9.846
-    },
-    {
-     "w": "pair",
-     "t": 10.332
-    },
-    {
-     "w": "is",
-     "t": 10.817
+     "t": 6.447
     },
     {
      "w": "a",
-     "t": 11.108
+     "t": 6.699
     },
     {
-     "w": "balanced",
-     "t": 11.302
+     "w": "live",
+     "t": 6.867
     },
     {
-     "w": "RS-422",
-     "t": 12.176
-    },
-    {
-     "w": "line",
-     "t": 12.855
-    },
-    {
-     "w": "that",
-     "t": 13.34
-    },
-    {
-     "w": "can",
-     "t": 13.825
-    },
-    {
-     "w": "run",
-     "t": 14.214
-    },
-    {
-     "w": "two",
-     "t": 14.602
-    },
-    {
-     "w": "kilometres",
-     "t": 14.99
-    },
-    {
-     "w": "Over",
-     "t": 16.155
-    },
-    {
-     "w": "it",
-     "t": 16.64
+     "w": "broadcast",
+     "t": 7.286
     },
     {
      "w": "the",
-     "t": 17.028
+     "t": 8.208
     },
     {
-     "w": "frame",
-     "t": 17.416
-    },
-    {
-     "w": "and",
-     "t": 17.999
-    },
-    {
-     "w": "the",
-     "t": 18.387
+     "w": "intercom",
+     "t": 8.544
     },
     {
      "w": "panels",
-     "t": 18.775
+     "t": 9.298
     },
     {
-     "w": "exchange",
-     "t": 19.454
+     "w": "never",
+     "t": 9.885
     },
     {
-     "w": "crosspoint",
-     "t": 20.328
+     "w": "skipped",
+     "t": 10.388
     },
     {
-     "w": "data",
-     "t": 21.395
+     "w": "a",
+     "t": 11.059
+    },
+    {
+     "w": "beat",
+     "t": 11.227
+    },
+    {
+     "w": "Talk",
+     "t": 11.73
     },
     {
      "w": "about",
-     "t": 21.881
+     "t": 12.149
     },
     {
-     "w": "twenty",
-     "t": 22.463
-    },
-    {
-     "w": "times",
-     "t": 23.142
-    },
-    {
-     "w": "a",
-     "t": 23.724
-    },
-    {
-     "w": "second",
-     "t": 23.919
-    },
-    {
-     "w": "all",
-     "t": 24.695
-    },
-    {
-     "w": "day",
-     "t": 25.083
-    },
-    {
-     "w": "long",
-     "t": 25.471
-    },
-    {
-     "w": "Each",
-     "t": 26.054
-    },
-    {
-     "w": "panel",
-     "t": 26.539
-    },
-    {
-     "w": "has",
-     "t": 27.121
-    },
-    {
-     "w": "ten",
-     "t": 27.509
-    },
-    {
-     "w": "keys",
-     "t": 27.898
-    },
-    {
-     "w": "with",
-     "t": 28.383
-    },
-    {
-     "w": "four-character",
-     "t": 28.868
-    },
-    {
-     "w": "displays",
-     "t": 30.324
+     "w": "confidence",
+     "t": 12.653
     },
     {
      "w": "and",
-     "t": 31.294
+     "t": 13.575
     },
     {
-     "w": "a",
-     "t": 31.683
-    },
-    {
-     "w": "keypad",
-     "t": 31.877
-    },
-    {
-     "w": "with",
-     "t": 32.556
-    },
-    {
-     "w": "eighteen",
-     "t": 33.041
-    },
-    {
-     "w": "prefix",
-     "t": 33.915
-    },
-    {
-     "w": "codes",
-     "t": 34.594
-    },
-    {
-     "w": "primary",
-     "t": 35.273
-    },
-    {
-     "w": "in",
-     "t": 36.05
-    },
-    {
-     "w": "red",
-     "t": 36.341
-    },
-    {
-     "w": "and",
-     "t": 36.729
-    },
-    {
-     "w": "secondary",
-     "t": 37.117
-    },
-    {
-     "w": "in",
-     "t": 38.088
-    },
-    {
-     "w": "blue",
-     "t": 38.379
-    },
-    {
-     "w": "A",
-     "t": 38.961
-    },
-    {
-     "w": "new",
-     "t": 39.155
-    },
-    {
-     "w": "panel",
-     "t": 39.544
-    },
-    {
-     "w": "plugged",
-     "t": 40.126
-    },
-    {
-     "w": "in",
-     "t": 40.902
-    },
-    {
-     "w": "simply",
-     "t": 41.194
-    },
-    {
-     "w": "learns",
-     "t": 41.873
-    },
-    {
-     "w": "the",
-     "t": 42.552
-    },
-    {
-     "w": "current",
-     "t": 42.94
-    },
-    {
-     "w": "setup",
-     "t": 43.717
-    },
-    {
-     "w": "from",
-     "t": 44.299
-    },
-    {
-     "w": "the",
-     "t": 44.784
-    },
-    {
-     "w": "frame",
-     "t": 45.173
+     "w": "stamina",
+     "t": 13.91
     }
    ]
   },
   {
    "n": 5,
    "title": "The program",
-   "text": "The software was written for Ward-Beck by Weitech Computer Solutions, in Microsoft C, with a window library called TCXL. A menu bar across the top: Define System, Data Transfer, Terminal Assignments, Utilities, Quit. A blue status panel at the bottom: the setup, the size, which terminal file and which overlay are active, and whether the matrix is on line. Below it, one red line. That red line is the program's only dialog box. Every prompt and every error appears there.",
-   "start": 201.333,
-   "dur": 51.3,
-   "voice": 46.291,
+   "text": "Boot up DOS, launch the program, and watch the ASCII menus dance. You could map crosspoints, assign priorities, and configure panel buttons with a few satisfying keystrokes.",
+   "start": 90.367,
+   "dur": 22.5,
+   "voice": 17.516,
    "lead": 1.5,
    "words": [
     {
-     "w": "The",
+     "w": "Boot",
      "t": 1.5
     },
     {
-     "w": "software",
-     "t": 1.891
+     "w": "up",
+     "t": 2.006
     },
     {
-     "w": "was",
-     "t": 2.772
+     "w": "DOS",
+     "t": 2.31
     },
     {
-     "w": "written",
-     "t": 3.164
-    },
-    {
-     "w": "for",
-     "t": 3.947
-    },
-    {
-     "w": "Ward-Beck",
-     "t": 4.338
-    },
-    {
-     "w": "by",
-     "t": 5.317
-    },
-    {
-     "w": "Weitech",
-     "t": 5.61
-    },
-    {
-     "w": "Computer",
-     "t": 6.393
-    },
-    {
-     "w": "Solutions",
-     "t": 7.274
-    },
-    {
-     "w": "in",
-     "t": 8.351
-    },
-    {
-     "w": "Microsoft",
-     "t": 8.644
-    },
-    {
-     "w": "C",
-     "t": 9.623
-    },
-    {
-     "w": "with",
-     "t": 9.917
-    },
-    {
-     "w": "a",
-     "t": 10.406
-    },
-    {
-     "w": "window",
-     "t": 10.602
-    },
-    {
-     "w": "library",
-     "t": 11.287
-    },
-    {
-     "w": "called",
-     "t": 12.07
-    },
-    {
-     "w": "TCXL",
-     "t": 12.755
-    },
-    {
-     "w": "A",
-     "t": 13.342
-    },
-    {
-     "w": "menu",
-     "t": 13.538
-    },
-    {
-     "w": "bar",
-     "t": 14.027
-    },
-    {
-     "w": "across",
-     "t": 14.418
+     "w": "launch",
+     "t": 2.816
     },
     {
      "w": "the",
-     "t": 15.103
-    },
-    {
-     "w": "top",
-     "t": 15.495
-    },
-    {
-     "w": "Define",
-     "t": 15.984
-    },
-    {
-     "w": "System",
-     "t": 16.669
-    },
-    {
-     "w": "Data",
-     "t": 17.452
-    },
-    {
-     "w": "Transfer",
-     "t": 17.942
-    },
-    {
-     "w": "Terminal",
-     "t": 18.92
-    },
-    {
-     "w": "Assignments",
-     "t": 19.801
-    },
-    {
-     "w": "Utilities",
-     "t": 21.073
-    },
-    {
-     "w": "Quit",
-     "t": 22.15
-    },
-    {
-     "w": "A",
-     "t": 22.737
-    },
-    {
-     "w": "blue",
-     "t": 22.933
-    },
-    {
-     "w": "status",
-     "t": 23.422
-    },
-    {
-     "w": "panel",
-     "t": 24.107
-    },
-    {
-     "w": "at",
-     "t": 24.694
-    },
-    {
-     "w": "the",
-     "t": 24.988
-    },
-    {
-     "w": "bottom",
-     "t": 25.379
-    },
-    {
-     "w": "the",
-     "t": 26.162
-    },
-    {
-     "w": "setup",
-     "t": 26.554
-    },
-    {
-     "w": "the",
-     "t": 27.239
-    },
-    {
-     "w": "size",
-     "t": 27.63
-    },
-    {
-     "w": "which",
-     "t": 28.218
-    },
-    {
-     "w": "terminal",
-     "t": 28.805
-    },
-    {
-     "w": "file",
-     "t": 29.686
-    },
-    {
-     "w": "and",
-     "t": 30.175
-    },
-    {
-     "w": "which",
-     "t": 30.566
-    },
-    {
-     "w": "overlay",
-     "t": 31.154
-    },
-    {
-     "w": "are",
-     "t": 31.936
-    },
-    {
-     "w": "active",
-     "t": 32.328
-    },
-    {
-     "w": "and",
-     "t": 33.111
-    },
-    {
-     "w": "whether",
-     "t": 33.502
-    },
-    {
-     "w": "the",
-     "t": 34.285
-    },
-    {
-     "w": "matrix",
-     "t": 34.677
-    },
-    {
-     "w": "is",
-     "t": 35.362
-    },
-    {
-     "w": "on",
-     "t": 35.655
-    },
-    {
-     "w": "line",
-     "t": 35.949
-    },
-    {
-     "w": "Below",
-     "t": 36.536
-    },
-    {
-     "w": "it",
-     "t": 37.123
-    },
-    {
-     "w": "one",
-     "t": 37.515
-    },
-    {
-     "w": "red",
-     "t": 37.906
-    },
-    {
-     "w": "line",
-     "t": 38.298
-    },
-    {
-     "w": "That",
-     "t": 38.885
-    },
-    {
-     "w": "red",
-     "t": 39.374
-    },
-    {
-     "w": "line",
-     "t": 39.766
-    },
-    {
-     "w": "is",
-     "t": 40.255
-    },
-    {
-     "w": "the",
-     "t": 40.549
+     "t": 3.525
     },
     {
      "w": "program",
-     "t": 40.94
-    },
-    {
-     "w": "only",
-     "t": 41.919
-    },
-    {
-     "w": "dialog",
-     "t": 42.408
-    },
-    {
-     "w": "box",
-     "t": 43.093
-    },
-    {
-     "w": "Every",
-     "t": 43.583
-    },
-    {
-     "w": "prompt",
-     "t": 44.17
+     "t": 3.93
     },
     {
      "w": "and",
-     "t": 44.855
+     "t": 4.841
     },
     {
-     "w": "every",
-     "t": 45.246
+     "w": "watch",
+     "t": 5.246
     },
     {
-     "w": "error",
-     "t": 45.833
+     "w": "the",
+     "t": 5.854
     },
     {
-     "w": "appears",
-     "t": 46.421
+     "w": "ASCII",
+     "t": 6.259
     },
     {
-     "w": "there",
-     "t": 47.204
+     "w": "menus",
+     "t": 6.866
+    },
+    {
+     "w": "dance",
+     "t": 7.474
+    },
+    {
+     "w": "You",
+     "t": 8.182
+    },
+    {
+     "w": "could",
+     "t": 8.587
+    },
+    {
+     "w": "map",
+     "t": 9.195
+    },
+    {
+     "w": "crosspoints",
+     "t": 9.6
+    },
+    {
+     "w": "assign",
+     "t": 10.916
+    },
+    {
+     "w": "priorities",
+     "t": 11.625
+    },
+    {
+     "w": "and",
+     "t": 12.84
+    },
+    {
+     "w": "configure",
+     "t": 13.245
+    },
+    {
+     "w": "panel",
+     "t": 14.257
+    },
+    {
+     "w": "buttons",
+     "t": 14.865
+    },
+    {
+     "w": "with",
+     "t": 15.675
+    },
+    {
+     "w": "a",
+     "t": 16.181
+    },
+    {
+     "w": "few",
+     "t": 16.384
+    },
+    {
+     "w": "satisfying",
+     "t": 16.789
+    },
+    {
+     "w": "keystrokes",
+     "t": 17.902
     }
    ]
   },
   {
    "n": 6,
    "title": "Naming the plant",
-   "text": "Everything starts in the Matrix Index Table. One line per bus: a four-letter name, the talk and listen attributes, a description, and the model of panel plugged in. The names do real work. A bus called IF01 becomes interrupted foldback number one. A bus called CAM1 becomes a camera. The description, Director, Technical Director, is for people only. It is never sent to the frame.",
-   "start": 252.633,
-   "dur": 45.8,
-   "voice": 40.815,
+   "text": "Give every studio and station a sexy four-character name: 'DIR1', 'CAM2', 'TAPE', 'HOST'. In the world of 80s broadcasting, darling, knowing who's on the other end is half the thrill.",
+   "start": 112.867,
+   "dur": 21.9,
+   "voice": 16.889,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Give",
+     "t": 1.5
+    },
+    {
+     "w": "every",
+     "t": 1.961
+    },
+    {
+     "w": "studio",
+     "t": 2.515
+    },
+    {
+     "w": "and",
+     "t": 3.161
+    },
+    {
+     "w": "station",
+     "t": 3.53
+    },
+    {
+     "w": "a",
+     "t": 4.269
+    },
+    {
+     "w": "sexy",
+     "t": 4.453
+    },
+    {
+     "w": "four-character",
+     "t": 4.915
+    },
+    {
+     "w": "name",
+     "t": 6.299
+    },
+    {
+     "w": "DIR1",
+     "t": 6.945
+    },
+    {
+     "w": "CAM2",
+     "t": 7.683
+    },
+    {
+     "w": "TAPE",
+     "t": 8.422
+    },
+    {
+     "w": "HOST",
+     "t": 9.16
+    },
+    {
+     "w": "In",
+     "t": 9.806
+    },
+    {
+     "w": "the",
+     "t": 10.083
+    },
+    {
+     "w": "world",
+     "t": 10.452
+    },
+    {
+     "w": "of",
+     "t": 11.006
+    },
+    {
+     "w": "80s",
+     "t": 11.283
+    },
+    {
+     "w": "broadcasting",
+     "t": 11.652
+    },
+    {
+     "w": "darling",
+     "t": 12.944
+    },
+    {
+     "w": "knowing",
+     "t": 13.775
+    },
+    {
+     "w": "who",
+     "t": 14.513
+    },
+    {
+     "w": "on",
+     "t": 15.067
+    },
+    {
+     "w": "the",
+     "t": 15.344
+    },
+    {
+     "w": "other",
+     "t": 15.713
+    },
+    {
+     "w": "end",
+     "t": 16.267
+    },
+    {
+     "w": "is",
+     "t": 16.636
+    },
+    {
+     "w": "half",
+     "t": 16.913
+    },
+    {
+     "w": "the",
+     "t": 17.374
+    },
+    {
+     "w": "thrill",
+     "t": 17.743
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Programming a panel",
+   "text": "Assigning keys was pure pleasure. Press a button on your turret, and instantly you're connected to the audio booth, video control, or talent earpiece.",
+   "start": 134.767,
+   "dur": 19.833333333333332,
+   "voice": 14.823,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Assigning",
+     "t": 1.5
+    },
+    {
+     "w": "keys",
+     "t": 2.488
+    },
+    {
+     "w": "was",
+     "t": 2.982
+    },
+    {
+     "w": "pure",
+     "t": 3.378
+    },
+    {
+     "w": "pleasure",
+     "t": 3.872
+    },
+    {
+     "w": "Press",
+     "t": 4.86
+    },
+    {
+     "w": "a",
+     "t": 5.453
+    },
+    {
+     "w": "button",
+     "t": 5.65
+    },
+    {
+     "w": "on",
+     "t": 6.342
+    },
+    {
+     "w": "your",
+     "t": 6.639
+    },
+    {
+     "w": "turret",
+     "t": 7.133
+    },
+    {
+     "w": "and",
+     "t": 7.923
+    },
+    {
+     "w": "instantly",
+     "t": 8.318
+    },
+    {
+     "w": "you're",
+     "t": 9.307
+    },
+    {
+     "w": "connected",
+     "t": 9.998
+    },
+    {
+     "w": "to",
+     "t": 10.987
+    },
+    {
+     "w": "the",
+     "t": 11.283
+    },
+    {
+     "w": "audio",
+     "t": 11.678
+    },
+    {
+     "w": "booth",
+     "t": 12.271
+    },
+    {
+     "w": "video",
+     "t": 12.963
+    },
+    {
+     "w": "control",
+     "t": 13.556
+    },
+    {
+     "w": "or",
+     "t": 14.445
+    },
+    {
+     "w": "talent",
+     "t": 14.742
+    },
+    {
+     "w": "earpiece",
+     "t": 15.433
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The plan on disk",
+   "text": "Everything saved to four neat little binary files on disk. Pop the floppy in your pocket, walk into another broadcast truck, and boom\u2014your dream setup is loaded in seconds.",
+   "start": 154.6,
+   "dur": 20.5,
+   "voice": 15.496,
    "lead": 1.5,
    "words": [
     {
@@ -1702,2832 +928,802 @@
      "t": 1.5
     },
     {
-     "w": "starts",
-     "t": 2.678
-    },
-    {
-     "w": "in",
-     "t": 3.428
-    },
-    {
-     "w": "the",
-     "t": 3.75
-    },
-    {
-     "w": "Matrix",
-     "t": 4.178
-    },
-    {
-     "w": "Index",
-     "t": 4.928
-    },
-    {
-     "w": "Table",
-     "t": 5.571
-    },
-    {
-     "w": "One",
-     "t": 6.321
-    },
-    {
-     "w": "line",
-     "t": 6.749
-    },
-    {
-     "w": "per",
-     "t": 7.285
-    },
-    {
-     "w": "bus",
-     "t": 7.713
-    },
-    {
-     "w": "a",
-     "t": 8.249
-    },
-    {
-     "w": "four-letter",
-     "t": 8.463
-    },
-    {
-     "w": "name",
-     "t": 9.749
-    },
-    {
-     "w": "the",
-     "t": 10.391
-    },
-    {
-     "w": "talk",
-     "t": 10.82
-    },
-    {
-     "w": "and",
-     "t": 11.356
-    },
-    {
-     "w": "listen",
-     "t": 11.784
-    },
-    {
-     "w": "attributes",
-     "t": 12.534
-    },
-    {
-     "w": "a",
-     "t": 13.82
-    },
-    {
-     "w": "description",
-     "t": 14.034
-    },
-    {
-     "w": "and",
-     "t": 15.426
-    },
-    {
-     "w": "the",
-     "t": 15.855
-    },
-    {
-     "w": "model",
-     "t": 16.283
-    },
-    {
-     "w": "of",
-     "t": 16.926
-    },
-    {
-     "w": "panel",
-     "t": 17.248
-    },
-    {
-     "w": "plugged",
-     "t": 17.89
-    },
-    {
-     "w": "in",
-     "t": 18.747
-    },
-    {
-     "w": "The",
-     "t": 19.176
-    },
-    {
-     "w": "names",
-     "t": 19.604
-    },
-    {
-     "w": "do",
-     "t": 20.247
-    },
-    {
-     "w": "real",
-     "t": 20.568
-    },
-    {
-     "w": "work",
-     "t": 21.104
-    },
-    {
-     "w": "A",
-     "t": 21.747
-    },
-    {
-     "w": "bus",
-     "t": 21.961
-    },
-    {
-     "w": "called",
-     "t": 22.39
-    },
-    {
-     "w": "IF01",
-     "t": 23.139
-    },
-    {
-     "w": "becomes",
-     "t": 23.675
-    },
-    {
-     "w": "interrupted",
-     "t": 24.532
-    },
-    {
-     "w": "foldback",
-     "t": 25.818
-    },
-    {
-     "w": "number",
-     "t": 26.782
-    },
-    {
-     "w": "one",
-     "t": 27.532
-    },
-    {
-     "w": "A",
-     "t": 28.067
-    },
-    {
-     "w": "bus",
-     "t": 28.282
-    },
-    {
-     "w": "called",
-     "t": 28.71
-    },
-    {
-     "w": "CAM1",
-     "t": 29.46
-    },
-    {
-     "w": "becomes",
-     "t": 29.996
-    },
-    {
-     "w": "a",
-     "t": 30.853
-    },
-    {
-     "w": "camera",
-     "t": 31.067
-    },
-    {
-     "w": "The",
-     "t": 31.924
-    },
-    {
-     "w": "description",
-     "t": 32.352
-    },
-    {
-     "w": "Director",
-     "t": 33.745
-    },
-    {
-     "w": "Technical",
-     "t": 34.816
-    },
-    {
-     "w": "Director",
-     "t": 35.887
-    },
-    {
-     "w": "is",
-     "t": 36.959
-    },
-    {
-     "w": "for",
-     "t": 37.28
-    },
-    {
-     "w": "people",
-     "t": 37.709
-    },
-    {
-     "w": "only",
-     "t": 38.459
-    },
-    {
-     "w": "It",
-     "t": 39.101
-    },
-    {
-     "w": "is",
-     "t": 39.423
-    },
-    {
-     "w": "never",
-     "t": 39.744
-    },
-    {
-     "w": "sent",
-     "t": 40.387
+     "w": "saved",
+     "t": 2.491
     },
     {
      "w": "to",
-     "t": 40.922
-    },
-    {
-     "w": "the",
-     "t": 41.244
-    },
-    {
-     "w": "frame",
-     "t": 41.672
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Programming a panel",
-   "text": "Then the panels. The editor draws the real key layout of each model: keys one to six, A to D. Type a name under a key, and the key now reaches that bus. Underneath, the key does not store a name at all. It stores a bus number and an attribute: talk, listen, or both. Group, call and camera keys use the same two bytes with a special attribute. Rename a bus and every key that points at it follows.",
-   "start": 298.433,
-   "dur": 43.266666666666666,
-   "voice": 38.261,
-   "lead": 1.5,
-   "words": [
-    {
-     "w": "Then",
-     "t": 1.5
-    },
-    {
-     "w": "the",
-     "t": 1.982
-    },
-    {
-     "w": "panels",
-     "t": 2.367
-    },
-    {
-     "w": "The",
-     "t": 3.138
-    },
-    {
-     "w": "editor",
-     "t": 3.524
-    },
-    {
-     "w": "draws",
-     "t": 4.198
-    },
-    {
-     "w": "the",
-     "t": 4.777
-    },
-    {
-     "w": "real",
-     "t": 5.162
-    },
-    {
-     "w": "key",
-     "t": 5.644
-    },
-    {
-     "w": "layout",
-     "t": 6.03
-    },
-    {
-     "w": "of",
-     "t": 6.704
-    },
-    {
-     "w": "each",
-     "t": 6.993
-    },
-    {
-     "w": "model",
-     "t": 7.475
-    },
-    {
-     "w": "keys",
-     "t": 8.15
-    },
-    {
-     "w": "one",
-     "t": 8.632
-    },
-    {
-     "w": "to",
-     "t": 9.017
-    },
-    {
-     "w": "six",
-     "t": 9.306
-    },
-    {
-     "w": "A",
-     "t": 9.788
-    },
-    {
-     "w": "to",
-     "t": 9.981
-    },
-    {
-     "w": "D",
-     "t": 10.27
-    },
-    {
-     "w": "Type",
-     "t": 10.559
-    },
-    {
-     "w": "a",
-     "t": 11.041
-    },
-    {
-     "w": "name",
-     "t": 11.234
-    },
-    {
-     "w": "under",
-     "t": 11.716
-    },
-    {
-     "w": "a",
-     "t": 12.294
-    },
-    {
-     "w": "key",
-     "t": 12.487
-    },
-    {
-     "w": "and",
-     "t": 12.969
-    },
-    {
-     "w": "the",
-     "t": 13.354
-    },
-    {
-     "w": "key",
-     "t": 13.74
-    },
-    {
-     "w": "now",
-     "t": 14.125
-    },
-    {
-     "w": "reaches",
-     "t": 14.511
-    },
-    {
-     "w": "that",
-     "t": 15.282
-    },
-    {
-     "w": "bus",
-     "t": 15.763
-    },
-    {
-     "w": "Underneath",
-     "t": 16.245
-    },
-    {
-     "w": "the",
-     "t": 17.402
-    },
-    {
-     "w": "key",
-     "t": 17.787
-    },
-    {
-     "w": "does",
-     "t": 18.173
-    },
-    {
-     "w": "not",
-     "t": 18.655
-    },
-    {
-     "w": "store",
-     "t": 19.04
-    },
-    {
-     "w": "a",
-     "t": 19.618
-    },
-    {
-     "w": "name",
-     "t": 19.811
-    },
-    {
-     "w": "at",
-     "t": 20.293
-    },
-    {
-     "w": "all",
-     "t": 20.582
-    },
-    {
-     "w": "It",
-     "t": 21.064
-    },
-    {
-     "w": "stores",
-     "t": 21.353
-    },
-    {
-     "w": "a",
-     "t": 22.028
-    },
-    {
-     "w": "bus",
-     "t": 22.221
-    },
-    {
-     "w": "number",
-     "t": 22.606
-    },
-    {
-     "w": "and",
-     "t": 23.281
-    },
-    {
-     "w": "an",
-     "t": 23.666
-    },
-    {
-     "w": "attribute",
-     "t": 23.955
-    },
-    {
-     "w": "talk",
-     "t": 25.015
-    },
-    {
-     "w": "listen",
-     "t": 25.594
-    },
-    {
-     "w": "or",
-     "t": 26.365
-    },
-    {
-     "w": "both",
-     "t": 26.654
-    },
-    {
-     "w": "Group",
-     "t": 27.232
-    },
-    {
-     "w": "call",
-     "t": 27.907
-    },
-    {
-     "w": "and",
-     "t": 28.389
-    },
-    {
-     "w": "camera",
-     "t": 28.774
-    },
-    {
-     "w": "keys",
-     "t": 29.449
-    },
-    {
-     "w": "use",
-     "t": 29.931
-    },
-    {
-     "w": "the",
-     "t": 30.316
-    },
-    {
-     "w": "same",
-     "t": 30.702
-    },
-    {
-     "w": "two",
-     "t": 31.183
-    },
-    {
-     "w": "bytes",
-     "t": 31.569
-    },
-    {
-     "w": "with",
-     "t": 32.147
-    },
-    {
-     "w": "a",
-     "t": 32.629
-    },
-    {
-     "w": "special",
-     "t": 32.822
-    },
-    {
-     "w": "attribute",
-     "t": 33.593
-    },
-    {
-     "w": "Rename",
-     "t": 34.653
-    },
-    {
-     "w": "a",
-     "t": 35.328
-    },
-    {
-     "w": "bus",
-     "t": 35.52
-    },
-    {
-     "w": "and",
-     "t": 35.906
-    },
-    {
-     "w": "every",
-     "t": 36.291
-    },
-    {
-     "w": "key",
-     "t": 36.87
-    },
-    {
-     "w": "that",
-     "t": 37.255
-    },
-    {
-     "w": "points",
-     "t": 37.737
-    },
-    {
-     "w": "at",
-     "t": 38.412
-    },
-    {
-     "w": "it",
-     "t": 38.701
-    },
-    {
-     "w": "follows",
-     "t": 38.99
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "title": "The plan on disk",
-   "text": "All of this lived in four small binary files. The matrix index, the overlay, the terminal keys, and the pegboard. For a forty-eight bus system they add up to under eight thousand bytes. F10 writes an editor's part of a file in place. Escape throws the edits away and reads the file again. The disk, not the screen, is the truth. That matters, because every upload reads its data from the files, so the frame always holds exactly what was saved.",
-   "start": 341.7,
-   "dur": 49.833333333333336,
-   "voice": 44.832,
-   "lead": 1.5,
-   "words": [
-    {
-     "w": "All",
-     "t": 1.5
-    },
-    {
-     "w": "of",
-     "t": 1.904
-    },
-    {
-     "w": "this",
-     "t": 2.207
-    },
-    {
-     "w": "lived",
-     "t": 2.712
-    },
-    {
-     "w": "in",
-     "t": 3.318
+     "t": 3.032
     },
     {
      "w": "four",
-     "t": 3.62
+     "t": 3.302
     },
     {
-     "w": "small",
-     "t": 4.125
+     "w": "neat",
+     "t": 3.752
+    },
+    {
+     "w": "little",
+     "t": 4.203
     },
     {
      "w": "binary",
-     "t": 4.731
+     "t": 4.833
     },
     {
      "w": "files",
-     "t": 5.438
+     "t": 5.464
     },
     {
-     "w": "The",
-     "t": 6.145
-    },
-    {
-     "w": "matrix",
-     "t": 6.549
-    },
-    {
-     "w": "index",
-     "t": 7.255
-    },
-    {
-     "w": "the",
-     "t": 7.962
-    },
-    {
-     "w": "overlay",
-     "t": 8.366
-    },
-    {
-     "w": "the",
-     "t": 9.275
-    },
-    {
-     "w": "terminal",
-     "t": 9.679
-    },
-    {
-     "w": "keys",
-     "t": 10.588
-    },
-    {
-     "w": "and",
-     "t": 11.193
-    },
-    {
-     "w": "the",
-     "t": 11.597
-    },
-    {
-     "w": "pegboard",
-     "t": 12.001
-    },
-    {
-     "w": "For",
-     "t": 13.011
-    },
-    {
-     "w": "a",
-     "t": 13.415
-    },
-    {
-     "w": "forty-eight",
-     "t": 13.617
-    },
-    {
-     "w": "bus",
-     "t": 14.828
-    },
-    {
-     "w": "system",
-     "t": 15.232
-    },
-    {
-     "w": "they",
-     "t": 15.939
-    },
-    {
-     "w": "add",
-     "t": 16.444
-    },
-    {
-     "w": "up",
-     "t": 16.848
-    },
-    {
-     "w": "to",
-     "t": 17.151
-    },
-    {
-     "w": "under",
-     "t": 17.454
-    },
-    {
-     "w": "eight",
-     "t": 18.06
-    },
-    {
-     "w": "thousand",
-     "t": 18.665
-    },
-    {
-     "w": "bytes",
-     "t": 19.574
-    },
-    {
-     "w": "F10",
-     "t": 20.281
-    },
-    {
-     "w": "writes",
-     "t": 20.685
-    },
-    {
-     "w": "an",
-     "t": 21.392
-    },
-    {
-     "w": "editor",
-     "t": 21.695
-    },
-    {
-     "w": "part",
-     "t": 22.603
-    },
-    {
-     "w": "of",
-     "t": 23.108
-    },
-    {
-     "w": "a",
-     "t": 23.411
-    },
-    {
-     "w": "file",
-     "t": 23.613
-    },
-    {
-     "w": "in",
-     "t": 24.118
-    },
-    {
-     "w": "place",
-     "t": 24.421
-    },
-    {
-     "w": "Escape",
-     "t": 25.128
-    },
-    {
-     "w": "throws",
-     "t": 25.835
-    },
-    {
-     "w": "the",
-     "t": 26.541
-    },
-    {
-     "w": "edits",
-     "t": 26.945
-    },
-    {
-     "w": "away",
-     "t": 27.551
-    },
-    {
-     "w": "and",
-     "t": 28.056
-    },
-    {
-     "w": "reads",
-     "t": 28.46
-    },
-    {
-     "w": "the",
-     "t": 29.066
-    },
-    {
-     "w": "file",
-     "t": 29.47
-    },
-    {
-     "w": "again",
-     "t": 29.974
-    },
-    {
-     "w": "The",
-     "t": 30.681
+     "w": "on",
+     "t": 6.005
     },
     {
      "w": "disk",
-     "t": 31.085
+     "t": 6.275
     },
     {
-     "w": "not",
-     "t": 31.691
+     "w": "Pop",
+     "t": 6.816
     },
     {
      "w": "the",
-     "t": 32.095
+     "t": 7.176
     },
     {
-     "w": "screen",
-     "t": 32.499
+     "w": "floppy",
+     "t": 7.536
+    },
+    {
+     "w": "in",
+     "t": 8.167
+    },
+    {
+     "w": "your",
+     "t": 8.437
+    },
+    {
+     "w": "pocket",
+     "t": 8.888
+    },
+    {
+     "w": "walk",
+     "t": 9.608
+    },
+    {
+     "w": "into",
+     "t": 10.059
+    },
+    {
+     "w": "another",
+     "t": 10.509
+    },
+    {
+     "w": "broadcast",
+     "t": 11.23
+    },
+    {
+     "w": "truck",
+     "t": 12.131
+    },
+    {
+     "w": "and",
+     "t": 12.762
+    },
+    {
+     "w": "boom",
+     "t": 13.122
+    },
+    {
+     "w": "your",
+     "t": 13.573
+    },
+    {
+     "w": "dream",
+     "t": 14.023
+    },
+    {
+     "w": "setup",
+     "t": 14.564
     },
     {
      "w": "is",
-     "t": 33.307
+     "t": 15.104
     },
     {
-     "w": "the",
-     "t": 33.609
+     "w": "loaded",
+     "t": 15.374
     },
     {
-     "w": "truth",
-     "t": 34.013
+     "w": "in",
+     "t": 16.005
     },
     {
-     "w": "That",
-     "t": 34.72
-    },
-    {
-     "w": "matters",
-     "t": 35.225
-    },
-    {
-     "w": "because",
-     "t": 36.134
-    },
-    {
-     "w": "every",
-     "t": 36.942
-    },
-    {
-     "w": "upload",
-     "t": 37.547
-    },
-    {
-     "w": "reads",
-     "t": 38.254
-    },
-    {
-     "w": "its",
-     "t": 38.86
-    },
-    {
-     "w": "data",
-     "t": 39.264
-    },
-    {
-     "w": "from",
-     "t": 39.769
-    },
-    {
-     "w": "the",
-     "t": 40.274
-    },
-    {
-     "w": "files",
-     "t": 40.678
-    },
-    {
-     "w": "so",
-     "t": 41.384
-    },
-    {
-     "w": "the",
-     "t": 41.687
-    },
-    {
-     "w": "frame",
-     "t": 42.091
-    },
-    {
-     "w": "always",
-     "t": 42.697
-    },
-    {
-     "w": "holds",
-     "t": 43.404
-    },
-    {
-     "w": "exactly",
-     "t": 44.01
-    },
-    {
-     "w": "what",
-     "t": 44.818
-    },
-    {
-     "w": "was",
-     "t": 45.322
-    },
-    {
-     "w": "saved",
-     "t": 45.726
+     "w": "seconds",
+     "t": 16.275
     }
    ]
   },
   {
    "n": 9,
    "title": "The cable to the frame",
-   "text": "The link was the PC's first serial port, COM1, at twelve hundred baud, eight bits, no parity. The program did not drive the serial chip itself. It asked the computer's BIOS to send each byte. And the frame sets the pace. While it is idle, it keeps sending one character, ENQ: I am here, ready. When the PC has something, it answers ACK. The frame replies SYN: go ahead. The PC sends one block, and the frame answers ACK, accepted, or a carriage return, rejected. Four tries, then the upload is marked invalid.",
-   "start": 391.533,
-   "dur": 60.0,
-   "voice": 54.988,
+   "text": "A single RS-232 serial cable ran from the PC's COM port to the frame, purring along at 1200 baud. Slow, steady, and completely reliable.",
+   "start": 175.1,
+   "dur": 21.066666666666666,
+   "voice": 16.053,
    "lead": 1.5,
    "words": [
     {
-     "w": "The",
+     "w": "A",
      "t": 1.5
     },
     {
-     "w": "link",
-     "t": 1.932
+     "w": "single",
+     "t": 1.736
     },
     {
-     "w": "was",
-     "t": 2.472
-    },
-    {
-     "w": "the",
-     "t": 2.904
-    },
-    {
-     "w": "PC",
-     "t": 3.337
-    },
-    {
-     "w": "first",
-     "t": 3.877
+     "w": "RS-232",
+     "t": 2.562
     },
     {
      "w": "serial",
-     "t": 4.525
+     "t": 3.389
+    },
+    {
+     "w": "cable",
+     "t": 4.215
+    },
+    {
+     "w": "ran",
+     "t": 4.923
+    },
+    {
+     "w": "from",
+     "t": 5.395
+    },
+    {
+     "w": "the",
+     "t": 5.985
+    },
+    {
+     "w": "PC",
+     "t": 6.458
+    },
+    {
+     "w": "COM",
+     "t": 7.048
     },
     {
      "w": "port",
-     "t": 5.281
-    },
-    {
-     "w": "COM1",
-     "t": 5.929
-    },
-    {
-     "w": "at",
-     "t": 6.577
-    },
-    {
-     "w": "twelve",
-     "t": 6.902
-    },
-    {
-     "w": "hundred",
-     "t": 7.658
-    },
-    {
-     "w": "baud",
-     "t": 8.522
-    },
-    {
-     "w": "eight",
-     "t": 9.17
-    },
-    {
-     "w": "bits",
-     "t": 9.818
-    },
-    {
-     "w": "no",
-     "t": 10.467
-    },
-    {
-     "w": "parity",
-     "t": 10.791
-    },
-    {
-     "w": "The",
-     "t": 11.655
-    },
-    {
-     "w": "program",
-     "t": 12.087
-    },
-    {
-     "w": "did",
-     "t": 12.951
-    },
-    {
-     "w": "not",
-     "t": 13.383
-    },
-    {
-     "w": "drive",
-     "t": 13.815
-    },
-    {
-     "w": "the",
-     "t": 14.464
-    },
-    {
-     "w": "serial",
-     "t": 14.896
-    },
-    {
-     "w": "chip",
-     "t": 15.652
-    },
-    {
-     "w": "itself",
-     "t": 16.192
-    },
-    {
-     "w": "It",
-     "t": 17.056
-    },
-    {
-     "w": "asked",
-     "t": 17.38
-    },
-    {
-     "w": "the",
-     "t": 18.029
-    },
-    {
-     "w": "computer",
-     "t": 18.461
-    },
-    {
-     "w": "BIOS",
-     "t": 19.649
+     "t": 7.52
     },
     {
      "w": "to",
-     "t": 20.189
-    },
-    {
-     "w": "send",
-     "t": 20.513
-    },
-    {
-     "w": "each",
-     "t": 21.054
-    },
-    {
-     "w": "byte",
-     "t": 21.594
-    },
-    {
-     "w": "And",
-     "t": 22.242
+     "t": 8.11
     },
     {
      "w": "the",
-     "t": 22.674
+     "t": 8.464
     },
     {
      "w": "frame",
-     "t": 23.106
+     "t": 8.936
     },
     {
-     "w": "sets",
-     "t": 23.754
+     "w": "purring",
+     "t": 9.763
     },
     {
-     "w": "the",
-     "t": 24.294
+     "w": "along",
+     "t": 10.707
     },
     {
-     "w": "pace",
-     "t": 24.727
+     "w": "at",
+     "t": 11.415
     },
     {
-     "w": "While",
-     "t": 25.375
+     "w": "1200",
+     "t": 11.769
     },
     {
-     "w": "it",
-     "t": 26.023
+     "w": "baud",
+     "t": 12.36
     },
     {
-     "w": "is",
-     "t": 26.347
+     "w": "Slow",
+     "t": 13.068
     },
     {
-     "w": "idle",
-     "t": 26.671
-    },
-    {
-     "w": "it",
-     "t": 27.319
-    },
-    {
-     "w": "keeps",
-     "t": 27.643
-    },
-    {
-     "w": "sending",
-     "t": 28.292
-    },
-    {
-     "w": "one",
-     "t": 29.156
-    },
-    {
-     "w": "character",
-     "t": 29.588
-    },
-    {
-     "w": "ENQ",
-     "t": 30.776
-    },
-    {
-     "w": "I",
-     "t": 31.316
-    },
-    {
-     "w": "am",
-     "t": 31.533
-    },
-    {
-     "w": "here",
-     "t": 31.857
-    },
-    {
-     "w": "ready",
-     "t": 32.505
-    },
-    {
-     "w": "When",
-     "t": 33.261
-    },
-    {
-     "w": "the",
-     "t": 33.801
-    },
-    {
-     "w": "PC",
-     "t": 34.233
-    },
-    {
-     "w": "has",
-     "t": 34.557
-    },
-    {
-     "w": "something",
-     "t": 34.989
-    },
-    {
-     "w": "it",
-     "t": 36.178
-    },
-    {
-     "w": "answers",
-     "t": 36.502
-    },
-    {
-     "w": "ACK",
-     "t": 37.366
-    },
-    {
-     "w": "The",
-     "t": 37.906
-    },
-    {
-     "w": "frame",
-     "t": 38.338
-    },
-    {
-     "w": "replies",
-     "t": 38.987
-    },
-    {
-     "w": "SYN",
-     "t": 39.851
-    },
-    {
-     "w": "go",
-     "t": 40.391
-    },
-    {
-     "w": "ahead",
-     "t": 40.715
-    },
-    {
-     "w": "The",
-     "t": 41.471
-    },
-    {
-     "w": "PC",
-     "t": 41.903
-    },
-    {
-     "w": "sends",
-     "t": 42.228
-    },
-    {
-     "w": "one",
-     "t": 42.876
-    },
-    {
-     "w": "block",
-     "t": 43.308
+     "w": "steady",
+     "t": 13.776
     },
     {
      "w": "and",
-     "t": 44.064
+     "t": 14.72
     },
     {
-     "w": "the",
-     "t": 44.496
+     "w": "completely",
+     "t": 15.193
     },
     {
-     "w": "frame",
-     "t": 44.928
-    },
-    {
-     "w": "answers",
-     "t": 45.576
-    },
-    {
-     "w": "ACK",
-     "t": 46.441
-    },
-    {
-     "w": "accepted",
-     "t": 46.981
-    },
-    {
-     "w": "or",
-     "t": 48.061
-    },
-    {
-     "w": "a",
-     "t": 48.385
-    },
-    {
-     "w": "carriage",
-     "t": 48.601
-    },
-    {
-     "w": "return",
-     "t": 49.574
-    },
-    {
-     "w": "rejected",
-     "t": 50.438
-    },
-    {
-     "w": "Four",
-     "t": 51.518
-    },
-    {
-     "w": "tries",
-     "t": 52.058
-    },
-    {
-     "w": "then",
-     "t": 52.815
-    },
-    {
-     "w": "the",
-     "t": 53.355
-    },
-    {
-     "w": "upload",
-     "t": 53.787
-    },
-    {
-     "w": "is",
-     "t": 54.543
-    },
-    {
-     "w": "marked",
-     "t": 54.867
-    },
-    {
-     "w": "invalid",
-     "t": 55.623
+     "w": "reliable",
+     "t": 16.491
     }
    ]
   },
   {
    "n": 10,
    "title": "Inside one block",
-   "text": "Every block is thirty-five bytes. A start byte. A type: this one means index data. A block number, and the same number turned upside down, as a check. Then thirty bytes of data, and a checksum. In an index block the thirty bytes are six buses: four letters of name and one byte of attributes each. Here is the first block of a real upload: DIR, TD, AUD, FM, CAM1, CAM2. A whole forty-eight bus index and keypad is eleven blocks, about three seconds on the wire.",
-   "start": 451.533,
-   "dur": 54.666666666666664,
-   "voice": 49.666,
+   "text": "Data traveled in tight thirty-five-byte blocks. Each packet carried button mappings, LED tally states, and crosspoint addresses, verified by a checksum that kept errors completely locked out.",
+   "start": 196.167,
+   "dur": 22.933333333333334,
+   "voice": 17.934,
    "lead": 1.5,
    "words": [
     {
-     "w": "Every",
+     "w": "Data",
      "t": 1.5
     },
     {
-     "w": "block",
-     "t": 2.146
+     "w": "traveled",
+     "t": 1.969
     },
     {
-     "w": "is",
-     "t": 2.793
+     "w": "in",
+     "t": 2.815
     },
     {
-     "w": "thirty-five",
-     "t": 3.116
+     "w": "tight",
+     "t": 3.096
     },
     {
-     "w": "bytes",
-     "t": 4.409
-    },
-    {
-     "w": "A",
-     "t": 5.163
-    },
-    {
-     "w": "start",
-     "t": 5.378
-    },
-    {
-     "w": "byte",
-     "t": 6.025
-    },
-    {
-     "w": "A",
-     "t": 6.671
-    },
-    {
-     "w": "type",
-     "t": 6.887
-    },
-    {
-     "w": "this",
-     "t": 7.533
-    },
-    {
-     "w": "one",
-     "t": 8.072
-    },
-    {
-     "w": "means",
-     "t": 8.503
-    },
-    {
-     "w": "index",
-     "t": 9.149
-    },
-    {
-     "w": "data",
-     "t": 9.796
-    },
-    {
-     "w": "A",
-     "t": 10.442
-    },
-    {
-     "w": "block",
-     "t": 10.658
-    },
-    {
-     "w": "number",
-     "t": 11.304
-    },
-    {
-     "w": "and",
-     "t": 12.166
-    },
-    {
-     "w": "the",
-     "t": 12.597
-    },
-    {
-     "w": "same",
-     "t": 13.028
-    },
-    {
-     "w": "number",
-     "t": 13.566
-    },
-    {
-     "w": "turned",
-     "t": 14.321
-    },
-    {
-     "w": "upside",
-     "t": 15.075
-    },
-    {
-     "w": "down",
-     "t": 15.829
-    },
-    {
-     "w": "as",
-     "t": 16.475
-    },
-    {
-     "w": "a",
-     "t": 16.798
-    },
-    {
-     "w": "check",
-     "t": 17.014
-    },
-    {
-     "w": "Then",
-     "t": 17.768
-    },
-    {
-     "w": "thirty",
-     "t": 18.307
-    },
-    {
-     "w": "bytes",
-     "t": 19.061
-    },
-    {
-     "w": "of",
-     "t": 19.707
-    },
-    {
-     "w": "data",
-     "t": 20.03
-    },
-    {
-     "w": "and",
-     "t": 20.677
-    },
-    {
-     "w": "a",
-     "t": 21.108
-    },
-    {
-     "w": "checksum",
-     "t": 21.323
-    },
-    {
-     "w": "In",
-     "t": 22.401
-    },
-    {
-     "w": "an",
-     "t": 22.724
-    },
-    {
-     "w": "index",
-     "t": 23.047
-    },
-    {
-     "w": "block",
-     "t": 23.693
-    },
-    {
-     "w": "the",
-     "t": 24.34
-    },
-    {
-     "w": "thirty",
-     "t": 24.771
-    },
-    {
-     "w": "bytes",
-     "t": 25.525
-    },
-    {
-     "w": "are",
-     "t": 26.171
-    },
-    {
-     "w": "six",
-     "t": 26.602
-    },
-    {
-     "w": "buses",
-     "t": 27.033
-    },
-    {
-     "w": "four",
-     "t": 27.787
-    },
-    {
-     "w": "letters",
-     "t": 28.326
-    },
-    {
-     "w": "of",
-     "t": 29.188
-    },
-    {
-     "w": "name",
-     "t": 29.511
-    },
-    {
-     "w": "and",
-     "t": 30.05
-    },
-    {
-     "w": "one",
-     "t": 30.481
-    },
-    {
-     "w": "byte",
-     "t": 30.912
-    },
-    {
-     "w": "of",
-     "t": 31.45
-    },
-    {
-     "w": "attributes",
-     "t": 31.774
-    },
-    {
-     "w": "each",
-     "t": 32.959
-    },
-    {
-     "w": "Here",
-     "t": 33.605
-    },
-    {
-     "w": "is",
-     "t": 34.144
-    },
-    {
-     "w": "the",
-     "t": 34.467
-    },
-    {
-     "w": "first",
-     "t": 34.898
-    },
-    {
-     "w": "block",
-     "t": 35.544
-    },
-    {
-     "w": "of",
-     "t": 36.191
-    },
-    {
-     "w": "a",
-     "t": 36.514
-    },
-    {
-     "w": "real",
-     "t": 36.729
-    },
-    {
-     "w": "upload",
-     "t": 37.268
-    },
-    {
-     "w": "DIR",
-     "t": 38.13
-    },
-    {
-     "w": "TD",
-     "t": 38.669
-    },
-    {
-     "w": "AUD",
-     "t": 39.1
-    },
-    {
-     "w": "FM",
-     "t": 39.638
-    },
-    {
-     "w": "CAM1",
-     "t": 40.069
-    },
-    {
-     "w": "CAM2",
-     "t": 40.716
-    },
-    {
-     "w": "A",
-     "t": 41.362
-    },
-    {
-     "w": "whole",
-     "t": 41.578
-    },
-    {
-     "w": "forty-eight",
-     "t": 42.224
-    },
-    {
-     "w": "bus",
-     "t": 43.517
-    },
-    {
-     "w": "index",
-     "t": 43.948
-    },
-    {
-     "w": "and",
-     "t": 44.594
-    },
-    {
-     "w": "keypad",
-     "t": 45.025
-    },
-    {
-     "w": "is",
-     "t": 45.779
-    },
-    {
-     "w": "eleven",
-     "t": 46.102
+     "w": "thirty-five-byte",
+     "t": 3.66
     },
     {
      "w": "blocks",
-     "t": 46.857
+     "t": 5.256
     },
     {
-     "w": "about",
-     "t": 47.718
+     "w": "Each",
+     "t": 6.007
     },
     {
-     "w": "three",
-     "t": 48.365
+     "w": "packet",
+     "t": 6.476
     },
     {
-     "w": "seconds",
-     "t": 49.011
+     "w": "carried",
+     "t": 7.134
     },
     {
-     "w": "on",
-     "t": 49.873
+     "w": "button",
+     "t": 7.885
     },
     {
-     "w": "the",
-     "t": 50.196
+     "w": "mappings",
+     "t": 8.542
     },
     {
-     "w": "wire",
-     "t": 50.627
+     "w": "LED",
+     "t": 9.481
+    },
+    {
+     "w": "tally",
+     "t": 9.857
+    },
+    {
+     "w": "states",
+     "t": 10.42
+    },
+    {
+     "w": "and",
+     "t": 11.171
+    },
+    {
+     "w": "crosspoint",
+     "t": 11.547
+    },
+    {
+     "w": "addresses",
+     "t": 12.58
+    },
+    {
+     "w": "verified",
+     "t": 13.613
+    },
+    {
+     "w": "by",
+     "t": 14.458
+    },
+    {
+     "w": "a",
+     "t": 14.739
+    },
+    {
+     "w": "checksum",
+     "t": 14.927
+    },
+    {
+     "w": "that",
+     "t": 15.772
+    },
+    {
+     "w": "kept",
+     "t": 16.242
+    },
+    {
+     "w": "errors",
+     "t": 16.711
+    },
+    {
+     "w": "completely",
+     "t": 17.368
+    },
+    {
+     "w": "locked",
+     "t": 18.401
+    },
+    {
+     "w": "out",
+     "t": 19.059
     }
    ]
   },
   {
    "n": 11,
    "title": "How often did they talk?",
-   "text": "So how often did the computer and the frame connect? Hardly ever. The program listens once when it starts, for two seconds, to show ON-LINE or OFF-LINE. After that it touches the port only when someone chooses an upload, presses F9 on a panel, or runs the Data Link Test. It never asks the frame a question, and this version never reads a setup back. The busy conversation was inside the frame: panels and controllers, twenty times a second. The manual calls the transfers subliminal. They slipped in without disturbing the intercom in use.",
-   "start": 506.2,
-   "dur": 54.7,
-   "voice": 49.701,
+   "text": "The PC and frame chatted only when changes occurred. Once the show went live, the serial line fell silent while the matrix performed flawlessly in the dark.",
+   "start": 219.1,
+   "dur": 19.666666666666668,
+   "voice": 14.672,
    "lead": 1.5,
    "words": [
     {
-     "w": "So",
+     "w": "The",
      "t": 1.5
     },
     {
-     "w": "how",
-     "t": 1.776
-    },
-    {
-     "w": "often",
-     "t": 2.144
-    },
-    {
-     "w": "did",
-     "t": 2.697
-    },
-    {
-     "w": "the",
-     "t": 3.065
-    },
-    {
-     "w": "computer",
-     "t": 3.433
+     "w": "PC",
+     "t": 1.876
     },
     {
      "w": "and",
-     "t": 4.261
-    },
-    {
-     "w": "the",
-     "t": 4.629
+     "t": 2.158
     },
     {
      "w": "frame",
-     "t": 4.997
+     "t": 2.535
     },
     {
-     "w": "connect",
-     "t": 5.55
-    },
-    {
-     "w": "Hardly",
-     "t": 6.378
-    },
-    {
-     "w": "ever",
-     "t": 7.022
-    },
-    {
-     "w": "The",
-     "t": 7.575
-    },
-    {
-     "w": "program",
-     "t": 7.943
-    },
-    {
-     "w": "listens",
-     "t": 8.679
-    },
-    {
-     "w": "once",
-     "t": 9.415
-    },
-    {
-     "w": "when",
-     "t": 9.876
-    },
-    {
-     "w": "it",
-     "t": 10.336
-    },
-    {
-     "w": "starts",
-     "t": 10.612
-    },
-    {
-     "w": "for",
-     "t": 11.348
-    },
-    {
-     "w": "two",
-     "t": 11.716
-    },
-    {
-     "w": "seconds",
-     "t": 12.084
-    },
-    {
-     "w": "to",
-     "t": 12.913
-    },
-    {
-     "w": "show",
-     "t": 13.189
-    },
-    {
-     "w": "ON-LINE",
-     "t": 13.649
-    },
-    {
-     "w": "or",
-     "t": 14.385
-    },
-    {
-     "w": "OFF-LINE",
-     "t": 14.662
-    },
-    {
-     "w": "After",
-     "t": 15.582
-    },
-    {
-     "w": "that",
-     "t": 16.134
-    },
-    {
-     "w": "it",
-     "t": 16.594
-    },
-    {
-     "w": "touches",
-     "t": 16.87
-    },
-    {
-     "w": "the",
-     "t": 17.607
-    },
-    {
-     "w": "port",
-     "t": 17.975
+     "w": "chatted",
+     "t": 3.099
     },
     {
      "w": "only",
-     "t": 18.435
+     "t": 3.851
     },
     {
      "w": "when",
-     "t": 18.895
+     "t": 4.321
     },
     {
-     "w": "someone",
-     "t": 19.355
+     "w": "changes",
+     "t": 4.792
     },
     {
-     "w": "chooses",
-     "t": 20.092
+     "w": "occurred",
+     "t": 5.544
     },
     {
-     "w": "an",
-     "t": 20.828
-    },
-    {
-     "w": "upload",
-     "t": 21.104
-    },
-    {
-     "w": "presses",
-     "t": 21.841
-    },
-    {
-     "w": "F9",
-     "t": 22.577
-    },
-    {
-     "w": "on",
-     "t": 22.853
-    },
-    {
-     "w": "a",
-     "t": 23.129
-    },
-    {
-     "w": "panel",
-     "t": 23.313
-    },
-    {
-     "w": "or",
-     "t": 23.957
-    },
-    {
-     "w": "runs",
-     "t": 24.234
+     "w": "Once",
+     "t": 6.485
     },
     {
      "w": "the",
-     "t": 24.694
+     "t": 6.955
     },
     {
-     "w": "Data",
-     "t": 25.062
+     "w": "show",
+     "t": 7.331
     },
     {
-     "w": "Link",
-     "t": 25.522
+     "w": "went",
+     "t": 7.801
     },
     {
-     "w": "Test",
-     "t": 25.982
-    },
-    {
-     "w": "It",
-     "t": 26.535
-    },
-    {
-     "w": "never",
-     "t": 26.811
-    },
-    {
-     "w": "asks",
-     "t": 27.363
+     "w": "live",
+     "t": 8.272
     },
     {
      "w": "the",
-     "t": 27.823
+     "t": 8.836
     },
     {
-     "w": "frame",
-     "t": 28.191
+     "w": "serial",
+     "t": 9.212
     },
     {
-     "w": "a",
-     "t": 28.743
+     "w": "line",
+     "t": 9.87
     },
     {
-     "w": "question",
-     "t": 28.928
+     "w": "fell",
+     "t": 10.341
     },
     {
-     "w": "and",
-     "t": 29.848
+     "w": "silent",
+     "t": 10.811
     },
     {
-     "w": "this",
-     "t": 30.216
-    },
-    {
-     "w": "version",
-     "t": 30.676
-    },
-    {
-     "w": "never",
-     "t": 31.413
-    },
-    {
-     "w": "reads",
-     "t": 31.965
-    },
-    {
-     "w": "a",
-     "t": 32.517
-    },
-    {
-     "w": "setup",
-     "t": 32.701
-    },
-    {
-     "w": "back",
-     "t": 33.253
-    },
-    {
-     "w": "The",
-     "t": 33.806
-    },
-    {
-     "w": "busy",
-     "t": 34.174
-    },
-    {
-     "w": "conversation",
-     "t": 34.634
-    },
-    {
-     "w": "was",
-     "t": 35.83
-    },
-    {
-     "w": "inside",
-     "t": 36.199
+     "w": "while",
+     "t": 11.469
     },
     {
      "w": "the",
-     "t": 36.843
+     "t": 12.034
     },
     {
-     "w": "frame",
-     "t": 37.211
+     "w": "matrix",
+     "t": 12.41
     },
     {
-     "w": "panels",
-     "t": 37.855
+     "w": "performed",
+     "t": 13.068
     },
     {
-     "w": "and",
-     "t": 38.5
-    },
-    {
-     "w": "controllers",
-     "t": 38.868
-    },
-    {
-     "w": "twenty",
-     "t": 40.064
-    },
-    {
-     "w": "times",
-     "t": 40.708
-    },
-    {
-     "w": "a",
-     "t": 41.261
-    },
-    {
-     "w": "second",
-     "t": 41.445
-    },
-    {
-     "w": "The",
-     "t": 42.181
-    },
-    {
-     "w": "manual",
-     "t": 42.549
-    },
-    {
-     "w": "calls",
-     "t": 43.194
-    },
-    {
-     "w": "the",
-     "t": 43.746
-    },
-    {
-     "w": "transfers",
-     "t": 44.114
-    },
-    {
-     "w": "subliminal",
-     "t": 45.034
-    },
-    {
-     "w": "They",
-     "t": 46.139
-    },
-    {
-     "w": "slipped",
-     "t": 46.599
+     "w": "flawlessly",
+     "t": 14.009
     },
     {
      "w": "in",
-     "t": 47.335
-    },
-    {
-     "w": "without",
-     "t": 47.611
-    },
-    {
-     "w": "disturbing",
-     "t": 48.348
+     "t": 15.043
     },
     {
      "w": "the",
-     "t": 49.36
+     "t": 15.325
     },
     {
-     "w": "intercom",
-     "t": 49.728
-    },
-    {
-     "w": "in",
-     "t": 50.557
-    },
-    {
-     "w": "use",
-     "t": 50.833
+     "w": "dark",
+     "t": 15.701
     }
    ]
   },
   {
    "n": 12,
    "title": "Why it was built this way",
-   "text": "Every choice follows from one idea. The computer is the editor, not the controller. The frame runs the show, so it decides when it can take a block. The plan is kept on disk and in print, so uploads come from the saved files. The link is slow and simple, so any PC and any cable will do. And because nothing on air depends on the computer, a crashed PC in nineteen ninety-three meant nothing worse than a late change.",
-   "start": 560.9,
-   "dur": 44.53333333333333,
-   "voice": 39.522,
+   "text": "Ward-Beck understood that live TV is unforgiving. Relying on an operating system for live audio switching was unthinkable; distributed hardware microcontrollers guaranteed the show would never go dark.",
+   "start": 238.767,
+   "dur": 23.166666666666668,
+   "voice": 18.178,
    "lead": 1.5,
    "words": [
     {
-     "w": "Every",
+     "w": "Ward-Beck",
      "t": 1.5
     },
     {
-     "w": "choice",
-     "t": 2.069
+     "w": "understood",
+     "t": 2.404
     },
     {
-     "w": "follows",
-     "t": 2.732
+     "w": "that",
+     "t": 3.399
     },
     {
-     "w": "from",
-     "t": 3.49
+     "w": "live",
+     "t": 3.851
     },
     {
-     "w": "one",
-     "t": 3.964
-    },
-    {
-     "w": "idea",
-     "t": 4.343
-    },
-    {
-     "w": "The",
-     "t": 4.912
-    },
-    {
-     "w": "computer",
-     "t": 5.291
+     "w": "TV",
+     "t": 4.304
     },
     {
      "w": "is",
-     "t": 6.144
+     "t": 4.575
+    },
+    {
+     "w": "unforgiving",
+     "t": 4.846
+    },
+    {
+     "w": "Relying",
+     "t": 6.022
+    },
+    {
+     "w": "on",
+     "t": 6.745
+    },
+    {
+     "w": "an",
+     "t": 7.017
+    },
+    {
+     "w": "operating",
+     "t": 7.288
+    },
+    {
+     "w": "system",
+     "t": 8.192
+    },
+    {
+     "w": "for",
+     "t": 8.825
+    },
+    {
+     "w": "live",
+     "t": 9.187
+    },
+    {
+     "w": "audio",
+     "t": 9.639
+    },
+    {
+     "w": "switching",
+     "t": 10.182
+    },
+    {
+     "w": "was",
+     "t": 11.086
+    },
+    {
+     "w": "unthinkable",
+     "t": 11.448
+    },
+    {
+     "w": "distributed",
+     "t": 12.624
+    },
+    {
+     "w": "hardware",
+     "t": 13.709
+    },
+    {
+     "w": "microcontrollers",
+     "t": 14.523
+    },
+    {
+     "w": "guaranteed",
+     "t": 16.06
     },
     {
      "w": "the",
-     "t": 6.428
-    },
-    {
-     "w": "editor",
-     "t": 6.808
-    },
-    {
-     "w": "not",
-     "t": 7.566
-    },
-    {
-     "w": "the",
-     "t": 7.945
-    },
-    {
-     "w": "controller",
-     "t": 8.324
-    },
-    {
-     "w": "The",
-     "t": 9.461
-    },
-    {
-     "w": "frame",
-     "t": 9.84
-    },
-    {
-     "w": "runs",
-     "t": 10.409
-    },
-    {
-     "w": "the",
-     "t": 10.883
+     "t": 17.055
     },
     {
      "w": "show",
-     "t": 11.262
+     "t": 17.417
     },
     {
-     "w": "so",
-     "t": 11.831
+     "w": "would",
+     "t": 17.869
     },
     {
-     "w": "it",
-     "t": 12.115
+     "w": "never",
+     "t": 18.412
     },
     {
-     "w": "decides",
-     "t": 12.399
+     "w": "go",
+     "t": 18.954
     },
     {
-     "w": "when",
-     "t": 13.158
-    },
-    {
-     "w": "it",
-     "t": 13.632
-    },
-    {
-     "w": "can",
-     "t": 13.916
-    },
-    {
-     "w": "take",
-     "t": 14.295
-    },
-    {
-     "w": "a",
-     "t": 14.769
-    },
-    {
-     "w": "block",
-     "t": 14.958
-    },
-    {
-     "w": "The",
-     "t": 15.622
-    },
-    {
-     "w": "plan",
-     "t": 16.001
-    },
-    {
-     "w": "is",
-     "t": 16.475
-    },
-    {
-     "w": "kept",
-     "t": 16.759
-    },
-    {
-     "w": "on",
-     "t": 17.233
-    },
-    {
-     "w": "disk",
-     "t": 17.517
-    },
-    {
-     "w": "and",
-     "t": 17.991
-    },
-    {
-     "w": "in",
-     "t": 18.37
-    },
-    {
-     "w": "print",
-     "t": 18.655
-    },
-    {
-     "w": "so",
-     "t": 19.318
-    },
-    {
-     "w": "uploads",
-     "t": 19.602
-    },
-    {
-     "w": "come",
-     "t": 20.361
-    },
-    {
-     "w": "from",
-     "t": 20.835
-    },
-    {
-     "w": "the",
-     "t": 21.308
-    },
-    {
-     "w": "saved",
-     "t": 21.688
-    },
-    {
-     "w": "files",
-     "t": 22.256
-    },
-    {
-     "w": "The",
-     "t": 22.92
-    },
-    {
-     "w": "link",
-     "t": 23.299
-    },
-    {
-     "w": "is",
-     "t": 23.773
-    },
-    {
-     "w": "slow",
-     "t": 24.057
-    },
-    {
-     "w": "and",
-     "t": 24.531
-    },
-    {
-     "w": "simple",
-     "t": 24.91
-    },
-    {
-     "w": "so",
-     "t": 25.668
-    },
-    {
-     "w": "any",
-     "t": 25.953
-    },
-    {
-     "w": "PC",
-     "t": 26.332
-    },
-    {
-     "w": "and",
-     "t": 26.616
-    },
-    {
-     "w": "any",
-     "t": 26.995
-    },
-    {
-     "w": "cable",
-     "t": 27.374
-    },
-    {
-     "w": "will",
-     "t": 27.943
-    },
-    {
-     "w": "do",
-     "t": 28.417
-    },
-    {
-     "w": "And",
-     "t": 28.796
-    },
-    {
-     "w": "because",
-     "t": 29.175
-    },
-    {
-     "w": "nothing",
-     "t": 29.933
-    },
-    {
-     "w": "on",
-     "t": 30.691
-    },
-    {
-     "w": "air",
-     "t": 30.976
-    },
-    {
-     "w": "depends",
-     "t": 31.355
-    },
-    {
-     "w": "on",
-     "t": 32.113
-    },
-    {
-     "w": "the",
-     "t": 32.397
-    },
-    {
-     "w": "computer",
-     "t": 32.777
-    },
-    {
-     "w": "a",
-     "t": 33.724
-    },
-    {
-     "w": "crashed",
-     "t": 33.914
-    },
-    {
-     "w": "PC",
-     "t": 34.672
-    },
-    {
-     "w": "in",
-     "t": 34.956
-    },
-    {
-     "w": "nineteen",
-     "t": 35.241
-    },
-    {
-     "w": "ninety-three",
-     "t": 36.094
-    },
-    {
-     "w": "meant",
-     "t": 37.326
-    },
-    {
-     "w": "nothing",
-     "t": 37.895
-    },
-    {
-     "w": "worse",
-     "t": 38.653
-    },
-    {
-     "w": "than",
-     "t": 39.221
-    },
-    {
-     "w": "a",
-     "t": 39.695
-    },
-    {
-     "w": "late",
-     "t": 39.885
-    },
-    {
-     "w": "change",
-     "t": 40.359
+     "w": "dark",
+     "t": 19.226
     }
    ]
   },
   {
    "n": 13,
    "title": "Running it again  [ARCHIVIST: which sites ran v3.20]",
-   "text": "The program survives in the archive. In twenty twenty-six it was taken apart, all five hundred and thirty-two functions, and every file format and every byte on the wire was written down. The original program runs again, unchanged, on an emulated PC, and it uploads to a simulated frame that answers ENQ, SYN and ACK just as the hardware did. Version three point two zero, developed for Ward-Beck Systems by Weitech.",
-   "start": 605.433,
-   "dur": 45.06666666666667,
-   "voice": 38.655,
+   "text": "Decades later, booting up that DOS disk in an emulator feels like pure nostalgia. The green cursor blinks, ready to program the panels all over again.",
+   "start": 261.933,
+   "dur": 22.033333333333335,
+   "voice": 15.078,
    "lead": 1.5,
    "words": [
     {
-     "w": "The",
+     "w": "Decades",
      "t": 1.5
     },
     {
-     "w": "program",
-     "t": 1.872
+     "w": "later",
+     "t": 2.304
     },
     {
-     "w": "survives",
-     "t": 2.615
+     "w": "booting",
+     "t": 3.008
     },
     {
-     "w": "in",
-     "t": 3.451
-    },
-    {
-     "w": "the",
-     "t": 3.73
-    },
-    {
-     "w": "archive",
-     "t": 4.102
-    },
-    {
-     "w": "In",
-     "t": 4.938
-    },
-    {
-     "w": "twenty",
-     "t": 5.217
-    },
-    {
-     "w": "twenty-six",
-     "t": 5.867
-    },
-    {
-     "w": "it",
-     "t": 6.889
-    },
-    {
-     "w": "was",
-     "t": 7.168
-    },
-    {
-     "w": "taken",
-     "t": 7.54
-    },
-    {
-     "w": "apart",
-     "t": 8.097
-    },
-    {
-     "w": "all",
-     "t": 8.748
-    },
-    {
-     "w": "five",
-     "t": 9.119
-    },
-    {
-     "w": "hundred",
-     "t": 9.584
-    },
-    {
-     "w": "and",
-     "t": 10.327
-    },
-    {
-     "w": "thirty-two",
-     "t": 10.699
-    },
-    {
-     "w": "functions",
-     "t": 11.721
-    },
-    {
-     "w": "and",
-     "t": 12.743
-    },
-    {
-     "w": "every",
-     "t": 13.115
-    },
-    {
-     "w": "file",
-     "t": 13.673
-    },
-    {
-     "w": "format",
-     "t": 14.137
-    },
-    {
-     "w": "and",
-     "t": 14.788
-    },
-    {
-     "w": "every",
-     "t": 15.159
-    },
-    {
-     "w": "byte",
-     "t": 15.717
-    },
-    {
-     "w": "on",
-     "t": 16.181
-    },
-    {
-     "w": "the",
-     "t": 16.46
-    },
-    {
-     "w": "wire",
-     "t": 16.832
-    },
-    {
-     "w": "was",
-     "t": 17.296
-    },
-    {
-     "w": "written",
-     "t": 17.668
-    },
-    {
-     "w": "down",
-     "t": 18.411
-    },
-    {
-     "w": "The",
-     "t": 18.969
-    },
-    {
-     "w": "original",
-     "t": 19.341
-    },
-    {
-     "w": "program",
-     "t": 20.177
-    },
-    {
-     "w": "runs",
-     "t": 20.92
-    },
-    {
-     "w": "again",
-     "t": 21.385
-    },
-    {
-     "w": "unchanged",
-     "t": 22.035
-    },
-    {
-     "w": "on",
-     "t": 23.057
-    },
-    {
-     "w": "an",
-     "t": 23.336
-    },
-    {
-     "w": "emulated",
-     "t": 23.615
-    },
-    {
-     "w": "PC",
-     "t": 24.451
-    },
-    {
-     "w": "and",
-     "t": 24.823
-    },
-    {
-     "w": "it",
-     "t": 25.195
-    },
-    {
-     "w": "uploads",
-     "t": 25.473
-    },
-    {
-     "w": "to",
-     "t": 26.217
-    },
-    {
-     "w": "a",
-     "t": 26.495
-    },
-    {
-     "w": "simulated",
-     "t": 26.681
-    },
-    {
-     "w": "frame",
-     "t": 27.611
+     "w": "up",
+     "t": 3.812
     },
     {
      "w": "that",
-     "t": 28.168
+     "t": 4.114
     },
     {
-     "w": "answers",
-     "t": 28.633
+     "w": "DOS",
+     "t": 4.616
     },
     {
-     "w": "ENQ",
-     "t": 29.376
+     "w": "disk",
+     "t": 5.018
     },
     {
-     "w": "SYN",
-     "t": 29.841
+     "w": "in",
+     "t": 5.521
     },
     {
-     "w": "and",
-     "t": 30.212
+     "w": "an",
+     "t": 5.822
     },
     {
-     "w": "ACK",
-     "t": 30.584
+     "w": "emulator",
+     "t": 6.124
     },
     {
-     "w": "just",
-     "t": 30.956
+     "w": "feels",
+     "t": 7.029
     },
     {
-     "w": "as",
-     "t": 31.42
+     "w": "like",
+     "t": 7.632
+    },
+    {
+     "w": "pure",
+     "t": 8.134
+    },
+    {
+     "w": "nostalgia",
+     "t": 8.637
+    },
+    {
+     "w": "The",
+     "t": 9.743
+    },
+    {
+     "w": "green",
+     "t": 10.145
+    },
+    {
+     "w": "cursor",
+     "t": 10.748
+    },
+    {
+     "w": "blinks",
+     "t": 11.452
+    },
+    {
+     "w": "ready",
+     "t": 12.256
+    },
+    {
+     "w": "to",
+     "t": 12.859
+    },
+    {
+     "w": "program",
+     "t": 13.16
     },
     {
      "w": "the",
-     "t": 31.699
+     "t": 13.965
     },
     {
-     "w": "hardware",
-     "t": 32.071
+     "w": "panels",
+     "t": 14.367
     },
     {
-     "w": "did",
-     "t": 32.907
+     "w": "all",
+     "t": 15.07
     },
     {
-     "w": "Version",
-     "t": 33.372
+     "w": "over",
+     "t": 15.472
     },
     {
-     "w": "three",
-     "t": 34.115
-    },
-    {
-     "w": "point",
-     "t": 34.672
-    },
-    {
-     "w": "two",
-     "t": 35.23
-    },
-    {
-     "w": "zero",
-     "t": 35.602
-    },
-    {
-     "w": "developed",
-     "t": 36.159
-    },
-    {
-     "w": "for",
-     "t": 37.088
-    },
-    {
-     "w": "Ward-Beck",
-     "t": 37.46
-    },
-    {
-     "w": "Systems",
-     "t": 38.389
-    },
-    {
-     "w": "by",
-     "t": 39.133
-    },
-    {
-     "w": "Weitech",
-     "t": 39.411
+     "w": "again",
+     "t": 15.975
     }
    ]
   },
   {
    "n": 14,
    "title": "End card",
-   "text": "This series is built from the Ward-Beck Systems archive. Drawings, manuals, ads and photos: WBSps.ca. If you have a Ward-Beck console, module or document, get in touch so it can go in the archive.",
-   "start": 650.5,
-   "dur": 25.333333333333332,
-   "voice": 20.342,
+   "text": "That was MicroCOM II: 1200 baud of digital seduction, commanding hundreds of crosspoints behind the biggest broadcasts of the 80s and 90s.",
+   "start": 283.967,
+   "dur": 17.9,
+   "voice": 12.903,
    "lead": 1.5,
    "words": [
     {
-     "w": "This",
+     "w": "That",
      "t": 1.5
     },
     {
-     "w": "series",
-     "t": 2.019
+     "w": "was",
+     "t": 1.967
     },
     {
-     "w": "is",
-     "t": 2.745
+     "w": "MicroCOM",
+     "t": 2.341
     },
     {
-     "w": "built",
-     "t": 3.057
+     "w": "II",
+     "t": 3.183
     },
     {
-     "w": "from",
-     "t": 3.679
+     "w": "1200",
+     "t": 3.557
+    },
+    {
+     "w": "baud",
+     "t": 4.024
+    },
+    {
+     "w": "of",
+     "t": 4.492
+    },
+    {
+     "w": "digital",
+     "t": 4.772
+    },
+    {
+     "w": "seduction",
+     "t": 5.52
+    },
+    {
+     "w": "commanding",
+     "t": 6.549
+    },
+    {
+     "w": "hundreds",
+     "t": 7.577
+    },
+    {
+     "w": "of",
+     "t": 8.419
+    },
+    {
+     "w": "crosspoints",
+     "t": 8.699
+    },
+    {
+     "w": "behind",
+     "t": 9.821
     },
     {
      "w": "the",
-     "t": 4.198
+     "t": 10.476
     },
     {
-     "w": "Ward-Beck",
-     "t": 4.614
+     "w": "biggest",
+     "t": 10.85
     },
     {
-     "w": "Systems",
-     "t": 5.651
+     "w": "broadcasts",
+     "t": 11.598
     },
     {
-     "w": "archive",
-     "t": 6.482
+     "w": "of",
+     "t": 12.626
     },
     {
-     "w": "Drawings",
-     "t": 7.416
+     "w": "the",
+     "t": 12.907
     },
     {
-     "w": "manuals",
-     "t": 8.454
-    },
-    {
-     "w": "ads",
-     "t": 9.388
+     "w": "80s",
+     "t": 13.281
     },
     {
      "w": "and",
-     "t": 9.803
+     "t": 13.655
     },
     {
-     "w": "photos",
-     "t": 10.218
-    },
-    {
-     "w": "WBSps",
-     "t": 11.048
-    },
-    {
-     "w": "ca",
-     "t": 11.671
-    },
-    {
-     "w": "If",
-     "t": 12.086
-    },
-    {
-     "w": "you",
-     "t": 12.397
-    },
-    {
-     "w": "have",
-     "t": 12.812
-    },
-    {
-     "w": "a",
-     "t": 13.331
-    },
-    {
-     "w": "Ward-Beck",
-     "t": 13.539
-    },
-    {
-     "w": "console",
-     "t": 14.577
-    },
-    {
-     "w": "module",
-     "t": 15.511
-    },
-    {
-     "w": "or",
-     "t": 16.237
-    },
-    {
-     "w": "document",
-     "t": 16.549
-    },
-    {
-     "w": "get",
-     "t": 17.586
-    },
-    {
-     "w": "in",
-     "t": 18.002
-    },
-    {
-     "w": "touch",
-     "t": 18.313
-    },
-    {
-     "w": "so",
-     "t": 18.936
-    },
-    {
-     "w": "it",
-     "t": 19.247
-    },
-    {
-     "w": "can",
-     "t": 19.558
-    },
-    {
-     "w": "go",
-     "t": 19.973
-    },
-    {
-     "w": "in",
-     "t": 20.285
-    },
-    {
-     "w": "the",
-     "t": 20.596
-    },
-    {
-     "w": "archive",
-     "t": 21.011
+     "w": "90s",
+     "t": 14.029
     }
    ]
   }
@@ -4674,7 +1870,7 @@
    "dur": 12.0,
    "start": 14.0,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 02 - Title and status panel (emulated).png",
-   "cue": 11,
+   "cue": 22,
    "auto": false,
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 02 - Title and status panel (emulated).png",
@@ -4702,7 +1898,7 @@
    },
    "traceable": false,
    "named": [
-    11
+    22
    ],
    "n": 3,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 02 - Title and status panel (emulated).png",
@@ -4710,89 +1906,6 @@
    "under": null,
    "trace": null,
    "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/003-301e2ffbcc289902.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 1,
-   "kind": "xfade",
-   "caption": "microCOM II: from the drawing to the module",
-   "move": "xfade",
-   "keys": [],
-   "dur": 12.4,
-   "start": 26.0,
-   "id": "xfade:Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg | Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg",
-   "auto": true,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-992942aa9df5e965.jpg",
-    "pic": [
-     0.3025347222222222,
-     0.029999999999999978,
-     0.39493055555555556,
-     0.9400000000000001
-    ],
-    "ink": [
-     0.3318254050925926,
-     0.2368,
-     0.291096730324074,
-     0.5655666666666667
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "frames": [
-    {
-     "view": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg",
-     "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-992942aa9df5e965.jpg",
-     "pic": [
-      0.3025347222222222,
-      0.029999999999999978,
-      0.39493055555555556,
-      0.9400000000000001
-     ],
-     "ink": [
-      0.3318254050925926,
-      0.2368,
-      0.291096730324074,
-      0.5655666666666667
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg",
-     "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-56495a9070e8ea2c.jpg",
-     "pic": [
-      0.3130811138014528,
-      0.03000000000000003,
-      0.3738377723970944,
-      0.94
-     ],
-     "ink": [
-      0.3130811138014528,
-      0.03000000000000003,
-      0.2760168886198547,
-      0.6940333333333334
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    }
-   ],
-   "traceable": false,
-   "named": [],
-   "n": 4,
-   "src": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg",
-   "srcs": [
-    "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg",
-    "Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg"
-   ],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/004-cd6d6107d30edc16.mp4",
    "rendered": true,
    "lift": false
   },
@@ -4817,8 +1930,8 @@
      0.25
     ]
    ],
-   "dur": 7.0,
-   "start": 38.4,
+   "dur": 9.766666666666667,
+   "start": 26.0,
    "id": "card:The computer in the corner",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
@@ -4846,75 +1959,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 5,
+   "n": 4,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/005-2dbda319b2070495.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 2,
-   "kind": "pic",
-   "caption": "The 1988 menu: create or edit a file, then transfer it to the system",
-   "move": "dive",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.0
-    ],
-    [
-     0.35,
-     0.5,
-     0.5,
-     0.047
-    ],
-    [
-     1,
-     0.537,
-     0.469,
-     0.5
-    ]
-   ],
-   "dur": 14.933333333333334,
-   "start": 45.4,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
-   "cue": 3,
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-922f8c098f5532f6.jpg",
-    "pic": [
-     0.1476351610429448,
-     0.03000000000000003,
-     0.7047296779141105,
-     0.94
-    ],
-    "ink": [
-     0.1476351610429448,
-     0.03000000000000003,
-     0.7047296779141105,
-     0.94
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    3
-   ],
-   "n": 6,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/006-01845e14876b4c8c.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/004-83702c9416f6c88a.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -4931,13 +1982,13 @@
     ],
     [
      1,
-     0.6,
+     0.513,
      0.5,
      1.0
     ]
    ],
-   "dur": 19.433333333333334,
-   "start": 60.333,
+   "dur": 9.766666666666667,
+   "start": 35.767,
    "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
    "auto": false,
    "frame": {
@@ -4966,13 +2017,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 7,
+   "n": 5,
    "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/007-2350d41364362633.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/005-10d9166c40b11635.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -4996,8 +2047,8 @@
      0.25
     ]
    ],
-   "dur": 14.433333333333334,
-   "start": 79.767,
+   "dur": 11.9,
+   "start": 45.533,
    "id": "card:What was in the frame",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
@@ -5020,13 +2071,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 8,
+   "n": 6,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/008-37d3649de9d6b5b0.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/006-789318306dcc43ed.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5043,13 +2094,13 @@
     ],
     [
      1,
-     0.62,
-     0.62,
+     0.597,
+     0.597,
      1.15
     ]
    ],
-   "dur": 14.433333333333334,
-   "start": 94.2,
+   "dur": 11.9,
+   "start": 57.433,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
    "auto": false,
    "frame": {
@@ -5073,178 +2124,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 9,
+   "n": 7,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/009-cd90b42de38dbec7.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 3,
-   "kind": "pic",
-   "caption": "Basic MicroCOM II control system, manual pp. 3-6, 3-7 \u00b7 1988|21",
-   "move": "settle_out",
-   "keys": [
-    [
-     0,
-     0.6,
-     0.4,
-     1.6
-    ],
-    [
-     0.5,
-     0.595,
-     0.405,
-     1.612
-    ],
-    [
-     1,
-     0.576,
-     0.424,
-     1.243
-    ]
-   ],
-   "dur": 14.433333333333334,
-   "start": 108.633,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 018.jpg",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 018.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-5db2f5f11148d24d.jpg",
-    "pic": [
-     0.3130811138014528,
-     0.03000000000000003,
-     0.3738377723970944,
-     0.94
-    ],
-    "ink": [
-     0.3252308414043584,
-     0.04096666666666669,
-     0.3339617433414043,
-     0.8788999999999999
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 10,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 018.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/010-ec278fa9f2e1f794.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 3,
-   "kind": "pic",
-   "caption": "Central matrix: communications audio interconnect \u00b7 1988|21",
-   "move": "scroll",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.12,
-     1
-    ],
-    [
-     1,
-     0.5,
-     0.62,
-     1
-    ]
-   ],
-   "dur": 14.433333333333334,
-   "start": 123.067,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 016.jpg",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 016.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-0543e37e69e480b3.jpg",
-    "pic": [
-     0.3130811138014528,
-     0.03000000000000003,
-     0.3738377723970944,
-     0.94
-    ],
-    "ink": [
-     0.3291249848668281,
-     0.08013333333333336,
-     0.33006759987893464,
-     0.8691083333333333
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 11,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 016.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/011-2e11a9d25e8f95cd.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 3,
-   "kind": "pic",
-   "caption": "microCOM II \u00b7 015 \u00b7 1988|21",
-   "move": "sweep_up",
-   "keys": [
-    [
-     0,
-     0.12,
-     0.88,
-     1.15
-    ],
-    [
-     1,
-     0.62,
-     0.38,
-     1.15
-    ]
-   ],
-   "dur": 14.433333333333334,
-   "start": 137.5,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 015.jpg",
-   "auto": true,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 015.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-b1dfea7eeeb35dcb.jpg",
-    "pic": [
-     0.13967581775700938,
-     0.03000000000000003,
-     0.7206483644859812,
-     0.94
-    ],
-    "ink": [
-     0.2081374123831776,
-     0.11930000000000002,
-     0.5762184214369159,
-     0.7222333333333334
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 12,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 015.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/012-10fc400bf163211d.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/007-7c0493a27aa61d7c.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5268,8 +2154,8 @@
      0.25
     ]
    ],
-   "dur": 7.0,
-   "start": 151.933,
+   "dur": 9.033333333333333,
+   "start": 69.333,
    "id": "card:The panels keep talking",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
@@ -5297,13 +2183,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 13,
+   "n": 8,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/013-282e03b90cd5b37c.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/008-6adc84927cfde0f6.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5332,9 +2218,8 @@
     ]
    ],
    "dur": 12.0,
-   "start": 158.933,
+   "start": 78.367,
    "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
-   "cue": 1,
    "auto": false,
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
@@ -5361,203 +2246,14 @@
     "figure_v": 2
    },
    "traceable": false,
-   "named": [
-    1
-   ],
-   "n": 14,
+   "named": [],
+   "n": 9,
    "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/014-5b9ad9461ce0aa3a.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 4,
-   "kind": "pic",
-   "caption": "Introduction: three pairs per terminal, refreshed twenty times a second",
-   "move": "dive_b",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.0
-    ],
-    [
-     0.35,
-     0.5,
-     0.5,
-     0.032
-    ],
-    [
-     1,
-     0.468,
-     0.539,
-     0.344
-    ]
-   ],
-   "dur": 8.0,
-   "start": 170.933,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 006.jpg",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 006.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-f6504682f303bac8.jpg",
-    "pic": [
-     0.1476351610429448,
-     0.03000000000000003,
-     0.7047296779141105,
-     0.94
-    ],
-    "ink": [
-     0.21458448044478526,
-     0.15846666666666667,
-     0.5488082366756135,
-     0.8103583333333333
-    ],
-    "faces": [],
-    "figure": [
-     0.0,
-     0.95,
-     0.9205020920502092,
-     0.05
-    ],
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 15,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 006.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/015-b6dfd1a487eaad93.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 4,
-   "kind": "pic",
-   "caption": "microCOM II \u00b7 010 \u00b7 1988|21",
-   "move": "settle",
-   "keys": [
-    [
-     0,
-     0.3,
-     0.32,
-     1.5
-    ],
-    [
-     0.45,
-     0.323,
-     0.343,
-     1.538
-    ],
-    [
-     1,
-     0.561,
-     0.535,
-     1.462
-    ]
-   ],
-   "dur": 10.4,
-   "start": 178.933,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
-   "auto": true,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-0aa3014ffb8d54e6.jpg",
-    "pic": [
-     0.13967581775700938,
-     0.03000000000000003,
-     0.7206483644859812,
-     0.94
-    ],
-    "ink": [
-     0.2606846889602804,
-     0.050758333333333364,
-     0.5011508834696262,
-     0.8984833333333333
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 16,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/016-711cb72fb931a532.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 4,
-   "kind": "pic",
-   "caption": "microCOM II \u00b7 012 \u00b7 1988|21",
-   "move": "figure",
-   "keys": [
-    [
-     0,
-     0.418,
-     0.973,
-     0.655
-    ],
-    [
-     0.18,
-     0.418,
-     0.973,
-     0.655
-    ],
-    [
-     1,
-     0.5,
-     0.5,
-     0
-    ]
-   ],
-   "dur": 12.0,
-   "start": 189.333,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 012.jpg",
-   "auto": true,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 012.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-6a1215817af06bb7.jpg",
-    "pic": [
-     0.13967581775700938,
-     0.03000000000000003,
-     0.7206483644859812,
-     0.94
-    ],
-    "ink": [
-     0.20063065858644863,
-     0.28575833333333334,
-     0.6437792056074765,
-     0.6842416666666666
-    ],
-    "faces": [],
-    "figure": [
-     0.0,
-     0.9602272727272727,
-     0.9166666666666666,
-     0.03977272727272727
-    ],
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 17,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 012.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/017-567dce34f33b426e.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/009-5b9ad9461ce0aa3a.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5581,8 +2277,8 @@
      0.25
     ]
    ],
-   "dur": 15.7,
-   "start": 201.333,
+   "dur": 11.266666666666667,
+   "start": 90.367,
    "id": "card:The program",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
@@ -5605,13 +2301,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 18,
+   "n": 10,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/018-8248ca8d390919c8.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/010-6dad20b8df80b0f5.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5628,21 +2324,20 @@
     ],
     [
      0.3,
-     0.415,
-     0.365,
-     1.656
+     0.414,
+     0.364,
+     1.659
     ],
     [
      1,
-     0.429,
-     0.394,
-     1.2
+     0.428,
+     0.391,
+     1.232
     ]
    ],
-   "dur": 17.8,
-   "start": 217.033,
+   "dur": 11.233333333333333,
+   "start": 101.633,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
-   "cue": 25,
    "auto": false,
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
@@ -5664,81 +2359,14 @@
     "figure_v": 2
    },
    "traceable": false,
-   "named": [
-    25,
-    26
-   ],
-   "n": 19,
+   "named": [],
+   "n": 11,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/019-4b4bcb7f3f6a879d.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 5,
-   "kind": "pic",
-   "caption": "First run: a directory, a setup name, a size and a matrix ID",
-   "move": "figure",
-   "keys": [
-    [
-     0,
-     0.51,
-     0.138,
-     0.961
-    ],
-    [
-     0.18,
-     0.51,
-     0.138,
-     0.961
-    ],
-    [
-     1,
-     0.5,
-     0.5,
-     0
-    ]
-   ],
-   "dur": 17.8,
-   "start": 234.833,
-   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 01 - New Configuration (emulated).png",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 01 - New Configuration (emulated).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-c93403b7febae9b9.jpg",
-    "pic": [
-     0.030000000000000013,
-     0.035802469135802484,
-     0.94,
-     0.928395061728395
-    ],
-    "ink": [
-     0.2563833333333333,
-     0.16268312757201647,
-     0.47744166666666665,
-     0.5972674897119341
-    ],
-    "faces": [],
-    "figure": [
-     0.26666666666666666,
-     0.15789473684210525,
-     0.4666666666666667,
-     0.13533834586466165
-    ],
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 20,
-   "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 01 - New Configuration (emulated).png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/020-8c15f9b582552fc9.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/011-a5cc7fb1c005593b.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5762,8 +2390,8 @@
      0.25
     ]
    ],
-   "dur": 7.0,
-   "start": 252.633,
+   "dur": 10.933333333333334,
+   "start": 112.867,
    "id": "card:Naming the plant",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
@@ -5786,13 +2414,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 21,
+   "n": 12,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/021-9949638fa4a32142.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/012-9d33723293a59e05.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5809,21 +2437,20 @@
     ],
     [
      0.5,
-     0.594,
-     0.406,
-     1.614
+     0.596,
+     0.404,
+     1.61
     ],
     [
      1,
-     0.572,
-     0.428,
-     1.177
+     0.581,
+     0.419,
+     1.31
     ]
    ],
-   "dur": 17.833333333333332,
-   "start": 259.633,
+   "dur": 10.966666666666667,
+   "start": 123.8,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
-   "cue": 4,
    "auto": false,
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
@@ -5845,77 +2472,14 @@
     "figure_v": 2
    },
    "traceable": false,
-   "named": [
-    4,
-    5,
-    6
-   ],
-   "n": 22,
+   "named": [],
+   "n": 13,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/022-7d08baa06db1d4b2.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 6,
-   "kind": "pic",
-   "caption": "F2: which panel is plugged into this bus",
-   "move": "dive_b",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.0
-    ],
-    [
-     0.35,
-     0.5,
-     0.5,
-     0.047
-    ],
-    [
-     1,
-     0.453,
-     0.556,
-     0.5
-    ]
-   ],
-   "dur": 20.966666666666665,
-   "start": 277.467,
-   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 05 - Terminal type pick list (emulated).png",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 05 - Terminal type pick list (emulated).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-d282ff1f678d1bd0.jpg",
-    "pic": [
-     0.030000000000000013,
-     0.035802469135802484,
-     0.94,
-     0.928395061728395
-    ],
-    "ink": [
-     0.04096666666666668,
-     0.03696296296296298,
-     0.8788999999999999,
-     0.9272345679012345
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 23,
-   "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 05 - Terminal type pick list (emulated).png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/023-7942edac5549b593.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/013-8ba67f6933c4f441.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5939,8 +2503,8 @@
      0.25
     ]
    ],
-   "dur": 21.633333333333333,
-   "start": 298.433,
+   "dur": 9.9,
+   "start": 134.767,
    "id": "card:Programming a panel",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
@@ -5963,13 +2527,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 24,
+   "n": 14,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/024-29d6a8ff4a58b109.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/014-de6fd6eed144dcf1.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5986,19 +2550,19 @@
     ],
     [
      0.5,
-     0.468,
-     0.46,
-     0.576
+     0.481,
+     0.477,
+     0.379
     ],
     [
      1,
-     0.472,
-     0.464,
-     0.6
+     0.484,
+     0.479,
+     0.393
     ]
    ],
-   "dur": 21.633333333333333,
-   "start": 320.067,
+   "dur": 9.933333333333334,
+   "start": 144.667,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
    "auto": false,
    "frame": {
@@ -6022,13 +2586,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 25,
+   "n": 15,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/025-a88524ca79a0eb4f.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/015-a16d981e83aac57f.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6052,8 +2616,8 @@
      0.25
     ]
    ],
-   "dur": 24.9,
-   "start": 341.7,
+   "dur": 10.233333333333333,
+   "start": 154.6,
    "id": "card:The plan on disk",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
@@ -6076,13 +2640,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 26,
+   "n": 16,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/026-461b57b8bc143a72.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/016-919bd7070b9f6a65.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6099,13 +2663,13 @@
     ],
     [
      1,
-     0.6,
+     0.528,
      0.5,
      1.0
     ]
    ],
-   "dur": 24.933333333333334,
-   "start": 366.6,
+   "dur": 10.266666666666667,
+   "start": 164.833,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
    "auto": false,
    "frame": {
@@ -6129,13 +2693,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 27,
+   "n": 17,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/027-82cb718776585e66.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/017-dd1bead25fbfd928.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6159,23 +2723,23 @@
      0.25
     ]
    ],
-   "dur": 20.0,
-   "start": 391.533,
+   "dur": 10.533333333333333,
+   "start": 175.1,
    "id": "card:The cable to the frame",
    "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-d74cc73e1cbf0d96.jpg",
+    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
+    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-c05efcdd7aee493e.jpg",
     "pic": [
      0.030000000000000013,
-     0.035802469135802484,
+     0.03000000000000003,
      0.94,
-     0.928395061728395
+     0.94
     ],
     "ink": [
-     0.089925,
-     0.035802469135802484,
-     0.82015,
-     0.928395061728395
+     0.07034166666666669,
+     0.060550000000000034,
+     0.7222333333333333,
+     0.8593166666666666
     ],
     "faces": [],
     "figure": null,
@@ -6183,13 +2747,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 28,
+   "n": 18,
    "src": null,
    "srcs": [],
-   "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
+   "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/028-ae0bfc539e11208e.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/018-3c66ea6c1880bec9.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6206,13 +2770,13 @@
     ],
     [
      1,
-     0.62,
-     0.62,
+     0.556,
+     0.556,
      1.15
     ]
    ],
-   "dur": 20.0,
-   "start": 411.533,
+   "dur": 10.533333333333333,
+   "start": 185.633,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
    "auto": false,
    "frame": {
@@ -6236,72 +2800,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 29,
+   "n": 19,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/029-36f575425b62ffe1.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 9,
-   "kind": "pic",
-   "caption": "Data Transfer: press Enter to upload",
-   "move": "dive_b",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.0
-    ],
-    [
-     0.35,
-     0.5,
-     0.5,
-     0.047
-    ],
-    [
-     1,
-     0.453,
-     0.556,
-     0.5
-    ]
-   ],
-   "dur": 20.0,
-   "start": 431.533,
-   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-d74cc73e1cbf0d96.jpg",
-    "pic": [
-     0.030000000000000013,
-     0.035802469135802484,
-     0.94,
-     0.928395061728395
-    ],
-    "ink": [
-     0.089925,
-     0.035802469135802484,
-     0.82015,
-     0.928395061728395
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 30,
-   "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/030-bec33c04e5105b74.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/019-7d8a5facd62406a4.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6325,8 +2830,8 @@
      0.25
     ]
    ],
-   "dur": 27.333333333333332,
-   "start": 451.533,
+   "dur": 11.466666666666667,
+   "start": 196.167,
    "id": "card:Inside one block",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
@@ -6349,13 +2854,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 31,
+   "n": 20,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/031-be26a83d6b8bf319.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/020-aaea8d72cd0fc1bf.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6372,19 +2877,19 @@
     ],
     [
      0.45,
-     0.33,
-     0.35,
-     1.55
+     0.325,
+     0.345,
+     1.541
     ],
     [
      1,
-     0.64,
-     0.6,
-     1.45
+     0.58,
+     0.551,
+     1.459
     ]
    ],
-   "dur": 27.333333333333332,
-   "start": 478.867,
+   "dur": 11.466666666666667,
+   "start": 207.633,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
    "auto": false,
    "frame": {
@@ -6408,13 +2913,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 32,
+   "n": 21,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/032-ff6470513cfb28b5.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/021-d62088959587c820.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6438,23 +2943,23 @@
      0.25
     ]
    ],
-   "dur": 12.6,
-   "start": 506.2,
+   "dur": 9.833333333333334,
+   "start": 219.1,
    "id": "card:How often did they talk?",
    "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-1ddd64cad1f32d06.jpg",
+    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
+    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-8bc36bd2ae1fa578.jpg",
     "pic": [
      0.030000000000000013,
-     0.035802469135802484,
+     0.03000000000000003,
      0.94,
-     0.928395061728395
+     0.94
     ],
     "ink": [
-     0.09971666666666668,
-     0.035802469135802484,
-     0.8593166666666666,
-     0.7628312757201646
+     0.04096666666666668,
+     0.060550000000000034,
+     0.7418166666666667,
+     0.8789
     ],
     "faces": [],
     "figure": null,
@@ -6462,13 +2967,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 33,
+   "n": 22,
    "src": null,
    "srcs": [],
-   "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
+   "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/033-40deffec3d2dc3dc.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/022-49870f2f74ae4fff.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6485,13 +2990,13 @@
     ],
     [
      1,
-     0.401,
+     0.485,
      0.5,
      1.0
     ]
    ],
-   "dur": 12.633333333333333,
-   "start": 518.8,
+   "dur": 9.833333333333334,
+   "start": 228.933,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
    "auto": false,
    "frame": {
@@ -6515,76 +3020,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 34,
+   "n": 23,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/034-1ea437a8dbe0cf9f.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 11,
-   "kind": "pic",
-   "caption": "Data Link Test: twelve hundred baud, N, 8, 1",
-   "move": "settle",
-   "keys": [
-    [
-     0,
-     0.3,
-     0.32,
-     1.5
-    ],
-    [
-     0.45,
-     0.33,
-     0.35,
-     1.55
-    ],
-    [
-     1,
-     0.64,
-     0.6,
-     1.45
-    ]
-   ],
-   "dur": 29.466666666666665,
-   "start": 531.433,
-   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
-   "cue": 48,
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-1ddd64cad1f32d06.jpg",
-    "pic": [
-     0.030000000000000013,
-     0.035802469135802484,
-     0.94,
-     0.928395061728395
-    ],
-    "ink": [
-     0.09971666666666668,
-     0.035802469135802484,
-     0.8593166666666666,
-     0.7628312757201646
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    48,
-    49
-   ],
-   "n": 35,
-   "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/035-8313a04b74f6c629.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/023-1941142a690a7734.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6608,8 +3050,8 @@
      0.25
     ]
    ],
-   "dur": 14.833333333333334,
-   "start": 560.9,
+   "dur": 11.6,
+   "start": 238.767,
    "id": "card:Why it was built this way",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
@@ -6632,13 +3074,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 36,
+   "n": 24,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/036-a61b530162eacae1.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/024-5d839664f0b4f5f5.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6655,13 +3097,13 @@
     ],
     [
      1,
-     0.6,
+     0.567,
      0.5,
      1.0
     ]
    ],
-   "dur": 14.833333333333334,
-   "start": 575.733,
+   "dur": 11.566666666666666,
+   "start": 250.367,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
    "auto": false,
    "frame": {
@@ -6685,66 +3127,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 37,
+   "n": 25,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/037-af340d94768e6154.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 12,
-   "kind": "pic",
-   "caption": "Central matrix control, manual pp. 3-4, 3-5 \u00b7 1988|21",
-   "move": "scroll",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.12,
-     1
-    ],
-    [
-     1,
-     0.5,
-     0.62,
-     1
-    ]
-   ],
-   "dur": 14.866666666666667,
-   "start": 590.567,
-   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 017.jpg",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 017.jpg",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-84c898919d70109e.jpg",
-    "pic": [
-     0.3130811138014528,
-     0.03000000000000003,
-     0.3738377723970944,
-     0.94
-    ],
-    "ink": [
-     0.3291249848668281,
-     0.14867500000000003,
-     0.31838516949152545,
-     0.8005666666666666
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 38,
-   "src": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 017.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/038-5f36fb217ad11777.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/025-f6cbb9f821e7cb83.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6768,8 +3157,8 @@
      0.25
     ]
    ],
-   "dur": 16.533333333333335,
-   "start": 605.433,
+   "dur": 10.033333333333333,
+   "start": 261.933,
    "id": "card:Running it again",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
@@ -6797,66 +3186,13 @@
    },
    "traceable": false,
    "named": [],
-   "n": 39,
+   "n": 26,
    "src": null,
    "srcs": [],
    "under": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/039-157b50383136a106.mp4",
-   "rendered": true,
-   "lift": false
-  },
-  {
-   "beat": 13,
-   "kind": "pic",
-   "caption": "The help file, MCOM.HLP",
-   "move": "pan_r",
-   "keys": [
-    [
-     0,
-     0.1,
-     0.5,
-     1.0
-    ],
-    [
-     1,
-     0.6,
-     0.5,
-     1.0
-    ]
-   ],
-   "dur": 16.533333333333335,
-   "start": 621.967,
-   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
-   "auto": false,
-   "frame": {
-    "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
-    "thumb": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/cache/thumb-bb581fca3175d7b2.jpg",
-    "pic": [
-     0.030000000000000013,
-     0.03000000000000003,
-     0.94,
-     0.94
-    ],
-    "ink": [
-     0.030000000000000013,
-     0.03000000000000003,
-     0.94,
-     0.94
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 40,
-   "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/040-fa3c33fbeef5fada.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/026-d4fbdc29ac99d33e.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6885,9 +3221,8 @@
     ]
    ],
    "dur": 12.0,
-   "start": 638.5,
+   "start": 271.967,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
-   "cue": 60,
    "auto": false,
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
@@ -6914,16 +3249,14 @@
     "figure_v": 2
    },
    "traceable": false,
-   "named": [
-    60
-   ],
-   "n": 41,
+   "named": [],
+   "n": 27,
    "src": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/041-3111143bbc66ffee.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/027-3111143bbc66ffee.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6947,18 +3280,18 @@
      0.25
     ]
    ],
-   "dur": 12.666666666666666,
-   "start": 650.5,
+   "dur": 8.966666666666667,
+   "start": 283.967,
    "id": "card:End card",
    "traceable": false,
    "named": [],
-   "n": 42,
+   "n": 28,
    "src": null,
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/042-4f95032545ac4a50.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/028-e8be0170118dc39d.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6982,18 +3315,18 @@
      0.25
     ]
    ],
-   "dur": 12.666666666666666,
-   "start": 663.167,
+   "dur": 8.933333333333334,
+   "start": 292.933,
    "id": "card:Anthony Peter Kuzub",
    "traceable": false,
    "named": [],
-   "n": 43,
+   "n": 29,
    "src": null,
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/043-79c46c0932a136d5.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 3.1 - The MicroCOM Control Story/video/shots/029-6e5ce0d4946b6946.mp4",
+   "rendered": false,
    "lift": false
   }
  ],

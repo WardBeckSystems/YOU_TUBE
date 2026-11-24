@@ -1,1 +1,1 @@
-Renaissance needed its own cards: the M901 inputs, the M905 and M907 to M909, and the M924 power supply. CKNW in Vancouver (job 940238, 29 drawings) gets a custom M901NW. WBZ Boston (job 940444, 46 drawings) gets M901BY and M901CY inputs and custom control turrets.
+Inside the Renaissance ran the 900-series cards: transformerless input stages, active balanced summing, and low-noise operational circuitry that gave 90s FM radio its fat, punchy, unmistakable presence.

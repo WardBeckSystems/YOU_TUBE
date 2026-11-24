@@ -1,1 +1,1 @@
-While the preMO put the microphone on the network, QTP kept the twisted pair. It used the same cable as the network, but the signal on it was still analog. Both ideas came from the same company in the same few years.
+Before the world went fully IP, QTP proved that copper could still be radically simplified, dramatically cheaper, and delightfully elegant.

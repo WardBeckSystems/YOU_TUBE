@@ -1,0 +1,549 @@
+{
+ "duration": [
+  675.833,
+  301.867
+ ],
+ "added": [],
+ "removed": [
+  {
+   "id": "xfade:Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg | Products/MICRO SERIES/microCOM II/1988 - microCOM II - WBSPS - AD - Microcom II 001.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "microCOM II: from the drawing to the module"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "The 1988 menu: create or edit a file, then transfer it to the system"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 018.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Basic MicroCOM II control system, manual pp. 3-6, 3-7 · 1988|21"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 016.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "pic",
+   "label": "Central matrix: communications audio interconnect · 1988|21"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 015.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "pic",
+   "label": "microCOM II · 015 · 1988|21"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 006.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Introduction: three pairs per terminal, refreshed twenty times a second"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 010.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "pic",
+   "label": "microCOM II · 010 · 1988|21"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 012.jpg",
+   "n": 17,
+   "beat": 4,
+   "kind": "pic",
+   "label": "microCOM II · 012 · 1988|21"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 01 - New Configuration (emulated).png",
+   "n": 20,
+   "beat": 5,
+   "kind": "pic",
+   "label": "First run: a directory, a setup name, a size and a matrix ID"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 05 - Terminal type pick list (emulated).png",
+   "n": 23,
+   "beat": 6,
+   "kind": "pic",
+   "label": "F2: which panel is plugged into this bus"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 08 - Upload window (emulated).png",
+   "n": 30,
+   "beat": 9,
+   "kind": "pic",
+   "label": "Data Transfer: press Enter to upload"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 11 - Data Link Test (emulated).png",
+   "n": 35,
+   "beat": 11,
+   "kind": "pic",
+   "label": "Data Link Test: twelve hundred baud, N, 8, 1"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 017.jpg",
+   "n": 38,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Central matrix control, manual pp. 3-4, 3-5 · 1988|21"
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
+   "n": 40,
+   "beat": 13,
+   "kind": "pic",
+   "label": "The help file, MCOM.HLP"
+  }
+ ],
+ "changed": [
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 02 - Title and status panel (emulated).png",
+   "n": 3,
+   "label": "MicroCOM II Assignment Software, Release 3.2 · 1993|26",
+   "fields": {
+    "cue": [
+     11,
+     22
+    ]
+   }
+  },
+  {
+   "id": "card:The computer in the corner",
+   "n": 4,
+   "label": "The computer in the corner",
+   "fields": {
+    "dur": [
+     7.0,
+     9.77
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
+   "n": 5,
+   "label": "WBS MicroCOM II racks, with the assignment computer",
+   "fields": {
+    "dur": [
+     19.43,
+     9.77
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:What was in the frame",
+   "n": 6,
+   "label": "What was in the frame",
+   "fields": {
+    "dur": [
+     14.43,
+     11.9
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 01 - The control chain (drawn).png",
+   "n": 7,
+   "label": "From the PC to the crosspoint",
+   "fields": {
+    "dur": [
+     14.43,
+     11.9
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:The panels keep talking",
+   "n": 8,
+   "label": "The panels keep talking",
+   "fields": {
+    "dur": [
+     7.0,
+     9.03
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 011.jpg",
+   "n": 9,
+   "label": "M7880 communications terminal, manual p. 2-2",
+   "fields": {
+    "cue": [
+     1,
+     null
+    ]
+   }
+  },
+  {
+   "id": "card:The program",
+   "n": 10,
+   "label": "The program",
+   "fields": {
+    "dur": [
+     15.7,
+     11.27
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 03 - Define System menu (emulated).png",
+   "n": 11,
+   "label": "Define System: eight editors",
+   "fields": {
+    "dur": [
+     17.8,
+     11.23
+    ],
+    "keys": [
+     3,
+     3
+    ],
+    "cue": [
+     25,
+     null
+    ]
+   }
+  },
+  {
+   "id": "card:Naming the plant",
+   "n": 12,
+   "label": "Naming the plant",
+   "fields": {
+    "dur": [
+     7.0,
+     10.93
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 04 - Matrix Index Table (emulated).png",
+   "n": 13,
+   "label": "The Matrix Index Table, with a small demonstration plant",
+   "fields": {
+    "dur": [
+     17.83,
+     10.97
+    ],
+    "keys": [
+     3,
+     3
+    ],
+    "cue": [
+     4,
+     null
+    ]
+   }
+  },
+  {
+   "id": "card:Programming a panel",
+   "n": 14,
+   "label": "Programming a panel",
+   "fields": {
+    "dur": [
+     21.63,
+     9.9
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 06 - M7880 key assignment (emulated).png",
+   "n": 15,
+   "label": "The director's M7880: ten keys, programmed",
+   "fields": {
+    "dur": [
+     21.63,
+     9.93
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The plan on disk",
+   "n": 16,
+   "label": "The plan on disk",
+   "fields": {
+    "dur": [
+     24.9,
+     10.23
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 05 - The four files (drawn).png",
+   "n": 17,
+   "label": "The plan on disk: four small files",
+   "fields": {
+    "dur": [
+     24.93,
+     10.27
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:The cable to the frame",
+   "n": 18,
+   "label": "The cable to the frame",
+   "fields": {
+    "dur": [
+     20.0,
+     10.53
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 02 - One block one handshake (drawn).png",
+   "n": 19,
+   "label": "One block, one handshake",
+   "fields": {
+    "dur": [
+     20.0,
+     10.53
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Inside one block",
+   "n": 20,
+   "label": "Inside one block",
+   "fields": {
+    "dur": [
+     27.33,
+     11.47
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 03 - Inside one block (drawn).png",
+   "n": 21,
+   "label": "The first block of an Index and Keypad upload, byte by byte",
+   "fields": {
+    "dur": [
+     27.33,
+     11.47
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:How often did they talk?",
+   "n": 22,
+   "label": "How often did they talk?",
+   "fields": {
+    "dur": [
+     12.6,
+     9.83
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - diagram 04 - How often they talked (drawn).png",
+   "n": 23,
+   "label": "Three clocks: panels, frame, computer",
+   "fields": {
+    "dur": [
+     12.63,
+     9.83
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Why it was built this way",
+   "n": 24,
+   "label": "Why it was built this way",
+   "fields": {
+    "dur": [
+     14.83,
+     11.6
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 07 - Data Transfer menu (emulated).png",
+   "n": 25,
+   "label": "Data Transfer: one upload per part of the plan",
+   "fields": {
+    "dur": [
+     14.83,
+     11.57
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Running it again",
+   "n": 26,
+   "label": "Running it again",
+   "fields": {
+    "dur": [
+     16.53,
+     10.03
+    ]
+   }
+  },
+  {
+   "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - screen 12 - About box (emulated).png",
+   "n": 27,
+   "label": "MicroCOM II Assignment Software, Version 3.20",
+   "fields": {
+    "cue": [
+     60,
+     null
+    ]
+   }
+  },
+  {
+   "id": "card:End card",
+   "n": 28,
+   "label": "End card",
+   "fields": {
+    "dur": [
+     12.67,
+     8.97
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 29,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     12.67,
+     8.93
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: Release 3.2",
+   "was": "Grey screen, red letters, a blue status panel. MicroCOM, Communications System, Release 3.2. This is the program that told a Ward-Beck intercom matrix who could talk to whom. It is one hundred and ninety-eight thousand bytes long, it ran on a DOS computer, and it never carried a single word of audio. This is the story of how it worked.",
+   "now": "Slip into 1988 with me, darling... where a 5.25-inch floppy disk holds the secret to an entire television plant. This is Release 3.2 of the MicroCOM II control software—pure, intoxicating DOS efficiency."
+  },
+  {
+   "n": 2,
+   "title": "The computer in the corner",
+   "was": "The manual of 1988 calls it the Central Assignment Computer: an IBM-PC type personal computer, on a desk beside the racks. From it, an operator could reprogram every communications terminal from one point. And the manual is clear about its place. The computer only has to be on line when you make changes. Once the plan is in the frame, the computer can be switched off, and the intercom carries on.",
+   "now": "In the corner of master control sat an IBM-compatible PC with an amber or green monitor. It wasn't there to process audio—it was there to whisper commands to the matrix."
+  },
+  {
+   "n": 3,
+   "title": "What was in the frame",
+   "was": "At the other end of the cable was the frame. Its audio switches are blocks of twenty-four inputs by twenty-four outputs, built from M724B modules: twenty-four solid-state switches on each output bus. M771 latches hold which switches are closed. Above them sit M8506 matrix controllers, sixteen-bit microcontrollers running at sixteen megahertz, joined by an internal sixteen-bit bus. M8502 and M8504 cards each look after twenty-four panels. One more card, the M8504-1, is the PC controller: the only part of the frame that ever hears from the computer. What has been set up is kept in electrically erasable memory, so after a power cut the system restarts in seconds, with no batteries and no computer.",
+   "now": "Across the room stood the MicroCOM II frame, packed with microcontrollers and analog crosspoints. Once the PC uploaded the plan, honey, the frame took over and ran the entire show completely on its own."
+  },
+  {
+   "n": 4,
+   "title": "The panels keep talking",
+   "was": "Every M7880 panel needs only three pairs of wires: audio in, audio out, and data. The data pair is a balanced RS-422 line that can run two kilometres. Over it, the frame and the panels exchange crosspoint data about twenty times a second, all day long. Each panel has ten keys with four-character displays, and a keypad with eighteen prefix codes, primary in red and secondary in blue. A new panel plugged in simply learns the current setup from the frame.",
+   "now": "Even if you yanked the computer's plug right in the middle of a live broadcast, the intercom panels never skipped a beat. Talk about confidence and stamina!"
+  },
+  {
+   "n": 5,
+   "title": "The program",
+   "was": "The software was written for Ward-Beck by Weitech Computer Solutions, in Microsoft C, with a window library called TCXL. A menu bar across the top: Define System, Data Transfer, Terminal Assignments, Utilities, Quit. A blue status panel at the bottom: the setup, the size, which terminal file and which overlay are active, and whether the matrix is on line. Below it, one red line. That red line is the program's only dialog box. Every prompt and every error appears there.",
+   "now": "Boot up DOS, launch the program, and watch the ASCII menus dance. You could map crosspoints, assign priorities, and configure panel buttons with a few satisfying keystrokes."
+  },
+  {
+   "n": 6,
+   "title": "Naming the plant",
+   "was": "Everything starts in the Matrix Index Table. One line per bus: a four-letter name, the talk and listen attributes, a description, and the model of panel plugged in. The names do real work. A bus called IF01 becomes interrupted foldback number one. A bus called CAM1 becomes a camera. The description, Director, Technical Director, is for people only. It is never sent to the frame.",
+   "now": "Give every studio and station a sexy four-character name: 'DIR1', 'CAM2', 'TAPE', 'HOST'. In the world of 80s broadcasting, darling, knowing who's on the other end is half the thrill."
+  },
+  {
+   "n": 7,
+   "title": "Programming a panel",
+   "was": "Then the panels. The editor draws the real key layout of each model: keys one to six, A to D. Type a name under a key, and the key now reaches that bus. Underneath, the key does not store a name at all. It stores a bus number and an attribute: talk, listen, or both. Group, call and camera keys use the same two bytes with a special attribute. Rename a bus and every key that points at it follows.",
+   "now": "Assigning keys was pure pleasure. Press a button on your turret, and instantly you're connected to the audio booth, video control, or talent earpiece."
+  },
+  {
+   "n": 8,
+   "title": "The plan on disk",
+   "was": "All of this lived in four small binary files. The matrix index, the overlay, the terminal keys, and the pegboard. For a forty-eight bus system they add up to under eight thousand bytes. F10 writes an editor's part of a file in place. Escape throws the edits away and reads the file again. The disk, not the screen, is the truth. That matters, because every upload reads its data from the files, so the frame always holds exactly what was saved.",
+   "now": "Everything saved to four neat little binary files on disk. Pop the floppy in your pocket, walk into another broadcast truck, and boom—your dream setup is loaded in seconds."
+  },
+  {
+   "n": 9,
+   "title": "The cable to the frame",
+   "was": "The link was the PC's first serial port, COM1, at twelve hundred baud, eight bits, no parity. The program did not drive the serial chip itself. It asked the computer's BIOS to send each byte. And the frame sets the pace. While it is idle, it keeps sending one character, ENQ: I am here, ready. When the PC has something, it answers ACK. The frame replies SYN: go ahead. The PC sends one block, and the frame answers ACK, accepted, or a carriage return, rejected. Four tries, then the upload is marked invalid.",
+   "now": "A single RS-232 serial cable ran from the PC's COM port to the frame, purring along at 1200 baud. Slow, steady, and completely reliable."
+  },
+  {
+   "n": 10,
+   "title": "Inside one block",
+   "was": "Every block is thirty-five bytes. A start byte. A type: this one means index data. A block number, and the same number turned upside down, as a check. Then thirty bytes of data, and a checksum. In an index block the thirty bytes are six buses: four letters of name and one byte of attributes each. Here is the first block of a real upload: DIR, TD, AUD, FM, CAM1, CAM2. A whole forty-eight bus index and keypad is eleven blocks, about three seconds on the wire.",
+   "now": "Data traveled in tight thirty-five-byte blocks. Each packet carried button mappings, LED tally states, and crosspoint addresses, verified by a checksum that kept errors completely locked out."
+  },
+  {
+   "n": 11,
+   "title": "How often did they talk?",
+   "was": "So how often did the computer and the frame connect? Hardly ever. The program listens once when it starts, for two seconds, to show ON-LINE or OFF-LINE. After that it touches the port only when someone chooses an upload, presses F9 on a panel, or runs the Data Link Test. It never asks the frame a question, and this version never reads a setup back. The busy conversation was inside the frame: panels and controllers, twenty times a second. The manual calls the transfers subliminal. They slipped in without disturbing the intercom in use.",
+   "now": "The PC and frame chatted only when changes occurred. Once the show went live, the serial line fell silent while the matrix performed flawlessly in the dark."
+  },
+  {
+   "n": 12,
+   "title": "Why it was built this way",
+   "was": "Every choice follows from one idea. The computer is the editor, not the controller. The frame runs the show, so it decides when it can take a block. The plan is kept on disk and in print, so uploads come from the saved files. The link is slow and simple, so any PC and any cable will do. And because nothing on air depends on the computer, a crashed PC in nineteen ninety-three meant nothing worse than a late change.",
+   "now": "Ward-Beck understood that live TV is unforgiving. Relying on an operating system for live audio switching was unthinkable; distributed hardware microcontrollers guaranteed the show would never go dark."
+  },
+  {
+   "n": 13,
+   "title": "Running it again  [ARCHIVIST: which sites ran v3.20]",
+   "was": "The program survives in the archive. In twenty twenty-six it was taken apart, all five hundred and thirty-two functions, and every file format and every byte on the wire was written down. The original program runs again, unchanged, on an emulated PC, and it uploads to a simulated frame that answers ENQ, SYN and ACK just as the hardware did. Version three point two zero, developed for Ward-Beck Systems by Weitech.",
+   "now": "Decades later, booting up that DOS disk in an emulator feels like pure nostalgia. The green cursor blinks, ready to program the panels all over again."
+  },
+  {
+   "n": 14,
+   "title": "End card",
+   "was": "This series is built from the Ward-Beck Systems archive. Drawings, manuals, ads and photos: WBSps.ca. If you have a Ward-Beck console, module or document, get in touch so it can go in the archive.",
+   "now": "That was MicroCOM II: 1200 baud of digital seduction, commanding hundreds of crosspoints behind the biggest broadcasts of the 80s and 90s."
+  }
+ ],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "11:15.8 → 5:01.9; 0 added, 14 removed, 27 changed, 0 moved, 14 chapters rewritten, V2 0 changes",
+ "at": "2026-11-22 12:27:42",
+ "stamp": "20261122-122742"
+}

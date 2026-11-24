@@ -1,0 +1,164 @@
+# Changes — Episode 2.2 - The Preamp- Building Blocks
+
+2026-11-22 12:25:01  
+18:50.4 → 7:26.7; 0 added, 53 removed, 36 changed, 8 moved, 16 chapters rewritten, V2 37 changes
+
+## Removed
+- M124 (chapter 1, triple)
+- The same card strapped as a line input (chapter 2, pic)
+- M411: from the drawing to the module (chapter 2, xfade)
+- 60-5 input transformer, 1968|1 (chapter 2, pic)
+- M411 (chapter 2, triple)
+- SA122 amplifier assembly, M600, 1970|3 (chapter 3, pic)
+- M600 universal amplifier (chapter 3, pic)
+- M441M channel amplifier (chapter 4, pic)
+- M441M (chapter 4, triple)
+- M441 (chapter 4, triple)
+- 73050 - T1202 (chapter 5, triple)
+- M441M: from the drawing to the module (chapter 5, xfade)
+- M460A: from the drawing to the module (chapter 6, xfade)
+- 4-110 preamp / high-pass filter schematic, 8 March 1974|7 (chapter 6, pic)
+- M460A (chapter 6, triple)
+- M460A (chapter 6, triple)
+- M460A (chapter 7, triple)
+- M462: from the drawing to the module (chapter 7, xfade)
+- M462 (chapter 7, triple)
+- M462 (chapter 8, triple)
+- M460M circuit description: '... derived from the outputs of the 4-126 filter net (chapter 8, pic)
+- M460A (chapter 8, triple)
+- M462B: from the drawing to the module (chapter 9, xfade)
+- 4-112 four-band filter board, M462B (chapter 9, pic)
+- M462B (chapter 9, triple)
+- M462B (chapter 9, triple)
+- M470A: from the drawing to the module (chapter 10, xfade)
+- M470A schematic (chapter 10, pic)
+- M470A (chapter 10, triple)
+- M470A (chapter 10, triple)
+- M470A · module · m470a input module 019 · 1977|10 (chapter 10, pic)
+- M460A · Img_4082 · 1976|9 (chapter 10, pic)
+- M470A input modules, one board each (chapter 11, pic)
+- M470: from the drawing to the module (chapter 11, xfade)
+- M470A · module · m470a input module 003 · 1977|10 (chapter 11, pic)
+- M470A (chapter 11, triple)
+- M490A with its slide attenuator on the card (chapter 12, pic)
+- M490A circuit description: two series-connected insert points (chapter 12, pic)
+- M490 · 490-02-025 · Mic Input Module Schematic Cut · 1978|11 (chapter 12, pic)
+- 60-11 input transformer, issue 2, 1983|16 (chapter 13, pic)
+- 60-12 input transformer, issue 2, 1990|23 (chapter 13, pic)
+- B 9315 · 60-4 Input Transformer · drawn by D. McFarlane · Iss 1 · 1975|8 (chapter 13, pic)
+- M520A: from the drawing to the module (chapter 14, xfade)
+- M520A circuit description: the SA14-081 subassembly, 1988|21 (chapter 14, pic)
+- M520A (chapter 14, triple)
+- SA14-075 stereo preamplifier assembly (chapter 14, pic)
+- M522: from the drawing to the module (chapter 15, xfade)
+- M522 (chapter 15, triple)
+- M522 (chapter 15, triple)
+- M460: from the drawing to the module (chapter 16, xfade)
+- Four M460 input modules, racked (chapter 16, pic)
+- Dual M460A in an RTO rack, 2020|53 (chapter 16, pic)
+- M460 (chapter 16, triple)
+
+## Changed
+- 3. M124 spec sheet, 45 Munham Gate, 1968|1: 'An entire console system ... may be de: cue 12 → 
+- 4. M124: from the drawing to the module: cue 12 → 
+- 6. M124 strapped as a microphone input, +48 V: dur 8.00 → 17.00; keys 2 → 2; cue 1 → 2
+- 7. The transistors that stayed: dur 7.00 → 10.63
+- 8. M124 parts list: 2N4401, 2N3569, 2N3645, 2N2102, 2N4037: dur 10.10 → 10.63; keys 3 → 3; cue 2 → 
+- 9. M600: from the drawing to the module: cue 27 → 
+- 10. The M441: a whole channel on a card: dur 7.00 → 9.97
+- 11. M441A input module schematic, drawn DJG, November 1970|3: cue 6 → 15
+- 12. M441: from the drawing to the module: cue 6 → 15
+- 13. Job 73050: old and new in one desk: dur 7.00 → 11.47
+- 14. Job 73050, T1202 input and output schematic: M441M in, M124 out, 1973|6: move lift → sweep_up; dur 12.00 → 11.50; keys 0 → 2; cue 4 → 
+- 16. M460M input module functional diagram, 1974|7: move pan_r → lift; dur 8.00 → 12.00; keys 2 → 0; cue 8 → 
+- 18. M460A front panel, drawing 460-04-025: move reveal → settle; keys 3 → 3; cue 8 → 
+- 19. M460A front panel, drawing 460-04-025: cue 8 → 
+- 20. The 8-109: one amplifier everywhere: dur 49.70 → 14.53
+- 21. 8-109 booster amplifier, drawn GEB, engineer MRW: dur 8.00 → 14.50; keys 3 → 3; cue 56 → 
+- 22. Same filters: the M460 and the M462: dur 7.00 → 14.30
+- 23. M462 front panel: dur 12.00 → 12.97; cue 6 → 23
+- 24. One filter board, many modules: dur 15.80 → 12.23
+- 25. M462B equalizer component layout, 4-111 (OCR once read the model as 'M4626'): dur 8.00 → 12.23; keys 3 → 3; cue 25 → 
+- 26. The 470: the same recipe on one board: beat 11 → 10; dur 7.00 → 7.50
+- 27. M470A circuit description, May 1977|10: dur 8.00 → 9.37; caption M470A circuit description, page 2-1 → M470A circuit description, May 1977|10; keys 2 → 2; cue 1 → 8
+- 28. Ward-Beck ad: "Architects of Audio!", KPIX San Francisco: beat 11 → 10; dur 21.03 → 9.33
+- 29. Inside the M470A: beat 10 → 11
+- 30. The M470A module: beat 10 → 11; dur 8.00 → 15.63; keys 3 → 3; cue 1 → 2
+- 32. M490A mic input functional diagram, drawn and engineered GEB, 1978|11: cue 4 → 9
+- 33. M490A: from the drawing to the module: cue 4 → 9
+- 34. The iron: the 60 family: dur 10.27 → 11.43
+- 35. 60-9 input transformer (M441M): dur 11.90 → 11.47; keys 3 → 3; cue 31 → 
+- 36. The 500s: subassemblies come back: dur 10.27 → 7.00
+- 38. SA14-081 preamplifier assembly, M520: cue 12 → 14
+- 39. An hour on the bench: M462A to M522: dur 11.97 → 11.40
+- 40. 'Converting an M462A equalizer to an M522': dur 8.00 → 14.20; keys 3 → 3; cue 18 → 19
+- 41. Close: the recipe: dur 22.17 → 7.80
+- 42. Mobile audio console, WBS model 76042, 1976|9: dur 22.17 → 8.00; keys 3 → 3
+- 43. Anthony Peter Kuzub: dur 7.00 → 7.60
+
+## Moved
+- Brochure: WBS 74071 multitrack recording console: 19 → 17
+- M460A front panel, drawing 460-04-025: 17 → 18
+- The 470: the same recipe on one board: 29 → 26
+- Ward-Beck ad: "Architects of Audio!", KPIX San Francisco: 30 → 28
+- Inside the M470A: 26 → 29
+- The M470A module: 28 → 30
+- Ward-Beck ad: "Significant Audio!", KGO-TV San Francisco: 38 → 37
+- SA14-081 preamplifier assembly, M520: 37 → 38
+
+## Chapters rewritten
+- 1. Cold open: one card
+- 2. The M124: one card, any job
+- 3. The transistors that stayed
+- 4. The M441: a whole channel on a card
+- 5. Job 73050: old and new in one desk
+- 6. The 460: three boards and a motherboard
+- 7. The 8-109: one amplifier everywhere
+- 8. Same filters: the M460 and the M462
+- 9. One filter board, many modules
+- 10. The 470: the same recipe on one board
+- 11. Inside the M470A
+- 12. The 490: the fader moves onto the card
+- 13. The iron: the 60 family
+- 14. The 500s: subassemblies come back
+- 15. An hour on the bench: M462A to M522
+- 16. Close: the recipe
+
+## V2 b-roll
+- added: M124 (chapter 1, at 0:00.0)
+- added: M411 (chapter 2, at 0:33.0)
+- added: M460A (chapter 3, at 0:57.0)
+- added: M441 (chapter 4, at 1:29.3)
+- added: M441M (chapter 5, at 2:02.2)
+- added: M460A (chapter 6, at 2:25.2)
+- added: M460A (chapter 7, at 3:08.2)
+- added: M462 (chapter 8, at 3:37.2)
+- added: M462B (chapter 9, at 4:04.5)
+- added: M470A (chapter 10, at 4:29.0)
+- added: M470A (chapter 11, at 4:55.2)
+- added: M460A (chapter 12, at 5:17.8)
+- added: M470A (chapter 13, at 5:47.8)
+- added: M520A (chapter 14, at 6:10.7)
+- added: M462 (chapter 15, at 6:37.7)
+- added: M460 (chapter 16, at 7:03.3)
+- removed: M462A
+- removed: M462B
+- removed: M460B
+- removed: M522
+- removed: 73050 - T1202
+- removed: M460M
+- removed: M460M
+- removed: M462
+- removed: M462
+- removed: M462B
+- removed: M460A
+- removed: M600
+- removed: M470
+- removed: M490
+- removed: M490
+- removed: Drawings
+- removed: M520
+- removed: M520
+- removed: M522
+- removed: M460
+- removed: M460

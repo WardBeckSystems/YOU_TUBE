@@ -1,0 +1,528 @@
+{
+ "duration": [
+  382.733,
+  249.9
+ ],
+ "added": [],
+ "removed": [
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "n": 8,
+   "beat": 2,
+   "kind": "pic",
+   "label": "AV6201A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg",
+   "n": 9,
+   "beat": 2,
+   "kind": "pic",
+   "label": "AV6202A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - +RM resize.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "pic",
+   "label": "D6203A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - +RM resize.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "pic",
+   "label": "D6204A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
+   "n": 14,
+   "beat": 3,
+   "kind": "pic",
+   "label": "D6203A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6202A/2015 - D6202A - , Iss3 Resize.jpg",
+   "n": 17,
+   "beat": 4,
+   "kind": "pic",
+   "label": "D6202A AES DA, 110 ohm"
+  },
+  {
+   "id": "Products/OPENGEAR/D6202A/2015 - D6202A - +RM resize.jpg",
+   "n": 18,
+   "beat": 4,
+   "kind": "pic",
+   "label": "D6202A · +RM resize · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - , Iss4 Resize.jpg",
+   "n": 21,
+   "beat": 5,
+   "kind": "pic",
+   "label": "D6204A AES to analog converter"
+  },
+  {
+   "id": "Products/OPENGEAR/AV6202A/2015 - AV6202A - file.jpg",
+   "n": 24,
+   "beat": 6,
+   "kind": "pic",
+   "label": "AV6202A utility video DA"
+  },
+  {
+   "id": "xfade:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+   "n": 26,
+   "beat": 7,
+   "kind": "xfade",
+   "label": "M6205A-3G: from the drawing to the module"
+  },
+  {
+   "id": "Products/OPENGEAR/M6204A/2015 - M6204A - , Iss3 Resize.jpg",
+   "n": 28,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M6204A SDI audio multiplexer"
+  },
+  {
+   "id": "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
+   "n": 33,
+   "beat": 9,
+   "kind": "pic",
+   "label": "D6204A · Information Sheet (openGear Series) · 2015|48"
+  },
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+   "n": 35,
+   "beat": 10,
+   "kind": "pic",
+   "label": "D6207A · file · 2015|48"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:The openGear Partnership",
+   "n": 1,
+   "label": "The openGear Partnership",
+   "fields": {
+    "dur": [
+     8.47,
+     8.17
+    ]
+   }
+  },
+  {
+   "id": "card:The box comes first",
+   "n": 2,
+   "label": "The box comes first",
+   "fields": {
+    "dur": [
+     8.47,
+     8.17
+    ]
+   }
+  },
+  {
+   "id": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "n": 3,
+   "label": "MF6 equipment mounting frame",
+   "fields": {
+    "dur": [
+     8.0,
+     8.17
+    ],
+    "cue": [
+     66,
+     null
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "n": 4,
+   "label": "D6201B card and rear module",
+   "fields": {
+    "dur": [
+     8.43,
+     8.17
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:The shielding enclosure",
+   "n": 5,
+   "label": "The shielding enclosure",
+   "fields": {
+    "dur": [
+     10.67,
+     12.8
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "n": 6,
+   "label": "AA6201A with its rear module",
+   "fields": {
+    "dur": [
+     10.7,
+     12.8
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:An open standard",
+   "n": 7,
+   "label": "An open standard",
+   "fields": {
+    "dur": [
+     7.53,
+     13.07
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "n": 8,
+   "label": "D6201B information sheet: \"housed in the openGear OG3-FR-C series frames\"",
+   "fields": {
+    "dur": [
+     11.33,
+     13.03
+    ],
+    "cue": [
+     38,
+     null
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "n": 10,
+   "label": "AA6201A analog audio DA, issue 5",
+   "fields": {
+    "dur": [
+     17.8,
+     12.83
+    ],
+    "keys": [
+     3,
+     3
+    ],
+    "cue": [
+     17,
+     null
+    ]
+   }
+  },
+  {
+   "id": "card:Analog and digital, both ways",
+   "n": 11,
+   "label": "Analog and digital, both ways",
+   "fields": {
+    "dur": [
+     8.3,
+     10.1
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "n": 12,
+   "label": "D6203A analog to AES converter",
+   "fields": {
+    "move": [
+     "dive",
+     "settle_out"
+    ],
+    "dur": [
+     8.0,
+     10.07
+    ],
+    "keys": [
+     3,
+     3
+    ],
+    "cue": [
+     13,
+     null
+    ]
+   }
+  },
+  {
+   "id": "card:Video, for the first time",
+   "n": 13,
+   "label": "Video, for the first time",
+   "fields": {
+    "dur": [
+     7.57,
+     13.4
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "n": 14,
+   "label": "AV6201A analog video DA",
+   "fields": {
+    "dur": [
+     11.5,
+     13.4
+    ],
+    "keys": [
+     3,
+     3
+    ],
+    "cue": [
+     9,
+     null
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "n": 16,
+   "label": "M6202A SDI audio demultiplexer",
+   "fields": {
+    "dur": [
+     8.0,
+     21.1
+    ],
+    "keys": [
+     3,
+     3
+    ],
+    "cue": [
+     20,
+     0
+    ]
+   }
+  },
+  {
+   "id": "card:Dolby E",
+   "n": 17,
+   "label": "Dolby E",
+   "fields": {
+    "dur": [
+     10.2,
+     9.3
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "n": 18,
+   "label": "D6207A Dolby E / AC-3 decoder",
+   "fields": {
+    "dur": [
+     19.4,
+     12.1
+    ],
+    "cue": [
+     12,
+     10
+    ]
+   }
+  },
+  {
+   "id": "card:Close: the frame and the network",
+   "n": 19,
+   "label": "Close: the frame and the network",
+   "fields": {
+    "dur": [
+     10.17,
+     10.7
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "n": 20,
+   "label": "D6201B",
+   "fields": {
+    "dur": [
+     10.17,
+     10.67
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:End card",
+   "n": 21,
+   "label": "End card",
+   "fields": {
+    "dur": [
+     8.8,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "n": 22,
+   "label": "AV6201A · +RM resize · 2015|48",
+   "fields": {
+    "beat": [
+     1,
+     10
+    ],
+    "dur": [
+     8.47,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 23,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     8.8,
+     7.0
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "label": "MF6 equipment mounting frame",
+   "was": 5,
+   "now": 3
+  },
+  {
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "label": "D6201B card and rear module",
+   "was": 3,
+   "now": 4
+  },
+  {
+   "id": "card:The shielding enclosure",
+   "label": "The shielding enclosure",
+   "was": 6,
+   "now": 5
+  },
+  {
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "label": "AV6201A · +RM resize · 2015|48",
+   "was": 4,
+   "now": 22
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: the box comes first",
+   "was": "Before you can sell a card, someone has to build the thing it slides into. A broadcast frame looks simple: a steel box, a backplane, a fan and a power supply. Getting it right is harder. It has to keep interference out, keep the heat moving and line every card up with its connector, thousands of times. Ward-Beck had been building frames like that since the MF6 in the sixties.",
+   "now": "Before you can change an industry, you have to create the platform. In 2006, proprietary broadcast terminal gear was an absolute mess. Every vendor had their own overpriced, closed frame. We said: this is completely insane. Let's create an open platform."
+  },
+  {
+   "n": 2,
+   "title": "The shielding enclosure  [ARCHIVIST: year and who at Ross]",
+   "was": "When Ross Video set out to build an open frame, Ward-Beck did the mechanical and electro-mechanical work on its shielding enclosure: the metalwork that keeps the noise of a full rack out of the signals inside. That enclosure became the original, first-generation openGear frame. The early manuals still remember it. The first rear modules, they say, were designed for use exclusively with the ten-slot DFR-8310 frame.",
+   "now": "Ward-Beck took on the heavy lifting: the precision mechanical and electro-mechanical engineering of the 2RU shielding enclosure that became openGear. [ARCHIVIST: year and collaborators at Ross Video.] Uncompromising thermal cooling, redundant hot-swap power, and flawless RF isolation."
+  },
+  {
+   "n": 3,
+   "title": "An open standard",
+   "was": "openGear was the opposite of a closed catalogue. Ross published the frame, and any manufacturer could build cards for it. Every Ward-Beck manual says the same thing: a component product of the openGear 8000 series frame. The later OG3-FR-C frame is two rack units high and holds up to twenty cards. Each card is set up and monitored from DashBoard, over the frame's own control bus. A station could mix makers in one frame and run them all from one screen.",
+   "now": "Think about this: an open standard. Any manufacturer could design a card for the openGear frame. No licensing fees. No artificial walls. It revolutionized television terminal equipment overnight."
+  },
+  {
+   "n": 4,
+   "title": "Distribution, the old business on a new card",
+   "was": "So what did Ward-Beck put in the frame? First, what it had always made: distribution amplifiers. The AA6201A is an analog audio DA, mono one-in eight-out or stereo. The D6201A and D6201B distribute AES on 75 ohm coax, with sample-rate conversion, and the D6202 does the same on 110 ohm balanced pairs. The job is the one the 600 series did in 1968: take one signal and feed the whole plant.",
+   "now": "Ward-Beck immediately populated the frame with next-generation distribution cards: analog audio, AES/EBU digital, and HD-SDI. Decades of signal distribution pedigree, engineered onto sleek 2RU plug-in blades."
+  },
+  {
+   "n": 5,
+   "title": "Analog and digital, both ways",
+   "was": "In between the old plant and the new one sit the converters. The D6203A takes analog audio to AES and distributes it. The D6204A brings AES back to analog. Two small boards, and a station could keep its copper and its consoles while the rest of the building went digital.",
+   "now": "Bridging the legacy past and the digital future: pristine A-to-D and D-to-A converters that allowed stations to transition gracefully without ripping out existing analog infrastructure."
+  },
+  {
+   "n": 6,
+   "title": "Video, for the first time",
+   "was": "Then something new for an audio company: video. The AV6201A is an analog video DA with a differential input, clamping and cable equalization. The AV6202A is a utility video DA. And the M6203A, in its 3G version, reclocks one SDI input to eight outputs, from standard definition up to 3G.",
+   "now": "For the first time in company history, Ward-Beck designed video terminal equipment! HD-SDI distribution amplifiers, optical transmitters, and video re-clockers, all meeting broadcast transmission tolerances."
+  },
+  {
+   "n": 7,
+   "title": "Audio inside the picture",
+   "was": "By then the audio often travelled inside the video signal: up to sixteen channels embedded in an SDI stream. The M6202A takes them out, three groups to six AES outputs. The M6204A puts eight AES signals back in. The M6205A sits in the middle and works on the audio without leaving the stream: level trim, channel swap and shuffle.",
+   "now": "SDI embedders and de-embedders. Taking sixteen channels of uncompressed broadcast audio and weaving them directly into the high-definition video transport stream. Elegant. Seamless. Invisible."
+  },
+  {
+   "n": 8,
+   "title": "Dolby E",
+   "was": "Surround sound arrived in television packed into Dolby E and AC-3. The D6207A decodes both, with sample rate conversion, and its T6305A rear module pulls out the metadata that travels with them.",
+   "now": "Decoding multichannel cinema audio on television: Ward-Beck introduced dedicated openGear Dolby E decoder and alignment modules, synchronizing 5.1 surround sound with video metadata."
+  },
+  {
+   "n": 9,
+   "title": "Close: the frame and the network",
+   "was": "Seventeen cards are in the archive, every manual dated 2015, every information sheet headed First by Design. They hold the old jobs of distributing, converting and measuring, built into a box Ward-Beck helped make. The next step took the signal out of the frame and onto the network.",
+   "now": "The openGear frame proved that openness and obsessive build quality win every single time. It became the global standard for terminal hardware across every major broadcast facility on Earth."
+  },
+  {
+   "n": 10,
+   "title": "End card",
+   "was": "This series is built from the Ward-Beck Systems archive. Drawings, manuals, ads and photos: WBSps.ca. If you have a Ward-Beck console, module or document, get in touch so it can go in the archive.",
+   "now": "That's openGear: open architecture, precision Canadian mechanical engineering, and a revolutionary vision that redefined modern broadcast infrastructure."
+  }
+ ],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg | Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "AV6202A · M6205A-3G"
+   },
+   {
+    "id": "broll:Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg | Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg",
+    "beat": 2,
+    "start": 32.667,
+    "label": "D6207A · M6205A"
+   },
+   {
+    "id": "broll:Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+    "beat": 3,
+    "start": 58.267,
+    "label": "AV6201A · D6203A · D6204A · M6204A"
+   },
+   {
+    "id": "broll:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg",
+    "beat": 4,
+    "start": 84.367,
+    "label": "M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+    "beat": 1,
+    "label": "M6204A · MF6---EQUIPMENT-MOUNTING-FRAME"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "6:22.7 → 4:09.9; 0 added, 13 removed, 21 changed, 4 moved, 10 chapters rewritten, V2 5 changes",
+ "at": "2026-11-22 12:29:51",
+ "stamp": "20261122-122951"
+}

@@ -1,0 +1,170 @@
+# Changes — Episode 1 - A Sound Idea
+
+2026-11-22 12:18:09  
+15:44.8 → 18:06.0; 12 added, 13 removed, 61 changed, 12 moved, 16 chapters rewritten, V2 40 changes
+
+## Added
+- M612 · Img_3290 · 1977|10 (chapter 1, pic, at 0:18.9)
+- M612 · Img_3291 · 1977|10 (chapter 1, pic, at 0:28.4)
+- brochure 002 · 004 (chapter 3, pic, at 2:04.0)
+- 1967-1969 (chapter 5, triple, at 4:12.3)
+- M612 · Img_3292 · 1977|10 (chapter 8, pic, at 6:39.7)
+- M612 · Img_3293 · 1977|10 (chapter 8, pic, at 7:06.3)
+- M666 (chapter 10, triple, at 9:21.5)
+- 80-5 · Power Transformer Type 80-5 · Drn R Beck · Iss 2 · 1967|0 (chapter 13, pic, at 12:26.9)
+- NAB photos (chapter 14, triple, at 13:03.9)
+- NFB Theatre 3 re-recording console brochure (chapter 14, pic, at 13:40.7)
+- NAB photos (chapter 14, triple, at 13:54.9)
+- ADVERTISEMENTS (chapter 16, triple, at 17:32.0)
+
+## Removed
+- 1967-1969 · Img_4393 · 1967|0 (chapter 8, pic)
+- 1967-1969 · Img_4394 · 1967|0 (chapter 8, pic)
+- M612 · Img_3298 · 1977|10 (chapter 8, pic)
+- The M406B compressor-limiter (chapter 9, pic)
+- M612 (chapter 10, triple)
+- M612 · Img_3300 · 1977|10 (chapter 11, pic)
+- M612 · Img_3301 · 1977|10 (chapter 11, pic)
+- NAB photos (chapter 14, triple)
+- NAB photos (chapter 14, triple)
+- M612 · Img_3305 · 1977|10 (chapter 15, pic)
+- M612 · Img_3302 · 1977|10 (chapter 15, pic)
+- M612 · Img_3303 · 1977|10 (chapter 15, pic)
+- M612 · 612-02-001 · Distribution Amplifier Schematic · drawn by P. Mahoney · Iss (chapter 15, pic)
+
+## Changed
+- 1. A Sound Idea: dur 7.87 → 9.47
+- 2. CCBE, 1960: dur 7.87 → 9.43
+- 5. The bench: dur 7.00 → 7.57
+- 7. Rodger Beck's bench lab: cue 16 → 25
+- 8. Two men in a garage: dur 10.07 → 11.90
+- 9. R. W. Ward, President, and R. K. Beck, VP Engineering (460 Series brochure): dur 10.07 → 11.87
+- 10. 'A Sound Idea', Broadcaster, 1971: dur 10.10 → 11.90
+- 11. brochure 002 · 001: dur 10.07 → 11.90
+- 14. 1971 ad: cue 6 → 11
+- 15. broadcaster 1971 · 003 · 1971|4: cue 6 → 11
+- 16. broadcaster 1971 · Cover · 1971|4: cue 6 → 11
+- 17. 1972 ad: intercom systems and control consoles: dur 8.00 → 12.77
+- 18. ADVERTISEMENTS: dur 11.00 → 18.43
+- 19. Canadian Electronics 1972 · Ad · 1972|5: dur 8.57 → 18.43
+- 20. ADVERTISEMENTS: dur 13.43 → 18.43
+- 21. The first desks: dur 7.17 → 8.67
+- 22. Wood and ash console, 1967–1969: dur 8.00 → 8.70
+- 25. The 100 series: the frame everything sits in: dur 7.00 → 7.70
+- 26. MF6 mounting frame: dur 11.00 → 17.23; cue 7 → 8
+- 27. M124: from the drawing to the module: dur 12.60 → 17.23
+- 28. The 400 series begins: processing: dur 7.17 → 9.20
+- 29. M402A effects equalizer: cue 9 → 13
+- 30. M402A: from the drawing to the module: dur 23.43 → 26.07; cue 9 → 13
+- 32. M402A equalizer schematic, drawing 402-02-010, 1968: cue 1 → 6
+- 33. Circuit description page from the M402A manual: cue 1 → 6
+- 34. The M402A equalizer module: cue 1 → 6
+- 35. 1967-1969 · Img_4395 · 1967|0: beat 9 → 8
+- 37. 1967-1969 · Img_4396 · 1967|0: beat 9 → 8; move settle_in → settle_out; dur 9.37 → 16.33; keys 3 → 3
+- 40. M406B compressor schematic, 1969: cue 7 → 6
+- 41. M406B: from the drawing to the module: cue 7 → 6
+- 42. M406B circuit description, page one: cue 7 → 6
+- 43. M406B circuit description, page two: the 750 kilohertz pulse-width gain control: cue 7 → 6
+- 44. M406B: dur 11.00 → 30.77; cue 7 → 6
+- 45. The 600 series: amplifiers for the whole plant: dur 17.80 → 27.03
+- 46. 'WBS M600 Series Audio Modules' ad: cue 27 → 38
+- 47. M600: from the drawing to the module: cue 27 → 38
+- 50. M600 audio amplifier schematic, drawing 600-02-010: cue 1 → 7
+- 51. M600 circuit description page, 1970: cue 1 → 7
+- 52. The M600 universal amplifier: cue 1 → 7
+- 53. 1967-1969 · Img_4397 · 1967|0: dur 8.00 → 18.80; keys 3 → 3
+- 54. Power supplies: dur 8.20 → 16.73
+- 55. M648 power supplies: cue 12 → 21
+- 56. M648: from the drawing to the module: dur 20.80 → 22.63; cue 12 → 21
+- 57. The technology: their own iron, and solid-state switching: dur 8.07 → 11.37
+- 58. 60-1 input transformer, drawn by R. Beck, 1967: dur 8.03 → 11.37
+- 59. 80-2 · Power Transformer Type 80-2 · Drn R Beck · Iss 1 · 1967|0: dur 8.07 → 11.37
+- 60. 80-1 power transformer, checked by R. Beck, 1966: dur 14.37 → 13.07; cue 36 → 46
+- 61. 70-2 · Output Transformer Type 70-2 · Drn R Beck · Iss 2 · 1967|0: dur 14.37 → 13.07
+- 62. 70-3 · Output Transformer Type 70-3 · Drn R Beck · Iss 5 · 1967|0: move settle_in → sweep_up; dur 14.37 → 13.07; keys 3 → 2
+- 64. Broadcaster 1971: solid-state matrices, digital control, self-test: dur 13.23 → 16.33; cue 102 → 118
+- 65. The clients: dur 7.80 → 7.53
+- 68. Job 71050, WWL-TV New Orleans: dur 16.13 → 17.83; cue 18 → 25
+- 71. The proposal: CHCH-TV, 9 November 1972: dur 8.83 → 10.83
+- 72. M612 · Img_3297 · 1977|10: beat 8 → 15; dur 8.00 → 10.80; keys 3 → 3
+- 80. 72032: typical input system, drawn by Gerry E. Bell: cue 54 → 58
+- 81. M612 · Img_3294 · 1977|10: beat 1 → 15
+- 82. 1967-1969 · Img_4398 · 1967|0: beat 11 → 15; dur 13.40 → 8.00; keys 3 → 3
+- 84. M612 · Img_3296 · 1977|10: beat 4 → 15; dur 13.43 → 17.47
+- 85. 1967-1969 · Img_4400 · 1967|0: dur 8.00 → 18.97; keys 2 → 2
+- 86. 1967-1969 · Img_4401 · 1967|0: dur 17.37 → 18.97; keys 3 → 3
+- 87. Brochure: model 73065, City TV Edmonton · 1973|6: dur 17.37 → 18.97
+
+## Moved
+- The bench: 4 → 3
+- The first desks: 20 → 18
+- 1967-1969 · Img_4395 · 1967|0: 40 → 31
+- Inside the M406B: 34 → 33
+- The 600 series: amplifiers for the whole plant: 42 → 39
+- Power supplies: 51 → 47
+- M612 · Img_3297 · 1977|10: 33 → 61
+- CHCH-TV proposal, Ward-Beck Systems Ltd.: 65 → 62
+- M612 · Img_3294 · 1977|10: 3 → 70
+- 1967-1969 · Img_4398 · 1967|0: 50 → 71
+- 1967-1969 · Img_4399 · 1967|0: 73 → 72
+- M612 · Img_3296 · 1977|10: 19 → 73
+
+## Chapters rewritten
+- 1. Cold open: CCBE, 1960  [ARCHIVIST: fill in]
+- 2. Cold open: the bench
+- 3. Two men in a garage
+- 4. What do you do when it isn't in the catalogue?
+- 5. The first desks
+- 6. The 100 series: the frame everything sits in
+- 7. The 400 series begins: processing
+- 8. Inside the M402A
+- 9. Inside the M406B
+- 10. The 600 series: amplifiers for the whole plant
+- 11. Inside the M600
+- 12. Power supplies
+- 13. The technology: their own iron, and solid-state switching
+- 14. The clients
+- 15. The proposal: CHCH-TV, 9 November 1972
+- 16. On the move
+
+## V2 b-roll
+- added: 1967-1969 (chapter 1, at 0:00.0)
+- added: 1967-1969 (chapter 2, at 0:37.8)
+- added: M612 (chapter 3, at 1:16.4)
+- added: M612 (chapter 4, at 2:15.8)
+- added: M648 (chapter 4, at 2:59.6)
+- added: Photos (chapter 5, at 3:54.9)
+- added: M648 (chapter 8, at 5:56.7)
+- added: M648 (chapter 8, at 6:39.7)
+- added: M610 (chapter 10, at 8:35.4)
+- added: M606 · M610 · M612 (chapter 13, at 12:13.9)
+- added: NAB photos (chapter 14, at 12:56.3)
+- added: wbsps - promo - brochure 001 (chapter 15, at 14:09.0)
+- added: wbsps - promo - brochure 001 (chapter 15, at 14:54.7)
+- added: M124 (chapter 15, at 15:38.7)
+- added: sources (chapter 15, at 16:39.1)
+- added: ADVERTISEMENTS (chapter 16, at 17:17.0)
+- removed: 1967-1969
+- removed: M648
+- removed: 1967-1969
+- removed: M648
+- removed: ADVERTISEMENTS
+- removed: Photos
+- removed: M666
+- removed: M413
+- removed: M610
+- removed: 1967-1969 · M606 · M628
+- removed: Drawings
+- removed: Drawings
+- removed: NAB photos
+- removed: wbsps - promo - brochure 001
+- removed: wbsps - promo - brochure 001
+- removed: M124
+- removed: M402A
+- removed: ADVERTISEMENTS
+- changed: M124: beat 8 → 6; start 279.83 → 271.27; dur 47.00 → 46.17
+- changed: M413: start 241.23 → 313.43; dur 42.60 → 47.27
+- changed: M404A: start 356.90 → 442.67
+- changed: M413: start 483.07 → 572.47; dur 47.00 → 57.80
+- changed: M128: beat 9 → 12; start 398.90 → 626.27; dur 40.37 → 51.37
+- changed: M621: beat 11 → 13; start 526.07 → 673.63; dur 33.40 → 64.23

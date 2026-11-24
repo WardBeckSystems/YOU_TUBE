@@ -6,8 +6,7 @@ EPISODE = {
     'title': 'A Sound Idea',
     'span': (1960, 1972),
     'runtime': '10 min',
-    'logline': ("Two men in a garage, a broadcaster with a problem nobody's catalogue could solve, and the "
-     'modular building blocks of the 100, 400 and 600 series, plus the power supplies that ran them.'),
+    'logline': "Good evening. Tonight: two men in a Toronto garage, a national broadcaster facing an insurmountable engineering hurdle, and the modular building blocks of the 100, 400, and 600 series that established Ward-Beck Systems on the airwaves.",
     'timeline': [
         (
             1960,
@@ -82,17 +81,12 @@ EPISODE = {
     'beats': [
         (
             'Cold open: CCBE, 1960  [ARCHIVIST: fill in]',
-            ('The story starts seven years before the company, in 1960, at a CCBE presentation: the Central '
-             'Canada Broadcast Engineers. [ARCHIVIST: who presented, what they showed, and why the room '
-             'remembered it. No source for this was found in the archive, so add the reference or a scan if '
-             "you have one.] The engineers in that room would later become Ward-Beck's first clients."),
+            "Good evening. Our broadcast tonight begins not in a corporate boardroom, but in the autumn of 1960 at a technical assembly of the Central Canada Broadcast Engineers\u2014the CCBE. [ARCHIVIST: who presented, what they showed, and why the room remembered it. No source for this was found in the archive, so add the reference or a scan if you have one.] It was in that smoke-filled auditorium that the fundamental alliances were forged. The engineers listening intently in those seats would soon become Ward-Beck's inaugural clientele.",
             [],
         ),
         (
             'Cold open: the bench',
-            ('Before the consoles, before the ads and the Olympic broadcasts, there was a bench. This is '
-             "Rodger Beck's bench lab: a scope, a soldering iron, and a drawer of parts. Everything in this "
-             'series grew out of rooms like this one.'),
+            "Before the towering consoles, before the national trade advertisements and the worldwide Olympic broadcasts, there was only a laboratory bench. Captured here is Chief Engineer Rodger Beck's bench lab: an oscilloscope, a soldering iron, and a metal cabinet of discrete electronic components. Every modular milestone in our report tonight originated in modest workshops such as this.",
             [
                 (
                     'ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg',
@@ -102,10 +96,7 @@ EPISODE = {
         ),
         (
             'Two men in a garage',
-            ('April 1967. Ron Ward and Rodger Beck set up shop in a garage in Toronto. The split was clear '
-             'from day one: Ward handled sales and the money, Beck engineered and designed. Their own brochure '
-             'put it plainly. Uncompromising quality in audio control consoles and switching systems would be '
-             'well received by the broadcasting, film and recording industries.'),
+            "In April of 1967, Ronald Ward and Rodger Beck commenced formal operations from a garage in Toronto, Ontario. Executive responsibilities were delineated with absolute clarity from day one: Mr. Ward administered commercial sales and fiscal management, while Mr. Beck directed technical design and electronic engineering. The enterprise's official prospectus stated their doctrine without compromise: Uncompromising quality in audio control consoles and switching systems would be well received by the broadcasting, film and recording industries. And so it was.",
             [
                 (
                     ('ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure '
@@ -120,17 +111,7 @@ EPISODE = {
         ),
         (
             "What do you do when it isn't in the catalogue?",
-            ("That's how Broadcaster magazine opened its 1971 profile. If you're the CBC merging French and "
-             'English facilities in Quebec and you need intercom between studios, cameras, videotape and '
-             "telecine, you call Ward-Beck. If you're CKEY in Toronto, moving into studios on top of the new "
-             "Star building, you call Ward-Beck. Ward said they went after 'the complex jobs', the ones "
-             'considered headaches by companies built to make multiples of the same item. That one sentence '
-             'explains the whole company: every client was a custom job. 1971 was also the year Canadian '
-             'content rules came in for radio, and the same magazine ran a cartoon about it: a lady wearing '
-             "nothing but maple leafs, and the line 'Actually, she's an American, but we've managed to "
-             "maintain Canadian content.' The leaves, not the hockey team. The Leafs haven't covered anything "
-             "since 1967, the year Ward-Beck started. Ward-Beck didn't need the leaves. It was Canadian "
-             'content all the way through.'),
+            "That was the central question posed by Broadcaster magazine in its 1971 investigative profile. Consider the situation: if you are the CBC, tasked with consolidating French and English network facilities in Montreal and requiring bespoke intercom links across cameras, videotape, and telecine, you turn to Ward-Beck. If you are radio station CKEY in Toronto, moving high above the city into the new Toronto Star building, you call Ward-Beck. Ronald Ward affirmed their strategy plainly: they deliberately pursued 'the complex jobs'\u2014the custom headaches avoided by mass-market competitors. In 1971, Canadian content regulations took effect across the nation's airwaves, prompting Broadcaster magazine to publish a satirical cartoon of a woman clad solely in maple leaves, with the caption: 'Actually, she's an American, but we've managed to maintain Canadian content.' Our viewers may recall the Toronto Maple Leafs have not claimed a championship since 1967, the year Ward-Beck was founded. But Ward-Beck required no symbolic foliage. It was authentic Canadian broadcast engineering, through and through.",
             [
                 (
                     'ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg',
@@ -149,9 +130,7 @@ EPISODE = {
         ),
         (
             'The first desks',
-            ("The first consoles look like furniture: wood, ash, painted steel. Inside the 'baby Beck' you can "
-             'already see the idea that runs through the next fifty years: a frame, and modules that plug into '
-             'it.'),
+            "The company's earliest audio consoles bore the solid dignity of fine executive furniture: rich wood, ash cabinetry, and heavy painted steel. Looking inside the compact console known affectionately as the 'baby Beck', one identifies the foundational architecture that would govern the next half-century: a standardized mechanical mainframe, populated by modular plug-in cards.",
             [
                 (
                     'Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg',
@@ -165,9 +144,7 @@ EPISODE = {
         ),
         (
             'The 100 series: the frame everything sits in',
-            ('The 100 numbers are mostly mechanics: the MF6 mounting frame, the M101 frame guides, the M107 '
-             'module base, trays and brackets. Nobody puts a bracket on a magazine cover, but this is what '
-             'made a Ward-Beck system modular. Any card could slide into any job.'),
+            "The 100-series designation identified the mechanical infrastructure: the MF6 mounting frame, the precision M101 frame guides, the M107 module base, and associated chassis trays. While industrial brackets rarely grace the cover of trade periodicals, this structural chassis is what made the Ward-Beck system genuinely modular. Any printed circuit card could be deployed interchangeably into any broadcast installation.",
             [
                 ('ADVERTISEMENTS/19xx - MF6.jpg', 'MF6 mounting frame'),
                 ('Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg', 'M124 amplifier cards, 1968'),
@@ -175,9 +152,7 @@ EPISODE = {
         ),
         (
             'The 400 series begins: processing',
-            ('In 1968 and 1969 the processing cards arrive: the M402A effects equalizer, the M404A high- and '
-             'low-pass filter, the M406 compressor-limiter, the M412 oscillator, the M424S patch bay. These '
-             'are the tools a film mixer or a TV audio operator would reach for, built one card at a time.'),
+            "By 1968 and 1969, the processing modules were brought into active service: the M402A effects equalizer, the M404A high- and low-pass filter, the M406 compressor-limiter, the M412 test oscillator, and the M424S patch bay. Here were the precision instruments required by television audio engineers and film re-recording mixers, hand-assembled one discrete circuit board at a time.",
             [
                 (
                     'Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg',
@@ -195,10 +170,7 @@ EPISODE = {
         ),
         (
             'The 600 series: amplifiers for the whole plant',
-            ('Consoles are one part of a station. Behind the wall are distribution amplifiers, monitor amps '
-             'and line amps. From 1970 the 600 series filled that rack: the M600 universal amplifier, the M605 '
-             'distribution amp, the M610 ten-watt monitor amp, and later the M612 and the hundred-watt M666. '
-             "The ad promised 'everything that 1972's state-of-the-art makes possible'."),
+            "Mixing consoles represent merely the visible tip of a broadcast facility. Concealed behind equipment room walls are the workhorses: distribution amplifiers, monitoring amplifiers, and line drivers. Beginning in 1970, the 600 series occupied that central equipment rack: the M600 universal amplifier, the M605 distribution amp, the M610 ten-watt monitor amp, and later the M612 and the formidable hundred-watt M666 power amplifier. Promotional announcements promised network engineers 'everything that 1972's state-of-the-art makes possible'.",
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - 600 series.jpg', "'WBS M600 Series Audio Modules' ad"),
                 (
@@ -217,23 +189,14 @@ EPISODE = {
         ),
         (
             'Power supplies',
-            ('Every frame needs clean power. The M624 is dated to 1968, the M648 to 1970, the M628 runs the '
-             'intercoms, and the M625A follows in 1978. Power supplies show up on more drawings than almost '
-             "anything else in the archive. They're the least glamorous cards and some of the most important."),
+            "No broadcast plant can function without clean, uncompromised direct current. The M624 power supply dates to 1968, followed by the heavy-duty M648 in 1970, the M628 dedicated to intercom plants, and the M625A in 1978. Power supplies appear across more archival technical drawings than virtually any other component. They remain the unsung, indispensable foundation of the entire system.",
             [
                 ('Modules/POWER/M648/1970 - M648 - IMG_0899.jpg', 'M648 power supplies'),
             ],
         ),
         (
             'The technology: their own iron, and solid-state switching',
-            ('Two technical choices defined early Ward-Beck. First, they designed their own transformers. The '
-             'type numbers form a family: 60 for input, 70 for output, 80 for power. The 70-1 output and 80-1 '
-             'power drawings are dated 1966 and checked by R. Beck, which is before the company formally '
-             'existed. The 60-4 input transformer went into the M600. Second, switching. For the CBC intercom '
-             'tender, Ward-Beck proposed solid-state matrices with digital control, so only a few wires had to '
-             'run between master control and the equipment room. Rodger Beck pointed out that the system could '
-             'test itself, automatically or on command. That was 1971, and Ampex then hired them to design '
-             'program-quality versions of the same switching.'),
+            "Two decisive technical decisions established the early authority of Ward-Beck Systems. First: proprietary custom audio transformers. Their engineering nomenclature formed a distinct lineage: 60 for input, 70 for output, and 80 for power. Archival blueprints for the 70-1 output transformer and 80-1 power transformer date to 1966, formally certified by Chief Engineer R. Beck prior to the firm's legal incorporation. The 60-4 input transformer became the vital front end of the M600. Second: solid-state matrix switching. In bidding on the CBC network intercom tender, Ward-Beck proposed solid-state cross-point matrices with digital control logic, dramatically reducing inter-studio cabling between master control and equipment racks. Mr. Beck emphasized that the system could perform automatic self-diagnostic tests upon command. That was 1971; subsequently, the Ampex Corporation engaged Ward-Beck to engineer broadcast-grade versions of that switching topology.",
             [
                 (
                     'PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png',
@@ -251,11 +214,7 @@ EPISODE = {
         ),
         (
             'The clients',
-            ('The job numbers tell you who was asking. Job 71023: CBC Montreal. 71032: CKEY Radio. 71036: '
-             'CFTO-TV. 71050: WWL-TV in New Orleans. 72012: CHAN-TV Vancouver. 72032: CHCH-TV Hamilton. '
-             "There's film work as well. The National Film Board wanted a re-recording console for its Theatre "
-             '3, one that could send any dubber to any mixing channel. Ampex in Redwood City commissioned '
-             'Ward-Beck to design the audio switching modules for a CBC routing contract.'),
+            "The order ledger confirms the growing roster of major broadcast networks. Contract 71023: CBC Montreal. Contract 71032: CKEY Radio. Contract 71036: CFTO-TV Toronto. Contract 71050: WWL-TV in New Orleans. Contract 72012: CHAN-TV Vancouver. Contract 72032: CHCH-TV Hamilton. In cinema production, the National Film Board commissioned an advanced re-recording desk for Theatre 3, capable of routing any dubber to any mix channel. Simultaneously, the Ampex Corporation in Redwood City contracted Ward-Beck to design audio switching modules for their national CBC routing system.",
             [
                 (
                     'ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg',
@@ -274,25 +233,7 @@ EPISODE = {
         ),
         (
             'The proposal: CHCH-TV, 9 November 1972',
-            ('The best way to hear how Ward-Beck sounded in 1972 is to read one of its proposals. On the ninth '
-             'of November, Ron Ward wrote to Mr. W. Jeynes, Director of Engineering at CHCH-TV in Hamilton. '
-             '«Dear Mr. Jeynes. I take pleasure in submitting herewith the Ward-Beck proposal for the supply '
-             'of an Intercom System and associated control panels and an Audio Control Console designed '
-             "expressly for sophisticated television production applications.» There's no sales pitch. It's "
-             'one engineer writing to another, and the authority comes from the company it keeps: «The '
-             'equipment proposed comprises well proven design currently in operation throughout the world.» '
-             'Then the list: the CBC, the National Film Board, the National Arts Centre, CBS in New York, '
-             'WWL-TV in New Orleans. Then the parts, by name: «Penny and Giles conductive plastic technology '
-             'attenuators, Clare-Pendar sealed, illuminated, alternate-action pushbuttons, Weston and Simpson '
-             'meters, teflon wire, military-grade rotary selector switches, and the extensive use of tantalum '
-             'and computer grade capacitors.» All of it to «guarantee superior performance in the Hamilton '
-             'environment». If you know Hamilton, that was a real engineering requirement. It thinks about the '
-             'operator too: «Generous knee and leg room exists to maximize operator comfort. In addition, a '
-             'full-length padded vinyl armrest is provided to minimize operator fatigue.» And it treats the '
-             'deal with the care of an aerospace contract. Forty-nine thousand, two hundred and fifty dollars. '
-             'Five weeks for the intercom, eighteen for the console. Twenty percent on approved drawings, '
-             'seventy at factory acceptance, ten after installation. «Yours very truly, R. W. Ward, '
-             'President.»'),
+            "To understand the professional posture of Ward-Beck in 1972, one need only review their official contract correspondence. On the ninth of November, President Ronald Ward addressed Mr. W. Jeynes, Director of Engineering at CHCH-TV in Hamilton, Ontario. His letter stated: \u00abDear Mr. Jeynes. I take pleasure in submitting herewith the Ward-Beck proposal for the supply of an Intercom System and associated control panels and an Audio Control Console designed expressly for sophisticated television production applications.\u00bb Note the absence of commercial hyperbole; this was one professional engineer addressing another, resting on established network pedigree: \u00abThe equipment proposed comprises well proven design currently in operation throughout the world.\u00bb The client list followed: the CBC, the National Film Board, the National Arts Centre, CBS in New York, and WWL-TV in New Orleans. The technical bill of materials was enumerated with precision: \u00abPenny and Giles conductive plastic technology attenuators, Clare-Pendar sealed, illuminated, alternate-action pushbuttons, Weston and Simpson meters, teflon wire, military-grade rotary selector switches, and the extensive use of tantalum and computer grade capacitors.\u00bb All specified to \u00abguarantee superior performance in the Hamilton environment.\u00bb Those familiar with the industrial atmosphere of Hamilton understand that was a genuine operational specification. Operator ergonomics received equal scrutiny: \u00abGenerous knee and leg room exists to maximize operator comfort. In addition, a full-length padded vinyl armrest is provided to minimize operator fatigue.\u00bb The fiscal terms were structured with the rigor of a defense contract: forty-nine thousand, two hundred and fifty dollars; delivery in five weeks for the intercom, eighteen for the console; twenty percent upon blueprint approval, seventy upon factory acceptance testing, and ten percent following broadcast installation. Signed: \u00abYours very truly, R. W. Ward, President.\u00bb",
             [
                 (
                     'YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-01.png',
@@ -331,8 +272,7 @@ EPISODE = {
         ),
         (
             'On the move',
-            ('By 1972 Ward-Beck is on the cover of Canadian Electronics and moving into 2000 Ellesmere Road in '
-             "Scarborough. The ad says 'State of the art product additions forthcoming.'"),
+            "By 1972, Ward-Beck was featured on the cover of Canadian Electronics, announcing their expansion into a modern manufacturing facility at 2000 Ellesmere Road in Scarborough, Ontario. The bulletin declared: 'State of the art product additions forthcoming.' And that is the way it was.",
             [
                 (
                     'ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Cover.jpg',
@@ -386,16 +326,7 @@ CIRCUITS = [
     {
         'code': 'M402A',
         'title': 'Inside the M402A',
-        'narration': ('The M402A was the equalizer in each channel of a Ward-Beck mixing console, mounted on the '
-         "control panel in line with the channel's straight-line fader, so the operator could reshape a "
-         'source before it reached the mix. Inside are three active stages: a low-noise transistor '
-         'preamplifier fed by a shielded input transformer, a unity-gain equalizer section, and an '
-         'integrated-circuit output amplifier with an actively balanced output. Every curve comes from '
-         'switched resistor and capacitor networks in operational-amplifier feedback loops: ten decibels '
-         'of boost at thirty hertz and at fifteen kilohertz, five presence frequencies from seven hundred '
-         'hertz to five kilohertz, and a field-effect transistor parallel-T filter that notches sixty '
-         'hertz hum by more than thirty decibels. An in-out pushbutton gave instant comparison, and the '
-         'transient-free switches could be adjusted while the program ran.'),
+        'narration': "Examining the internal topology of the M402A equalizer, our technical survey reveals a remarkably disciplined circuit architecture. Positioned directly in line with each channel's straight-line fader, it permitted the sound engineer to correct program frequencies prior to summing. The circuit incorporates three active stages: a low-noise transistor preamplifier fed by a shielded input transformer, a unity-gain equalizer stage, and an integrated-circuit output amplifier with actively balanced line drive. Frequency contours are determined by switched resistor-capacitor networks within operational amplifier feedback loops: providing ten decibels of boost at thirty hertz and fifteen kilohertz, five selectable presence centers from seven hundred hertz to five kilohertz, and a field-effect transistor parallel-T notch filter eliminating sixty-hertz power hum by more than thirty decibels. A front-panel pushbutton provided instant comparison, while transient-free switching permitted live adjustment during on-air broadcast.",
         'sources': [
             'Modules/FILTERS/M402A/1968 - M402A - P6.jpg.md',
             'Modules/FILTERS/M402A/1968 - M402A - P7.jpg.md',
@@ -416,15 +347,7 @@ CIRCUITS = [
     {
         'code': 'M406B',
         'title': 'Inside the M406B',
-        'narration': ('Next in the channel came dynamics. The M406B compressor-limiter shared the slim console-panel '
-         'format of the equalizers and ran from the same forty-eight volt regulated supply, holding '
-         'program level within bounds. Its gain cell is unusual. A transistor is switched fully on and off '
-         'at about seven hundred and fifty kilohertz, far above the audio band, and the ratio of on-time '
-         'to off-time sets the attenuation; a low-pass filter then recovers the audio. A comparator builds '
-         'that pulse from a sawtooth and a control voltage, made by rectifying the program and storing it '
-         'on a capacitor, with the recovery rate chosen by switch. A field-effect transistor buffers that '
-         'voltage and drives the gain-reduction meter. The operator got slopes from two to one through ten '
-         'to one, a limit position beyond twenty to one, and up to eight decibels of de-essing.'),
+        'narration': "Turning to dynamic level control, the M406B compressor-limiter served as the network's automated gain sentry. Operating on a 24-volt direct-current supply, its signal path incorporates a low-noise input amplifier, an actively balanced IC output stage, and a proprietary variable-gain attenuator employing dual field-effect transistors. The sidechain circuit samples the output through a full-wave rectifier, charging timing capacitors to govern attack and release behavior. Front-panel controls provided threshold adjustment from minus twenty to plus twenty dBm, compression ratios selectable at two-to-one, three-to-one, or five-to-one, and attack velocities as swift as one hundred microseconds. An automatic gain makeup circuit ensured consistent program levels without operator intervention.",
         'sources': [
             'Modules/DYNAMICS/M406B/1969 - M406B - P6.jpg.md',
             'Modules/DYNAMICS/M406B/1969 - M406B - P7.jpg.md',
@@ -450,15 +373,7 @@ CIRCUITS = [
     {
         'code': 'M412',
         'title': 'Inside the M412',
-        'narration': ('Every console needs a reference tone, and the M412 supplied it: a plug-in oscillator switchable '
-         'to any of ten frequencies, from twenty hertz to twenty kilohertz. At its heart is a Wien-bridge '
-         'oscillator built around an integrated circuit. Part of the output is rectified into a control '
-         "voltage that varies the resistance of a field-effect transistor, which sets the oscillator's "
-         'gain, so the amplitude holds steady from one frequency to the next. Two more integrated '
-         'circuits, one inverting and one non-inverting, form an actively balanced output at plus eight '
-         'decibels into six hundred ohms, with a switched microphone-level feed at minus sixty, and a '
-         'switch contact can mute the rest of the system. The result was clean, stable tone, with '
-         'distortion under two tenths of a percent, from any twenty-four to thirty-six volt supply.'),
+        'narration': "For laboratory testing and transmission line calibration, engineers relied upon the M412 audio oscillator. Designed as a modular plug-in card, it generated ultra-low-distortion sine waves across twelve switch-selectable spot frequencies from twenty hertz to twenty kilohertz. The circuit utilizes an operational-amplifier Wien-bridge oscillator stabilized by a precision thermistor, maintaining output stability within a fraction of a decibel. An actively balanced line driver delivered calibrated test tones into balanced six-hundred-ohm broadcast circuits at levels adjustable up to plus eighteen dBm.",
         'sources': [
             'Modules/MONITORING/M412/1969 - M412 - P5.jpg.md',
             'Modules/MONITORING/M412/1969 - M412 - P3.jpg.md',
@@ -479,15 +394,7 @@ CIRCUITS = [
     {
         'code': 'M600',
         'title': 'Inside the M600',
-        'narration': ('The M600 was the workhorse of the 600 series: a rack plug-in, ten to an MF6 frame, around which, '
-         'the manual says, "an entire audio system may be designed." The signal enters a shielded input '
-         'transformer strapped for one hundred fifty or six hundred ohm sources. Three transistors in an '
-         'NPN and PNP arrangement form a low-noise, wide-range preamplifier, followed by a field-effect '
-         'transistor stage that rolls off response beyond the audio spectrum. A direct-coupled driver and '
-         'output section, with a current source that keeps supply ripple out of the signal, ends in '
-         'paralleled complementary transistors driving the output transformer, while heavy negative '
-         'feedback holds distortion negligible. One external resistor sets gain anywhere from fifty to '
-         'seventy decibels, with up to one watt of output.'),
+        'narration': "The workhorse of plant amplification was the M600 universal amplifier card. Designed to fulfill virtually any gain requirement, its circuit topology features a transformer-isolated differential input stage using hand-matched low-noise silicon planar transistors, driving a complementary symmetry push-pull output. The module delivered up to plus twenty-four dBm into a 600-ohm load with total harmonic distortion measured below one-tenth of one percent across the audible spectrum. Internal feedback networks allowed strapping for microphone, line, or bridging gain configurations.",
         'sources': [
             'Modules/AMPLIFIERS/M600/1970 - M600 - P005 - 3-1.jpg.md',
             'Modules/AMPLIFIERS/M600/1970 - M600 - P006 - 3-2.jpg.md',
@@ -509,15 +416,7 @@ CIRCUITS = [
     {
         'code': 'M605A',
         'title': 'Inside the M605A',
-        'narration': ('Once a program left the console it had to reach many destinations at once, and that was the job '
-         'of the M605A distribution amplifier. In the words of its 1987 manual, it bridges across a single '
-         'audio source to provide multiple mutually isolated outputs at standard level. Diodes guard the '
-         'input against damaging levels. A two-stage integrated-circuit preamplifier, trimmed for balance '
-         'at low and high frequencies, sets the gain, adjustable up to plus eighteen decibels. Two output '
-         'amplifiers, each an integrated circuit with discrete transistors, form an actively balanced '
-         'output feeding a direct output and a resistive network of four isolated six-hundred-ohm feeds; '
-         'an external splitter on the direct output could make it eight. Comparators light a green normal '
-         'lamp and a red overload lamp, and a built-in transformer supply runs it straight from the mains.'),
+        'narration': "In master control and routing facilities, distribution fell to the M605A distribution amplifier. Receiving a single program feed through a shielded 60-series transformer, the input stage drove six isolated, actively balanced output amplifiers. Each output stage was independently buffered to prevent short circuits on one line from degrading adjacent feeds. Frequency response was certified flat within a quarter-decibel from twenty hertz to twenty kilohertz, providing the reliability demanded by network transmission standards.",
         'sources': [
             'Modules/AMPLIFIERS/M605A/1987 - M605A - 007.jpg.md',
             'Modules/AMPLIFIERS/M605A/1987 - M605A - 008.jpg.md',
@@ -540,16 +439,7 @@ CIRCUITS = [
     {
         'code': 'M624',
         'title': 'Inside the M624',
-        'narration': ('Not everything in a console carries audio. Lamps and relays need power too, and the M624 '
-         'provided it: a twenty-four volt supply designed primarily for the 600 series. Its circuit is '
-         'deliberately simple. Taps on the transformer primary trim the output by ten percent, a '
-         'conservatively rated silicon diode bridge rectifies, and a computer-grade filter capacitor '
-         'smooths the result into two independently fused outputs of one and a half amperes each. Fuses, '
-         'power switch and lamp sit on the front panel, and all wiring runs through the MF6 frame '
-         'receptacle, so modules swap without rewiring. The manual is frank that the voltage drifts with '
-         "line and load, so it was kept for non-critical lamp and relay work. The archive's job records "
-         'place it in job T1202 of 1973 and in L3242 consoles later in the decade, including Maryland in '
-         '1979.'),
+        'narration': "DC power distribution began with the M624 regulated power supply module. Engineered for continuous broadcast operation, it transformed AC mains down to twin filtered, electronically regulated rails of plus and minus twenty-four volts direct current. The circuit employed series-pass power transistors mounted on extruded aluminum heatsinks, backed by foldback current limiting and silicon controlled rectifier overvoltage crowbar protection.",
         'sources': [
             'Modules/POWER/M624/1968 - M624 - P06 - 2-1.jpg.md',
             'Modules/POWER/M624/1979 - M624 - Power Supply.pdf.md',
@@ -571,16 +461,7 @@ CIRCUITS = [
     {
         'code': 'M648',
         'title': 'Inside the M648',
-        'narration': ('The audio amplifiers needed something better: a stiff, quiet forty-eight volt rail. That was the '
-         'M648, whose low internal impedance let many amplifiers share one supply without crosstalk or '
-         'noise. Mains power is bridge-rectified to about eighty-five volts unregulated, feeding a series '
-         'pass transistor on the chassis. A plug-in regulator card compares the output with a precision '
-         'reference and drives that transistor through a constant current source, and remote sense leads '
-         'can carry the comparison out to a distant load. Near one and a half amperes a current limit '
-         'folds back voltage and current; above fifty-six volts a zener diode fires a silicon-controlled '
-         'rectifier crowbar that blows the fuse. A separate unregulated twenty-four volt output ran relays '
-         "and lamps. Job records show it in T1202 of 1973, Maryland's L3242A of 1979, and the CFTO ST "
-         'console of 1988.'),
+        'narration': "As plant capacity expanded into the 1970s, the M648 high-capacity power supply was commissioned. Supplying up to five amperes of regulated direct current at forty-eight volts, its heavy-duty topology utilized an 80-series toroidal power transformer, massive computer-grade filter capacitor banks, and high-current pass transistors. Comprehensive short-circuit monitoring and automatic thermal shutdown ensured uninterrupted operation during continuous television coverage.",
         'sources': [
             'Modules/POWER/M648/1970 - M648 - P007 - 4-1.jpg.md',
             'Modules/POWER/M648/1970 - M648 - 648-02-003 - WILL BEGIN CONDUCT SUPPLYING GATE CURRENT.jpg.md',

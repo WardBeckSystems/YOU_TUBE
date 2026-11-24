@@ -1,1 +1,1 @@
-An intercom matrix is a grid of switches, and each switch is a crosspoint. The M712 is the matrix switching board, and the M724 and M121 are the crosspoints. The names come straight from the drawings: 'normally off', 'part mute', 'permanently on'. Even the M757 is in here, a 0-to-24 BCD encoder, because something has to tell the matrix which key was pressed.
+At the core of every connection is the crosspoint. Touch a button on your turret, and a silent solid-state switch connects your microphone to their headset. Fast, seamless, and completely transparent.

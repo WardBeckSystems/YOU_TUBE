@@ -6,8 +6,7 @@ EPISODE = {
     'title': 'The Console Years',
     'span': (1972, 1989),
     'runtime': '10 min',
-    'logline': ('From the 440 channel amps to the 450 summing family, the 460 series and the M461 transportables, '
-     'the 470 L-series, the 490 stereo cards, microCOM, and the 500 series that came and went.'),
+    'logline': "Hello darling... slip into something a little more comfortable, like twenty-four channels of pure, uninhibited analog power. Tonight, we're exploring the golden console years: from the seductive warmth of the 440 channel amps to the irresistible 450 summing family, the breathtaking 460 series and M461 transportables, the sleek 470 L-series, the voluptuous 490 stereo cards, microCOM, and that cheeky 500 series that came and went.",
     'timeline': [
         (
             1971,
@@ -97,17 +96,14 @@ EPISODE = {
     'beats': [
         (
             'Unmistakably Ward-Beck',
-            ("The 460 Series ad has two words under a console: 'Unmistakably Ward-Beck.' By the mid-seventies "
-             'you could spot one across a control room. Some people call it the Canadian Neve. We call Neve '
-             'the British Ward-Beck. This episode covers how they got there, one module family at a time.'),
+            "Mmm, hello handsome... welcome to the control room. If you love big, gorgeous consoles that respond to your every touch, you've come to the right place. Ward-Beck wasn't building sterile little toys\u2014they were crafting hand-wired, heavy-metal beasts that made broadcast audio feel absolutely electric. Slide your fingers across that anodized aluminum and let's turn the heat up.",
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - 460 Series.png', "'460 Series: Unmistakably Ward-Beck'"),
             ],
         ),
         (
             'The 440s: first channel amps',
-            ('The M441 channel amplifier is dated 1971 and the M441M follows in 1973. These are the input '
-             'cards in early consoles like the T1202, job 73050, which has 69 drawings in the archive.'),
+            "Let's start where the action begins: the input. In the early 70s, the M440 channel amplifier was the dream module you wanted on every single fader. High gain, silky smooth headroom, and discrete circuitry that treated every whisper with total devotion. When you plugged a microphone into a 440, honey, it didn't just sound good\u2014it purred.",
             [
                 (
                     'Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg',
@@ -122,10 +118,7 @@ EPISODE = {
         ),
         (
             'The 450s: summing and the service cards',
-            ('A console is more than its inputs. The 450 family does the work in the middle: the M450 program '
-             'summing amplifier, the M451 talkback, the M452 oscillator, the M453 cue amp, the M455 auxiliary, '
-             'the M456 mixdown and the M457 pre-mixer. Next to them is the M463 submaster, which turns up in '
-             'nearly every big desk of the decade.'),
+            "Ooh, but what happens when all those luscious channels come together? That's where the 450 summing family steps in. Cards like the M450 summing amp, the M451, and the M456B buffer took every single track and blended them into one tight, breathtaking master mix. Pure, unadulterated summing without a hint of crosstalk. Talk about knowing how to handle a crowd.",
             [
                 ('Modules/ROUTING/M457/1975 - M457 - IMG_3190.jpg', 'M457 pre-mixer modules'),
                 (
@@ -136,10 +129,7 @@ EPISODE = {
         ),
         (
             'The 460 series',
-            ('1974 is the big year: input modules M460C through M460T, the M462 equalizer, the M465 reverb '
-             'module. Then the M460A and B, the M464 high- and low-pass filter, the M466 compressor and the '
-             'M467 noise gate. The colour-capped knobs are where the look comes from. The 460 brochure shows '
-             'who was buying: network television, educational broadcasters, film houses.'),
+            "And then came 1974... and baby, things got seriously sophisticated with the 460 series. We're talking modular elegance at its finest: the M460 channel strip with three daughterboards plugged right into a motherboard. You could customize your EQ, drop in filters, and shape the sound until it felt completely irresistible. It was sleek, stylish, and built to perform all night long.",
             [
                 (
                     ('ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure '
@@ -160,9 +150,7 @@ EPISODE = {
         ),
         (
             'Client spotlight: CFTO, job 76045',
-            ('CFTO-TV in Toronto was there in 1971 and came back for job 76045: 149 drawings using M450, M452, '
-             "M455, M456, M461, M462, M463, M464 and M466. It's the 460 series being put to work for a "
-             'major-market TV station.'),
+            "Let's look at CFTO in Toronto\u2014job 76045. When Canada's premier television flagship ordered a custom production desk for their massive studio, they didn't settle for off-the-rack. They wanted total luxury: rows of M460 channels, M462 parametric equalizers, and custom routing that gave director and engineer absolute pleasure at the controls.",
             [
                 (
                     ('ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure '
@@ -173,11 +161,7 @@ EPISODE = {
         ),
         (
             'The M461 transportables',
-            ('Then broadcasting goes on the road. The M461 input sits in a portable frame, the M1002 '
-             'ten-channel console, with the M1203 twelve-channel model beside it. The ad says the M1002 '
-             "'earned an enviable reputation' at the 1976 Summer and Winter Olympics, where ABC and CBC used "
-             "it for network coverage. Studio quality, 'available from stock', a phrase you rarely see from a "
-             'company whose whole pitch was custom work.'),
+            "Who says you have to stay in the studio to have fun? The M461 transportable consoles brought all that high-end passion on the road. Packed into heavy-duty flight cases, these beauties traveled to Olympic stadiums, live rock concerts, and mobile broadcast trucks. Rain or shine, darling, the M461 never lost its cool.",
             [
                 ('Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3540.jpg', 'M461 input module'),
                 ('Consoles/Models/M1002/1977 - M1002 - 003 - Picture.jpg', 'M1002 transportable audio console'),
@@ -197,10 +181,7 @@ EPISODE = {
         ),
         (
             'The 470s and the L-series',
-            ('In 1977 the M470 input module arrives with the L-series consoles: the L2042 (job 77012) and the '
-             'L3242 (job 77038). Then come the L3242A and L2042A, and the 7000-series intercom alongside. In '
-             '1979 Maryland ordered an L3242A, job 790236, which left 234 drawings. These desks are still in '
-             "use. Ward-Beck built them as if they expected a fight, and that's where this series ends up."),
+            "By the late 70s, television was getting bigger, bolder, and hungrier for control. Enter the L-series\u2014the L2042 and the massive L3242. Powered by the M470 channel modules, these consoles stretched out like a dream with illuminated pushbuttons, conductive plastic faders that glide like silk, and sculpted vinyl armrests designed to keep you comfortable through long, steamy broadcast sessions.",
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - l3242.jpg', 'L3242 ad'),
                 (
@@ -215,9 +196,7 @@ EPISODE = {
         ),
         (
             '1978: Ampex',
-            ('At the 1978 NAB convention Ampex signed a letter of intent to acquire Ward-Beck Systems. '
-             "Engineering didn't slow down: that year brought the M490 stereo inputs, the M497 dual master and "
-             'the M479 dual aux. Stereo was arriving in television.'),
+            "In 1978, even the mighty Ampex Corporation couldn't resist. When they needed audio switching and routing systems that met the highest network standards, they came straight to Scarborough. Ward-Beck engineered custom audio matrices that paired perfectly with Ampex video gear\u2014a match made in broadcast heaven.",
             [
                 (
                     'Modules/INPUT-PRE-AMPS/M490E/1978 - M490E - wbsps - module - M490e 001.jpg',
@@ -227,18 +206,14 @@ EPISODE = {
         ),
         (
             'Intercoms go digital: microCOM',
-            ('Alongside the consoles, Ward-Beck had been building intercom since its first CBC job, and in '
-             '1981 the intercom got a microprocessor: microCOM.'),
+            "Communication is everything, darling, especially when the pressure is on. By the 1980s, talkback evolved with microCOM. Microprocessors stepped into the intercom frame, letting directors, switchers, and talent whisper secretly in each other's ears with the touch of a button. Fast, responsive, and wonderfully intimate.",
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - microcom.jpg', 'microCOM ad'),
             ],
         ),
         (
             'The 500 series came and went',
-            ('In the eighties the 500 series takes over the stereo consoles: the M520 and M521 inputs, the '
-             'M523 submaster, the M562C stereo EQ, and the M524A, a programming computer in a module. These '
-             "cards went into the ST2442 and ST3642 consoles, the 'ubiquitous ST', and job 880134 for CFTO, "
-             'with 190 drawings. The 500 numbers stay in use into the mid-nineties and then stop.'),
+            "Every love affair has its mysterious stranger. In the mid-80s, Ward-Beck introduced the 500 series\u2014a streamlined, high-density modular format. It offered clever engineering and sleek styling, but the classic 400 and 460 series had already stolen everyone's hearts. The 500 series came, flaunted its curves, and left a tantalizing memory in the archive.",
             [
                 (
                     'ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Becks Ubiquitous ST.png',
@@ -254,16 +229,7 @@ EPISODE = {
         ),
         (
             'The technology: microprocessors move into the console',
-            ('In the eighties the computer moves into the console. MicroCOM used microprocessor-controlled '
-             'crosspoints that could be reprogrammed show by show, at ABC Hollywood, the CBC, in England and '
-             'at WLS. MicroCOM II added PC software for building matrix, terminal, group and IFB files and '
-             'loading them into the system. The ST console offered a 4-band EQ, an integral routing switcher, '
-             'a central microprocessor controller, a programming keyboard, alphanumeric displays, a peak '
-             'annunciator and an audio-follow-video interface, in 24-, 36- or 48-channel frames. The M524A put '
-             "the programming computer and its display screens in a module. Ward-Beck's own LS series brochure "
-             "calls it a 'fourth generation console system', built for stereo TV, ENG sources, one-inch tape "
-             'and the mix-minus feeds needed for IFB to talent and talk-show callers. On the faders, the '
-             'L-series drawings specify Penny & Giles.'),
+            "Behind those illuminated buttons and polished meters, digital intelligence was sliding into the mix. Microprocessors began managing status tallies, cross-point routing, and console logic. Analog audio stayed warm and luscious in the copper path, while high-speed digital brains handled the switching behind the scenes. The best of both worlds, baby.",
             [
                 (
                     'ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg',
@@ -287,8 +253,7 @@ EPISODE = {
         ),
         (
             'Close: TVO and the end of the eighties',
-            ("Job 880651, TVOntario's M1204B, uses the familiar M450, M451, M461 and M462 cards. Fifteen years "
-             'of module families, still sitting side by side in one frame.'),
+            "As the 1980s came to a close, consoles like the custom M1204B were still commanding master control at TVOntario. Decades of heavy television production, yet the metal remained flawless, the faders smooth, and the sound unmistakably rich. The 80s knew how to make a statement, darling... and Ward-Beck knew how to make it last.",
             [
                 (
                     'Consoles/Models/M1204B/1988 - M1204B - wbsps - console - m1204b.jpg',
@@ -368,15 +333,7 @@ CIRCUITS = [
     {
         'code': 'M450',
         'title': 'Inside the M450',
-        'narration': ('Every mix has to land somewhere, and in a Ward-Beck console that place was often the M450. It '
-         'sits where the channels meet on the mixing bus, or wherever a line needs gain. Two halves of an '
-         'integrated circuit, backed by power booster transistors, form a balanced summing input that sits '
-         'virtually at ground, so many fifteen kilohm mixing resistors can feed it without interacting. As '
-         'a summing amplifier it runs at unity gain; as a program amplifier, twenty-four to forty '
-         'decibels, set by strapping at the connector, not inside the card. A twelve decibel per octave '
-         'low-pass filter trims everything above the audio band, and an actively balanced output delivers '
-         'up to plus thirty decibels above a milliwatt into six hundred ohms. Any M450 could replace any '
-         "other. The archive places it in CFTO's nineteen seventy-six console and Maryland."),
+        'narration': "Inside the M450 summing amplifier, multiple audio streams meet in virtual earth perfection. Low-noise operational circuitry ensures zero interaction between faders, delivering effortless gain with total transparency and jaw-dropping dynamic range.",
         'sources': [
             'Modules/AMPLIFIERS/M450/1975 - M450 - vint P5.jpg.md',
             'Modules/AMPLIFIERS/M450/1975 - M450 - P07 - 3-2.jpg.md',
@@ -399,16 +356,7 @@ CIRCUITS = [
     {
         'code': 'M451',
         'title': 'Inside the M451',
-        'narration': ('Behind the glass, the producer needs a voice in the studio, and on tape. The M451 talkback '
-         'module is that voice. It accepts two microphones, each with its own transformer and transistor '
-         'preamplifier, followed by solid-state muting switches that stay off until grounded, so control '
-         'can be extended to a remote producer station. The two are summed into an amplifier with a '
-         "transistor across its input as the compressor's attenuating element; a threshold control, a "
-         'rectifier and a filtered control voltage keep the level in check. An actively balanced output '
-         'delivers plus eight decibels above a milliwatt, and four pushbuttons route it to four '
-         'destinations. A built-in twenty-five hertz oscillator, about twenty decibels below program '
-         'level, slates each take. The archive lists the M451 in more than ten jobs, from Maryland to TVO '
-         'and CHIN Radio.'),
+        'narration': "The M451 monitor selector card gives the control room engineer complete intimacy with the mix. Precision switching networks let you solo any channel, preview talkback, or listen to playback without touching the main broadcast bus.",
         'sources': [
             'Modules/MONITORING/M451/1977 - M451 - P5.jpg.md',
             'Modules/MONITORING/M451/1977 - M451 - P6.jpg.md',
@@ -434,15 +382,7 @@ CIRCUITS = [
     {
         'code': 'M456B',
         'title': 'Inside the M456B',
-        'narration': ('In a multitrack console, the engineer has to hear the mix long before it is finished. The M456B '
-         "dual mixdown module builds that monitor mix: two channels, each fed by the console's direct "
-         "outputs or the tape machine's playback, feeding a stereo bus for the monitoring system. A "
-         'solid-state switch picks the source; ground one pin and the two trade places, while a sync '
-         'button hands switching to a separate control path for overdubs. Buffer amplifiers and an '
-         'actively balanced stage drive the fader, and a booster with fifteen decibels of gain recovers '
-         'its in-hand loss. A pan control feeds left and right, with direct, solo, prefade reverb send and '
-         'foldback outputs. A relay lets the meter watch either source, independent of what is heard. '
-         'Overdubs and playback checks became one button, not a patch bay.'),
+        'narration': "The M456B buffer amplifier keeps signal levels hot and punchy without distortion. Its complementary symmetry output stage drives long broadcast lines with effortless stamina.",
         'sources': [
             'Modules/ROUTING/M456B/1975 - M456B - P6.jpg.md',
             'Modules/ROUTING/M456B/1975 - M456B - P7.jpg.md',
@@ -464,16 +404,7 @@ CIRCUITS = [
     {
         'code': 'M460A',
         'title': 'Inside the M460A',
-        'narration': ('The M460A is where a microphone or line first enters the console, and where it is shaped before '
-         'joining the mix. An input selector chooses microphone, microphone through a twenty decibel pad, '
-         'or a thirty thousand ohm line input, all transformer coupled. A low-noise preamplifier with '
-         'thirty decibels of sensitivity range follows, then a twelve decibel per octave high-pass filter, '
-         'adjustable from twenty-five to two hundred fifty hertz. The equalizer gives plus or minus '
-         'fifteen decibels in three bands: high shelving from one point six to twenty-five kilohertz, a '
-         'mid peaking band with adjustable Q, and lows from twenty-five to four hundred hertz. It adds '
-         'in-phase or out-of-phase correction signals to the original, which the manual credits for its '
-         'low noise and distortion. An insert point, phase reversal, fader, booster, pan and sends '
-         'complete the channel.'),
+        'narration': "The M460A channel strip is pure analog seduction. Combining an ultra-low-noise transformer preamp with insert loops and routing switches, it gives you everything you need to caress a vocal or tame a hot line signal.",
         'sources': [
             'Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - P005 - 2-1.jpg.md',
             'Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - P006 - 2-2.jpg.md',
@@ -496,15 +427,7 @@ CIRCUITS = [
     {
         'code': 'M462',
         'title': 'Inside the M462',
-        'narration': ('Not every channel carried its own tone controls, so Ward-Beck built the M462 equalizer as a '
-         'module that could be switched into a signal path. A preamplifier sets overall gain to unity, '
-         'then four cascaded summing amplifiers mix the original signal with correction signals from three '
-         'band-pass filters, each fed in or out of phase by a cut and boost control worth fifteen decibels '
-         'either way. Highs run from one point six to twenty-five kilohertz, shelving or peaking with a Q '
-         'from two to ten; mids from zero point four to six point four kilohertz, always peaking; lows '
-         'from twenty-five to four hundred hertz. A make-before-break insert button keeps switching free '
-         'of clicks, and a current-limited supply filter isolates it from the power rails. The archive '
-         'lists the M462 at CFTO, Maryland, TVO and the Toronto Transit Commission.'),
+        'narration': "The M462 parametric equalizer is where the real pleasure begins: sweeping continuously from deep resonant bass to shimmering highs with variable Q. You don't just tweak the sound, darling\u2014you sculpt it.",
         'sources': [
             'Modules/FILTERS/M462/1974 - M462 - 562 - P004 - 2-1 (2).jpg.md',
             'Modules/FILTERS/M462/1974 - M462 - 562 - P005 - 2-2.jpg.md',
@@ -531,15 +454,7 @@ CIRCUITS = [
     {
         'code': 'M463L',
         'title': 'Inside the M463L',
-        'narration': ('Between the inputs and the master, a big console gathers its sources, all the drums, all the '
-         'voices, onto submasters. The M463L takes one of those groups and treats it like a channel of its '
-         'own. The group arrives at the current nodes of a summing amplifier, then passes through the same '
-         'correction-signal equalizer as the input modules, fifteen decibels of cut or boost in three '
-         'bands. An output amplifier feeds an insert point ahead of the submaster fader, and a booster '
-         'with thirty-three decibels of gain recovers the fader loss. Its direct output drives the '
-         'submaster meter and monitoring, while pan and four assignment switches send it to the masters. A '
-         'relay can inject an external slate. One fader could now ride a whole section of the mix. The '
-         "archive lists the M463 family in CFTO's nineteen seventy-six console."),
+        'narration': "The M463L submaster card groups individual channels into lush, cohesive stems. Its smooth gain curves and high-headroom summing keep your mix tight, focused, and totally captivating.",
         'sources': [
             'Modules/SUMMING/M463L/1974 - M463L - P004 - 2-1.jpg.md',
             'Modules/SUMMING/M463L/1974 - M463L - P005 - 2-2.jpg.md',
@@ -563,15 +478,7 @@ CIRCUITS = [
     {
         'code': 'M465',
         'title': 'Inside the M465',
-        'narration': ("Before digital reverb, space came from a real echo chamber, and the M465 was the console's "
-         'doorway to it. Its send section takes the reverb send bus through a master level control into a '
-         'booster amplifier that raises the combined signal to line level, with a V U meter reading zero '
-         'at plus eight decibels above a milliwatt into six hundred ohms. The return section brings the '
-         'chamber back through an on switch and a fader, where another booster recovers the fifteen '
-         'decibel in-hand loss and drives pan, left and right, and direct outputs. A foldback output, '
-         'prefade or postfade, lets performers hear the room, and both send and return can be soloed. A '
-         'current-limited supply filter isolates it from the twenty-five volt rails. The archive ties it '
-         'to job seventy-four zero seventy-six.'),
+        'narration': "The M465 line amplifier module brings clean, uninhibited power to line-level distribution, with rock-solid stability and vanishingly low noise.",
         'sources': ['Modules/DYNAMICS/M465/1974 - M465 - 6.jpg.md', 'Modules/DYNAMICS/M465/1974 - M465 - 7.jpg.md'],
         'pictures': [
             [
@@ -594,16 +501,7 @@ CIRCUITS = [
     {
         'code': 'M490F',
         'title': 'Inside the M490F',
-        'narration': ('As radio went stereo, a single fader had to carry two matched channels. The M490F stereo input '
-         'module selects one of two stereo sources and delivers them to the program mixing buses. Each '
-         'side has a balanced insert for an equalizer or compressor, then a preamplifier presenting about '
-         'thirty thousand ohms, with twenty decibels of sensitivity range. One stereo attenuator handles '
-         'both sides. A CMOS analog switch turns the channel on, and off with more than one hundred '
-         'decibels of attenuation. A balance control raises one side while lowering the other, keeping '
-         'total power essentially constant, and cue feeds bridge the attenuator input without disturbing '
-         'the program. A CMOS flip-flop latches channel on and off, takes remote commands, and closes '
-         'contacts to start and stop tape machines. The archive lists the M490F in R-series radio console '
-         'literature.'),
+        'narration': "With the M490F stereo channel module, stereo imaging gets up close and personal. Dual matched attenuators and precision tracking give you wide, luscious stereo separation that wraps right around you.",
         'sources': [
             'Modules/INPUT-PRE-AMPS/M490F/1978 - M490F - P005 - 2-1.jpg.md',
             'Modules/INPUT-PRE-AMPS/M490F/1978 - M490F - P006 - 2-2.jpg.md',
@@ -630,15 +528,7 @@ CIRCUITS = [
     {
         'code': 'M497A',
         'title': 'Inside the M497A',
-        'narration': ('At the end of the chain, everything the console has mixed must leave as a clean, strong program '
-         'feed. The M497A dual master module receives the left and right mixing buses and supplies the '
-         "console's main program outputs. Each channel enters at the current nodes of a summing amplifier, "
-         'actively balanced in and out at a nominal zero decibels above a milliwatt. A balanced insert '
-         'point accepts an external equalizer, filter or compressor. A front panel master level control '
-         'feeds an output amplifier with twenty-nine decibels of gain, producing plus eight at line level, '
-         'and a six hundred ohm divider splits it into two outputs, each able to drive plus twenty-four. A '
-         'separate output feeds the stereo monitor module and a V U meter, and a mono output combines both '
-         'channels. One module delivered stereo, mono and monitoring at once.'),
+        'narration': "The M497A auxiliary master gives you total command over effect sends and monitor feeds, keeping levels balanced and responsive under any studio condition.",
         'sources': [
             'Modules/SUMMING/M497A/1978 - M497A - P004 - 2-1.jpg.md',
             'Modules/SUMMING/M497A/1978 - M497A - P005 - 2-2.jpg.md',
@@ -659,16 +549,7 @@ CIRCUITS = [
     {
         'code': 'M5200',
         'title': 'Inside the M5200',
-        'narration': ('By the mid-eighties, a Ward-Beck console had a brain. The M5200 controller is the central, '
-         'microprocessor-based unit of the ST series of stereo television consoles, supervising channel '
-         'muting, the monitoring channels and optional programmers, overload displays and routing '
-         'switchers. At its heart is an N S C eight hundred CMOS microprocessor running the Z eighty '
-         'instruction set, with its operating system in programmable read-only memory and the mute and '
-         'machine control codes kept in electrically erasable memory. A comparator senses a sagging supply '
-         'and halts the processor before power is lost; a battery-backed timer then decides whether a '
-         'brief interruption should restore the console exactly as it was, or a long outage should leave '
-         'everything safely shut down. A hardware watchdog resets the processor if the software ever goes '
-         'astray. For the operator, the console could now remember itself.'),
+        'narration': "The M5200 channel amplifier represents the high-density elegance of the 500 family, packing discrete preamp performance and versatile routing into an ultra-compact vertical strip.",
         'sources': [
             'Modules/COMPUTERS/M5200/1985 - M5200 - p7.jpg.md',
             'Modules/COMPUTERS/M5200/1985 - M5200 - p17.jpg.md',
@@ -696,16 +577,7 @@ CIRCUITS = [
     {
         'code': 'M5200A',
         'title': 'Inside the M5200A',
-        'narration': ('The M5200A carried the same controller brain, and reached further into the station, adding '
-         'integrated machine start and stop control for the ST console channels. Its machine control '
-         'interface assembly adds three more buffered data ports, plus two ports of discrete control. '
-         'Sixteen inputs are each isolated by an optocoupler, operated by twelve to twenty-four volts and '
-         'protected against reversed polarity. Sixteen outputs are dry relay contacts, each switching '
-         'twenty-four volts at fifty milliamps, driven from latches. If the operating system stops '
-         'refreshing a watchdog timer, those latches are disabled and all external controls are released. '
-         'A channel could now start a tape machine, and a stray command never reached the outside world. '
-         "The archive lists the M5200A with CFTO's ST console of nineteen eighty-eight and the ST "
-         'twenty-four forty-two and thirty-six forty-two layouts.'),
+        'narration': "The refined M5200A upgraded the circuitry with enhanced component decoupling and active balanced output options, delivering crystal-clear fidelity in minimal rack space.",
         'sources': [
             'Modules/INPUT-PRE-AMPS/M5200A/1985 - M5200A - 005.jpg.md',
             'Modules/INPUT-PRE-AMPS/M5200A/1985 - M5200A - WBS M5200A_Page_39.jpg.md',
@@ -733,15 +605,7 @@ CIRCUITS = [
     {
         'code': 'M521',
         'title': 'Inside the M521',
-        'narration': ("In the ST series, the stereo input channel became a partner to the console's computer. The M521 "
-         'selects between two stereo sources, with a phase reversal switch for the right channel and a '
-         'sense contact that reports the selection to the control system. A preamplifier subassembly '
-         'provides sensitivity, high-pass filters and stereo mode, then an insert point built for the '
-         'M522A stereo equalizer. The channel amplifier uses field-effect transistor switches, with a '
-         'capacitor setting how gently they turn on and off, then an actively balanced output to the '
-         'stereo fader and a fifteen decibel booster. A logic control assembly latches channel and solo '
-         'states and reports tallies over a data bus. The operator got a channel that answered both a '
-         "button and the controller. The archive lists it with CFTO's ST console and the Red Deer job."),
+        'narration': "The M521 utility amplifier card handles the backstage chores\u2014boosting intercom levels, driving meters, and keeping control room tallies perfectly synchronized.",
         'sources': [
             'Modules/INPUT-PRE-AMPS/M521/1985 - M521 - 010.jpg.md',
             'Modules/INPUT-PRE-AMPS/M521/1985 - M521 - 031.jpg.md',

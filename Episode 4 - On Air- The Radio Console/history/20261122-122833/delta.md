@@ -1,0 +1,153 @@
+# Changes — Episode 4 - On Air- The Radio Console
+
+2026-11-22 12:28:33  
+15:38.2 → 5:53.7; 0 added, 54 removed, 33 changed, 2 moved, 15 chapters rewritten, V2 35 changes
+
+## Removed
+- Timer reset, tally selector (chapter 2, pic)
+- 900438-02-001 · Input Channels 1 To 3 Schematic · drawn by Gerry E. Bell · engin (chapter 2, pic)
+- 900438-02-002 · Input Channels 4 And 5 Schematic · drawn by Gerry E. Bell · engi (chapter 2, pic)
+- R2K console manual: 'generates timer reset and mute control' (chapter 2, pic)
+- 940376 - CKWX Radio · 940444 - WBZ (chapter 3, triple)
+- Renaisance · 940238-02-070 · Control Room Monitor Module Schematic (2) · 1994|27 (chapter 3, pic)
+- 900438-02-004 · Stereo Output Channel Schematic · drawn by Gerry E. Bell · engin (chapter 3, pic)
+- Renaisance · 940238-02-080 · Meter-Mix Minus Module Schematic · 1994|27 (chapter 3, pic)
+- CKWX Radio, Renaissance Mark Two functional (chapter 3, pic)
+- Renaissance opto-isolator assembly schematic, part of the console's control logi (chapter 3, pic)
+- Renaissance console brochure (chapter 3, pic)
+- brochure - renaissence console (chapter 3, triple)
+- Renaisance · 14-268-02-001 · Meterillumina Tion Assembly Schematic · 1994|27 (chapter 4, pic)
+- M495 stereo monitor module, 1978 (chapter 4, pic)
+- 900438-02-007 · Monitor Schematic · drawn by Gerry E. Bell · engineered by Gerry (chapter 5, pic)
+- M495 schematic, issue 3 (chapter 5, pic)
+- The M495 stereo monitor module (chapter 5, pic)
+- 900438-02-005 · Mono Output Channel Schematic · drawn by Gerry E. Bell · enginee (chapter 5, pic)
+- 900438 · 1400-4-009 · 1990|23 (chapter 5, pic)
+- Renaisance · 940238-02-080 · Mioinw Meter-Mix-Minus Module Schematic · 1994|27 (chapter 5, pic)
+- 900438-02-006 · Auxiliary Channel Schematic · drawn by Gerry E. Bell · engineere (chapter 5, pic)
+- M202: from the drawing to the module (chapter 6, xfade)
+- Page two: outputs 'for control or tally purposes' (chapter 6, pic)
+- M202 logic latch schematic (chapter 6, pic)
+- Photo of an M202 module (chapter 6, pic)
+- M202 (chapter 6, triple)
+- M202 (chapter 6, triple)
+- 900438-02-008 · Monitor Selector Schematic · drawn by Gerry E. Bell · engineered (chapter 6, pic)
+- Renaisance · 940444-02-022 · Studio Monitor Module Schematic · 1994|27 (chapter 6, pic)
+- R2K guest turret (chapter 7, pic)
+- 940444 · Scan_20210323 (2) · 1994|27 (chapter 7, pic)
+- 940444 · 940444-03-004 · Card Tubs Note Revove All Burrs And Sharp · 1994|27 (chapter 7, pic)
+- MP1: from the drawing to the module (chapter 8, xfade)
+- MP2 (chapter 8, triple)
+- M8200: from the drawing to the module (chapter 10, xfade)
+- Circuit description, page two: the remote sensitivity control amplifier (chapter 10, pic)
+- M8200 schematic, issue 2 (chapter 10, pic)
+- Centennial College drawing: M8200 with talkback and cough-off outputs (chapter 10, pic)
+- 900438-02-009 · Line Selectors Schematic · drawn by Gerry E. Bell · engineered b (chapter 10, pic)
+- 900438-02-010 · Talkback Schematic · drawn by Gerry E. Bell · engineered by Gerr (chapter 10, pic)
+- Renaisance · 940444-02-200 · Line Input Module Schematic · 1994|27 (chapter 10, pic)
+- WBS renaisance console · Picture 2 · 1994|27 (chapter 11, pic)
+- 'So, why choose Renaissance?' (chapter 11, pic)
+- Renaissance modules, R badge (chapter 11, pic)
+- WBS renaisance console · Picture 1 · 1994|27 (chapter 11, pic)
+- M908 · Scan_20210323 · 1993|26 (chapter 12, pic)
+- ADVERTISEMENTS (chapter 13, triple)
+- ADVERTISEMENTS (chapter 13, triple)
+- M8205 (chapter 14, triple)
+- M8205 · 2013-03-14 11_21_09 · 1995|28 (chapter 14, pic)
+- M8205 · 2013-03-14 11_21_11 · 1995|28 (chapter 14, pic)
+- M8205 (chapter 14, triple)
+- M8206: from the drawing to the module (chapter 14, xfade)
+- M8206 · Matrixing Audio Distribution Amplifier 003 (chapter 14, pic)
+
+## Changed
+- 1. On Air: The Radio Console: dur 10.63 → 7.00
+- 2. 'Stands alone': dur 10.63 → 7.00
+- 3. 'Stands alone' Renaissance-era ad: dur 10.63 → 10.80; cue  → 1
+- 4. A radio console is an intercom that mutes to a bus: dur 8.47 → 8.73
+- 5. CHIN Radio R1400 audio functional, Gerry E. Bell, 1990: dur 8.00 → 8.70; cue 75 → 
+- 6. CHIN Radio R1400 DC functional: tally, timer, mute: move settle_out → lift; dur 8.00 → 12.00; keys 3 → 0; cue 75 → 
+- 7. One Button, Four Jobs: dur 12.80 → 11.23
+- 8. WBZ news air studio, Renaissance Mark One functional: move lift → reveal_b; dur 12.00 → 11.23; keys 0 → 3; cue 123 → 
+- 9. The mute bus: dur 11.23 → 8.60
+- 10. Control room monitor module: dur 11.20 → 8.57; keys 2 → 2
+- 11. WBZ studio monitor module: dur 11.23 → 8.60
+- 13. The manual's circuit description page: move scroll → settle_in; dur 8.00 → 14.13; keys 2 → 3; cue 21 → 1
+- 14. Inside the M202: dur 10.60 → 7.00
+- 15. M202 circuit description, page one: interlocking push-button logic: move settle_in → scroll; dur 8.00 → 12.03; keys 3 → 2; cue 18 → 1
+- 16. Turrets: the intercom comes into the studio: dur 7.27 → 11.20
+- 17. WBZ host turret front panel, 1994: cue 38 → 
+- 18. The R-series: dur 7.00 → 8.50
+- 19. R1400 radio console desk cut-out, drawn by Gerry E. Bell: dur 8.17 → 8.53; keys 3 → 3; cue 13 → 
+- 20. The WBS R2200 radio console: dur 8.00 → 8.50; keys 2 → 2
+- 21. The 8200 series: dur 13.53 → 10.93
+- 22. M8200 brochure, 1989: dur 22.17 → 12.00; cue 18 → 
+- 24. M8200 circuit description, page one: dur 8.00 → 13.03; keys 3 → 3; cue 12 → 1
+- 25. 1994: R2K and Renaissance: dur 7.37 → 7.00
+- 26. Renaissance MK I, MK II, MK III: dur 12.00 → 19.20; cue 23 → 6
+- 27. The 900-series cards: dur 14.23 → 12.03
+- 28. M924B power supply front panel: dur 15.50 → 12.03; keys 3 → 3; cue 16 → 
+- 29. The CBC, coast to coast to coast: dur 9.00 → 10.10
+- 30. Minicom ad: dur 15.10 → 10.10; cue 41 → 
+- 31. The technology: losing the transformer: dur 44.07 → 11.77
+- 32. Renaissance card: move settle_in → settle_out; dur 8.00 → 11.77; keys 3 → 3; cue 115 → 
+- 33. Close: MK III: dur 7.13 → 7.00
+- 34. Renaissance brochure: cue 10 → 2
+- 35. Anthony Peter Kuzub: dur 7.00 → 10.33
+
+## Moved
+- R1400 radio console desk cut-out, drawn by Gerry E. Bell: 20 → 19
+- The WBS R2200 radio console: 19 → 20
+
+## Chapters rewritten
+- 1. Cold open: 'Stands alone'
+- 2. A radio console is an intercom that mutes to a bus
+- 3. One Button, Four Jobs
+- 4. The mute bus
+- 5. Inside the M495
+- 6. Inside the M202
+- 7. Turrets: the intercom comes into the studio
+- 8. The R-series
+- 9. The 8200 series
+- 10. Inside the M8200
+- 11. 1994: R2K and Renaissance
+- 12. The 900-series cards
+- 13. The CBC, coast to coast to coast
+- 14. The technology: losing the transformer
+- 15. Close: MK III
+
+## V2 b-roll
+- added: brochure - renaissence console (chapter 1, at 0:00.0)
+- added: M202 (chapter 2, at 0:24.8)
+- added: M202 (chapter 3, at 0:54.2)
+- added: M202 (chapter 4, at 1:16.7)
+- added: MP2 (chapter 5, at 1:42.5)
+- added: MP2 (chapter 6, at 2:03.6)
+- added: M8200 (chapter 7, at 2:22.6)
+- added: MP2 (chapter 8, at 2:45.8)
+- added: M8205 (chapter 9, at 3:11.4)
+- added: MP2 (chapter 10, at 3:34.3)
+- added: M8205 (chapter 11, at 3:54.3)
+- added: M8205 (chapter 12, at 4:20.5)
+- added: ADVERTISEMENTS (chapter 13, at 4:44.6)
+- removed: ADVERTISEMENTS
+- removed: MP2
+- removed: M202
+- removed: MP2
+- removed: MP2
+- removed: POD4
+- removed: POD5
+- removed: POD8
+- removed: M8200 · M8201 · M8205
+- removed: NAB photos
+- removed: POD9
+- removed: POD2
+- removed: M8200
+- removed: Renaisance
+- removed: 900438 - CHIN Radio
+- removed: M924
+- removed: ADVERTISEMENTS
+- removed: M8206
+- removed: M8205
+- removed: M495
+- changed: M8204: beat 4 → 14; start 205.87 → 304.80; dur 60.90 → 27.53
+- changed: POD1: beat 5 → 15; start 262.77 → 328.33; dur 47.00 → 29.33

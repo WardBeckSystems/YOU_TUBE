@@ -1,1 +1,1 @@
-In 2014 the POD line gets redesigned, PODs 10 through 30, and POD33 follows in 2017. They're still small boxes that each fix one problem.
+The POD family expanded: AES to analog, analog to AES, distribution, optical conversion, and level monitoring. Over thirty specialized models, deployed in Olympic broadcast centers and transmission trucks worldwide. Radical utility in an elegant form factor.

@@ -1,0 +1,152 @@
+# Changes — Episode 2.3 - The Needle That Falls
+
+2026-11-22 12:25:52  
+16:15.1 → 6:11.8; 0 added, 57 removed, 30 changed, 0 moved, 15 chapters rewritten, V2 38 changes
+
+## Removed
+- M467 (chapter 1, triple)
+- M466: from the drawing to the module (chapter 1, xfade)
+- M466 (chapter 1, triple)
+- M466M (chapter 2, triple)
+- M467 (chapter 2, triple)
+- M467 · IMG_7052 copy (chapter 2, pic)
+- ADVERTISEMENTS (chapter 3, triple)
+- ADVERTISEMENTS (chapter 3, triple)
+- M406B: from the drawing to the module (chapter 4, xfade)
+- Four M406B compressors in a frame (chapter 4, pic)
+- M406B (chapter 4, triple)
+- M406 operating procedure: set up 'about a point of reference up the slope of com (chapter 5, pic)
+- M406B · P3 · 1969|2 (chapter 5, pic)
+- M406B · P6 · 1969|2 (chapter 5, pic)
+- M406B · P7 · 1969|2 (chapter 5, pic)
+- M406B · P8 · 1969|2 (chapter 5, pic)
+- M406 comp/lim/de-esser, a technician's redrawn schematic (W-B406), showing the d (chapter 6, pic)
+- M406 · 406-02-010 · M406B Compressor Schematic · drawn by DJG · Iss 5 · 1969|2 (chapter 6, pic)
+- M406 · 406-02-013 · M406B Compressor Schematic Ceiling Control Modified · drawn  (chapter 6, pic)
+- M406 · Sel Recovery Meter Cal · 1969|2 (chapter 7, pic)
+- M406B · module · m406b compressors · 1969|2 (chapter 7, pic)
+- M466 · module · m466 compressor 013 · 1976|9 (chapter 7, pic)
+- M466 · module · m466 compressor 014 · 1976|9 (chapter 7, pic)
+- A pair of M466 compressor-limiters (chapter 8, pic)
+- M466 · module · m466 compressor 009 · 1976|9 (chapter 8, pic)
+- M466 · module · m466 compressor 010 · 1976|9 (chapter 8, pic)
+- M466 · module · m466 compressor 011 · 1976|9 (chapter 8, pic)
+- M466 · module · m466 compressor 012 · 1976|9 (chapter 8, pic)
+- M466 compressor transfer characteristics: four slopes, make-up gain up to +16 (chapter 9, pic)
+- M466 · P46 · Schematic · 1976|9 (chapter 9, pic)
+- M466 · 6-106-06-001 · 6-106 Compressor Control Amplifier Component Layout · draw (chapter 9, pic)
+- M466 · 466-01-001 · M466C Limiter · Compressor Module Functional Diagram · drawn (chapter 9, pic)
+- M466 operating instructions: sibilance 'predominant in the 1 kHz to 6 kHz range' (chapter 10, pic)
+- M466 · P07 · 2-1 · 1976|9 (chapter 10, pic)
+- M466 · P09 · 2-3 · 1976|9 (chapter 10, pic)
+- M466 · P11 · 3-2 · 1976|9 (chapter 10, pic)
+- M466M · Schematic (chapter 11, pic)
+- M466M · Component Layout · 1976|9 (chapter 11, pic)
+- M466M · Component Layout (chapter 11, pic)
+- M466M · 466-06-002 · Bus Stereo Tie Noie For Component Layout See (chapter 11, pic)
+- M467: from the drawing to the module (chapter 11, xfade)
+- M467 · noise gate and meter module · 1976|9 (chapter 11, pic)
+- M467: meter, comp tie, attenuation, threshold, release (chapter 12, pic)
+- M467 · 467-02-001 · Unles Otherwst Stid All Reldtott' · 1976|9 (chapter 12, pic)
+- M467 · 467-02-001 · Noisegate Meter Module (chapter 12, pic)
+- M467 · WBS test procedures 0 · 1976|9 (chapter 12, pic)
+- M467 · WBS test procedures 1 · 1976|9 (chapter 12, pic)
+- ST series brochure, 1985|18: 'M466 Monaural Limiter/Compressor/De-esser' (chapter 13, pic)
+- 76045 · 452-02-001 · Swti Component Noie For Schematic See · 1976|9 (chapter 13, pic)
+- Job 93021, TTC evaluation package, 1993|26 (chapter 13, pic)
+- BIG CFTO TV done · 3642-02-009 · Essing Out Processing Dule Module · 1988|21 (chapter 14, pic)
+- BIG CFTO TV done · 3642-02-009 · Out Processing Out Processing Out · 1988|21 (chapter 14, pic)
+- 'Processing modules may be M562 EQ, M564 HP/LP filter, M566 lim/comp., M566M met (chapter 14, pic)
+- M466 · module · m466 compressor 015 · 1976|9 (chapter 15, pic)
+- M8207 audio compressor/limiter data sheet, 1995|28 (chapter 15, pic)
+- M8207 · audio compressor · limiter 002 · 1995|28 (chapter 15, pic)
+- M8207 · audio compressor · limiter 003 · 1995|28 (chapter 15, pic)
+
+## Changed
+- 1. The Needle That Falls: dur 9.63 → 7.90
+- 2. The needle that falls: dur 9.67 → 7.93
+- 3. M466 compressor-limiter and M467 noise gate and meter, side by side, 1976|9: cue 55 → 
+- 4. Why broadcasters squeeze: dur 10.80 → 13.03
+- 5. M406 manual, 1968|1: 'The object of a compressor is to reduce the dynamic range…: dur 8.00 → 13.07; cue 76 → 
+- 6. 1968: the M406 at CFTO: dur 7.00 → 13.37
+- 7. M406 manual, 1968|1: 'Property of CFTO-TV Eng. Dept. Do not remove': dur 12.03 → 10.40; cue 1 → 20
+- 8. A compressor the size of a fader: dur 28.93 → 9.33
+- 9. Rodger Beck, 'A Unique Compressor Limiter', page 6: the conclusion: dur 8.00 → 11.77; cue 47 → 17
+- 10. Threshold, ratio, attack and release: dur 13.37 → 11.83
+- 11. M406B technical data, 1969|2: ratios, 25 dB range, attack and recovery: dur 8.00 → 11.83; cue 20 → 
+- 12. The first de-esser: dur 17.63 → 13.27
+- 13. M406B operation: the DE-ESS control, 0 to 8 dB: dur 8.00 → 13.27; cue 32 → 
+- 14. Gain reduction you can see: dur 7.40 → 10.13
+- 15. US price schedule, 1 May 1975|8: M406B $435, 'Edgewise gain reduction meter for : dur 8.00 → 10.13; cue 12 → 
+- 16. 1976: the M466: dur 7.90 → 7.00
+- 17. 466-04-002, M466 front panel, redrawn 10/1977|10: dur 8.00 → 20.37; cue 12 → 8
+- 19. B 6-106-02-001, compressor control amplifier schematic, July 1976|9: dur 12.00 → 22.20; cue 7 → 2
+- 21. M466 circuit description: 'DE-ESS Control': dur 8.00 → 17.57; cue 2 → 6
+- 22. The vertical meter: dur 7.00 → 11.97
+- 23. M466M compressor meter module, 1976|9: dur 8.00 → 11.93; cue 1 → 
+- 24. The gate beside the meter: dur 7.00 → 12.93
+- 25. B 467-01-001, noise gate and meter module functional diagram, Dec 1976|9: move lift → pan_r; dur 12.00 → 12.97; keys 0 → 2; cue 2 → 
+- 26. Who used them: dur 7.00 → 11.23
+- 27. L3242 audio console specification: optional M466 and M467: dur 21.90 → 11.23; keys 3 → 3; cue 23 → 
+- 28. The 500-series twins: M566 and M567: dur 14.40 → 7.90
+- 29. M467/M567 noise gate and meter module manual, issue 1, Sept 1985|18: dur 38.57 → 21.13; cue 14 → 11
+- 30. Close: the sound of control: dur 12.03 → 7.00
+- 31. Rodger Beck, 'A Unique Compressor Limiter', page 5: the chopper technique: dur 12.83 → 8.00; cue 39 → 3
+- 32. Anthony Peter Kuzub: dur 7.00 → 9.13
+
+## Chapters rewritten
+- 1. Cold open: the needle that falls
+- 2. Why broadcasters squeeze
+- 3. 1968: the M406 at CFTO
+- 4. A compressor the size of a fader
+- 5. Threshold, ratio, attack and release
+- 6. The first de-esser
+- 7. Gain reduction you can see
+- 8. 1976: the M466
+- 9. How the M466 turns the gain down
+- 10. De-essing, the M466 way
+- 11. The vertical meter
+- 12. The gate beside the meter
+- 13. Who used them
+- 14. The 500-series twins: M566 and M567
+- 15. Close: the sound of control
+
+## V2 b-roll
+- added: M466 (chapter 1, at 0:00.0)
+- added: M467 (chapter 2, at 0:23.8)
+- added: M466M (chapter 3, at 0:49.9)
+- added: M406B (chapter 4, at 1:13.7)
+- added: ADVERTISEMENTS (chapter 5, at 1:34.8)
+- added: M467 (chapter 6, at 1:58.5)
+- added: ADVERTISEMENTS (chapter 7, at 2:25.0)
+- added: ADVERTISEMENTS (chapter 8, at 2:45.3)
+- added: ADVERTISEMENTS (chapter 9, at 3:12.6)
+- added: M406B · M466 (chapter 10, at 3:41.8)
+- added: M466 (chapter 11, at 4:06.4)
+- added: M467 (chapter 12, at 4:30.3)
+- added: M466 (chapter 13, at 4:56.2)
+- added: M467 (chapter 14, at 5:18.7)
+- added: M406 (chapter 15, at 5:47.7)
+- removed: ADVERTISEMENTS
+- removed: ADVERTISEMENTS
+- removed: M406
+- removed: M406
+- removed: M406B
+- removed: M406B
+- removed: M406
+- removed: M467
+- removed: M406
+- removed: M406C
+- removed: M466
+- removed: M466M
+- removed: 76045 - CFTO
+- removed: 76045 - CFTO
+- removed: 76045 - CFTO
+- removed: 77038 - 04-001 L3242 layout iss 1
+- removed: 77038 - 04-001 L3242 layout iss 1
+- removed: 76045 - CFTO
+- removed: 790236 - Maryland L3242A
+- removed: 790236 - Maryland L3242A
+- removed: BIG CFTO TV done
+- removed: 790236 - Maryland L3242A
+- removed: BIG CFTO TV done

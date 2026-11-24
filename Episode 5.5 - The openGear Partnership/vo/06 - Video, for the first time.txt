@@ -1,1 +1,1 @@
-Then something new for an audio company: video. The AV6201A is an analog video DA with a differential input, clamping and cable equalization. The AV6202A is a utility video DA. And the M6203A, in its 3G version, reclocks one SDI input to eight outputs, from standard definition up to 3G.
+For the first time in company history, Ward-Beck designed video terminal equipment! HD-SDI distribution amplifiers, optical transmitters, and video re-clockers, all meeting broadcast transmission tolerances.

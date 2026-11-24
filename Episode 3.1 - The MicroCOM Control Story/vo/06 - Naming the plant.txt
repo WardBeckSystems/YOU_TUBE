@@ -1,1 +1,1 @@
-Everything starts in the Matrix Index Table. One line per bus: a four-letter name, the talk and listen attributes, a description, and the model of panel plugged in. The names do real work. A bus called IF01 becomes interrupted foldback number one. A bus called CAM1 becomes a camera. The description, Director, Technical Director, is for people only. It is never sent to the frame.
+Give every studio and station a sexy four-character name: 'DIR1', 'CAM2', 'TAPE', 'HOST'. In the world of 80s broadcasting, darling, knowing who's on the other end is half the thrill.

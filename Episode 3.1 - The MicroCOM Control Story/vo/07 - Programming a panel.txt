@@ -1,1 +1,1 @@
-Then the panels. The editor draws the real key layout of each model: keys one to six, A to D. Type a name under a key, and the key now reaches that bus. Underneath, the key does not store a name at all. It stores a bus number and an attribute: talk, listen, or both. Group, call and camera keys use the same two bytes with a special attribute. Rename a bus and every key that points at it follows.
+Assigning keys was pure pleasure. Press a button on your turret, and instantly you're connected to the audio booth, video control, or talent earpiece.

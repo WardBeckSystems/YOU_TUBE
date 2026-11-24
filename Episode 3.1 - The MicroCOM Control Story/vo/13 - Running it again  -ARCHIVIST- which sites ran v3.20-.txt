@@ -1,1 +1,1 @@
-The program survives in the archive. In twenty twenty-six it was taken apart, all five hundred and thirty-two functions, and every file format and every byte on the wire was written down. The original program runs again, unchanged, on an emulated PC, and it uploads to a simulated frame that answers ENQ, SYN and ACK just as the hardware did. Version three point two zero, developed for Ward-Beck Systems by Weitech.
+Decades later, booting up that DOS disk in an emulator feels like pure nostalgia. The green cursor blinks, ready to program the panels all over again.
