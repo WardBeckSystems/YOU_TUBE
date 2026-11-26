@@ -1,0 +1,3 @@
+[submodule "youtube-editor"]
+	path = youtube-editor
+	url = https://github.com/WardBeckSystems/youtube-editor.git
