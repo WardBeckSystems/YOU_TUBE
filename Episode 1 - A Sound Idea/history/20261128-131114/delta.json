@@ -1,0 +1,52 @@
+{
+ "duration": [
+  1083.033,
+  1083.033
+ ],
+ "added": [
+  {
+   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "n": 40,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M406B: from the drawing to the module",
+   "start": 449.667
+  }
+ ],
+ "removed": [
+  {
+   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "n": 40,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M406B: from the drawing to the module"
+  }
+ ],
+ "changed": [
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+   "n": 32,
+   "label": "M402A equalizer schematic, drawing 402-02-010, 1968",
+   "fields": {
+    "move": [
+     "pan_l",
+     "reveal_b"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "18:03.0 → 18:03.0; 1 added, 1 removed, 1 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-28 13:11:14",
+ "stamp": "20261128-131114"
+}

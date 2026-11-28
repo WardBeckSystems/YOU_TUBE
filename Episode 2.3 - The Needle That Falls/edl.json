@@ -2209,8 +2209,8 @@
    "start": 0.0,
    "id": "card:The Needle That Falls",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-8b43ed9a5359391f.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-577ee857895e829f.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -2232,9 +2232,9 @@
    "n": 1,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/001-a2518ad84e06eaa5.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/001-d891b7430f3e9165.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2263,8 +2263,8 @@
    "start": 7.9,
    "id": "card:The needle that falls",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-8b43ed9a5359391f.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-577ee857895e829f.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -2286,9 +2286,9 @@
    "n": 2,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/002-60c7f08d3a6ef572.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/002-19d02da524b075d0.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2319,11 +2319,11 @@
    ],
    "dur": 8.0,
    "start": 15.833,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-8b43ed9a5359391f.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-577ee857895e829f.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -2343,11 +2343,11 @@
    "traceable": false,
    "named": [],
    "n": 3,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4629.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/003-e46757c477de0ad3.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/003-9253d2acb9baf07c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2376,8 +2376,8 @@
    "start": 23.833,
    "id": "card:Why broadcasters squeeze",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-d8fe772f83a4276d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-e9ac288c9399f635.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2399,9 +2399,9 @@
    "n": 4,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/004-583f15f884290a2b.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/004-6e4eb3018d5dad8c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2426,11 +2426,11 @@
    ],
    "dur": 13.066666666666666,
    "start": 36.867,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-d8fe772f83a4276d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-e9ac288c9399f635.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2450,11 +2450,11 @@
    "traceable": false,
    "named": [],
    "n": 5,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P4.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/005-d0a05558b17d2dac.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/005-cfebfc9cfaffb9b7.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2483,8 +2483,8 @@
    "start": 49.933,
    "id": "card:1968: the M406 at CFTO",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-d4a691313530b5b2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-8834489a7e66f696.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2506,9 +2506,9 @@
    "n": 6,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/006-c1569cc0f03a5ab7.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/006-60830deb576f5098.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2533,12 +2533,12 @@
    ],
    "dur": 10.4,
    "start": 63.3,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
    "cue": 20,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-d4a691313530b5b2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-8834489a7e66f696.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2560,11 +2560,11 @@
     20
    ],
    "n": 7,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/1968 - M406 - P1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/007-2dcd4d35c69f65e3.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/007-d42d053ec9570ea1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2593,8 +2593,8 @@
    "start": 73.7,
    "id": "card:A compressor the size of a fader",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-621b208b7d6b999d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-0c6b0351eb102170.jpg",
     "pic": [
      0.29692756737918213,
      0.03000000000000003,
@@ -2616,9 +2616,9 @@
    "n": 8,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/008-65888d70aa55a9f2.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/008-153ed5fb42abf7d1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2643,12 +2643,12 @@
    ],
    "dur": 11.766666666666667,
    "start": 83.033,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
    "cue": 17,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-621b208b7d6b999d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-0c6b0351eb102170.jpg",
     "pic": [
      0.29692756737918213,
      0.03000000000000003,
@@ -2670,11 +2670,11 @@
     17
    ],
    "n": 9,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 06.jpeg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/009-ebfffdc4d6ea526a.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/009-8c00bd9b5f9aeb86.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2703,8 +2703,8 @@
    "start": 94.8,
    "id": "card:Threshold, ratio, attack and release",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-810ea8d4a1199c0c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-25b0b52255b2869b.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2726,9 +2726,9 @@
    "n": 10,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/010-1fa79674d3e0ec3f.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/010-79478e05dc7e89c0.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2753,11 +2753,11 @@
    ],
    "dur": 11.833333333333334,
    "start": 106.633,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-810ea8d4a1199c0c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-25b0b52255b2869b.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2777,11 +2777,11 @@
    "traceable": false,
    "named": [],
    "n": 11,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P4.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/011-74ed5b0ec78c886d.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/011-87406e71847ef589.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2810,8 +2810,8 @@
    "start": 118.467,
    "id": "card:The first de-esser",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-b4d3d9f8c21e29e2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-95a0bd2102a0c52a.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2833,9 +2833,9 @@
    "n": 12,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/012-1fded79dc3d216af.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/012-ba5fd0a8c2357646.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2860,11 +2860,11 @@
    ],
    "dur": 13.266666666666667,
    "start": 131.733,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-b4d3d9f8c21e29e2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-95a0bd2102a0c52a.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -2884,11 +2884,11 @@
    "traceable": false,
    "named": [],
    "n": 13,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - P5.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/013-0aa1102fb962d33b.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/013-5dc757f8750833f2.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2917,8 +2917,8 @@
    "start": 145.0,
    "id": "card:Gain reduction you can see",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-770cfd6768514db8.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-693776a667e2a4a6.jpg",
     "pic": [
      0.0914204545454546,
      0.030000000000000086,
@@ -2940,9 +2940,9 @@
    "n": 14,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/014-1e8de875894d2d87.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/014-2b09f09dc4f66d8c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2973,11 +2973,11 @@
    ],
    "dur": 10.133333333333333,
    "start": 155.133,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-770cfd6768514db8.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-693776a667e2a4a6.jpg",
     "pic": [
      0.0914204545454546,
      0.030000000000000086,
@@ -2997,11 +2997,11 @@
    "traceable": false,
    "named": [],
    "n": 15,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1975 - M406B - PRICE LIST - PRICE LIST.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/015-aa4abc15a9e8e2dd.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/015-b6693f575f641b0b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3030,8 +3030,8 @@
    "start": 165.267,
    "id": "card:1976: the M466",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-a94122f8f8fb8f5b.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-6d50b6259303db86.jpg",
     "pic": [
      0.30660651201130473,
      0.03000000000000003,
@@ -3053,9 +3053,9 @@
    "n": 16,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/016-242fa72b5eec5e75.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/016-cb3438e1d6fa51bd.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3086,12 +3086,12 @@
    ],
    "dur": 20.366666666666667,
    "start": 172.267,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
    "cue": 8,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-a94122f8f8fb8f5b.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-6d50b6259303db86.jpg",
     "pic": [
      0.30660651201130473,
      0.03000000000000003,
@@ -3113,11 +3113,11 @@
     8
    ],
    "n": 17,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MECHANICAL/1976 - M466 - P45 - Front Panel.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/017-e034df11aca4e6be.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/017-bfc498f4732ce297.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3146,8 +3146,8 @@
    "start": 192.633,
    "id": "card:How the M466 turns the gain down",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-c0867a3a600c8e83.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-18de8e90e9059edf.jpg",
     "pic": [
      0.08233624454148476,
      0.03000000000000003,
@@ -3169,9 +3169,9 @@
    "n": 18,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/018-fc640299003693b6.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/018-e0b7faa15ade5cff.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3179,34 +3179,34 @@
    "beat": 9,
    "kind": "pic",
    "caption": "B 6-106-02-001, compressor control amplifier schematic, July 1976|9",
-   "move": "reveal_b",
+   "move": "settle_up",
    "keys": [
     [
      0,
-     0.7,
-     0.7,
-     1.7
+     0.36,
+     0.72,
+     1.5
     ],
     [
-     0.3,
-     0.685,
-     0.685,
-     1.656
+     0.45,
+     0.376,
+     0.696,
+     1.539
     ],
     [
      1,
-     0.641,
-     0.641,
-     1.2
+     0.565,
+     0.389,
+     1.461
     ]
    ],
    "dur": 14.6,
    "start": 207.233,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-c0867a3a600c8e83.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-18de8e90e9059edf.jpg",
     "pic": [
      0.08233624454148476,
      0.03000000000000003,
@@ -3226,11 +3226,11 @@
    "traceable": false,
    "named": [],
    "n": 19,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/019-5ca9a9180e04c574.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/019-89fdb9dc039296bd.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3259,8 +3259,8 @@
    "start": 221.833,
    "id": "card:De-essing, the M466 way",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-0bc6b6dfab329fb2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-09f125790523bd49.jpg",
     "pic": [
      0.31010377798507466,
      0.03000000000000003,
@@ -3282,9 +3282,9 @@
    "n": 20,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/020-449c972b2e6ee5be.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/020-6a2e7504b8899c7d.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3309,12 +3309,12 @@
    ],
    "dur": 17.566666666666666,
    "start": 228.833,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
    "cue": 6,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-0bc6b6dfab329fb2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-09f125790523bd49.jpg",
     "pic": [
      0.31010377798507466,
      0.03000000000000003,
@@ -3336,11 +3336,11 @@
     6
    ],
    "n": 21,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P08 - 2-2.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/021-6c9dcbc96c4e46ae.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/021-9c38b05db4aae644.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3369,8 +3369,8 @@
    "start": 246.4,
    "id": "card:The vertical meter",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-c5cfffe91e4efefc.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-b478c21fcef3442f.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -3392,9 +3392,9 @@
    "n": 22,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/022-0329f5ff1dd88a7a.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/022-a402b3b8ef0943c6.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3419,11 +3419,11 @@
    ],
    "dur": 11.933333333333334,
    "start": 258.367,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-c5cfffe91e4efefc.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-b478c21fcef3442f.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -3443,11 +3443,11 @@
    "traceable": false,
    "named": [],
    "n": 23,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PHOTOS/1976 - M466M - wbsps - module - m466m meter 001.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/023-7f1025190336a28e.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/023-5e3c83182a69c5da.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3476,8 +3476,8 @@
    "start": 270.3,
    "id": "card:The gate beside the meter",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-6dd6f259b3ae2de1.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-0a9c31fbbd49cd97.jpg",
     "pic": [
      0.08900323275862074,
      0.03000000000000003,
@@ -3499,9 +3499,9 @@
    "n": 24,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/024-dd4f8de343ec5236.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/024-e5759434f9694774.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3509,34 +3509,34 @@
    "beat": 12,
    "kind": "pic",
    "caption": "B 467-01-001, noise gate and meter module functional diagram, Dec 1976|9",
-   "move": "dive_b",
+   "move": "settle",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.0
+     0.3,
+     0.32,
+     1.5
     ],
     [
-     0.35,
-     0.5,
-     0.5,
-     0.046
+     0.45,
+     0.327,
+     0.347,
+     1.545
     ],
     [
      1,
-     0.454,
-     0.555,
-     0.487
+     0.607,
+     0.573,
+     1.455
     ]
    ],
    "dur": 12.966666666666667,
    "start": 283.233,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-6dd6f259b3ae2de1.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-0a9c31fbbd49cd97.jpg",
     "pic": [
      0.08900323275862074,
      0.03000000000000003,
@@ -3556,11 +3556,11 @@
    "traceable": false,
    "named": [],
    "n": 25,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/025-1bafaeaa99f2b7b2.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/025-b751ac5b5dd07d14.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3589,8 +3589,8 @@
    "start": 296.2,
    "id": "card:Who used them",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-7814c7466593141c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-3cb9fa000ab252c0.jpg",
     "pic": [
      0.2972082575068244,
      0.03000000000000003,
@@ -3612,9 +3612,9 @@
    "n": 26,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/026-57300412fa3eb59f.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/026-1db6b88947b14aab.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3622,34 +3622,28 @@
    "beat": 13,
    "kind": "pic",
    "caption": "L3242 audio console specification: optional M466 and M467",
-   "move": "settle_in",
+   "move": "scroll",
    "keys": [
     [
      0,
      0.5,
-     0.5,
-     0.1
-    ],
-    [
-     0.5,
-     0.48,
-     0.475,
-     0.405
+     0.12,
+     1.0
     ],
     [
      1,
-     0.482,
-     0.477,
-     0.42
+     0.5,
+     0.577,
+     1.0
     ]
    ],
    "dur": 11.233333333333333,
    "start": 307.433,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-7814c7466593141c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-3cb9fa000ab252c0.jpg",
     "pic": [
      0.2972082575068244,
      0.03000000000000003,
@@ -3669,11 +3663,11 @@
    "traceable": false,
    "named": [],
    "n": 27,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/027-3c1b8eb2faf12062.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/027-ecff4dff1fe8f4e1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3702,8 +3696,8 @@
    "start": 318.667,
    "id": "card:The 500-series twins: M566 and M567",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-a01212ef64520a9b.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-7139e141de93f82a.jpg",
     "pic": [
      0.3122078154875717,
      0.03000000000000003,
@@ -3725,9 +3719,9 @@
    "n": 28,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/028-35105de157b51a3f.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/028-c76e1a722cfb17db.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3735,35 +3729,35 @@
    "beat": 14,
    "kind": "pic",
    "caption": "M467/M567 noise gate and meter module manual, issue 1, Sept 1985|18",
-   "move": "settle_out",
+   "move": "settle_top",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
+     0.5,
+     0.2,
+     1.4
     ],
     [
+     0.45,
      0.5,
-     0.594,
-     0.406,
-     1.616
+     0.22,
+     1.45
     ],
     [
      1,
-     0.568,
-     0.432,
-     1.116
+     0.5,
+     0.55,
+     1.2
     ]
    ],
    "dur": 21.133333333333333,
    "start": 326.567,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
    "cue": 11,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-a01212ef64520a9b.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-7139e141de93f82a.jpg",
     "pic": [
      0.3122078154875717,
      0.03000000000000003,
@@ -3785,11 +3779,11 @@
     11
    ],
    "n": 29,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/029-2edd2cde4b0d90eb.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/029-1cbfff277709e712.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3818,8 +3812,8 @@
    "start": 347.7,
    "id": "card:Close: the sound of control",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-bbac5fee7b62a9d0.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-92860bb68b29ee0d.jpg",
     "pic": [
      0.29692756737918213,
      0.03000000000000003,
@@ -3841,9 +3835,9 @@
    "n": 30,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/030-083f772b736f1172.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/030-a71764e912612637.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3874,12 +3868,12 @@
    ],
    "dur": 8.0,
    "start": 354.7,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
    "cue": 3,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-bbac5fee7b62a9d0.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-92860bb68b29ee0d.jpg",
     "pic": [
      0.29692756737918213,
      0.03000000000000003,
@@ -3901,11 +3895,11 @@
     3
    ],
    "n": 31,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/031-8d55b04ac989badf.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/031-c6108c8893ed99e7.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3934,8 +3928,8 @@
    "start": 362.7,
    "id": "card:Anthony Peter Kuzub",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
-    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-bbac5fee7b62a9d0.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/cache/thumb-92860bb68b29ee0d.jpg",
     "pic": [
      0.29692756737918213,
      0.03000000000000003,
@@ -3957,9 +3951,9 @@
    "n": 32,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
+   "under": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406-Compressor-Limiter/MANUALS/19xx - M406 - DOC - WBS - Rodger Beck - A Unique Compressor Limiter 05.jpeg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/032-a14222fe09140104.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/032-c38cbd93997851f1.mp4",
    "rendered": false,
    "lift": false
   }
@@ -4084,18 +4078,18 @@
    "rendered": false
   },
   {
-   "id": "broll:Modules/DYNAMICS/M406/PHOTOS/FORUM/2010 - forum 319 - IMG_8190.jpg | Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 014.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
+   "id": "broll:Modules/DYNAMICS/M406/PHOTOS/FORUM/2010 - forum 319 - IMG_8190.jpg | Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 014.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
    "beat": 9,
    "start": 192.633,
    "dur": 33.2,
    "srcs": [
     "Modules/DYNAMICS/M406/PHOTOS/FORUM/2010 - forum 319 - IMG_8190.jpg",
-    "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 014.jpg",
+    "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 014.jpg",
     "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg"
    ],
    "layout": null,
    "caption": "FORUM \u00b7 NAB photos \u00b7 PHOTOS",
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/broll-eec1c9f7da9708de.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/broll-095dce626995b85d.mp4",
    "rendered": false
   },
   {
@@ -4129,18 +4123,18 @@
    "rendered": false
   },
   {
-   "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+   "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
    "beat": 12,
    "start": 270.3,
    "dur": 29.9,
    "srcs": [
     "Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg",
     "Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg",
-    "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png"
+    "Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png"
    ],
    "layout": null,
    "caption": "MANUALS \u00b7 PHOTOS \u00b7 SCHEMATICS",
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/broll-ef6c1be2ffc62559.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/broll-325f6aa6b2277c9a.mp4",
    "rendered": false
   },
   {
@@ -4173,19 +4167,19 @@
    "rendered": false
   },
   {
-   "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
+   "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - IGRO RECX SYSIES LTU MTE DEC.png | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
    "beat": 15,
    "start": 347.7,
    "dur": 28.133,
    "srcs": [
-    "Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
     "Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg",
+    "Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - IGRO RECX SYSIES LTU MTE DEC.png",
     "Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg",
     "Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg"
    ],
    "layout": null,
    "caption": "MANUALS \u00b7 SCHEMATICS",
-   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/broll-3f9041a5247a2303.mp4",
+   "shot": "YOU_TUBE/Episode 2.3 - The Needle That Falls/video/shots/broll-2a04ef7d6bee42c9.mp4",
    "rendered": false
   }
  ],

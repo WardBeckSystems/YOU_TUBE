@@ -58,7 +58,7 @@ EPISODE = {
         (
             2025,
             "A custom WBS meter bridge for WILMA carrying the M436L modules on: 'the last WBS ever'.",
-            'Github.WardBeckSystems/MODULES.METER.M436L-VU-Meter/PHOTOS/19xx - M436L - WILMA - M436L.jpg',
+            'Github.WardBeckSystems/MODULES/METER/MODULES.METER.M436L-VU-Meter/PHOTOS/19xx - M436L - WILMA - M436L.jpg',
         ),
     ],
     'beats': [
@@ -66,9 +66,9 @@ EPISODE = {
             'Cold open: a used-price list',
             "Every once in a while, a product comes along that refuses to die. In the early 2000s, broadcast accountants were depreciating analog consoles to zero. But musicians, producers, and audio purists looked at those price lists and saw pure gold. Insanely great analog iron, finding a whole new generation of creators.",
             [
-                ('Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg', 'M460A, $250 used in 2005'),
+                ('Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg', 'M460A, $250 used in 2005'),
                 (
-                    'Github.WardBeckSystems/MODULES.METER.M405-Extended-Range-VU-Meter/PHOTOS/1975 - M405 - wbsps - module - m405 test meter.jpg',
+                    'Github.WardBeckSystems/MODULES/METER/MODULES.METER.M405-Extended-Range-VU-Meter/PHOTOS/1975 - M405 - wbsps - module - m405 test meter.jpg',
                     'M405, $200 used in 2005',
                 ),
             ],
@@ -92,7 +92,7 @@ EPISODE = {
             "Ward-Beck didn't look backwards. The company restructured, streamlined, and focused on pure broadcast problem solving. [ARCHIVIST: fill in details of ownership transition and product refocus.] They asked: how do we take thirty years of precision signal integrity and compress it into compact, digital-era tools?",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+                    'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
                     '8200 series, continued into the 2000s',
                 ),
             ],
@@ -141,7 +141,7 @@ EPISODE = {
             "And finally: WILMA\u2014the Western Institutional Legacy Mixing Apparatus. A restored, fully customized Ward-Beck console reimagined for the 21st century. It stands as living proof: true design excellence is timeless.",
             [
                 ('Github.WardBeckSystems/PHOTOS/Drawings/2012 - Wilma.png', 'Project WILMA, 2012'),
-                ('Github.WardBeckSystems/MODULES.METER.M436L-VU-Meter/PHOTOS/19xx - M436L - WILMA - M436L.jpg', 'WILMA with M436L modules'),
+                ('Github.WardBeckSystems/MODULES/METER/MODULES.METER.M436L-VU-Meter/PHOTOS/19xx - M436L - WILMA - M436L.jpg', 'WILMA with M436L modules'),
             ],
         ),
     ],

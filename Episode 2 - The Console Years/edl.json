@@ -3415,8 +3415,8 @@
    "start": 0.0,
    "id": "card:The Console Years",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - wbsps - module - m463a submaster module 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-84e799d389bf2d01.jpg",
+    "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - wbsps - module - m463a submaster module 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-4c86ed8e5254790a.jpg",
     "pic": [
      0.14750000000000002,
      0.03000000000000003,
@@ -3438,9 +3438,9 @@
    "n": 1,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - wbsps - module - m463a submaster module 001.jpg",
+   "under": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - wbsps - module - m463a submaster module 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/001-ea244d67306c895b.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/001-933607654bc6ed7a.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3798,34 +3798,34 @@
    "beat": 2,
    "kind": "pic",
    "caption": "M441M channel amplifier sheet",
-   "move": "settle_in",
+   "move": "settle_out",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.1
+     0.6,
+     0.4,
+     1.6
     ],
     [
      0.5,
-     0.483,
-     0.478,
-     0.362
+     0.597,
+     0.403,
+     1.608
     ],
     [
      1,
-     0.485,
-     0.48,
-     0.375
+     0.583,
+     0.417,
+     1.346
     ]
    ],
    "dur": 9.1,
    "start": 59.133,
-   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
+   "id": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-96b7ccff0c61f672.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-53086f09c153feaa.jpg",
     "pic": [
      0.30217050520059435,
      0.029999999999999978,
@@ -3845,11 +3845,11 @@
    "traceable": false,
    "named": [],
    "n": 8,
-   "src": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
+   "src": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/008-c50eb64036f248de.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/008-57bbf0d807d00832.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4044,8 +4044,8 @@
    "start": 90.233,
    "id": "card:The 450s: summing and the service cards",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-8985a9bfc1297de6.jpg",
+    "view": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-731a6b9fda77bc65.jpg",
     "pic": [
      0.32375000000000004,
      0.03000000000000003,
@@ -4067,9 +4067,9 @@
    "n": 11,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
+   "under": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/011-a5cbbbebd3121b64.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/011-caf22c0630b4cf5c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4077,34 +4077,34 @@
    "beat": 3,
    "kind": "pic",
    "caption": "M457 pre-mixer modules",
-   "move": "settle_out",
+   "move": "settle_top",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
+     0.5,
+     0.2,
+     1.4
     ],
     [
+     0.45,
      0.5,
-     0.597,
-     0.403,
-     1.608
+     0.212,
+     1.431
     ],
     [
      1,
-     0.584,
+     0.5,
      0.416,
-     1.361
+     1.276
     ]
    ],
    "dur": 8.366666666666667,
    "start": 98.633,
-   "id": "Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
+   "id": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-8985a9bfc1297de6.jpg",
+    "view": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-731a6b9fda77bc65.jpg",
     "pic": [
      0.32375000000000004,
      0.03000000000000003,
@@ -4124,11 +4124,11 @@
    "traceable": false,
    "named": [],
    "n": 12,
-   "src": "Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
+   "src": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/012-9589e8d7ae48d172.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/012-b6edcbe35ff49f8b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4226,11 +4226,11 @@
    "keys": [],
    "dur": 12.433333333333334,
    "start": 119.433,
-   "id": "triple:Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg | Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg | Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg",
+   "id": "triple:Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg | Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg | Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg",
    "auto": true,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-ccfd3957f7b40b9e.jpg",
+    "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-edb62047485de691.jpg",
     "pic": [
      0.31460703124999995,
      0.03000000000000003,
@@ -4249,8 +4249,8 @@
    },
    "frames": [
     {
-     "view": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
-     "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-ccfd3957f7b40b9e.jpg",
+     "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
+     "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-edb62047485de691.jpg",
      "pic": [
       0.31460703124999995,
       0.03000000000000003,
@@ -4268,8 +4268,8 @@
      "figure_v": 2
     },
     {
-     "view": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg",
-     "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-74ddf546c2f4b8bb.jpg",
+     "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg",
+     "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-810172e61cb756f2.jpg",
      "pic": [
       0.31064140625000003,
       0.03000000000000003,
@@ -4287,8 +4287,8 @@
      "figure_v": 2
     },
     {
-     "view": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg",
-     "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-dab727af61ab8fec.jpg",
+     "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg",
+     "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-26f4ef83771bfec7.jpg",
      "pic": [
       0.31229375000000004,
       0.03000000000000003,
@@ -4309,15 +4309,15 @@
    "traceable": false,
    "named": [],
    "n": 14,
-   "src": "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
+   "src": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
    "srcs": [
-    "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
-    "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg",
-    "Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg"
+    "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg",
+    "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg",
+    "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/014-1fee4ac3985cf891.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/014-6bfb6829e72c64fa.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4819,28 +4819,34 @@
    "beat": 5,
    "kind": "pic",
    "caption": "Four M468AK modules",
-   "move": "pull",
+   "move": "dive",
    "keys": [
     [
      0,
      0.5,
      0.5,
-     0.35
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.032
     ],
     [
      1,
-     0.5,
-     0.5,
-     0
+     0.526,
+     0.478,
+     0.344
     ]
    ],
    "dur": 8.0,
    "start": 205.667,
-   "id": "Github.WardBeckSystems/MODULES.ROUTING.M468/PHOTOS/19xx - M468AK - Four M468AK modules.jpg",
+   "id": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/PHOTOS/19xx - M468AK - Four M468AK modules.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.ROUTING.M468/PHOTOS/19xx - M468AK - Four M468AK modules.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-bd0d354ce298f78c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/PHOTOS/19xx - M468AK - Four M468AK modules.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-797632c99e04680d.jpg",
     "pic": [
      0.23562500000000003,
      0.03000000000000003,
@@ -4860,11 +4866,11 @@
    "traceable": false,
    "named": [],
    "n": 22,
-   "src": "Github.WardBeckSystems/MODULES.ROUTING.M468/PHOTOS/19xx - M468AK - Four M468AK modules.jpg",
+   "src": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/PHOTOS/19xx - M468AK - Four M468AK modules.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/022-b0fa1ad46cced597.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/022-9b6dfa813d762092.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5043,8 +5049,8 @@
    "start": 237.6,
    "id": "card:Inside the M462",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-eddb32253d318854.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-5272e0b8b34e5424.jpg",
     "pic": [
      0.2972718894009217,
      0.03000000000000003,
@@ -5066,9 +5072,9 @@
    "n": 25,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/025-1f6327aa431b3f01.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/025-4c45e186932ef635.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5076,35 +5082,29 @@
    "beat": 7,
    "kind": "pic",
    "caption": "Circuit description, page 2-1",
-   "move": "settle_top",
+   "move": "scroll",
    "keys": [
     [
      0,
      0.5,
-     0.2,
-     1.4
-    ],
-    [
-     0.45,
-     0.5,
-     0.22,
-     1.449
+     0.12,
+     1
     ],
     [
      1,
      0.5,
-     0.545,
-     1.203
+     0.62,
+     1
     ]
    ],
    "dur": 15.733333333333333,
    "start": 244.6,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
    "cue": 1,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-eddb32253d318854.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-5272e0b8b34e5424.jpg",
     "pic": [
      0.2972718894009217,
      0.03000000000000003,
@@ -5126,11 +5126,11 @@
     1
    ],
    "n": 26,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/026-16c6b3ee067d0ecb.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/026-3b563eaf85a7e2d1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5246,7 +5246,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/028-1ded20b9f4b7a77a.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/028-ed251c53a423adec.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5299,7 +5299,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/029-486a24245e8f0f0b.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/029-f0cbcf633a2b8d1b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5358,7 +5358,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/030-303d69ecdda77729.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/030-16e5e3a8033e5586.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5417,7 +5417,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/031-be52f3613782e0b0.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/031-90bd6574cf3d0928.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5446,8 +5446,8 @@
    "start": 299.333,
    "id": "card:The M461 transportables",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-3021c586a3a8545c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-69b29df4fe665331.jpg",
     "pic": [
      0.32375000000000004,
      0.03000000000000003,
@@ -5469,9 +5469,9 @@
    "n": 32,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
+   "under": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/032-238e4b1f557762b2.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/032-16803c2f05fe4311.mp4",
    "rendered": false,
    "lift": false
   },
@@ -5479,35 +5479,35 @@
    "beat": 9,
    "kind": "pic",
    "caption": "M461 input module",
-   "move": "settle_in",
+   "move": "settle_out",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.1
+     0.6,
+     0.4,
+     1.6
     ],
     [
      0.5,
-     0.484,
-     0.48,
-     0.34
+     0.597,
+     0.403,
+     1.608
     ],
     [
      1,
-     0.486,
-     0.482,
-     0.352
+     0.585,
+     0.415,
+     1.368
     ]
    ],
    "dur": 8.0,
    "start": 306.333,
-   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
+   "id": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
    "cue": 13,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-3021c586a3a8545c.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-69b29df4fe665331.jpg",
     "pic": [
      0.32375000000000004,
      0.03000000000000003,
@@ -5530,11 +5530,11 @@
     47
    ],
    "n": 33,
-   "src": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
+   "src": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/033-724ec3c186d7383e.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/033-c71e73305ecfacdd.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6084,8 +6084,8 @@
    "start": 389.5,
    "id": "card:1978: Ampex",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-8596a48be3f871f0.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-1b419c74ddb6ed7f.jpg",
     "pic": [
      0.3671482412060302,
      0.03000000000000003,
@@ -6107,9 +6107,9 @@
    "n": 41,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
+   "under": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/041-80c14845290fcffe.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/041-bf9170894971cab5.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6134,11 +6134,11 @@
    ],
    "dur": 10.733333333333333,
    "start": 400.233,
-   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
+   "id": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-8596a48be3f871f0.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2 - The Console Years/video/cache/thumb-1b419c74ddb6ed7f.jpg",
     "pic": [
      0.3671482412060302,
      0.03000000000000003,
@@ -6158,11 +6158,11 @@
    "traceable": false,
    "named": [],
    "n": 42,
-   "src": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
+   "src": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/042-b108874a857fabc2.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/042-bd6d39832edd0cfe.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7676,19 +7676,19 @@
    "rendered": false
   },
   {
-   "id": "broll:Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3547.jpg | Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3550.jpg | Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3551.jpg | Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3553.jpg",
+   "id": "broll:Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3547.jpg | Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3550.jpg | Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3551.jpg | Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3553.jpg",
    "beat": 8,
    "start": 260.333,
    "dur": 43.0,
    "srcs": [
-    "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3547.jpg",
-    "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3550.jpg",
-    "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3551.jpg",
-    "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3553.jpg"
+    "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3547.jpg",
+    "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3550.jpg",
+    "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3551.jpg",
+    "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3553.jpg"
    ],
    "layout": null,
    "caption": "PHOTOS",
-   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/broll-07f19890a9fb512e.mp4",
+   "shot": "YOU_TUBE/Episode 2 - The Console Years/video/shots/broll-c8941c54f4f0488a.mp4",
    "rendered": false
   },
   {

@@ -5586,12 +5586,12 @@
    ],
    "dur": 8.0,
    "start": 163.833,
-   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
    "cue": 69,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
-    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-736b3421089eeaf7.jpg",
+    "view": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-308a07d8319f4c5d.jpg",
     "pic": [
      0.30548699095022624,
      0.03000000000000003,
@@ -5614,12 +5614,12 @@
     69
    ],
    "n": 11,
-   "src": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
+   "src": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/011-453c8d0ab1fadf73.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/011-ea25136ca0899779.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -5892,28 +5892,34 @@
    "beat": 4,
    "kind": "pic",
    "caption": "M470E functional diagram, engineer ELJ, 1984|17",
-   "move": "pan_l",
+   "move": "dive_b",
    "keys": [
     [
      0,
-     0.9,
      0.5,
-     1.0
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.039
     ],
     [
      1,
-     0.464,
-     0.5,
-     1.0
+     0.461,
+     0.547,
+     0.417
     ]
    ],
    "dur": 10.533333333333333,
    "start": 204.367,
-   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M470-Input-Module/SCHEMATICS/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M470-Input-Module/SCHEMATICS/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
    "auto": false,
    "frame": {
-    "view": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/up-49a1b2758fe009ab.png",
-    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-a632a2128bb452af.jpg",
+    "view": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/up-a7955da6a2dc3070.png",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-4c20045904c432f7.jpg",
     "pic": [
      0.09494545454545461,
      0.030000000000000086,
@@ -5933,12 +5939,12 @@
    "traceable": false,
    "named": [],
    "n": 15,
-   "src": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M470-Input-Module/SCHEMATICS/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M470-Input-Module/SCHEMATICS/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/015-1ce6dbe50512fe1b.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/015-957982a58d277e68.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -6028,28 +6034,34 @@
    "beat": 4,
    "kind": "pic",
    "caption": "M468N assign module schematic, drawn by ELJ, 1976|9",
-   "move": "sweep",
+   "move": "settle_b",
    "keys": [
     [
      0,
-     0.12,
-     0.12,
-     1.15
+     0.7,
+     0.66,
+     1.5
+    ],
+    [
+     0.45,
+     0.678,
+     0.638,
+     1.537
     ],
     [
      1,
-     0.542,
-     0.542,
-     1.15
+     0.445,
+     0.465,
+     1.463
     ]
    ],
    "dur": 10.066666666666666,
    "start": 225.9,
-   "id": "Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
-    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-3533bc23f3d42619.jpg",
+    "view": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-74e83e5f1904f3ae.jpg",
     "pic": [
      0.12607234589041091,
      0.029999999999999978,
@@ -6069,12 +6081,12 @@
    "traceable": false,
    "named": [],
    "n": 17,
-   "src": "Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/017-d5e5a7c58e118297.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/017-62a5a5774df88e8e.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -8591,11 +8603,11 @@
    ],
    "dur": 8.333333333333334,
    "start": 730.267,
-   "id": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
-    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-9bc92337f65c1406.jpg",
+    "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
+    "thumb": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/cache/thumb-f34be1a38e21a66c.jpg",
     "pic": [
      0.2941193311956024,
      0.03000000000000003,
@@ -8615,12 +8627,12 @@
    "traceable": false,
    "named": [],
    "n": 57,
-   "src": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/057-ca58b28ef26fc0a4.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 7 - The WBSps- Preservation Society/video/shots/057-69f3edec7be3a33e.mp4",
+   "rendered": false,
    "lift": false
   },
   {

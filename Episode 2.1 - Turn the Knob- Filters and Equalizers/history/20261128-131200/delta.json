@@ -1,0 +1,230 @@
+{
+ "duration": [
+  1248.333,
+  1248.333
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+   "n": 21,
+   "label": "M402 manual: functions of controls",
+   "fields": {
+    "move": [
+     "scroll",
+     "settle_out"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
+   "n": 22,
+   "label": "M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1",
+   "fields": {
+    "move": [
+     "sweep",
+     "reveal"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
+   "n": 27,
+   "label": "M404 hi-lo pass equalizer, general description",
+   "fields": {
+    "move": [
+     "settle_out",
+     "settle_top"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+   "n": 33,
+   "label": "M402 and M404 system wiring, 1968|1",
+   "fields": {
+    "move": [
+     "dive",
+     "settle_in"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
+   "n": 37,
+   "label": "M402A and M404A plug connections, drawn by DJG, 1970|3",
+   "fields": {
+    "move": [
+     "dive_b",
+     "dive"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+   "n": 44,
+   "label": "A row of M402B equalizers",
+   "fields": {
+    "move": [
+     "settle_out",
+     "sweep"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+   "n": 47,
+   "label": "M462 equalizer",
+   "fields": {
+    "move": [
+     "dive_b",
+     "settle_out"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+   "n": 52,
+   "label": "M462A three-band equalizer",
+   "fields": {
+    "move": [
+     "settle_top",
+     "settle_in"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+   "n": 54,
+   "label": "M462B four-band equalizer",
+   "fields": {
+    "move": [
+     "scroll",
+     "settle_out"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
+   "n": 58,
+   "label": "4-126 equalizer filter, drawn by DM, 1974|7",
+   "fields": {
+    "move": [
+     "settle",
+     "tilt_d"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
+   "n": 69,
+   "label": "M464 functional diagram, drawn by DNM, 1977|10",
+   "fields": {
+    "move": [
+     "sweep",
+     "sweep_up"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
+   "n": 73,
+   "label": "M472 functional diagram, DRN MRW, ENG RKB, 1977|10",
+   "fields": {
+    "move": [
+     "reveal",
+     "reveal_b"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
+   "n": 75,
+   "label": "M472 front panel",
+   "fields": {
+    "move": [
+     "tilt_d",
+     "dive"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
+   "n": 90,
+   "label": "'Converting an M462A Equalizer to an M522'",
+   "fields": {
+    "move": [
+     "settle_in",
+     "push"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "20:48.3 → 20:48.3; 0 added, 0 removed, 14 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-28 13:12:00",
+ "stamp": "20261128-131200"
+}

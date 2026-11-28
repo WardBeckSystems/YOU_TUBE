@@ -1809,8 +1809,8 @@
    "start": 9.333,
    "id": "card:A used-price list",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
-    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-f982f00ffe1fe8ef.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-08ad7145427e9db1.jpg",
     "pic": [
      0.3239783031088083,
      0.03000000000000003,
@@ -1832,9 +1832,9 @@
    "n": 2,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
+   "under": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/002-f27045ea92431b29.mp4",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/002-f4af3c92f9c39e60.mp4",
    "rendered": false,
    "lift": false
   },
@@ -1859,11 +1859,11 @@
    ],
    "dur": 9.333333333333334,
    "start": 18.667,
-   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
+   "id": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
-    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-f982f00ffe1fe8ef.jpg",
+    "view": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-08ad7145427e9db1.jpg",
     "pic": [
      0.3239783031088083,
      0.03000000000000003,
@@ -1883,11 +1883,11 @@
    "traceable": false,
    "named": [],
    "n": 3,
-   "src": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
+   "src": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/003-b5e4ddf3d678d8b8.mp4",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/003-b480cf55a3790830.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2112,8 +2112,8 @@
    "start": 68.633,
    "id": "card:The company in the 2000s",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
-    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-1ce250166b896b10.jpg",
+    "view": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-4bc6ac8544fb1229.jpg",
     "pic": [
      0.2955991438096682,
      0.030000000000000086,
@@ -2140,9 +2140,9 @@
    "n": 7,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "under": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/007-654d9bfe2b0b076c.mp4",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/007-785f918f2d1bf1ae.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2173,11 +2173,11 @@
    ],
    "dur": 12.966666666666667,
    "start": 81.633,
-   "id": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "id": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
-    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-1ce250166b896b10.jpg",
+    "view": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-4bc6ac8544fb1229.jpg",
     "pic": [
      0.2955991438096682,
      0.030000000000000086,
@@ -2202,11 +2202,11 @@
    "traceable": false,
    "named": [],
    "n": 8,
-   "src": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "src": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/008-e3ef2bb841e8df28.mp4",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/008-601902222d526d5e.mp4",
    "rendered": false,
    "lift": false
   },

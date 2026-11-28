@@ -1,0 +1,50 @@
+{
+ "duration": [
+  845.867,
+  845.867
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M470-Input-Module/SCHEMATICS/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
+   "n": 15,
+   "label": "M470E functional diagram, engineer ELJ, 1984|17",
+   "fields": {
+    "move": [
+     "pan_l",
+     "dive_b"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
+   "n": 17,
+   "label": "M468N assign module schematic, drawn by ELJ, 1976|9",
+   "fields": {
+    "move": [
+     "sweep",
+     "settle_b"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "14:05.9 → 14:05.9; 0 added, 0 removed, 2 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-28 13:13:18",
+ "stamp": "20261128-131318"
+}

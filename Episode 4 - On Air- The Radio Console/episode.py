@@ -18,7 +18,7 @@ EPISODE = {
             1975,
             ('M495 stereo monitor module: monitor select with mute assign. It runs in radio jobs into the '
              '1990s.'),
-            ('Github.WardBeckSystems/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
+            ('Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
         ),
         (1987, 'Job 870284 CFBK Huntsville announce turret.', None),
         (1989, 'Job 890407 CBC Toronto custom announcer turrets.', None),
@@ -38,7 +38,7 @@ EPISODE = {
             1993,
             ('8200 series line (M8200 mic preamp, first brochure 1989). Toronto Broadcast Centre, CBC '
              'Fredericton, St. Olaf College, TVNZ, TTC.'),
-            'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+            'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
         ),
         (
             1994,
@@ -130,7 +130,7 @@ EPISODE = {
                     'WBZ studio monitor module',
                 ),
                 (
-                    ('Github.WardBeckSystems/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
+                    ('Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
                     'M495 stereo monitor module, 1978',
                 ),
             ],
@@ -169,7 +169,7 @@ EPISODE = {
             "The 8200 series brought modular radio into the 90s: compact channel strips, electronic input switching, and precision cue buses that let DJs cue up tracks and chat with callers with effortless style.",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+                    'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
                     'M8200 brochure, 1989',
                 ),
             ],
@@ -205,7 +205,7 @@ EPISODE = {
                     'WBZ studio monitor module (940444)',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg',
+                    'Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg',
                     'M924B power supply front panel',
                 ),
             ],
@@ -226,7 +226,7 @@ EPISODE = {
             "In the 90s, high-speed op-amps allowed designers to retire heavy audio transformers in favor of active differential input stages\u2014delivering wider bandwidth, faster transients, and crystal-clear high end.",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+                    'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
                     "M8200 transformerless preamp: 'the first of its kind'",
                 ),
                 (
@@ -314,7 +314,7 @@ CIRCUITS = [
         ],
         'pictures': [
             [
-                ('Github.WardBeckSystems/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
+                ('Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
                 'M495 functional diagram: mute control and mute assign',
             ],
             ['Modules/MONITORING/M495/1975 - M495 - P003 - 2-1.jpg', "The manual's circuit description page"],

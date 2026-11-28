@@ -7079,8 +7079,8 @@
    "start": 0.0,
    "id": "card:Turn the Knob: Filters and Equalizers",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-46c90378283a9992.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-1878cc5ef419a44b.jpg",
     "pic": [
      0.10343750000000002,
      0.03000000000000003,
@@ -7102,9 +7102,9 @@
    "n": 1,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/001-2476a9f83c38dd66.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/001-1af7eb71b5275bb0.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8134,12 +8134,12 @@
    ],
    "dur": 8.0,
    "start": 167.0,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
    "cue": 7,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-751d2b91bc655887.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-f8496fe572e6b669.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -8163,11 +8163,11 @@
     62
    ],
    "n": 16,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/016-dc3038ea08864169.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/016-23e2774aac7f558c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8279,12 +8279,12 @@
    ],
    "dur": 8.0,
    "start": 186.0,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
    "cue": 7,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-fc44c76df28669c2.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-eb48eb7e7f2f267b.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -8307,11 +8307,11 @@
     40
    ],
    "n": 18,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/018-1243ec47b5e1b471.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/018-6933dcc5342f9faf.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8403,8 +8403,8 @@
    "start": 241.5,
    "id": "card:Set it up, then punch it in",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-17ef8a0f0bac0eb3.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-031005705c55cd38.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -8426,9 +8426,9 @@
    "n": 20,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/020-312f6a431142401b.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/020-350935baa8d24a97.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8436,28 +8436,34 @@
    "beat": 4,
    "kind": "pic",
    "caption": "M402 manual: functions of controls",
-   "move": "scroll",
+   "move": "settle_out",
    "keys": [
     [
      0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
      0.5,
-     0.12,
-     1.0
+     0.596,
+     0.404,
+     1.61
     ],
     [
      1,
-     0.5,
-     0.594,
-     1.0
+     0.58,
+     0.42,
+     1.294
     ]
    ],
    "dur": 11.8,
    "start": 253.3,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-17ef8a0f0bac0eb3.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-031005705c55cd38.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -8477,11 +8483,11 @@
    "traceable": false,
    "named": [],
    "n": 21,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/021-a0fa99c996225a15.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/021-8759f90fc954392d.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8489,28 +8495,34 @@
    "beat": 4,
    "kind": "pic",
    "caption": "M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1",
-   "move": "sweep",
+   "move": "reveal",
    "keys": [
     [
      0,
-     0.12,
-     0.12,
-     1.15
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.414,
+     0.364,
+     1.657
     ],
     [
      1,
-     0.595,
-     0.595,
-     1.15
+     0.429,
+     0.393,
+     1.214
     ]
    ],
    "dur": 11.833333333333334,
    "start": 265.1,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-6e1a36e532f62e9d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-bf9d91247fb4c22c.jpg",
     "pic": [
      0.3119283536585366,
      0.03000000000000003,
@@ -8530,11 +8542,11 @@
    "traceable": false,
    "named": [],
    "n": 22,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/022-f9011b40e0abc9fa.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/022-12e67a2b6f8bbab1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8767,35 +8779,35 @@
    "beat": 5,
    "kind": "pic",
    "caption": "M404 hi-lo pass equalizer, general description",
-   "move": "settle_out",
+   "move": "settle_top",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
+     0.5,
+     0.2,
+     1.4
     ],
     [
+     0.45,
      0.5,
-     0.597,
-     0.403,
-     1.608
+     0.212,
+     1.43
     ],
     [
      1,
-     0.585,
-     0.415,
-     1.368
+     0.5,
+     0.41,
+     1.28
     ]
    ],
    "dur": 8.0,
    "start": 319.333,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
    "cue": 6,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-1259f9591a5eae3a.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-aeb71051529d8863.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -8817,11 +8829,11 @@
     6
    ],
    "n": 27,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/027-e5310523a1855f6a.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/027-ad7e90e47d85fbc8.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9258,34 +9270,34 @@
    "beat": 6,
    "kind": "pic",
    "caption": "M402 and M404 system wiring, 1968|1",
-   "move": "dive",
+   "move": "settle_in",
    "keys": [
     [
      0,
      0.5,
      0.5,
-     0.0
+     0.1
     ],
     [
-     0.35,
      0.5,
-     0.5,
-     0.045
+     0.478,
+     0.472,
+     0.435
     ],
     [
      1,
-     0.536,
-     0.47,
-     0.48
+     0.48,
+     0.475,
+     0.451
     ]
    ],
    "dur": 12.733333333333333,
    "start": 402.933,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-7ff05d687706b4fa.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-49a26b07e8e8681b.jpg",
     "pic": [
      0.3384375,
      0.029999999999999978,
@@ -9305,11 +9317,11 @@
    "traceable": false,
    "named": [],
    "n": 33,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/033-66db242309b9549b.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/033-cd02a5dc75576ebc.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9557,7 +9569,7 @@
    "beat": 7,
    "kind": "pic",
    "caption": "M402A and M404A plug connections, drawn by DJG, 1970|3",
-   "move": "dive_b",
+   "move": "dive",
    "keys": [
     [
      0,
@@ -9573,19 +9585,19 @@
     ],
     [
      1,
-     0.468,
-     0.539,
+     0.526,
+     0.478,
      0.344
     ]
    ],
    "dur": 8.0,
    "start": 452.267,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
    "cue": 13,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-d221629a43c3fb5f.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-5537eea392f28cfe.jpg",
     "pic": [
      0.31435669243287223,
      0.03000000000000003,
@@ -9610,11 +9622,11 @@
     62
    ],
    "n": 37,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/037-5688042731c8eedd.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/037-b9daeb002f65eeb6.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9727,12 +9739,12 @@
    ],
    "dur": 8.0,
    "start": 471.267,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
    "cue": 13,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-b922adb02d3abbca.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-3136d60ce995c2f4.jpg",
     "pic": [
      0.295568164595332,
      0.03000000000000003,
@@ -9755,11 +9767,11 @@
     62
    ],
    "n": 39,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/039-ba4a5544e7022232.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/039-6192c75afc496735.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9790,12 +9802,12 @@
    ],
    "dur": 8.0,
    "start": 479.267,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
    "cue": 13,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-846330ffc094a622.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-ec0f8447a67304ac.jpg",
     "pic": [
      0.32286875,
      0.03000000000000003,
@@ -9818,11 +9830,11 @@
     62
    ],
    "n": 40,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/040-0e93625e2ab8aa87.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/040-ad7e559fa258dacf.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9938,8 +9950,8 @@
    "start": 524.267,
    "id": "card:Steps, not sweeps",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-f5fae39a10f8e184.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-31ee4c113372c58e.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -9961,9 +9973,9 @@
    "n": 42,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/042-7c76f204dbf7678d.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/042-42371c7a35cb243d.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10054,35 +10066,29 @@
    "beat": 8,
    "kind": "pic",
    "caption": "A row of M402B equalizers",
-   "move": "settle_out",
+   "move": "sweep",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
-    ],
-    [
-     0.5,
-     0.597,
-     0.403,
-     1.608
+     0.12,
+     0.12,
+     1.15
     ],
     [
      1,
-     0.585,
-     0.415,
-     1.368
+     0.48,
+     0.48,
+     1.15
     ]
    ],
    "dur": 8.0,
    "start": 570.767,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
    "cue": 77,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-f5fae39a10f8e184.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-31ee4c113372c58e.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -10104,11 +10110,11 @@
     77
    ],
    "n": 44,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/044-59083e260c66b201.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/044-9f6110c7f2b7f6ec.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10223,8 +10229,8 @@
    "start": 589.767,
    "id": "card:1974: the knobs start to turn",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-46c90378283a9992.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-1878cc5ef419a44b.jpg",
     "pic": [
      0.10343750000000002,
      0.03000000000000003,
@@ -10246,9 +10252,9 @@
    "n": 46,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/046-52fb9de334d2eee5.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/046-805a7e854aaf3a82.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10256,35 +10262,35 @@
    "beat": 9,
    "kind": "pic",
    "caption": "M462 equalizer",
-   "move": "dive_b",
+   "move": "settle_out",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.0
+     0.6,
+     0.4,
+     1.6
     ],
     [
-     0.35,
      0.5,
-     0.5,
-     0.032
+     0.597,
+     0.403,
+     1.608
     ],
     [
      1,
-     0.468,
-     0.539,
-     0.344
+     0.585,
+     0.415,
+     1.368
     ]
    ],
    "dur": 8.0,
    "start": 602.033,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
    "cue": 20,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-46c90378283a9992.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-1878cc5ef419a44b.jpg",
     "pic": [
      0.10343750000000002,
      0.03000000000000003,
@@ -10306,11 +10312,11 @@
     20
    ],
    "n": 47,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/047-ff22f76edd3d8a54.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/047-48f88f7808d7e0ff.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10661,8 +10667,8 @@
    "start": 657.0,
    "id": "card:Three levels of equalizer",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-23b8b73d598989e3.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-ef239d8774d165b0.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -10684,9 +10690,9 @@
    "n": 51,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/051-88daf0e8aba73ec3.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/051-4593b1b87d8d1737.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10694,35 +10700,35 @@
    "beat": 10,
    "kind": "pic",
    "caption": "M462A three-band equalizer",
-   "move": "settle_top",
+   "move": "settle_in",
    "keys": [
     [
      0,
      0.5,
-     0.2,
-     1.4
+     0.5,
+     0.1
     ],
     [
-     0.45,
      0.5,
-     0.212,
-     1.43
+     0.484,
+     0.48,
+     0.34
     ],
     [
      1,
-     0.5,
-     0.41,
-     1.28
+     0.486,
+     0.482,
+     0.352
     ]
    ],
    "dur": 8.0,
    "start": 665.267,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
    "cue": 10,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-23b8b73d598989e3.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-ef239d8774d165b0.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -10747,11 +10753,11 @@
     97
    ],
    "n": 52,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/052-2d5278915f7fb423.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/052-5279839491d7c28b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10848,29 +10854,35 @@
    "beat": 10,
    "kind": "pic",
    "caption": "M462B four-band equalizer",
-   "move": "scroll",
+   "move": "settle_out",
    "keys": [
     [
      0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
      0.5,
-     0.12,
-     1.0
+     0.597,
+     0.403,
+     1.608
     ],
     [
      1,
-     0.5,
-     0.48,
-     1.0
+     0.585,
+     0.415,
+     1.368
     ]
    ],
    "dur": 8.0,
    "start": 684.267,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
    "cue": 10,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-db363a3969de0cbf.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-25690ad611ae7ea6.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -10895,11 +10907,11 @@
     97
    ],
    "n": 54,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/054-055365e2870fa294.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/054-599e4c6a4688c2c8.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11159,34 +11171,28 @@
    "beat": 11,
    "kind": "pic",
    "caption": "4-126 equalizer filter, drawn by DM, 1974|7",
-   "move": "settle",
+   "move": "tilt_d",
    "keys": [
     [
      0,
-     0.3,
-     0.32,
-     1.5
-    ],
-    [
-     0.45,
-     0.325,
-     0.345,
-     1.541
+     0.5,
+     0.1,
+     1.0
     ],
     [
      1,
-     0.581,
-     0.551,
-     1.459
+     0.5,
+     0.566,
+     1.0
     ]
    ],
    "dur": 11.533333333333333,
    "start": 750.767,
-   "id": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
+   "id": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-cc17ac77c53b2c1a.jpg",
+    "view": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-0bccc276214cf4fa.jpg",
     "pic": [
      0.2941193311956024,
      0.03000000000000003,
@@ -11206,11 +11212,11 @@
    "traceable": false,
    "named": [],
    "n": 58,
-   "src": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
+   "src": "Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/058-974281d23e760ca3.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/058-54d3d7f22e00fb36.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11327,12 +11333,12 @@
    ],
    "dur": 8.266666666666667,
    "start": 798.2,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
    "cue": 73,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-1128e3f803bc517b.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-f5ba6d1a02f5e4b3.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -11359,11 +11365,11 @@
     79
    ],
    "n": 60,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/060-7fa8dad799934e3a.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/060-a83c942b8e81b362.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11792,8 +11798,8 @@
    "start": 882.433,
    "id": "card:The M464: 18 decibels per octave",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-b641f970ea410485.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-2b8bf89e8d63081f.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -11815,9 +11821,9 @@
    "n": 67,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/067-ca76e215d47f0434.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/067-238e6e28d4d2c492.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11848,12 +11854,12 @@
    ],
    "dur": 8.0,
    "start": 891.2,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
    "cue": 9,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-b641f970ea410485.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-2b8bf89e8d63081f.jpg",
     "pic": [
      0.30171875,
      0.03000000000000003,
@@ -11875,11 +11881,11 @@
     9
    ],
    "n": 68,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/068-a827d4669838ddd6.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/068-38cc753337002df1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11887,29 +11893,29 @@
    "beat": 13,
    "kind": "pic",
    "caption": "M464 functional diagram, drawn by DNM, 1977|10",
-   "move": "sweep",
+   "move": "sweep_up",
    "keys": [
     [
      0,
      0.12,
-     0.12,
+     0.88,
      1.15
     ],
     [
      1,
      0.48,
-     0.48,
+     0.52,
      1.15
     ]
    ],
    "dur": 8.0,
    "start": 899.2,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
    "cue": 9,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-d5e9addf16cc4446.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-3b5d29e2fd48168d.jpg",
     "pic": [
      0.10266371951219515,
      0.03000000000000003,
@@ -11931,11 +11937,11 @@
     9
    ],
    "n": 69,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/069-f651c31623e077ca.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/069-6f9df1593a844761.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11966,12 +11972,12 @@
    ],
    "dur": 8.0,
    "start": 907.2,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
    "cue": 9,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-cdd52ec190ec3c46.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-8f7e626a1617e38d.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -11993,11 +11999,11 @@
     9
    ],
    "n": 70,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/070-5760fef592330526.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/070-9e54d21bb25e138f.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12058,7 +12064,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/071-5ba01dce860a6d83.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/071-2ccc09c911941265.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12120,35 +12126,35 @@
    "beat": 14,
    "kind": "pic",
    "caption": "M472 functional diagram, DRN MRW, ENG RKB, 1977|10",
-   "move": "reveal",
+   "move": "reveal_b",
    "keys": [
     [
      0,
-     0.4,
-     0.35,
+     0.7,
+     0.7,
      1.7
     ],
     [
      0.3,
-     0.411,
-     0.361,
+     0.689,
+     0.689,
      1.667
     ],
     [
      1,
-     0.422,
-     0.383,
+     0.657,
+     0.657,
      1.331
     ]
    ],
    "dur": 8.0,
    "start": 963.867,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
    "cue": 16,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-85c7f10e931881ba.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-082bbf8624ef89f7.jpg",
     "pic": [
      0.14610521582733813,
      0.03000000000000003,
@@ -12173,11 +12179,11 @@
     96
    ],
    "n": 73,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/073-940daf5a42108130.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/073-52e8f970ccbdc8e2.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12273,29 +12279,35 @@
    "beat": 14,
    "kind": "pic",
    "caption": "M472 front panel",
-   "move": "tilt_d",
+   "move": "dive",
    "keys": [
     [
      0,
      0.5,
-     0.1,
-     1.0
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.032
     ],
     [
      1,
-     0.5,
-     0.46,
-     1.0
+     0.526,
+     0.478,
+     0.344
     ]
    ],
    "dur": 8.0,
    "start": 982.867,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
    "cue": 16,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-6846a7bde1d3b70b.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-b3dd07c168458ad3.jpg",
     "pic": [
      0.29931970281306713,
      0.03000000000000003,
@@ -12318,11 +12330,11 @@
     96
    ],
    "n": 75,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/075-ce053087d647c6e6.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/075-afdb791605d1bd0d.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12775,12 +12787,12 @@
    ],
    "dur": 8.0,
    "start": 1146.633,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
    "cue": 43,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-393bbde454a5fc31.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-7ba25d2e535b15ce.jpg",
     "pic": [
      0.2957102272727273,
      0.030000000000000086,
@@ -12803,11 +12815,11 @@
     45
    ],
    "n": 83,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/083-d8f4602d7fe5974c.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/083-77682bf42bd765aa.mp4",
    "rendered": false,
    "lift": false
   },
@@ -13367,35 +13379,29 @@
    "beat": 17,
    "kind": "pic",
    "caption": "'Converting an M462A Equalizer to an M522'",
-   "move": "settle_in",
+   "move": "push",
    "keys": [
     [
      0,
      0.5,
-     0.5,
-     0.1
-    ],
-    [
-     0.5,
-     0.484,
-     0.48,
-     0.34
+     0.45,
+     0
     ],
     [
      1,
-     0.486,
-     0.482,
-     0.352
+     0.5,
+     0.45,
+     0.35
     ]
    ],
    "dur": 8.0,
    "start": 1219.033,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
    "cue": 35,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
-    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-8784c38f8b877413.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
+    "thumb": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/cache/thumb-64cc6ec591314aae.jpg",
     "pic": [
      0.31299201369081575,
      0.029999999999999978,
@@ -13420,11 +13426,11 @@
     52
    ],
    "n": 90,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/090-9c95af01bf02d7cd.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/090-42dd37180d106992.mp4",
    "rendered": false,
    "lift": false
   },
@@ -13590,19 +13596,19 @@
    "rendered": false
   },
   {
-   "id": "broll:Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/PHOTOS/1968 - M404 - IMG_0245.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 011.jpg | Modules/FILTERS/M522/PHOTOS/FORUM/2009 - forum 247 - IMG_6579.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 007.jpg",
+   "id": "broll:Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/PHOTOS/1968 - M404 - IMG_0245.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 011.jpg | Modules/FILTERS/M522/PHOTOS/FORUM/2009 - forum 247 - IMG_6579.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 007.jpg",
    "beat": 5,
    "start": 312.333,
    "dur": 71.933,
    "srcs": [
-    "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/PHOTOS/1968 - M404 - IMG_0245.jpg",
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M404-Equalizer/PHOTOS/1968 - M404 - IMG_0245.jpg",
     "Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 011.jpg",
     "Modules/FILTERS/M522/PHOTOS/FORUM/2009 - forum 247 - IMG_6579.jpg",
     "Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 007.jpg"
    ],
    "layout": null,
    "caption": "FORUM \u00b7 PHOTOS",
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/broll-136f48610681a983.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/broll-69ce62120aa92ae0.mp4",
    "rendered": false
   },
   {
@@ -13726,18 +13732,18 @@
    "rendered": false
   },
   {
-   "id": "broll:Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - M464 - 464-01-001 - HIGH PASS LOW PASS FILTER FUNCTIONAL DIAGRAM FIMISH.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg",
+   "id": "broll:Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg | Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - M464 - 464-01-001 - HIGH PASS LOW PASS FILTER FUNCTIONAL DIAGRAM FIMISH.jpg | Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg",
    "beat": 13,
    "start": 882.433,
    "dur": 72.8,
    "srcs": [
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg",
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - M464 - 464-01-001 - HIGH PASS LOW PASS FILTER FUNCTIONAL DIAGRAM FIMISH.jpg",
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg"
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg",
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - M464 - 464-01-001 - HIGH PASS LOW PASS FILTER FUNCTIONAL DIAGRAM FIMISH.jpg",
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg"
    ],
    "layout": null,
    "caption": "SCHEMATICS",
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/broll-e00b7eb7cf7e5b54.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/broll-569874661528582b.mp4",
    "rendered": false
   },
   {
@@ -13771,19 +13777,19 @@
    "rendered": false
   },
   {
-   "id": "broll:Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 01 - Cover.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 02.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 04 - Warranty.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 05 - 1-1.jpg",
+   "id": "broll:Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 01 - Cover.jpg | Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 02.jpg | Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 04 - Warranty.jpg | Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 05 - 1-1.jpg",
    "beat": 16,
    "start": 1115.133,
    "dur": 65.5,
    "srcs": [
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 01 - Cover.jpg",
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 02.jpg",
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 04 - Warranty.jpg",
-    "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 05 - 1-1.jpg"
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 01 - Cover.jpg",
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 02.jpg",
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 04 - Warranty.jpg",
+    "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 05 - 1-1.jpg"
    ],
    "layout": null,
    "caption": "MANUALS",
-   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/broll-2cd2b960102777e3.mp4",
+   "shot": "YOU_TUBE/Episode 2.1 - Turn the Knob- Filters and Equalizers/video/shots/broll-55cf8078cd855a12.mp4",
    "rendered": false
   },
   {

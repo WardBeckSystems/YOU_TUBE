@@ -5,19 +5,80 @@
  ],
  "added": [],
  "removed": [],
- "changed": [],
+ "changed": [
+  {
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/SCHEMATICS/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg",
+   "n": 19,
+   "label": "B 6-106-02-001, compressor control amplifier schematic, July 1976|9",
+   "fields": {
+    "move": [
+     "reveal_b",
+     "settle_up"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/SCHEMATICS/1976 - 467-01-001 - NOISE GATE & METER MODULE FUNCTIONAL DIAGRAM - DRN DNM - ISS 3.jpg",
+   "n": 25,
+   "label": "B 467-01-001, noise gate and meter module functional diagram, Dec 1976|9",
+   "fields": {
+    "move": [
+     "dive_b",
+     "settle"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/19xx - M466 - DOC - L3242 - P05.jpg",
+   "n": 27,
+   "label": "L3242 audio console specification: optional M466 and M467",
+   "fields": {
+    "move": [
+     "settle_in",
+     "scroll"
+    ],
+    "keys": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/MANUALS/1985 - M467 - 567 - P001 - Title Page.jpg",
+   "n": 29,
+   "label": "M467/M567 noise gate and meter module manual, issue 1, Sept 1985|18",
+   "fields": {
+    "move": [
+     "settle_out",
+     "settle_top"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
  "moved": [],
  "beats": [],
  "broll": {
   "added": [
    {
-    "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+    "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
     "beat": 12,
     "start": 270.3,
     "label": "MANUALS · PHOTOS · SCHEMATICS"
    },
    {
-    "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
+    "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - IGRO RECX SYSIES LTU MTE DEC.png | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
     "beat": 15,
     "start": 347.7,
     "label": "MANUALS · SCHEMATICS"
@@ -25,19 +86,19 @@
   ],
   "removed": [
    {
-    "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
+    "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
     "beat": 12,
     "label": "MANUALS · PHOTOS · SCHEMATICS"
    },
    {
-    "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - IGRO RECX SYSIES LTU MTE DEC.png | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
+    "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
     "beat": 15,
     "label": "MANUALS · SCHEMATICS"
    }
   ],
   "changed": []
  },
- "summary": "6:11.8 → 6:11.8; 0 added, 0 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 4 changes",
- "at": "2026-11-28 11:32:46",
- "stamp": "20261128-113246"
+ "summary": "6:11.8 → 6:11.8; 0 added, 0 removed, 4 changed, 0 moved, 0 chapters rewritten, V2 4 changes",
+ "at": "2026-11-28 13:12:41",
+ "stamp": "20261128-131241"
 }

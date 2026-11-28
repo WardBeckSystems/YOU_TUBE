@@ -11,7 +11,7 @@ EPISODE = {
         (
             1970,
             'M628 intercom power supply.',
-            'Github.WardBeckSystems/MODULES.POWER.M628-Intercom-Power-Supply/MANUALS/1977 - M628 - PRICE LIST - 7000 series - price list.jpg',
+            'Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M628-Intercom-Power-Supply/MANUALS/1977 - M628 - PRICE LIST - 7000 series - price list.jpg',
         ),
         (
             1971,
@@ -22,28 +22,28 @@ EPISODE = {
         (
             1972,
             'M712 intercom matrix switching board. M757 0-to-24 BCD encoder (drawn by MRW).',
-            'Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg',
+            'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg',
         ),
         (
             1973,
             'M724 and M121 intercom crosspoints; M121 in the T1202 (job 73050).',
-            'Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/SCHEMATICS/1973 - 712-02-008 - M724 CROSSPOINT - DRN GEB.jpg',
+            'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/SCHEMATICS/1973 - 712-02-008 - M724 CROSSPOINT - DRN GEB.jpg',
         ),
         (
             1975,
             'M701 intercom input amplifier.',
-            ('Github.WardBeckSystems/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
+            ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
         ),
         (
             1977,
             ('7000 series intercom systems: M7024 basic matrix, M701/M702/M703 amplifiers, systems 120×120 and '
              'larger.'),
-            'Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg',
+            'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg',
         ),
         (
             1978,
             'M494 remote line talkback: air control, assign, line, talk.',
-            'Github.WardBeckSystems/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg',
+            'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg',
         ),
         (
             1981,
@@ -59,7 +59,7 @@ EPISODE = {
         (
             1985,
             'M529 communication module: talkback built into the ST console.',
-            'Github.WardBeckSystems/MODULES.COMMUNICATION.M529-Communications-Module/MECHANICAL/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg',
+            'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M529-Communications-Module/MECHANICAL/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg',
         ),
         (
             1988,
@@ -75,12 +75,12 @@ EPISODE = {
         (
             1993,
             "M7840 for TVNZ 'Moving Pictures' (93047).",
-            'Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg',
+            'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg',
         ),
         (
             1994,
             'M7880 TV broadcast intercom. WBZ control turrets (940449). Rogers turrets (940425).',
-            ('Github.WardBeckSystems/MODULES.COMMUNICATION.M7880-Intercom-System/MECHANICAL/1996 - M7880 - DOC - 960163-04-002 - KEYPAD LAYOUI IISSUE REVSION.jpg'),
+            ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7880-Intercom-System/MECHANICAL/1996 - M7880 - DOC - 960163-04-002 - KEYPAD LAYOUI IISSUE REVSION.jpg'),
         ),
         (
             1995,
@@ -117,17 +117,17 @@ EPISODE = {
             'The crosspoint',
             "At the core of every connection is the crosspoint. Touch a button on your turret, and a silent solid-state switch connects your microphone to their headset. Fast, seamless, and completely transparent.",
             [
-                ('Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg', 'M712 crosspoint board'),
+                ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg', 'M712 crosspoint board'),
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/SCHEMATICS/1973 - 712-02-008 - M724 CROSSPOINT - DRN GEB.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/SCHEMATICS/1973 - 712-02-008 - M724 CROSSPOINT - DRN GEB.jpg',
                     'M724 crosspoint, drawn by Gerry E. Bell, 1973',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M724-Intercom-Crosspoint/SCHEMATICS/19xx - M724 - 724-02-001 - INTERCOM MATRIX AMPLIFIER SCHEMATIC.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M724-Intercom-Crosspoint/SCHEMATICS/19xx - M724 - 724-02-001 - INTERCOM MATRIX AMPLIFIER SCHEMATIC.jpg',
                     'Intercom matrix amplifier schematic',
                 ),
                 (
-                    ('Github.WardBeckSystems/MODULES.COMMUNICATION.M757-BCD-Encoder/SCHEMATICS/1972 - 757-02-001 - 0 TO 24 BCD ENCODER (NEGATIVE LOGIC) - DRN MRW - ISS 1.jpg'),
+                    ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M757-BCD-Encoder/SCHEMATICS/1972 - 757-02-001 - 0 TO 24 BCD ENCODER (NEGATIVE LOGIC) - DRN MRW - ISS 1.jpg'),
                     'M757 0-to-24 BCD encoder, 1972',
                 ),
             ],
@@ -137,15 +137,15 @@ EPISODE = {
             "In 1972, the 7000-series matrix arrived, and darling, it was built to satisfy. Modular matrix cards, plug-in distribution amps, and high-density frames that could route dozens of voices simultaneously without a single crossed wire.",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg',
                     '7000 Series Intercom Systems',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 002.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 002.jpg',
                     '7000 series description',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.POWER.M628-Intercom-Power-Supply/MANUALS/1977 - M628 - PRICE LIST - 7000 series - price list.jpg',
+                    'Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M628-Intercom-Power-Supply/MANUALS/1977 - M628 - PRICE LIST - 7000 series - price list.jpg',
                     '7000 series price list, 1977',
                 ),
             ],
@@ -155,15 +155,15 @@ EPISODE = {
             "Look at the cards that made it happen: the M701 line amplifier, the M702 headset station amp, and the M703 crosspoint matrix card. Built with discrete transistors and precision relays, they delivered silky smooth audio that sounded like talent was standing right next to you.",
             [
                 (
-                    ('Github.WardBeckSystems/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
+                    ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
                     'M701 intercom preamp functional, P. Mahoney',
                 ),
                 (
-                    ('Github.WardBeckSystems/MODULES.COMMUNICATION.M702-Intercom-Output-Amplifier/SCHEMATICS/1982 - 702-01-011 - INTERCOM OUTPUT AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
+                    ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M702-Intercom-Output-Amplifier/SCHEMATICS/1982 - 702-01-011 - INTERCOM OUTPUT AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
                     'M702 intercom output amp functional',
                 ),
                 (
-                    ('Github.WardBeckSystems/MODULES.COMMUNICATION.M703-Intercom-Input-Output-Amplifier/PINOUTS/1977 - M703 - B 703-02-001 - INTERCOM 701, 702, 703 INPUT OUTPUT AMP PIN CONNECTIONS & STRAPPING.jpg'),
+                    ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M703-Intercom-Input-Output-Amplifier/PINOUTS/1977 - M703 - B 703-02-001 - INTERCOM 701, 702, 703 INPUT OUTPUT AMP PIN CONNECTIONS & STRAPPING.jpg'),
                     '701/702/703 pin connections and strapping',
                 ),
             ],
@@ -173,11 +173,11 @@ EPISODE = {
             "Why keep talkback locked in an equipment rack? Ward-Beck built the intercom right into the console bolster! With illuminated pushbuttons at your fingertips, you could talk to studio floor, tape machines, or producer without ever leaning away from the faders.",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg',
                     'M494 remote line talkback',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M529-Communications-Module/MECHANICAL/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M529-Communications-Module/MECHANICAL/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg',
                     'M529 communications module',
                 ),
             ],
@@ -235,11 +235,11 @@ EPISODE = {
             "The big television production plants ran on the M7840 and M7880 matrix frames. Packed with hundreds of crosspoints, these units handled national election specials, Olympic coverage, and primetime variety shows without breaking a sweat.",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg',
+                    'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg',
                     'M7840',
                 ),
                 (
-                    ('Github.WardBeckSystems/MODULES.COMMUNICATION.M7880-Intercom-System/MECHANICAL/1996 - M7880 - DOC - 960163-04-002 - KEYPAD LAYOUI IISSUE REVSION.jpg'),
+                    ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7880-Intercom-System/MECHANICAL/1996 - M7880 - DOC - 960163-04-002 - KEYPAD LAYOUI IISSUE REVSION.jpg'),
                     'M7880 keypad layout, CBC Ottawa',
                 ),
             ],
@@ -320,7 +320,7 @@ CIRCUITS = [
                 'M701 circuit description, M703 manual, 1977',
             ],
             [
-                ('Github.WardBeckSystems/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
+                ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
                 'Intercom preamplifier functional diagram',
             ],
             [
@@ -348,7 +348,7 @@ CIRCUITS = [
                 'M702 circuit description, M703 manual, 1977',
             ],
             [
-                ('Github.WardBeckSystems/MODULES.COMMUNICATION.M702-Intercom-Output-Amplifier/SCHEMATICS/1982 - 702-01-011 - INTERCOM OUTPUT AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
+                ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M702-Intercom-Output-Amplifier/SCHEMATICS/1982 - 702-01-011 - INTERCOM OUTPUT AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg'),
                 'Intercom output amplifier functional diagram',
             ],
             ['Modules/COMMUNICATION/M703/1977 - M703 - 702-02-001.jpg', 'M702 schematic 702-02-001'],
@@ -373,7 +373,7 @@ CIRCUITS = [
                 '7000 Series brochure page describing the M703',
             ],
             [
-                ('Github.WardBeckSystems/MODULES.COMMUNICATION.M703-Intercom-Input-Output-Amplifier/PINOUTS/1977 - M703 - B 703-02-001 - INTERCOM 701, 702, 703 INPUT OUTPUT AMP PIN CONNECTIONS & STRAPPING.jpg'),
+                ('Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M703-Intercom-Input-Output-Amplifier/PINOUTS/1977 - M703 - B 703-02-001 - INTERCOM 701, 702, 703 INPUT OUTPUT AMP PIN CONNECTIONS & STRAPPING.jpg'),
                 'M701/702/703 pin connections and strapping',
             ],
             [
@@ -425,7 +425,7 @@ CIRCUITS = [
         ],
         'pictures': [
             [
-                'Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg',
+                'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg',
                 'M712 crosspoint motherboard with twelve crosspoints',
             ],
             [
@@ -438,7 +438,7 @@ CIRCUITS = [
                 '7000 Series brochure describing the M712',
             ],
             [
-                'Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/SCHEMATICS/1973 - 712-02-008 - M724 CROSSPOINT - DRN GEB.jpg',
+                'Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/SCHEMATICS/1973 - 712-02-008 - M724 CROSSPOINT - DRN GEB.jpg',
                 'M724 part-mute crosspoint layout',
             ],
         ],

@@ -1,0 +1,80 @@
+{
+ "duration": [
+  422.0,
+  422.0
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
+   "n": 10,
+   "label": "M712 crosspoint board",
+   "fields": {
+    "move": [
+     "settle_top",
+     "settle_in"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg",
+   "n": 14,
+   "label": "7000 Series Intercom Systems",
+   "fields": {
+    "move": [
+     "push",
+     "scroll"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+   "n": 16,
+   "label": "M701 intercom preamp functional, P. Mahoney",
+   "fields": {
+    "move": [
+     "dive",
+     "dive_b"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
+   "n": 21,
+   "label": "M494 remote line talkback",
+   "fields": {
+    "move": [
+     "settle_up",
+     "dive_b"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "7:02.0 → 7:02.0; 0 added, 0 removed, 4 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-28 13:12:54",
+ "stamp": "20261128-131254"
+}

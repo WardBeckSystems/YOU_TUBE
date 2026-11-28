@@ -7852,7 +7852,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/026-fbd7d5c0df03822c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/026-0f3e306f7c5d3d77.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7964,8 +7964,8 @@
    "start": 313.433,
    "id": "card:The 400 series begins: processing",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9ba949d7306c12d7.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-f032ee68444d91d9.jpg",
     "pic": [
      0.2811924146147736,
      0.030000000000000086,
@@ -7987,9 +7987,9 @@
    "n": 28,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "under": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/028-9f461334a3d482cc.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/028-320c953c6ffa26c7.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8020,12 +8020,12 @@
    ],
    "dur": 8.0,
    "start": 322.633,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
    "cue": 13,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9ba949d7306c12d7.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-f032ee68444d91d9.jpg",
     "pic": [
      0.2811924146147736,
      0.030000000000000086,
@@ -8047,11 +8047,11 @@
     13
    ],
    "n": 29,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/029-18df6575af9383cc.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/029-e897c4a10a5410df.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8199,29 +8199,35 @@
    "beat": 8,
    "kind": "pic",
    "caption": "M402A equalizer schematic, drawing 402-02-010, 1968",
-   "move": "pan_l",
+   "move": "reveal_b",
    "keys": [
     [
      0,
-     0.9,
-     0.5,
-     1.0
+     0.7,
+     0.7,
+     1.7
+    ],
+    [
+     0.3,
+     0.688,
+     0.688,
+     1.665
     ],
     [
      1,
-     0.512,
-     0.5,
-     1.0
+     0.653,
+     0.653,
+     1.303
     ]
    ],
    "dur": 8.933333333333334,
    "start": 363.7,
-   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+   "id": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
    "cue": 6,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-dc91f8ee2a338109.jpg",
+    "view": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2003bfd0d99fbe71.jpg",
     "pic": [
      0.030000000000000013,
      0.29575308641975306,
@@ -8243,11 +8249,11 @@
     6
    ],
    "n": 32,
-   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+   "src": "Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/032-fad537091e66f5da.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/032-84847cacb371f26e.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8630,22 +8636,22 @@
    "keys": [],
    "dur": 11.1,
    "start": 449.667,
-   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
    "cue": 6,
    "auto": true,
    "frame": {
-    "view": "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b405143f1e73d4c9.jpg",
+    "view": "Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-e5da46ecc45fb025.jpg",
     "pic": [
-     0.1260386931311329,
+     0.12607234589041091,
      0.029999999999999978,
-     0.7479226137377342,
+     0.7478553082191781,
      0.9400000000000001
     ],
     "ink": [
-     0.1260386931311329,
+     0.1270071650256849,
      0.029999999999999978,
-     0.7479226137377342,
+     0.7469204890839042,
      0.9400000000000001
     ],
     "faces": [],
@@ -8654,18 +8660,18 @@
    },
    "frames": [
     {
-     "view": "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b405143f1e73d4c9.jpg",
+     "view": "Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-e5da46ecc45fb025.jpg",
      "pic": [
-      0.1260386931311329,
+      0.12607234589041091,
       0.029999999999999978,
-      0.7479226137377342,
+      0.7478553082191781,
       0.9400000000000001
      ],
      "ink": [
-      0.1260386931311329,
+      0.1270071650256849,
       0.029999999999999978,
-      0.7479226137377342,
+      0.7469204890839042,
       0.9400000000000001
      ],
      "faces": [],
@@ -8697,14 +8703,14 @@
     6
    ],
    "n": 40,
-   "src": "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+   "src": "Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
    "srcs": [
-    "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+    "Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
     "Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/040-471cee2e0b19921b.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/040-dd01d4013f92bfbf.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9523,8 +9529,8 @@
    "start": 626.267,
    "id": "card:Power supplies",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-08e4ac0ed671979d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-0ad06cb8ae46c5d8.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -9546,9 +9552,9 @@
    "n": 54,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+   "under": "Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/054-2b22ba194fd4da3d.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/054-c59978f98defd93e.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9579,12 +9585,12 @@
    ],
    "dur": 8.0,
    "start": 643.0,
-   "id": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+   "id": "Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
    "cue": 21,
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-08e4ac0ed671979d.jpg",
+    "view": "Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-0ad06cb8ae46c5d8.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -9606,11 +9612,11 @@
     21
    ],
    "n": 55,
-   "src": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+   "src": "Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/055-19b5127f4c5be577.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/055-e58d1af6a60b214e.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12033,17 +12039,17 @@
    "rendered": false
   },
   {
-   "id": "broll:Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0176.jpg | Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0181.jpg",
+   "id": "broll:Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0176.jpg | Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0181.jpg",
    "beat": 6,
    "start": 271.267,
    "dur": 46.167,
    "srcs": [
-    "Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0176.jpg",
-    "Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0181.jpg"
+    "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0176.jpg",
+    "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0181.jpg"
    ],
    "layout": null,
    "caption": "PHOTOS",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-80b981437b780459.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-6d11f34198ac3d54.mp4",
    "rendered": false
   },
   {
@@ -12149,17 +12155,17 @@
    "rendered": false
   },
   {
-   "id": "broll:Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg | Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0928.jpg",
+   "id": "broll:Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg | Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0928.jpg",
    "beat": 12,
    "start": 626.267,
    "dur": 51.367,
    "srcs": [
     "Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg",
-    "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0928.jpg"
+    "Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0928.jpg"
    ],
    "layout": null,
    "caption": "PHOTOS",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-dbda0480397ab758.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-306b21073550e578.mp4",
    "rendered": false
   },
   {

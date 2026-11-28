@@ -35,17 +35,17 @@ EPISODE = {
             1968,
             ('First 400-series processing modules: M402A EQ, M404A filter, M406 compressor-limiter. M124 '
              'amplifier. M624 power supply.'),
-            'Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg',
+            'Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg',
         ),
         (
             1969,
             'M412 oscillator, M413, M420 reverb return, M424S patch bay.',
-            'Github.WardBeckSystems/MODULES.UNSORTED.M424S-Patch-Bay/PHOTOS/1969 - M424S - wbsps - module - m424s patch bay 001.jpg',
+            'Github.WardBeckSystems/MODULES/UNSORTED/MODULES.UNSORTED.M424S-Patch-Bay/PHOTOS/1969 - M424S - wbsps - module - m424s patch bay 001.jpg',
         ),
         (
             1970,
             'The 600 series: M600 universal amplifier, M621 monitor amp, M648 power supply.',
-            'Github.WardBeckSystems/MODULES.AMPLIFIERS.M600-Universal-Amplifier/MANUALS/1970 - M600 - Ward Beck Systems M600.jpg',
+            'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M600-Universal-Amplifier/MANUALS/1970 - M600 - Ward Beck Systems M600.jpg',
         ),
         (
             1971,
@@ -147,7 +147,7 @@ EPISODE = {
             "The 100-series designation identified the mechanical infrastructure: the MF6 mounting frame, the precision M101 frame guides, the M107 module base, and associated chassis trays. While industrial brackets rarely grace the cover of trade periodicals, this structural chassis is what made the Ward-Beck system genuinely modular. Any printed circuit card could be deployed interchangeably into any broadcast installation.",
             [
                 ('ADVERTISEMENTS/19xx - MF6.jpg', 'MF6 mounting frame'),
-                ('Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0172.jpg', 'M124 amplifier cards, 1968'),
+                ('Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0172.jpg', 'M124 amplifier cards, 1968'),
             ],
         ),
         (
@@ -155,15 +155,15 @@ EPISODE = {
             "By 1968 and 1969, the processing modules were brought into active service: the M402A effects equalizer, the M404A high- and low-pass filter, the M406 compressor-limiter, the M412 test oscillator, and the M424S patch bay. Here were the precision instruments required by television audio engineers and film re-recording mixers, hand-assembled one discrete circuit board at a time.",
             [
                 (
-                    'Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg',
+                    'Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg',
                     'M402A effects equalizer',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - Ward Beck Systems M406B.jpg',
+                    'Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M406B-Compressor-Limiter/MANUALS/1969 - M406B - Ward Beck Systems M406B.jpg',
                     'M406B compressor-limiter data sheet',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.UNSORTED.M424S-Patch-Bay/PHOTOS/1969 - M424S - wbsps - module - m424s patch bay 001.jpg',
+                    'Github.WardBeckSystems/MODULES/UNSORTED/MODULES.UNSORTED.M424S-Patch-Bay/PHOTOS/1969 - M424S - wbsps - module - m424s patch bay 001.jpg',
                     'M424S patch bay',
                 ),
             ],
@@ -174,15 +174,15 @@ EPISODE = {
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - 600 series.jpg', "'WBS M600 Series Audio Modules' ad"),
                 (
-                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M600-Universal-Amplifier/MANUALS/1970 - M600 - Ward Beck Systems M600.jpg',
+                    'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M600-Universal-Amplifier/MANUALS/1970 - M600 - Ward Beck Systems M600.jpg',
                     'M600 universal amplifier',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M605-Audio-Distribution-Amplifier/MANUALS/1971 - M605 - wbsps - promo - m605 da - front.jpg',
+                    'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M605-Audio-Distribution-Amplifier/MANUALS/1971 - M605 - wbsps - promo - m605 da - front.jpg',
                     'M605 distribution amplifier',
                 ),
                 (
-                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M666-100-Watt-Monitor-Amplifier/MANUALS/19xx - M666 - wbsps - module - m666 100w power amp - front.jpg',
+                    'Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M666-100-Watt-Monitor-Amplifier/MANUALS/19xx - M666 - wbsps - module - m666 100w power amp - front.jpg',
                     'M666 100 W power amplifier',
                 ),
             ],
@@ -191,7 +191,7 @@ EPISODE = {
             'Power supplies',
             "No broadcast plant can function without clean, uncompromised direct current. The M624 power supply dates to 1968, followed by the heavy-duty M648 in 1970, the M628 dedicated to intercom plants, and the M625A in 1978. Power supplies appear across more archival technical drawings than virtually any other component. They remain the unsung, indispensable foundation of the entire system.",
             [
-                ('Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg', 'M648 power supplies'),
+                ('Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg', 'M648 power supplies'),
             ],
         ),
         (
@@ -334,7 +334,7 @@ CIRCUITS = [
         ],
         'pictures': [
             [
-                'Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg',
+                'Github.WardBeckSystems/MODULES/FILTERS/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg',
                 'M402A equalizer schematic, drawing 402-02-010, 1968',
             ],
             ['Modules/FILTERS/M402A/1968 - M402A - P6.jpg', 'Circuit description page from the M402A manual'],

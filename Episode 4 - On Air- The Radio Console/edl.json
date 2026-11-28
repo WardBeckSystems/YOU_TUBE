@@ -3176,8 +3176,8 @@
    "start": 193.767,
    "id": "card:The 8200 series",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
-    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-1ce250166b896b10.jpg",
+    "view": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-4bc6ac8544fb1229.jpg",
     "pic": [
      0.2955991438096682,
      0.030000000000000086,
@@ -3204,9 +3204,9 @@
    "n": 21,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "under": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/021-f214f7853b931d6d.mp4",
+   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/021-7edde7d7ba510d2c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3237,11 +3237,11 @@
    ],
    "dur": 12.0,
    "start": 204.7,
-   "id": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "id": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
-    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-1ce250166b896b10.jpg",
+    "view": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-4bc6ac8544fb1229.jpg",
     "pic": [
      0.2955991438096682,
      0.030000000000000086,
@@ -3266,11 +3266,11 @@
    "traceable": false,
    "named": [],
    "n": 22,
-   "src": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "src": "Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/022-b3200e2c03123055.mp4",
+   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/022-4525d2518019947c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3575,8 +3575,8 @@
    "start": 262.933,
    "id": "card:The 900-series cards",
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
-    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-3caeb4764cfc8a03.jpg",
+    "view": "Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-23b4c2e2e8908a72.jpg",
     "pic": [
      0.09430841591824096,
      0.03000000000000003,
@@ -3598,9 +3598,9 @@
    "n": 27,
    "src": null,
    "srcs": [],
-   "under": "Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+   "under": "Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/027-28e3cab76be9cb71.mp4",
+   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/027-bd2dca0545f05776.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3608,34 +3608,28 @@
    "beat": 12,
    "kind": "pic",
    "caption": "M924B power supply front panel",
-   "move": "dive_b",
+   "move": "sweep_up",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.0
-    ],
-    [
-     0.35,
-     0.5,
-     0.5,
-     0.043
+     0.12,
+     0.88,
+     1.15
     ],
     [
      1,
-     0.457,
-     0.552,
-     0.46
+     0.601,
+     0.399,
+     1.15
     ]
    ],
    "dur": 12.033333333333333,
    "start": 274.967,
-   "id": "Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+   "id": "Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
    "auto": false,
    "frame": {
-    "view": "Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
-    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-3caeb4764cfc8a03.jpg",
+    "view": "Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+    "thumb": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/cache/thumb-23b4c2e2e8908a72.jpg",
     "pic": [
      0.09430841591824096,
      0.03000000000000003,
@@ -3655,11 +3649,11 @@
    "traceable": false,
    "named": [],
    "n": 28,
-   "src": "Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+   "src": "Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/028-cf7b136a64d45cc8.mp4",
+   "shot": "YOU_TUBE/Episode 4 - On Air- The Radio Console/video/shots/028-f9f835add2970d7c.mp4",
    "rendered": false,
    "lift": false
   },
