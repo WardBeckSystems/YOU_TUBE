@@ -1,0 +1,152 @@
+# Changes — Episode 1 - A Sound Idea
+
+2026-11-28 11:21:06  
+18:06.0 → 18:03.0; 46 added, 46 removed, 2 changed, 2 moved, 0 chapters rewritten, V2 42 changes
+
+## Added
+- M612 · Img_3290 · 1977|10 (chapter 1, pic, at 0:18.9)
+- M612 · Img_3291 · 1977|10 (chapter 1, pic, at 0:28.4)
+- NAB photos · PRESS (chapter 4, triple, at 2:59.6)
+- M612 · Img_3292 · 1977|10 (chapter 4, pic, at 3:18.0)
+- M612 · Img_3293 · 1977|10 (chapter 4, pic, at 3:36.5)
+- Wood and ash console, 1967–1969 (chapter 5, pic, at 4:03.6)
+- 2010-06-28 - Canon XSi - cards and control surface (chapter 5, triple, at 4:12.3)
+- M124: from the drawing to the module (chapter 6, xfade, at 4:56.2)
+- M402A effects equalizer (chapter 7, pic, at 5:22.6)
+- M402A: from the drawing to the module (chapter 7, xfade, at 5:30.6)
+- M402A equalizer schematic, drawing 402-02-010, 1968 (chapter 8, pic, at 6:03.7)
+- M612 · Img_3294 · 1977|10 (chapter 8, pic, at 6:12.6)
+- M612 · Img_3296 · 1977|10 (chapter 8, pic, at 6:24.3)
+- M612 · Img_3297 · 1977|10 (chapter 8, pic, at 6:36.0)
+- M612 · Img_3298 · 1977|10 (chapter 8, pic, at 6:47.7)
+- 612-02-001 · Distribution Amplifier Schematic · drawn by P. Mahoney · Iss 18 (2) (chapter 8, pic, at 6:59.3)
+- 1967-1969 · Img_4461 · 1967|0 (chapter 8, pic, at 7:11.3)
+- M406B: from the drawing to the module (chapter 9, xfade, at 7:29.7)
+- M612 · Img_3300 · 1977|10 (chapter 9, pic, at 7:40.8)
+- 612-02-002 · Audio Distribution Amplifier Schematic · Iss 1 (chapter 9, pic, at 7:54.4)
+- 1967-1969 · Img_4462 · 1967|0 (chapter 9, pic, at 8:08.1)
+- M612 · Img_3301 · 1977|10 (chapter 9, pic, at 8:21.8)
+- M600: from the drawing to the module (chapter 10, xfade, at 9:10.5)
+- PHOTOS (chapter 10, triple, at 9:21.5)
+- M612 · Img_3302 · 1977|10 (chapter 11, pic, at 9:43.2)
+- 612-06-002 · Distribution Amplifier Component Layout · drawn by P. Mahoney · Iss (chapter 11, pic, at 9:54.0)
+- M612 · Img_3303 · 1977|10 (chapter 11, pic, at 10:04.7)
+- 1967-1969 · Img_4465 · 1967|0 (chapter 11, pic, at 10:15.5)
+- M648 power supplies (chapter 12, pic, at 10:43.0)
+- M648: from the drawing to the module (chapter 12, xfade, at 10:51.0)
+- 60-1 input transformer, drawn by R. Beck, 1967 (chapter 13, pic, at 11:25.0)
+- M612 · Img_3306 · 1977|10 (chapter 13, pic, at 11:36.4)
+- 80-1 power transformer, checked by R. Beck, 1966 (chapter 13, pic, at 11:47.7)
+- M612 · Img_3305 · 1977|10 (chapter 13, pic, at 12:00.8)
+- 1967-1969 · Img_4467 · 1967|0 (chapter 13, pic, at 12:13.9)
+- M612 · 612-02-001 · Revision Therwise Stated All · 1977|10 (chapter 13, pic, at 12:26.9)
+- NAB photos (chapter 14, triple, at 13:03.9)
+- NAB photos (chapter 14, triple, at 13:54.9)
+- M612 · 612-09-001 · For Minimum Dissipation Maximum Headroom · 1977|10 (chapter 15, pic, at 14:19.9)
+- 1967-1969 · Img_4469 · 1967|0 (chapter 15, pic, at 15:39.9)
+- M612 · Img_3308 · 1977|10 (chapter 15, pic, at 15:47.9)
+- M612 · Img_3309 · 1977|10 (chapter 15, pic, at 15:55.9)
+- 1967-1969 · Img_4471 · 1967|0 (chapter 15, pic, at 16:03.9)
+- M612 · Img_3311 · 1977|10 (chapter 15, pic, at 16:20.1)
+- 1967-1969 · Img_4472 · 1967|0 (chapter 15, pic, at 16:39.1)
+- 'On the move!' 2000 Ellesmere Road (chapter 16, pic, at 17:40.0)
+
+## Removed
+- M612 · Img_3290 · 1977|10 (chapter 1, pic)
+- M612 · Img_3291 · 1977|10 (chapter 1, pic)
+- ADVERTISEMENTS (chapter 4, triple)
+- Canadian Electronics 1972 · Ad · 1972|5 (chapter 4, pic)
+- ADVERTISEMENTS (chapter 4, triple)
+- Wood and ash console, 1967–1969 (chapter 5, pic)
+- 1967-1969 (chapter 5, triple)
+- M124: from the drawing to the module (chapter 6, xfade)
+- M402A effects equalizer (chapter 7, pic)
+- M402A: from the drawing to the module (chapter 7, xfade)
+- M402A equalizer schematic, drawing 402-02-010, 1968 (chapter 8, pic)
+- Circuit description page from the M402A manual (chapter 8, pic)
+- The M402A equalizer module (chapter 8, pic)
+- 1967-1969 · Img_4395 · 1967|0 (chapter 8, pic)
+- M612 · Img_3292 · 1977|10 (chapter 8, pic)
+- 1967-1969 · Img_4396 · 1967|0 (chapter 8, pic)
+- M612 · Img_3293 · 1977|10 (chapter 8, pic)
+- M406B compressor schematic, 1969 (chapter 9, pic)
+- M406B: from the drawing to the module (chapter 9, xfade)
+- M406B circuit description, page one (chapter 9, pic)
+- M406B circuit description, page two: the 750 kilohertz pulse-width gain control (chapter 9, pic)
+- M406B (chapter 9, triple)
+- M600: from the drawing to the module (chapter 10, xfade)
+- M666 (chapter 10, triple)
+- M600 audio amplifier schematic, drawing 600-02-010 (chapter 11, pic)
+- M600 circuit description page, 1970 (chapter 11, pic)
+- The M600 universal amplifier (chapter 11, pic)
+- 1967-1969 · Img_4397 · 1967|0 (chapter 11, pic)
+- M648 power supplies (chapter 12, pic)
+- M648: from the drawing to the module (chapter 12, xfade)
+- 60-1 input transformer, drawn by R. Beck, 1967 (chapter 13, pic)
+- 80-2 · Power Transformer Type 80-2 · Drn R Beck · Iss 1 · 1967|0 (chapter 13, pic)
+- 80-1 power transformer, checked by R. Beck, 1966 (chapter 13, pic)
+- 70-2 · Output Transformer Type 70-2 · Drn R Beck · Iss 2 · 1967|0 (chapter 13, pic)
+- 70-3 · Output Transformer Type 70-3 · Drn R Beck · Iss 5 · 1967|0 (chapter 13, pic)
+- 80-5 · Power Transformer Type 80-5 · Drn R Beck · Iss 2 · 1967|0 (chapter 13, pic)
+- NAB photos (chapter 14, triple)
+- NAB photos (chapter 14, triple)
+- M612 · Img_3297 · 1977|10 (chapter 15, pic)
+- M612 · Img_3294 · 1977|10 (chapter 15, pic)
+- 1967-1969 · Img_4398 · 1967|0 (chapter 15, pic)
+- 1967-1969 · Img_4399 · 1967|0 (chapter 15, pic)
+- M612 · Img_3296 · 1977|10 (chapter 15, pic)
+- 1967-1969 · Img_4400 · 1967|0 (chapter 15, pic)
+- 1967-1969 · Img_4401 · 1967|0 (chapter 15, pic)
+- ADVERTISEMENTS (chapter 16, triple)
+
+## Changed
+- 49. Inside the M600: dur 7.00 → 10.77
+- 92. Ward-Beck ad: "Portables are going places", M1002 and M1203: move push → settle_top; keys 2 → 3
+
+## Moved
+- The Ward-Beck booth on the show floor: 46 → 45
+- Ward-Beck ad: "Portables are going places", M1002 and M1203: 45 → 46
+
+## V2 b-roll
+- added: PHOTOS (chapter 1, at 0:00.0)
+- added: PHOTOS (chapter 2, at 0:37.8)
+- added: PHOTOS (chapter 3, at 1:16.4)
+- added: MANUALS · PHOTOS (chapter 4, at 2:15.8)
+- added: PHOTOS (chapter 4, at 2:59.6)
+- added: PHOTOS (chapter 5, at 3:54.9)
+- added: PHOTOS (chapter 6, at 4:31.3)
+- added: PHOTOS (chapter 7, at 5:13.4)
+- added: PHOTOS (chapter 8, at 5:56.7)
+- added: PHOTOS (chapter 8, at 6:47.7)
+- added: PHOTOS (chapter 9, at 7:22.7)
+- added: FORUM · PHOTOS (chapter 9, at 8:21.8)
+- added: FORUM · PHOTOS (chapter 10, at 8:35.4)
+- added: MANUALS · PHOTOS (chapter 11, at 9:32.5)
+- added: PHOTOS (chapter 12, at 10:26.3)
+- added: NAB photos (chapter 14, at 12:56.3)
+- added: MECHANICAL (chapter 15, at 14:55.9)
+- added: MANUALS (chapter 15, at 15:39.9)
+- added: SCHEMATICS (chapter 15, at 16:39.1)
+- added: wbsps - promo - brochure 002 - 460 Series (chapter 16, at 17:17.0)
+- removed: 1967-1969
+- removed: 1967-1969
+- removed: M612
+- removed: M612
+- removed: M648
+- removed: Photos
+- removed: M124
+- removed: M413
+- removed: M648
+- removed: M648
+- removed: M404A
+- removed: M610
+- removed: M413
+- removed: M128
+- removed: M621
+- removed: M606 · M610 · M612
+- removed: NAB photos
+- removed: M124
+- removed: ADVERTISEMENTS
+- changed: wbsps - promo - brochure 001: beat 15 → 13; start 849.03 → 673.63; dur 49.63 → 64.23
+- changed: wbsps - promo - brochure 001: beat 15 → 13; start 894.67 → 733.87; dur 48.00 → 46.47
+- changed: sources: start 999.10 → 849.03; dur 41.93 → 50.83

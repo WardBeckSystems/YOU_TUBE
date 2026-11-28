@@ -1,0 +1,43 @@
+{
+ "duration": [
+  371.833,
+  371.833
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+    "beat": 12,
+    "start": 270.3,
+    "label": "MANUALS · PHOTOS · SCHEMATICS"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
+    "beat": 15,
+    "start": 347.7,
+    "label": "MANUALS · SCHEMATICS"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - wbsps - promo - m406b comp - front.jpg | Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 004.jpg | Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
+    "beat": 12,
+    "label": "MANUALS · PHOTOS · SCHEMATICS"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M406B/SCHEMATICS/WBS M406b Schematic and layout.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - IGRO RECX SYSIES LTU MTE DEC.png | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P1.jpg | Modules/DYNAMICS/M406B/MANUALS/1969 - M406B - P10.jpg",
+    "beat": 15,
+    "label": "MANUALS · SCHEMATICS"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "6:11.8 → 6:11.8; 0 added, 0 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 4 changes",
+ "at": "2026-11-28 11:32:46",
+ "stamp": "20261128-113246"
+}

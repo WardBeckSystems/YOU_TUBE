@@ -1,0 +1,177 @@
+{
+ "duration": [
+  320.6,
+  373.6
+ ],
+ "added": [
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - console bay and AMS8 banner - IMG_5542.jpg",
+   "n": 9,
+   "beat": 3,
+   "kind": "pic",
+   "label": "The Ward-Beck shop: the AMS8 banner over the console bay",
+   "start": 79.033
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - flat files under the AMS8 banner - IMG_5564.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "pic",
+   "label": "The drawing files under the AMS8 banner",
+   "start": 87.033
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - demo room - IMG_5755.jpg",
+   "n": 28,
+   "beat": 11,
+   "kind": "pic",
+   "label": "The Ward-Beck demo room",
+   "start": 288.6
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - demo room 2 - IMG_5757.jpg",
+   "n": 29,
+   "beat": 11,
+   "kind": "pic",
+   "label": "The demo room: racks, monitors and a turntable",
+   "start": 296.6
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - assembly benches - IMG_5595.jpg",
+   "n": 32,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The assembly benches",
+   "start": 319.6
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - assembly benches 2 - IMG_5615.jpg",
+   "n": 33,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The assembly benches",
+   "start": 327.6
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Ward-Beck shop/20xx - PHOTO - Ward-Beck shop - visitors on the shop floor - IMG_5761.jpg",
+   "n": 34,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Visitors on the shop floor",
+   "start": 335.6
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/20xx - PHOTO - Console wrapped in a moving blanket - IMG_1900.jpg",
+   "n": 35,
+   "beat": 12,
+   "kind": "pic",
+   "label": "A Ward-Beck console, wrapped for the move",
+   "start": 343.6
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg",
+   "n": 36,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The archive, on a Ward-Beck box · 2022|55",
+   "start": 351.6
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "id": "card:The first network products",
+   "n": 7,
+   "label": "The first network products",
+   "fields": {
+    "dur": [
+     11.07,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "n": 8,
+   "label": "32ME-N information sheet",
+   "fields": {
+    "dur": [
+     11.07,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Ten years early",
+   "n": 26,
+   "label": "Ten years early",
+   "fields": {
+    "dur": [
+     12.0,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "card:Legacy: built like tanks",
+   "n": 30,
+   "label": "Legacy: built like tanks",
+   "fields": {
+    "dur": [
+     10.9,
+     7.0
+    ]
+   }
+  },
+  {
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg+",
+   "n": 31,
+   "label": "preMO-A1 · Running on the bench, September 2021 · 2021|54",
+   "fields": {
+    "dur": [
+     10.93,
+     8.0
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "id": "broll:Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg | Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg",
+    "label": "RTO-144",
+    "fields": {
+     "dur": [
+      26.133,
+      35.0
+     ]
+    }
+   },
+   {
+    "id": "broll:Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg | Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+    "label": "940449 - WBZ Boston Radio Control Turrets Project No · D6207A",
+    "fields": {
+     "start": [
+      86.167,
+      95.033
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "5:20.6 → 6:13.6; 9 added, 0 removed, 5 changed, 0 moved, 0 chapters rewritten, V2 2 changes",
+ "at": "2026-11-28 11:33:02",
+ "stamp": "20261128-113302"
+}

@@ -34,14 +34,14 @@
 **VO:** Think about this: an open standard. Any manufacturer could design a card for the openGear frame. No licensing fees. No artificial walls. It revolutionized television terminal equipment overnight.
 
 - Slide 8: [D6201B information sheet: "housed in the openGear OG3-FR-C series frames"](media/008%20-%20D6201B%20information%20sheet-%20-housed%20in%20the%20openGear%20OG3-FR-C%20series%20fram.jpg)
-- Slide 26: **B-roll (V2, behind the pictures)**, AV6201A · D6203A · D6204A · M6204A: [2015 - D6203A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/D6203A/2015%20-%20D6203A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [2015 - D6204A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/D6204A/2015%20-%20D6204A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [2015 - AV6201A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/AV6201A/2015%20-%20AV6201A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [2015 - M6204A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/M6204A/2015%20-%20M6204A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg)
+- Slide 26: **B-roll (V2, behind the pictures)**, AV6201A · D6203A · D6204A · M6204A: [2015 - AV6201A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/AV6201A/2015%20-%20AV6201A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [2015 - D6203A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/D6203A/2015%20-%20D6203A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [2015 - D6204A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/D6204A/2015%20-%20D6204A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [2015 - M6204A - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/M6204A/2015%20-%20M6204A%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg)
 
 ### 5.5.4 Distribution, the old business on a new card
 
 **VO:** Ward-Beck immediately populated the frame with next-generation distribution cards: analog audio, AES/EBU digital, and HD-SDI. Decades of signal distribution pedigree, engineered onto sleek 2RU plug-in blades.
 
 - Slide 10: [AA6201A analog audio DA, issue 5](media/010%20-%20AA6201A%20analog%20audio%20DA%2C%20issue%205.jpg)
-- Slide 27: **B-roll (V2, behind the pictures)**, M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME: [2015 - M6205A-3G - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/M6205A-3G/2015%20-%20M6205A-3G%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [19xx - DOC - Ward Beck Systems MF6 b.jpg](../../DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx%20-%20DOC%20-%20Ward%20Beck%20Systems%20MF6%20b.jpg)
+- Slide 27: **B-roll (V2, behind the pictures)**, M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME: [2015 - M6205A-3G - Information Sheet (openGear Series).jpg](../../Products/OPENGEAR/M6205A-3G/2015%20-%20M6205A-3G%20-%20Information%20Sheet%20%28openGear%20Series%29.jpg) · [19xx - DOC - Ward Beck Systems MF6 b.jpg](../../Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx%20-%20DOC%20-%20Ward%20Beck%20Systems%20MF6%20b.jpg)
 
 ### 5.5.5 Analog and digital, both ways
 

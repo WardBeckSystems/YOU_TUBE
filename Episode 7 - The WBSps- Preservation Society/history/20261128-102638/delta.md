@@ -1,0 +1,151 @@
+# Changes — Episode 7 - The WBSps- Preservation Society
+
+2026-11-28 10:26:38  
+14:11.4 → 13:49.4; 40 added, 40 removed, 21 changed, 2 moved, 0 chapters rewritten, V2 34 changes
+
+## Added
+- Every module pulled and packed: the crew and the snakes, May 2003|36 (chapter 1, pic, at 0:08.7)
+- Off the truck, still in its poly, May 14, 2003|36 (chapter 1, pic, at 0:27.7)
+- In the room it was going to, with the inches to spare, 2003|36 (chapter 1, pic, at 0:46.8)
+- Tony on the frame, the day it moved in, May 14, 2003|36 (chapter 2, pic, at 1:12.8)
+- Tony's console and rack, from his members page (chapter 2, pic, at 1:20.8)
+- Set up and wired, May 19, 2003|36 (chapter 2, pic, at 1:33.5)
+- ADVERTISEMENTS (chapter 3, triple, at 2:08.6)
+- ADVERTISEMENTS (chapter 3, triple, at 2:19.6)
+- POD22A: from the drawing to the module (chapter 3, xfade, at 2:30.6)
+- M466 compressor-limiter manual: fifty pages, scanned August 2003|36 (chapter 3, pic, at 2:43.8)
+- M470E functional diagram, engineer ELJ, 1984|17 (chapter 4, pic, at 3:04.4)
+- M468N assign module schematic, drawn by ELJ, 1976|9 (chapter 4, pic, at 3:14.9)
+- Wayne Barron's console, from his members page (chapter 5, pic, at 3:46.1)
+- reBECKa: Lenny Milne's L2042, from his members page (chapter 5, pic, at 3:56.2)
+- Ian · Mark (chapter 5, triple, at 4:06.3)
+- Dave Thomas's console, before it was taken apart, from his members page (chapter 6, pic, at 4:28.5)
+- Racked pair of M460 modules, from Dave's members page (chapter 6, pic, at 4:39.6)
+- Racked modules, from the old site's rack-mounting page (chapter 7, pic, at 5:03.0)
+- L3242, from the old site's consoles page (chapter 7, pic, at 5:15.2)
+- Posted to the forum: a Ward-Beck desk and the people around it (chapter 8, pic, at 5:36.6)
+- ADVERTISEMENTS (chapter 8, triple, at 5:45.8)
+- 'Made to Measure!': from the site's history pictures (chapter 9, pic, at 6:32.8)
+- Binder spine: CTV 48 x 48 MicroCOM II, project 910251, photographed 2013|46 (chapter 10, pic, at 6:45.2)
+- Photos (chapter 10, triple, at 7:02.7)
+- Photos (chapter 10, triple, at 7:20.1)
+- Photos (chapter 11, triple, at 7:52.8)
+- Antoinette - WBSps project (chapter 12, triple, at 8:24.0)
+- Photos (chapter 13, triple, at 8:53.6)
+- Extended range VU schematic, drawn by GEB, 1973|6: one of the traced drawings (chapter 16, pic, at 10:32.7)
+- A 2021|54 scan, read and filed (chapter 16, pic, at 10:48.1)
+- WBSps.ca, volume 2026|59 (chapter 17, pic, at 11:14.8)
+- Archive search (chapter 17, pic, at 11:25.9)
+- 60-1 input transformer, drawn by R. Beck, 1967|0 (chapter 18, pic, at 11:45.5)
+- 8-109A output amplifier: drawn by GEB, engineer MRW, 1978|11 (chapter 18, pic, at 11:53.8)
+- 'Communications in the digital world' (chapter 19, pic, at 12:33.2)
+- A Ward-Beck console under the WBS banner (chapter 19, pic, at 12:44.1)
+- Still working: WILMA's monitor section (chapter 19, pic, at 12:55.0)
+- M1204B · 20170522_121429_013 (chapter 19, pic, at 13:05.9)
+- 20170522_121429_001 (chapter 19, pic, at 13:16.8)
+- 20170522_121429_002 (chapter 19, pic, at 13:27.6)
+
+## Removed
+- Every module pulled and packed: the crew and the snakes, May 2003|36 (chapter 1, pic)
+- Off the truck, still in its poly, May 14, 2003|36 (chapter 1, pic)
+- In the room it was going to, with the inches to spare, 2003|36 (chapter 1, pic)
+- Tony on the frame, the day it moved in, May 14, 2003|36 (chapter 2, pic)
+- Tony's console and rack, from his members page (chapter 2, pic)
+- Set up and wired, May 19, 2003|36 (chapter 2, pic)
+- ADVERTISEMENTS (chapter 3, triple)
+- M466 compressor-limiter manual: fifty pages, scanned August 2003|36 (chapter 3, pic)
+- M466: from the drawing to the module (chapter 3, xfade)
+- M466 (chapter 3, triple)
+- M470E functional diagram, engineer ELJ, 1984|17 (chapter 4, pic)
+- M468: from the drawing to the module (chapter 4, xfade)
+- M468N assign module schematic, drawn by ELJ, 1976|9 (chapter 4, pic)
+- Wayne Barron's console, from his members page (chapter 5, pic)
+- 1980-1989 (chapter 5, triple)
+- Ian · Mark (chapter 5, triple)
+- Dave Thomas's console, before it was taken apart, from his members page (chapter 6, pic)
+- Racked pair of M460 modules, from Dave's members page (chapter 6, pic)
+- Racked modules, from the old site's rack-mounting page (chapter 7, pic)
+- L3242, from the old site's consoles page (chapter 7, pic)
+- Posted to the forum: a Ward-Beck desk and the people around it (chapter 8, pic)
+- ADVERTISEMENTS (chapter 8, triple)
+- 'Made to Measure!': from the site's history pictures (chapter 9, pic)
+- Binder spine: CTV 48 x 48 MicroCOM II, project 910251, photographed 2013|46 (chapter 10, pic)
+- Photos (chapter 10, triple)
+- Photos (chapter 10, triple)
+- Photos (chapter 11, triple)
+- Antoinette - WBSps project (chapter 12, triple)
+- A console's restoration, line by line (chapter 13, pic)
+- Extended range VU schematic, drawn by GEB, 1973|6: one of the traced drawings (chapter 16, pic)
+- A 2021|54 scan, read and filed (chapter 16, pic)
+- WBSps.ca, volume 2026|59 (chapter 17, pic)
+- Archive search (chapter 17, pic)
+- 60-1 input transformer, drawn by R. Beck, 1967|0 (chapter 18, pic)
+- 8-109A output amplifier: drawn by GEB, engineer MRW, 1978|11 (chapter 18, pic)
+- 'Communications in the digital world' (chapter 19, pic)
+- A Ward-Beck console under the WBS banner (chapter 19, pic)
+- Still working: WILMA's monitor section (chapter 19, pic)
+- ad · 600 series (chapter 19, pic)
+- Wilma · Aux and main summing (chapter 19, pic)
+
+## Changed
+- 9. August 2003: the box from Toronto: dur 22.33 → 10.73
+- 14. The engineer who kept the files: dur 10.70 → 10.53
+- 17. 71050 · 20170522_122029_021 · 1971|4: beat 19 → 4; dur 10.80 → 10.53
+- 18. The members: dur 9.97 → 10.10
+- 22. Dr. Beck: dur 11.43 → 11.17
+- 25. Racked, parted out, rescued: dur 12.93 → 12.20
+- 28. The forum: dur 9.53 → 9.23
+- 32. Permission, 2009: dur 12.27 → 12.47
+- 33. 'We've moved': Ward-Beck's change-of-address card: dur 12.23 → 12.47
+- 38. Back at Ward-Beck: dur 15.00 → 15.17
+- 40. WBSps projects: Antoinette and WSVN: dur 8.27 → 8.13
+- 43. Keeping them working: dur 17.13 → 16.97
+- 45. Scanning days: dur 12.00 → 12.73
+- 46. Old NAB photo, captured 2017|50: dur 12.03 → 12.73
+- 48. RTO-144 issue 1: card edge, QTP-A and QTP-B: dur 16.60 → 16.23
+- 49. Dual M460A in an RTO rack, 2020|53: dur 18.13 → 17.93
+- 53. A tour of the new site: dur 11.53 → 11.17
+- 56. The people on the drawings: dur 8.23 → 8.37
+- 59. TTC dispatch jackfield, drawn and engineered by Wai Keung Wong (WKW), 1995|28: dur 19.93 → 20.17
+- 60. Close: do you have one?: dur 10.83 → 10.90
+- 67. Anthony Peter Kuzub: dur 10.83 → 10.90
+
+## Moved
+- 71050 · 20170522_122029_021 · 1971|4: 26 → 5
+- The members: 5 → 6
+
+## V2 b-roll
+- added: NAB photos (chapter 1, at 0:00.0)
+- added: wbs 001 (chapter 2, at 1:05.8)
+- added: ADVERTISEMENTS (chapter 3, at 1:57.9)
+- added: SCHEMATICS (chapter 4, at 2:53.9)
+- added: L1202A (chapter 5, at 3:36.0)
+- added: Dave (chapter 6, at 4:17.3)
+- added: Forum (chapter 7, at 4:50.8)
+- added: ADVERTISEMENTS · History (chapter 8, at 5:27.4)
+- added: WBS BINDER SPINE PICTURES (chapter 9, at 6:07.8)
+- added: Antoinette - WBSps project (chapter 10, at 6:45.2)
+- added: Drawings (chapter 12, at 8:07.9)
+- added: 2021 Information sheets (chapter 14, at 9:10.6)
+- added: Drawings (chapter 15, at 9:36.1)
+- added: Drawings (chapter 16, at 10:17.2)
+- added: Photos · Wilma RAW (chapter 17, at 11:03.6)
+- removed: NAB photos
+- removed: NAB photos
+- removed: M466 · NAB photos · POD22A
+- removed: Dave · Photos
+- removed: wbs 001
+- removed: M466
+- removed: M466
+- removed: ADVERTISEMENTS
+- removed: M470
+- removed: M470
+- removed: Antoinette - WBSps project
+- removed: Drawings
+- removed: 2021 Information sheets
+- removed: M468
+- removed: Drawings
+- removed: M468
+- removed: Drawings
+- removed: M468
+- removed: M468

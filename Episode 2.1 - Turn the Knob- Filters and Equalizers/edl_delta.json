@@ -1,51 +1,83 @@
 {
  "duration": [
-  742.167,
-  1261.3
+  1261.3,
+  1248.333
  ],
  "added": [
   {
-   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
-   "n": 3,
-   "beat": 1,
-   "kind": "triple",
-   "label": "NAB photos",
-   "start": 14.0
-  },
-  {
-   "id": "Modules/FILTERS/M404A/1968 - M404A - wbsps - module - m404a - HP LP filter.jpg",
-   "n": 6,
+   "id": "Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 008.jpg",
+   "n": 4,
    "beat": 1,
    "kind": "pic",
-   "label": "M404A · module · m404a · HP LP filter · 1968|1",
-   "start": 49.0
+   "label": "M464 · module · m464 hp lp filters 008 · 1976|9",
+   "start": 25.0
   },
   {
-   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+   "id": "Modules/FILTERS/M462/PHOTOS/FORUM/2011 - forum 652 - IMG_3027.jpg",
    "n": 7,
    "beat": 1,
-   "kind": "triple",
-   "label": "NAB photos",
-   "start": 57.0
+   "kind": "pic",
+   "label": "forum 652 · Img_3027 · 2011|44",
+   "start": 58.1
   },
   {
-   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0225.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0226.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0227.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0231.jpg",
+   "id": "xfade:Modules/FILTERS/M404/SCHEMATICS/1968 - M404 - 129-06-001 - BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0223.jpg",
+   "n": 9,
+   "beat": 2,
+   "kind": "xfade",
+   "label": "M404: from the drawing to the module",
+   "start": 80.767
+  },
+  {
+   "id": "triple:Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0224.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0225.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0226.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0227.jpg",
+   "n": 10,
+   "beat": 2,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 91.767
+  },
+  {
+   "id": "triple:Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0231.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0232.jpg",
+   "n": 11,
+   "beat": 2,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 102.767
+  },
+  {
+   "id": "Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 009.jpg",
+   "n": 12,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M464 · module · m464 hp lp filters 009 · 1976|9",
+   "start": 113.767
+  },
+  {
+   "id": "Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 010.jpg",
    "n": 13,
    "beat": 2,
-   "kind": "triple",
-   "label": "M404",
-   "start": 119.767
+   "kind": "pic",
+   "label": "M464 · module · m464 hp lp filters 010 · 1976|9",
+   "start": 121.767
   },
   {
-   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0232.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0233.jpg",
+   "id": "Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 011.jpg",
    "n": 14,
    "beat": 2,
-   "kind": "triple",
-   "label": "M404",
-   "start": 130.767
+   "kind": "pic",
+   "label": "M464 · module · m464 hp lp filters 011 · 1976|9",
+   "start": 139.7
   },
   {
-   "id": "xfade:Modules/FILTERS/M402/1971 - 402-02-013 - M402B EQUALIZER MODULE SCHEMATIC - DRN PHIL - ISS 7.jpg | Modules/FILTERS/M402/1968 - M402 - wbs-m402b2.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P1.jpg",
+   "n": 16,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M402 manual, CFTO-TV file copy, 1968|1",
+   "start": 167.0
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402/SCHEMATICS/1968 - M402 - 144-06-001 - EATERTAL COMPONENT LAYOUT.jpg | Modules/FILTERS/M402/PHOTOS/FORUM/2007 - forum 63 - IMG_1521.jpg",
    "n": 17,
    "beat": 3,
    "kind": "xfade",
@@ -53,31 +85,71 @@
    "start": 175.0
   },
   {
-   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 006.jpg",
-   "n": 23,
-   "beat": 4,
-   "kind": "triple",
-   "label": "M462",
-   "start": 277.1
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
+   "n": 18,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M402A effects equalizer data sheet",
+   "start": 186.0
   },
   {
-   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 007.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 008.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 009.jpg",
+   "id": "Modules/FILTERS/M402A/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "n": 19,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M402A · m402a eq · 005 · 1968|1",
+   "start": 194.0
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/MANUALS/1968 - M402 - P7.jpg",
+   "n": 21,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M402 manual: functions of controls",
+   "start": 253.3
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
+   "n": 22,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1",
+   "start": 265.1
+  },
+  {
+   "id": "Modules/FILTERS/M402/MANUALS/1968 - M402 - P2.jpg",
+   "n": 23,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M402 · P2 · 1968|1",
+   "start": 276.933
+  },
+  {
+   "id": "Modules/FILTERS/M402/MANUALS/1968 - M402 - P3.jpg",
    "n": 24,
    "beat": 4,
-   "kind": "triple",
-   "label": "M462",
+   "kind": "pic",
+   "label": "M402 · P3 · 1968|1",
    "start": 288.733
   },
   {
-   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 003.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 004.jpg",
+   "id": "Modules/FILTERS/M402/MANUALS/1968 - M402 - P4.jpg",
    "n": 25,
    "beat": 4,
-   "kind": "triple",
-   "label": "M464",
+   "kind": "pic",
+   "label": "M402 · P4 · 1968|1",
    "start": 300.533
   },
   {
-   "id": "xfade:Modules/FILTERS/M404A/1968 - M404A - 404-02-010 - HI-LO EQUALIZER SCHEMATIC.png | Modules/FILTERS/M404A/Archived - wbsps - promo - m404a hplp filter - back.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/MANUALS/1968 - M404 - P2.jpg",
+   "n": 27,
+   "beat": 5,
+   "kind": "pic",
+   "label": "M404 hi-lo pass equalizer, general description",
+   "start": 319.333
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M404A/SCHEMATICS/1968 - M404A - 404-02-010 - HI-LO EQUALIZER SCHEMATIC.png | Modules/FILTERS/M404A/MANUALS/Archived - wbsps - promo - m404a hplp filter - back.jpg",
    "n": 28,
    "beat": 5,
    "kind": "xfade",
@@ -85,31 +157,31 @@
    "start": 327.333
   },
   {
-   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0235.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0238.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0240.jpg",
+   "id": "triple:Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0233.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0235.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0238.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0240.jpg",
    "n": 29,
    "beat": 5,
    "kind": "triple",
-   "label": "M404",
+   "label": "PHOTOS",
    "start": 338.333
   },
   {
-   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0241.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0243.jpg",
+   "id": "triple:Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0241.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0243.jpg | Modules/FILTERS/M404/PHOTOS/1968 - M404 - IMG_0244.jpg",
    "n": 30,
    "beat": 5,
    "kind": "triple",
-   "label": "M404",
+   "label": "PHOTOS",
    "start": 349.333
   },
   {
-   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg",
-   "n": 34,
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/SCHEMATICS/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+   "n": 33,
    "beat": 6,
-   "kind": "triple",
-   "label": "NAB photos",
-   "start": 415.667
+   "kind": "pic",
+   "label": "M402 and M404 system wiring, 1968|1",
+   "start": 402.933
   },
   {
-   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_009 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - R console.jpg",
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_009 copy.jpg",
    "n": 35,
    "beat": 6,
    "kind": "triple",
@@ -117,747 +189,778 @@
    "start": 428.4
   },
   {
-   "id": "xfade:Modules/FILTERS/M402A/1968 - M402A - 144-06-002 - MIN BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PINOUTS/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
+   "n": 37,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M402A and M404A plug connections, drawn by DJG, 1970|3",
+   "start": 452.267
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402B/SCHEMATICS/1971 - 1-139-02-001 - EQUALIZER MODULE PCB SCHEMATIC - DRN PHL - ISS 4.jpg | Modules/FILTERS/M402B/PHOTOS/1970 - M402B - wbsps - module - M402b equalizer 003.jpg",
    "n": 38,
    "beat": 7,
    "kind": "xfade",
-   "label": "M402A: from the drawing to the module",
+   "label": "M402B: from the drawing to the module",
    "start": 460.267
   },
   {
-   "id": "triple:Modules/FILTERS/M402B/1970 - M402B - wbsps - module - M402b equalizer 003.jpg | Modules/FILTERS/M402B/1970 - M402B - wbsps - module - m402b equalizer 002.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/MANUALS/1968 - M402A - Ward Beck Systems M402A 1.jpg",
+   "n": 39,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M402B effects equalizer brochure",
+   "start": 471.267
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402-Equalizer/PHOTOS/1968 - M402 - wbs-m402b1.jpg",
+   "n": 40,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M402B: HF, PRES and LF",
+   "start": 479.267
+  },
+  {
+   "id": "triple:Modules/FILTERS/M402B/PHOTOS/1970 - M402B - wbsps - module - m402b equalizer 002.jpg | Modules/FILTERS/M402B/PHOTOS/FORUM/2010 - forum 319 - IMG_8190.jpg",
    "n": 41,
    "beat": 7,
    "kind": "triple",
-   "label": "M402B",
+   "label": "FORUM · PHOTOS",
    "start": 487.267
   },
   {
-   "id": "xfade:Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM - ISS 5.jpg | Modules/FILTERS/M462/1974 - M462 - 002.jpg",
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - R console.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - WBS sign.jpg",
+   "n": 43,
+   "beat": 8,
+   "kind": "triple",
+   "label": "NAB photos",
+   "start": 547.533
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402B-Effects-Equalizer/PHOTOS/1970 - M402B - file.jpg",
+   "n": 44,
+   "beat": 8,
+   "kind": "pic",
+   "label": "A row of M402B equalizers",
+   "start": 570.767
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402A/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg | Modules/FILTERS/M402A/MANUALS/19xx - M402A - M402A.jpg",
+   "n": 45,
+   "beat": 8,
+   "kind": "xfade",
+   "label": "M402A: from the drawing to the module",
+   "start": 578.767
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/PHOTOS/1974 - M462 - 001.jpg",
+   "n": 47,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M462 equalizer",
+   "start": 602.033
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462/SCHEMATICS/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM - ISS 5.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 002.jpg",
    "n": 48,
    "beat": 9,
    "kind": "xfade",
    "label": "M462: from the drawing to the module",
-   "start": 607.033
+   "start": 610.033
   },
   {
-   "id": "xfade:Modules/FILTERS/M462A/19xx - M462A - DOC - 462-04-006 - EQUALIZER MODULE FRONT PANEL ISSU.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 005.jpg",
+   "id": "triple:Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 004.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 006.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 007.jpg",
+   "n": 49,
+   "beat": 9,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 621.033
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 008.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 009.jpg",
+   "n": 50,
+   "beat": 9,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 632.033
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462A-Equalizer-Module/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+   "n": 52,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M462A three-band equalizer",
+   "start": 665.267
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462A/MECHANICAL/19xx - M462A - DOC - 462-04-006 - EQUALIZER MODULE FRONT PANEL ISSU.jpg | Modules/FILTERS/M462A/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 005.jpg",
    "n": 53,
    "beat": 10,
    "kind": "xfade",
    "label": "M462A: from the drawing to the module",
-   "start": 670.267
+   "start": 673.267
   },
   {
-   "id": "triple:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 006.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 007.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+   "n": 54,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M462B four-band equalizer",
+   "start": 684.267
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462A/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 006.jpg | Modules/FILTERS/M462A/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 007.jpg",
    "n": 55,
    "beat": 10,
    "kind": "triple",
-   "label": "M462A",
-   "start": 689.267
+   "label": "PHOTOS",
+   "start": 692.267
   },
   {
-   "id": "triple:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 009.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 010.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 011.jpg",
+   "id": "triple:Modules/FILTERS/M462A/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 009.jpg | Modules/FILTERS/M462A/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 010.jpg | Modules/FILTERS/M462A/PHOTOS/1974 - M462A - wbsps - module - m462a equalizer 011.jpg",
    "n": 56,
    "beat": 10,
    "kind": "triple",
-   "label": "M462A",
-   "start": 700.267
+   "label": "PHOTOS",
+   "start": 703.267
   },
   {
-   "id": "xfade:Modules/FILTERS/M464/19xx - M464 - DOC - 464-04-003 - PASS-LO PASS FILTER FRONT PANEL.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 006.jpg",
+   "id": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
+   "n": 58,
+   "beat": 11,
+   "kind": "pic",
+   "label": "4-126 equalizer filter, drawn by DM, 1974|7",
+   "start": 750.767
+  },
+  {
+   "id": "xfade:Modules/SUMMING/M463/SCHEMATICS/1974 - 4-141-02-001 - 4-141 SUMMING AMPLIFIER SCHEMATIC - DRN DM - ISS 7.jpg | Modules/SUMMING/M463/PHOTOS/FORUM/2011 - forum 730 - M463R routing module.jpg",
    "n": 59,
    "beat": 11,
    "kind": "xfade",
-   "label": "M464: from the drawing to the module",
-   "start": 797.433
+   "label": "M463: from the drawing to the module",
+   "start": 762.3
   },
   {
-   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 007.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 008.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 009.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 010.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - WBS sales b.jpg",
    "n": 60,
    "beat": 11,
-   "kind": "triple",
-   "label": "M464",
-   "start": 808.433
+   "kind": "pic",
+   "label": "Manual for the M462/A/B, M464, M466 and M467 modules",
+   "start": 798.2
   },
   {
-   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 011.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 012.jpg",
-   "n": 65,
+   "id": "xfade:Modules/FILTERS/M464/MECHANICAL/19xx - M464 - DOC - 464-04-003 - PASS-LO PASS FILTER FRONT PANEL.jpg | Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 003.jpg",
+   "n": 62,
+   "beat": 12,
+   "kind": "xfade",
+   "label": "M464: from the drawing to the module",
+   "start": 813.467
+  },
+  {
+   "id": "triple:Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 004.jpg | Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 005.jpg | Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 006.jpg",
+   "n": 63,
    "beat": 12,
    "kind": "triple",
-   "label": "M464",
-   "start": 854.433
+   "label": "PHOTOS",
+   "start": 824.467
   },
   {
-   "id": "xfade:Modules/FILTERS/M472/1977 - 472-02-001 - EQUALIZER MODULE SCHEMATIC - DRN MRW - ISS 1.png | Modules/FILTERS/M472/1977 - M472 - file.jpg",
+   "id": "Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 012.jpg",
+   "n": 64,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M464 · module · m464 hp lp filters 012 · 1976|9",
+   "start": 835.467
+  },
+  {
+   "id": "Modules/FILTERS/M404A/PHOTOS/1968 - M404A - wbsps - module - m404a - HP LP filter.jpg",
+   "n": 65,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M404A · module · m404a · HP LP filter · 1968|1",
+   "start": 843.467
+  },
+  {
+   "id": "Modules/FILTERS/M462/SCHEMATICS/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM.jpg",
+   "n": 66,
+   "beat": 12,
+   "kind": "pic",
+   "label": "462-02-003 · M462B Equalizer Schematic · drawn by DM · 1974|7",
+   "start": 858.267
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+   "n": 68,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M464 high-pass low-pass filter",
+   "start": 891.2
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
+   "n": 69,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M464 functional diagram, drawn by DNM, 1977|10",
+   "start": 899.2
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
+   "n": 70,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M464: eleven corners each side",
+   "start": 907.2
+  },
+  {
+   "id": "Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 007.jpg",
+   "n": 71,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M464 · module · m464 hp lp filters 007 · 1976|9",
+   "start": 915.2
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/SCHEMATICS/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
+   "n": 73,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M472 functional diagram, DRN MRW, ENG RKB, 1977|10",
+   "start": 963.867
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M472/SCHEMATICS/1977 - 472-02-001 - EQUALIZER MODULE SCHEMATIC - DRN MRW - ISS 6.jpg | Modules/FILTERS/M472/PHOTOS/FORUM/2009 - forum 241 - IMG_1527.JPG",
    "n": 74,
    "beat": 14,
    "kind": "xfade",
    "label": "M472: from the drawing to the module",
-   "start": 988.833
+   "start": 971.867
   },
   {
-   "id": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 452-02-001 - SWTI COMPONENT NOIE FOR SCHEMATIC SEE.jpg",
-   "n": 81,
-   "beat": 15,
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M472-Equalizer-Module/MECHANICAL/1977 - M472 - Front Panel.jpg",
+   "n": 75,
+   "beat": 14,
    "kind": "pic",
-   "label": "76045 · 452-02-001 · Swti Component Noie For Schematic See · 1976|9",
-   "start": 1095.833
+   "label": "M472 front panel",
+   "start": 982.867
   },
   {
-   "id": "xfade:Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg",
+   "id": "triple:Modules/FILTERS/M472/PHOTOS/1977 - M472 - file.jpg | Modules/FILTERS/M472/PHOTOS/FORUM/2007 - forum 33 - harreson Beck (5).JPG",
+   "n": 76,
+   "beat": 14,
+   "kind": "triple",
+   "label": "FORUM · PHOTOS",
+   "start": 990.867
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/19xx - M464 - DOC - 023.jpg",
+   "n": 83,
+   "beat": 16,
+   "kind": "pic",
+   "label": "ST2442/ST3642 brochure: 'four band parametric unit', 1984|17",
+   "start": 1146.633
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462B/SCHEMATICS/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 005.jpg",
    "n": 84,
    "beat": 16,
    "kind": "xfade",
    "label": "M462B: from the drawing to the module",
-   "start": 1167.6
+   "start": 1154.633
   },
   {
-   "id": "triple:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 007.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 008.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 009.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 010.jpg",
+   "id": "triple:Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 007.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 008.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 009.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 010.jpg",
    "n": 85,
    "beat": 16,
    "kind": "triple",
-   "label": "M462B",
-   "start": 1178.6
+   "label": "PHOTOS",
+   "start": 1165.633
   },
   {
-   "id": "triple:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-2.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-3.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-4.jpg",
+   "id": "xfade:Modules/FILTERS/M522/MECHANICAL/19xx - M522 - DOC - 522-04-001 - FRONT PANEL LAYOU.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-1.jpg",
+   "n": 87,
+   "beat": 17,
+   "kind": "xfade",
+   "label": "M522: from the drawing to the module",
+   "start": 1186.033
+  },
+  {
+   "id": "triple:Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-2.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-3.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-4.jpg",
    "n": 88,
    "beat": 17,
    "kind": "triple",
-   "label": "M522",
-   "start": 1210.0
+   "label": "PHOTOS",
+   "start": 1197.033
   },
   {
-   "id": "triple:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-5.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-6.jpg",
+   "id": "triple:Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-5.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-6.jpg",
    "n": 89,
    "beat": 17,
    "kind": "triple",
-   "label": "M522",
-   "start": 1221.0
+   "label": "PHOTOS",
+   "start": 1208.033
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - convert M522.jpg",
+   "n": 90,
+   "beat": 17,
+   "kind": "pic",
+   "label": "'Converting an M462A Equalizer to an M522'",
+   "start": 1219.033
   }
  ],
  "removed": [
   {
-   "id": "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
-   "n": 5,
+   "id": "Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM.jpg",
+   "n": 4,
    "beat": 1,
    "kind": "pic",
-   "label": "M402A · m402a eq · 005 · 1968|1"
+   "label": "M462 · 462-02-003 · M462B Equalizer Schematic · drawn by DM · 1974|7"
   },
   {
-   "id": "Modules/FILTERS/M404A/1968 - M404A - 404-02-010 - HI-LO EQUALIZER SCHEMATIC.png",
+   "id": "Modules/FILTERS/M404A/1968 - M404A - wbsps - module - m404a - HP LP filter.jpg",
    "n": 6,
    "beat": 1,
    "kind": "pic",
-   "label": "M404A · 404-02-010 · Hi-Lo Equalizer Schematic · 1968|1"
+   "label": "M404A · module · m404a · HP LP filter · 1968|1"
   },
   {
-   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0224.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0225.jpg",
+   "id": "Modules/FILTERS/M404/1968 - M404 - 404-02-001.jpg",
+   "n": 9,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M404 schematic, drawing 404-02-001, 1968|1"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M404/1968 - M404 - 129-06-001 - BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0223.jpg",
+   "n": 10,
+   "beat": 2,
+   "kind": "xfade",
+   "label": "M404: from the drawing to the module"
+  },
+  {
+   "id": "Modules/FILTERS/M404/1968 - M404 - P6.jpg",
+   "n": 11,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Circuit description page from the M404 manual"
+  },
+  {
+   "id": "Modules/FILTERS/M404/1968 - M404 - IMG_0224.jpg",
+   "n": 12,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M404 boards opened out"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0225.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0226.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0227.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0231.jpg",
    "n": 13,
    "beat": 2,
    "kind": "triple",
    "label": "M404"
   },
   {
-   "id": "Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 003.jpg",
-   "n": 15,
+   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0232.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0233.jpg",
+   "n": 14,
    "beat": 2,
-   "kind": "pic",
-   "label": "M464 · module · m464 hp lp filters 003 · 1976|9"
+   "kind": "triple",
+   "label": "M404"
   },
   {
-   "id": "xfade:Modules/FILTERS/M402/1971 - 402-02-013 - M402B EQUALIZER MODULE SCHEMATIC - DRN PHIL - ISS 7.jpg | Modules/FILTERS/M402/1968 - M402 - wbs-m402b1.jpg",
-   "n": 18,
+   "id": "Modules/FILTERS/M402/1968 - M402 - P1.jpg",
+   "n": 16,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M402 manual, CFTO-TV file copy, 1968|1"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402/1971 - 402-02-013 - M402B EQUALIZER MODULE SCHEMATIC - DRN PHIL - ISS 7.jpg | Modules/FILTERS/M402/1968 - M402 - wbs-m402b2.jpg",
+   "n": 17,
    "beat": 3,
    "kind": "xfade",
    "label": "M402: from the drawing to the module"
   },
   {
-   "id": "Modules/FILTERS/M402/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL.jpg",
-   "n": 20,
+   "id": "Modules/FILTERS/M402A/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
+   "n": 18,
    "beat": 3,
    "kind": "pic",
-   "label": "M402 · 402-09-001 · & 404 Equalizer Plug Connections · Drn C.S. O'Connell · 1968"
+   "label": "M402A effects equalizer data sheet"
   },
   {
-   "id": "triple:Modules/FILTERS/M402/1968 - M402 - wbs-m402b2.jpg | Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg | Modules/FILTERS/M402A/wbsps - module - m402a eq - 002.jpg",
-   "n": 21,
+   "id": "Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+   "n": 19,
    "beat": 3,
-   "kind": "triple",
-   "label": "M402 · M402A"
+   "kind": "pic",
+   "label": "M402A · B 402-02-010 · M402A Effects · Equalizer Schematic · 1968|1"
   },
   {
-   "id": "Modules/FILTERS/M402/1968 - M402 - P2.jpg",
+   "id": "Modules/FILTERS/M402/1968 - M402 - P7.jpg",
+   "n": 21,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M402 manual: functions of controls"
+  },
+  {
+   "id": "Modules/FILTERS/M402/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
+   "n": 22,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 006.jpg",
+   "n": 23,
+   "beat": 4,
+   "kind": "triple",
+   "label": "M462"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 007.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 008.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 009.jpg",
+   "n": 24,
+   "beat": 4,
+   "kind": "triple",
+   "label": "M462"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 003.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 004.jpg",
    "n": 25,
    "beat": 4,
-   "kind": "pic",
-   "label": "M402 · P2 · 1968|1"
+   "kind": "triple",
+   "label": "M464"
   },
   {
-   "id": "Modules/FILTERS/M402/1968 - M402 - P3.jpg",
-   "n": 26,
-   "beat": 4,
-   "kind": "pic",
-   "label": "M402 · P3 · 1968|1"
-  },
-  {
-   "id": "Modules/FILTERS/M402/1968 - M402 - P4.jpg",
+   "id": "Modules/FILTERS/M404/1968 - M404 - P2.jpg",
    "n": 27,
-   "beat": 4,
+   "beat": 5,
    "kind": "pic",
-   "label": "M402 · P4 · 1968|1"
+   "label": "M404 hi-lo pass equalizer, general description"
   },
   {
-   "id": "Modules/FILTERS/M402/1968 - M402 - P5.jpg",
+   "id": "xfade:Modules/FILTERS/M404A/1968 - M404A - 404-02-010 - HI-LO EQUALIZER SCHEMATIC.png | Modules/FILTERS/M404A/Archived - wbsps - promo - m404a hplp filter - back.jpg",
    "n": 28,
-   "beat": 4,
-   "kind": "pic",
-   "label": "M402 · P5 · 1968|1"
-  },
-  {
-   "id": "xfade:Modules/FILTERS/M404A/1968 - M404A - 404-02-010 - HI-LO EQUALIZER SCHEMATIC.png | Modules/FILTERS/M404A/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg",
-   "n": 31,
    "beat": 5,
    "kind": "xfade",
    "label": "M404A: from the drawing to the module"
   },
   {
-   "id": "Modules/FILTERS/M404A/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg",
-   "n": 32,
+   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0235.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0238.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0240.jpg",
+   "n": 29,
    "beat": 5,
-   "kind": "pic",
-   "label": "M404A hi-lo pass filter"
-  },
-  {
-   "id": "Modules/FILTERS/M404/1968 - M404 - IMG_0230.jpg",
-   "n": 33,
-   "beat": 5,
-   "kind": "pic",
-   "label": "Inside an M404"
-  },
-  {
-   "id": "triple:Modules/FILTERS/M404A/Archived - wbsps - promo - m404a hplp filter - back.jpg | Modules/FILTERS/M404A/Ward Beck Systems M404A 2(1).jpg | Modules/FILTERS/M404A/wbsps - module - m404a hplp filter - back.jpg",
-   "n": 34,
-   "beat": 5,
-   "kind": "triple",
-   "label": "M404A"
-  },
-  {
-   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_017.jpg",
-   "n": 38,
-   "beat": 6,
-   "kind": "pic",
-   "label": "20170522_122029_017"
-  },
-  {
-   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0226.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0227.jpg",
-   "n": 39,
-   "beat": 6,
    "kind": "triple",
    "label": "M404"
   },
   {
-   "id": "xfade:Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg | Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
-   "n": 42,
+   "id": "triple:Modules/FILTERS/M404/1968 - M404 - IMG_0241.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0243.jpg",
+   "n": 30,
+   "beat": 5,
+   "kind": "triple",
+   "label": "M404"
+  },
+  {
+   "id": "Modules/FILTERS/M404/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
+   "n": 33,
+   "beat": 6,
+   "kind": "pic",
+   "label": "M402 and M404 system wiring, 1968|1"
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_009 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - R console.jpg",
+   "n": 35,
+   "beat": 6,
+   "kind": "triple",
+   "label": "NAB photos"
+  },
+  {
+   "id": "Modules/FILTERS/M402/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
+   "n": 37,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M402A and M404A plug connections, drawn by DJG, 1970|3"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M402A/1968 - M402A - 144-06-002 - MIN BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "n": 38,
    "beat": 7,
    "kind": "xfade",
    "label": "M402A: from the drawing to the module"
   },
   {
-   "id": "Modules/FILTERS/M402B/1970 - M402B - wbsps - module - M402b equalizer 003.jpg",
-   "n": 45,
+   "id": "Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 1.jpg",
+   "n": 39,
    "beat": 7,
    "kind": "pic",
-   "label": "M402B · module · M402b equalizer 003 · 1970|3"
+   "label": "M402B effects equalizer brochure"
   },
   {
-   "id": "triple:Modules/FILTERS/M402A/wbsps - promo - m402a eq - 002.jpg | Modules/FILTERS/M402A/19xx - M402A - M402A.jpg | Modules/FILTERS/M402A/19xx - M402A - M402B.jpg",
-   "n": 46,
+   "id": "Modules/FILTERS/M402/1968 - M402 - wbs-m402b1.jpg",
+   "n": 40,
+   "beat": 7,
+   "kind": "pic",
+   "label": "M402B: HF, PRES and LF"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M402B/1970 - M402B - wbsps - module - M402b equalizer 003.jpg | Modules/FILTERS/M402B/1970 - M402B - wbsps - module - m402b equalizer 002.jpg",
+   "n": 41,
    "beat": 7,
    "kind": "triple",
-   "label": "M402A"
+   "label": "M402B"
   },
   {
-   "id": "xfade:Modules/FILTERS/M402B/1971 - 1-139-02-001 - EQUALIZER MODULE PCB SCHEMATIC - DRN PHL - ISS 4.jpg | Modules/FILTERS/M402B/1970 - M402B - wbsps - module - M402b equalizer 003.jpg",
-   "n": 50,
+   "id": "ADVERTISEMENTS/NAB photos/1975 - PRICE LIST - PRICE LIST.jpg",
+   "n": 43,
    "beat": 8,
-   "kind": "xfade",
-   "label": "M402B: from the drawing to the module"
+   "kind": "pic",
+   "label": "US price schedule, May 1975|8"
   },
   {
-   "id": "xfade:Modules/FILTERS/M462/1974 - M462 - P6 - Front Panel.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg",
-   "n": 54,
+   "id": "Modules/FILTERS/M402B/1970 - M402B - file.jpg",
+   "n": 44,
+   "beat": 8,
+   "kind": "pic",
+   "label": "A row of M402B equalizers"
+  },
+  {
+   "id": "Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 2.jpg",
+   "n": 45,
+   "beat": 8,
+   "kind": "pic",
+   "label": "M402B curves: fixed steps"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1974 - M462 - 001.jpg",
+   "n": 47,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M462 equalizer"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM - ISS 5.jpg | Modules/FILTERS/M462/1974 - M462 - 002.jpg",
+   "n": 48,
    "beat": 9,
    "kind": "xfade",
    "label": "M462: from the drawing to the module"
   },
   {
-   "id": "Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM - ISS 5.jpg",
-   "n": 57,
+   "id": "Modules/FILTERS/M462/1974 - M462 - 4-126-06-001 - FIMISH EQUALIZER FILTER.jpg",
+   "n": 49,
    "beat": 9,
    "kind": "pic",
-   "label": "M462 · 462-02-003 · M462B Equalizer Schematic · Drn Dm · Iss 5 · 1974|7"
+   "label": "4-126 equalizer filter board, 1974|7"
   },
   {
-   "id": "triple:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg",
-   "n": 58,
+   "id": "Modules/FILTERS/M462/1974 - M462 - P6 - Front Panel.jpg",
+   "n": 50,
    "beat": 9,
-   "kind": "triple",
-   "label": "M462"
+   "kind": "pic",
+   "label": "M462 front panel: FREQ, Q, BOOST/CUT"
   },
   {
-   "id": "xfade:Modules/FILTERS/M462A/19xx - M462A - DOC - 462-04-006 - EQUALIZER MODULE FRONT PANEL ISSU.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
-   "n": 61,
+   "id": "Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
+   "n": 52,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M462A three-band equalizer"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M462A/19xx - M462A - DOC - 462-04-006 - EQUALIZER MODULE FRONT PANEL ISSU.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 005.jpg",
+   "n": 53,
    "beat": 10,
    "kind": "xfade",
    "label": "M462A: from the drawing to the module"
   },
   {
-   "id": "Modules/FILTERS/M462B/19xx - M462B - Frequency Response Characteristics M462B Equalizer Module.jpg",
-   "n": 63,
+   "id": "Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+   "n": 54,
    "beat": 10,
    "kind": "pic",
-   "label": "M462B mid-frequency curves"
+   "label": "M462B four-band equalizer"
   },
   {
-   "id": "Modules/FILTERS/M462A/19xx - M462A - DOC - 462-04-006 - EQUALIZER MODULE FRONT PANEL ISSU.jpg",
-   "n": 64,
-   "beat": 10,
-   "kind": "pic",
-   "label": "M462A · 462-04-006 · Equalizer Module Front Panel Issu"
-  },
-  {
-   "id": "Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg",
-   "n": 65,
-   "beat": 10,
-   "kind": "pic",
-   "label": "M462B · 462-02-003 · Equai Izer Module Schematic · 1974|7"
-  },
-  {
-   "id": "triple:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 005.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 003.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 006.jpg",
-   "n": 66,
+   "id": "triple:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 006.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 007.jpg",
+   "n": 55,
    "beat": 10,
    "kind": "triple",
-   "label": "M462A · M462B"
+   "label": "M462A"
   },
   {
-   "id": "Modules/FILTERS/M464/19xx - M464 - DOC - WBS sales b.jpg",
-   "n": 69,
+   "id": "triple:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 009.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 010.jpg | Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 011.jpg",
+   "n": 56,
+   "beat": 10,
+   "kind": "triple",
+   "label": "M462A"
+  },
+  {
+   "id": "Modules/SUMMING/M463/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
+   "n": 58,
    "beat": 11,
    "kind": "pic",
-   "label": "Manual for the M462/A/B, M464, M466 and M467 modules"
+   "label": "4-126 equalizer filter, drawn by DM, 1974|7"
   },
   {
-   "id": "xfade:Modules/FILTERS/M464/19xx - M464 - DOC - 464-04-003 - PASS-LO PASS FILTER FRONT PANEL.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
-   "n": 70,
+   "id": "xfade:Modules/FILTERS/M464/19xx - M464 - DOC - 464-04-003 - PASS-LO PASS FILTER FRONT PANEL.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 006.jpg",
+   "n": 59,
    "beat": 11,
    "kind": "xfade",
    "label": "M464: from the drawing to the module"
   },
   {
-   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 003.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 004.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 005.jpg",
-   "n": 71,
+   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 007.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 008.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 009.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 010.jpg",
+   "n": 60,
    "beat": 11,
    "kind": "triple",
    "label": "M464"
   },
   {
-   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 006.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 007.jpg",
-   "n": 76,
+   "id": "Modules/FILTERS/M464/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg",
+   "n": 62,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M464 schematic, drawing 464-02-001, 1976|9"
+  },
+  {
+   "id": "Modules/FILTERS/M464/1976 - M464 - 06 - 2-1.jpg",
+   "n": 63,
+   "beat": 12,
+   "kind": "pic",
+   "label": "Circuit description page from the M464 manual"
+  },
+  {
+   "id": "Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 005.jpg",
+   "n": 64,
+   "beat": 12,
+   "kind": "pic",
+   "label": "The M464 out of its frame"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 011.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 012.jpg",
+   "n": 65,
    "beat": 12,
    "kind": "triple",
    "label": "M464"
   },
   {
-   "id": "Modules/FILTERS/M404A/1968 - M404A - Ward Beck Systems M404A 2.jpg",
-   "n": 78,
+   "id": "Modules/FILTERS/M462/1974 - M462 - 4-111-06-001 - COHPONENT SIDE FOR SCHEMATIC SEE.jpg",
+   "n": 66,
    "beat": 12,
    "kind": "pic",
-   "label": "M404A · Ward Beck Systems M404A 2 · 1968|1"
+   "label": "M462 · 4-111-06-001 · Cohponent Side For Schematic See · 1974|7"
   },
   {
-   "id": "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg",
-   "n": 79,
-   "beat": 12,
-   "kind": "pic",
-   "label": "M462 · module · m462 equalizer 002 · 1974|7"
-  },
-  {
-   "id": "Modules/FILTERS/M464/19xx - M464 - DOC - 464-04-003 - PASS-LO PASS FILTER FRONT PANEL.jpg",
-   "n": 84,
+   "id": "Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
+   "n": 68,
    "beat": 13,
    "kind": "pic",
-   "label": "M464 · 464-04-003 · Pass-Lo Pass Filter Front Panel"
+   "label": "M464 high-pass low-pass filter"
   },
   {
-   "id": "triple:Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 008.jpg | Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 009.jpg",
-   "n": 85,
+   "id": "Modules/FILTERS/M464/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
+   "n": 69,
    "beat": 13,
-   "kind": "triple",
-   "label": "M464"
+   "kind": "pic",
+   "label": "M464 functional diagram, drawn by DNM, 1977|10"
   },
   {
-   "id": "xfade:Modules/FILTERS/M472/1977 - M472 - Front Panel.jpg | Modules/FILTERS/M472/1977 - M472 - file.jpg",
-   "n": 88,
+   "id": "Modules/FILTERS/M464/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
+   "n": 70,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M464: eleven corners each side"
+  },
+  {
+   "id": "Modules/FILTERS/M464/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg",
+   "n": 71,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M464 · High Pass Low Pass Filter Component Layout · 1976|9"
+  },
+  {
+   "id": "Modules/FILTERS/M472/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
+   "n": 73,
+   "beat": 14,
+   "kind": "pic",
+   "label": "M472 functional diagram, DRN MRW, ENG RKB, 1977|10"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M472/1977 - 472-02-001 - EQUALIZER MODULE SCHEMATIC - DRN MRW - ISS 1.png | Modules/FILTERS/M472/1977 - M472 - file.jpg",
+   "n": 74,
    "beat": 14,
    "kind": "xfade",
    "label": "M472: from the drawing to the module"
   },
   {
-   "id": "Modules/FILTERS/M472/1977 - 472-02-001 - EQUALIZER MODULE SCHEMATIC - DRN MRW - ISS 1.png",
-   "n": 90,
+   "id": "Modules/FILTERS/M472/1977 - M472 - Front Panel.jpg",
+   "n": 75,
    "beat": 14,
    "kind": "pic",
-   "label": "M472 · 472-02-001 · Equalizer Module Schematic · Drn Mrw · Iss 1 · 1977|10"
+   "label": "M472 front panel"
   },
   {
-   "id": "Modules/FILTERS/M472/1977 - 472-02-001 - EQUALIZER MODULE SCHEMATIC - DRN MRW - ISS 6.jpg",
-   "n": 91,
+   "id": "Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg",
+   "n": 76,
    "beat": 14,
    "kind": "pic",
-   "label": "M472 · 472-02-001 · Equalizer Module Schematic · Drn Mrw · Iss 6 · 1977|10"
+   "label": "L2042 specification: 'M472 State Variable Equalizer'"
   },
   {
-   "id": "Consoles/1970-1979/77012 - 04-002 L2042 layout iss 5/1977 - 77012 - 77012-04-001 - CONSOLE CKOTOIJ AUDIO CONSOLE OUTLINE.jpg",
-   "n": 92,
-   "beat": 14,
-   "kind": "pic",
-   "label": "77012 · 77012-04-001 · Console Ckotoij Audio Console Outline · 1977|10"
-  },
-  {
-   "id": "Consoles/1970-1979/790236 - Maryland L3242A/1978 - 790236-01-002 - L3242A DC TALLY & LOGIC FUNCTIONAL & WIRING DIAGRAM - DRN ELJ - ENG ELJ - ISS 1 (2).jpg",
-   "n": 98,
-   "beat": 15,
-   "kind": "pic",
-   "label": "790236-01-002 · L3242A Dc Tally & Logic Functional & Wiring Diagram · Drn Elj · "
-  },
-  {
-   "id": "Modules/FILTERS/M462B/19xx - M462B - DOC - 025.jpg",
-   "n": 101,
+   "id": "Modules/FILTERS/M464/19xx - M464 - DOC - 023.jpg",
+   "n": 83,
    "beat": 16,
    "kind": "pic",
-   "label": "ST2442/ST3642 brochure: the M462A and M462B"
+   "label": "ST2442/ST3642 brochure: 'four band parametric unit', 1984|17"
   },
   {
-   "id": "xfade:Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 003.jpg",
-   "n": 102,
+   "id": "xfade:Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUAI IZER MODULE SCHEMATIC.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg",
+   "n": 84,
    "beat": 16,
    "kind": "xfade",
    "label": "M462B: from the drawing to the module"
   },
   {
-   "id": "triple:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 004.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
-   "n": 103,
+   "id": "triple:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 007.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 008.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 009.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 010.jpg",
+   "n": 85,
    "beat": 16,
    "kind": "triple",
    "label": "M462B"
   },
   {
-   "id": "triple:Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 001.jpg | Modules/FILTERS/M562C/1985 - M562C - IMG_2967.jpg | Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 002.jpg",
-   "n": 106,
+   "id": "xfade:Modules/FILTERS/M522/19xx - M522 - DOC - 522-04-001 - FRONT PANEL LAYOU.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-1.jpg",
+   "n": 87,
+   "beat": 17,
+   "kind": "xfade",
+   "label": "M522: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-2.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-3.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-4.jpg",
+   "n": 88,
    "beat": 17,
    "kind": "triple",
-   "label": "M522B · M562C"
+   "label": "M522"
   },
   {
-   "id": "Modules/FILTERS/M462C/1987 - M462C - M462C562C - P001 - Title Page.jpg",
-   "n": 108,
+   "id": "triple:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-5.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-6.jpg",
+   "n": 89,
    "beat": 17,
-   "kind": "pic",
-   "label": "M462C/M562C stereo equalizer manual"
+   "kind": "triple",
+   "label": "M522"
   },
   {
-   "id": "Modules/FILTERS/M922/1994 - M922 - 3c47_3.jpg",
-   "n": 109,
+   "id": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+   "n": 90,
    "beat": 17,
    "kind": "pic",
-   "label": "M922 stereo equalizer, 1994|27"
+   "label": "'Converting an M462A Equalizer to an M522'"
   }
  ],
  "changed": [
   {
-   "id": "card:Turn the Knob: Filters and Equalizers",
-   "n": 1,
-   "label": "Turn the Knob: Filters and Equalizers",
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+   "n": 6,
+   "label": "NAB photos",
    "fields": {
     "dur": [
-     5.33,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "card:Something to crow about",
-   "n": 2,
-   "label": "Something to crow about",
-   "fields": {
-    "dur": [
-     5.3,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - 462-02-003 - M462B EQUALIZER SCHEMATIC - DRN DM.jpg",
-   "n": 4,
-   "label": "M462 · 462-02-003 · M462B Equalizer Schematic · drawn by DM · 1974|7",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "caption": [
-     "M462 · 462-02-003 · M462B Equalizer Schematic · Drn Dm · 1974|7",
-     "M462 · 462-02-003 · M462B Equalizer Schematic · drawn by DM · 1974|7"
-    ]
-   }
-  },
-  {
-   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_020.jpg",
-   "n": 5,
-   "label": "'Something to crow about!' M1006 for Pathé-Humphries, 1969|2",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "cue": [
-     34,
-     41
-    ]
-   }
-  },
-  {
-   "id": "card:Inside the M404",
-   "n": 8,
-   "label": "Inside the M404",
-   "fields": {
-    "dur": [
-     3.5,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M404/1968 - M404 - 404-02-001.jpg",
-   "n": 9,
-   "label": "M404 schematic, drawing 404-02-001, 1968|1",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "cue": [
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "id": "xfade:Modules/FILTERS/M404/1968 - M404 - 129-06-001 - BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M404/1968 - M404 - IMG_0223.jpg",
-   "n": 10,
-   "label": "M404: from the drawing to the module",
-   "fields": {
-    "dur": [
-     5.5,
-     11.0
-    ],
-    "cue": [
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M404/1968 - M404 - P6.jpg",
-   "n": 11,
-   "label": "Circuit description page from the M404 manual",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_out"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M404/1968 - M404 - IMG_0224.jpg",
-   "n": 12,
-   "label": "M404 boards opened out",
-   "fields": {
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "cue": [
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "id": "card:1968: the effects equalizer",
-   "n": 15,
-   "label": "1968: the effects equalizer",
-   "fields": {
-    "dur": [
-     3.5,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402/1968 - M402 - P1.jpg",
-   "n": 16,
-   "label": "M402 manual, CFTO-TV file copy, 1968|1",
-   "fields": {
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "cue": [
-     4,
-     7
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402A/1968 - M402A - wbsps - promo - m402a eq - 001.jpg",
-   "n": 18,
-   "label": "M402A effects equalizer data sheet",
-   "fields": {
-    "move": [
-     "push",
-     "settle_in"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     4,
-     7
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
-   "n": 19,
-   "label": "M402A · B 402-02-010 · M402A Effects · Equalizer Schematic · 1968|1",
-   "fields": {
-    "beat": [
-     12,
-     3
-    ],
-    "dur": [
-     6.0,
-     47.5
-    ],
-    "cue": [
-     null,
-     7
-    ]
-   }
-  },
-  {
-   "id": "card:Set it up, then punch it in",
-   "n": 20,
-   "label": "Set it up, then punch it in",
-   "fields": {
-    "dur": [
-     5.5,
-     11.8
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402/1968 - M402 - P7.jpg",
-   "n": 21,
-   "label": "M402 manual: functions of controls",
-   "fields": {
-    "move": [
-     "push",
-     "settle_top"
-    ],
-    "dur": [
-     5.5,
-     11.8
-    ],
-    "keys": [
-     2,
-     3
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL - ISS 2.jpg",
-   "n": 22,
-   "label": "M402 and M404 plug connections, drawn by C. S. O'Connell, 1968|1",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ]
-   }
-  },
-  {
-   "id": "card:The M404 hi-lo pass equalizer",
-   "n": 26,
-   "label": "The M404 hi-lo pass equalizer",
-   "fields": {
-    "dur": [
-     3.5,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M404/1968 - M404 - P2.jpg",
-   "n": 27,
-   "label": "M404 hi-lo pass equalizer, general description",
-   "fields": {
-    "move": [
-     "scroll",
-     "push"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     2
-    ],
-    "cue": [
-     4,
-     6
-    ]
-   }
-  },
-  {
-   "id": "card:Equalizers by the desk",
-   "n": 31,
-   "label": "Equalizers by the desk",
-   "fields": {
-    "dur": [
-     3.5,
-     9.93
+     16.77,
+     13.1
     ]
    }
   },
@@ -867,324 +970,12 @@
    "label": "'The New Choice': M1024 TV audio production console",
    "fields": {
     "move": [
-     "scroll",
-     "settle_out"
-    ],
-    "dur": [
-     7.53,
-     12.73
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     9,
-     13
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M404/1968 - 404-09-002 - M402 AND M404 SYSTEM WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
-   "n": 33,
-   "label": "M402 and M404 system wiring, 1968|1",
-   "fields": {
-    "move": [
-     "dive",
-     "pan_l"
-    ],
-    "dur": [
-     7.8,
-     12.73
-    ],
-    "keys": [
-     3,
-     2
-    ]
-   }
-  },
-  {
-   "id": "card:A and B: the rework",
-   "n": 36,
-   "label": "A and B: the rework",
-   "fields": {
-    "dur": [
-     6.3,
-     11.13
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402/1970 - 402-02-011 - M402A AND M404A EQUALIZER PLUG CONNECTIONS - DRN DJG - ISS 3.jpg",
-   "n": 37,
-   "label": "M402A and M404A plug connections, drawn by DJG, 1970|3",
-   "fields": {
-    "move": [
-     "sweep_up",
-     "settle_out"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     15,
-     13
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 1.jpg",
-   "n": 39,
-   "label": "M402B effects equalizer brochure",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_top"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     15,
-     13
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402/1968 - M402 - wbs-m402b1.jpg",
-   "n": 40,
-   "label": "M402B: HF, PRES and LF",
-   "fields": {
-    "move": [
-     "scroll",
+     "settle_out",
      "push"
     ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     2
-    ],
-    "cue": [
-     15,
-     13
-    ]
-   }
-  },
-  {
-   "id": "card:Steps, not sweeps",
-   "n": 42,
-   "label": "Steps, not sweeps",
-   "fields": {
-    "dur": [
-     11.3,
-     23.27
-    ]
-   }
-  },
-  {
-   "id": "ADVERTISEMENTS/NAB photos/1975 - PRICE LIST - PRICE LIST.jpg",
-   "n": 43,
-   "label": "US price schedule, May 1975|8",
-   "fields": {
-    "move": [
-     "dive",
-     "pan_r"
-    ],
-    "dur": [
-     11.3,
-     23.23
-    ],
     "keys": [
      3,
      2
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402B/1970 - M402B - file.jpg",
-   "n": 44,
-   "label": "A row of M402B equalizers",
-   "fields": {
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "cue": [
-     60,
-     77
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 2.jpg",
-   "n": 45,
-   "label": "M402B curves: fixed steps",
-   "fields": {
-    "move": [
-     "push",
-     "scroll"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     2
-    ],
-    "cue": [
-     60,
-     77
-    ]
-   }
-  },
-  {
-   "id": "card:1974: the knobs start to turn",
-   "n": 46,
-   "label": "1974: the knobs start to turn",
-   "fields": {
-    "dur": [
-     7.13,
-     12.27
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - M462 - 001.jpg",
-   "n": 47,
-   "label": "M462 equalizer",
-   "fields": {
-    "move": [
-     "pan_r",
-     "reveal"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     19,
-     20
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - M462 - 4-126-06-001 - FIMISH EQUALIZER FILTER.jpg",
-   "n": 49,
-   "label": "4-126 equalizer filter board, 1974|7",
-   "fields": {
-    "move": [
-     "reveal_b",
-     "pan_l"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     3,
-     2
-    ],
-    "cue": [
-     19,
-     20
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - M462 - P6 - Front Panel.jpg",
-   "n": 50,
-   "label": "M462 front panel: FREQ, Q, BOOST/CUT",
-   "fields": {
-    "move": [
-     "sweep",
-     "tilt_d"
-    ],
-    "dur": [
-     4.0,
-     27.97
-    ],
-    "keys": [
-     2,
-     2
-    ],
-    "cue": [
-     19,
-     20
-    ]
-   }
-  },
-  {
-   "id": "card:Three levels of equalizer",
-   "n": 51,
-   "label": "Three levels of equalizer",
-   "fields": {
-    "dur": [
-     3.5,
-     8.27
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 004.jpg",
-   "n": 52,
-   "label": "M462A three-band equalizer",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_in"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     7,
-     10
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
-   "n": 54,
-   "label": "M462B four-band equalizer",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_top"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     7,
-     10
     ]
    }
   },
@@ -1194,708 +985,243 @@
    "label": "One filter, many modules",
    "fields": {
     "dur": [
-     17.63,
-     23.07
-    ]
-   }
-  },
-  {
-   "id": "Modules/SUMMING/M463/1974 - 4-126-06-001 - 4-126 EQUALIZER FILTER COMPONENT ASSEMBLY - DRN DM - ISS 2.jpg",
-   "n": 58,
-   "label": "4-126 equalizer filter, drawn by DM, 1974|7",
-   "fields": {
-    "dur": [
-     17.63,
-     38.13
-    ],
-    "cue": [
-     null,
-     28
-    ]
-   }
-  },
-  {
-   "id": "card:Inside the M464",
-   "n": 61,
-   "label": "Inside the M464",
-   "fields": {
-    "dur": [
-     3.5,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg",
-   "n": 62,
-   "label": "M464 schematic, drawing 464-02-001, 1976|9",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "cue": [
-     2,
-     5
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/1976 - M464 - 06 - 2-1.jpg",
-   "n": 63,
-   "label": "Circuit description page from the M464 manual",
-   "fields": {
-    "move": [
-     "push",
-     "settle_out"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     2,
-     5
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 005.jpg",
-   "n": 64,
-   "label": "The M464 out of its frame",
-   "fields": {
-    "move": [
-     "push",
-     "settle_in"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     2,
-     5
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - M462 - 4-111-06-001 - COHPONENT SIDE FOR SCHEMATIC SEE.jpg",
-   "n": 66,
-   "label": "M462 · 4-111-06-001 · Cohponent Side For Schematic See · 1974|7",
-   "fields": {
-    "beat": [
-     2,
-     12
-    ],
-    "move": [
-     "sweep",
-     "settle_up"
-    ],
-    "dur": [
-     4.0,
-     29.97
-    ],
-    "keys": [
-     2,
-     3
-    ]
-   }
-  },
-  {
-   "id": "card:The M464: 18 decibels per octave",
-   "n": 67,
-   "label": "The M464: 18 decibels per octave",
-   "fields": {
-    "dur": [
-     3.5,
-     8.77
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg",
-   "n": 68,
-   "label": "M464 high-pass low-pass filter",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_top"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     8,
-     9
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/1977 - 464-01-001 - HIGH PASS - LOW PASS FILTER FUNCTIONAL DIAGRAM - DRN DNM - ISS 1.jpg",
-   "n": 69,
-   "label": "M464 functional diagram, drawn by DNM, 1977|10",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "cue": [
-     8,
-     9
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/19xx - M464 - Frequency Response Characteristics M464 High-Pass Low-Pass Filter.jpg",
-   "n": 70,
-   "label": "M464: eleven corners each side",
-   "fields": {
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "cue": [
-     8,
-     9
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg",
-   "n": 71,
-   "label": "M464 · High Pass Low Pass Filter Component Layout · 1976|9",
-   "fields": {
-    "beat": [
-     1,
-     13
-    ],
-    "move": [
-     "pan_l",
-     "settle_up"
-    ],
-    "dur": [
-     10.77,
-     32.03
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     null,
-     9
-    ]
-   }
-  },
-  {
-   "id": "card:The M472: a sweep in every channel",
-   "n": 72,
-   "label": "The M472: a sweep in every channel",
-   "fields": {
-    "dur": [
-     5.57,
-     12.63
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M472/1977 - 472-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN MRW - ENG RKB - ISS 3.jpg",
-   "n": 73,
-   "label": "M472 functional diagram, DRN MRW, ENG RKB, 1977|10",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "cue": [
-     12,
-     16
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M472/1977 - M472 - Front Panel.jpg",
-   "n": 75,
-   "label": "M472 front panel",
-   "fields": {
-    "dur": [
-     4.0,
-     16.8
-    ],
-    "keys": [
-     2,
-     2
-    ],
-    "cue": [
-     12,
-     16
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg",
-   "n": 76,
-   "label": "L2042 specification: 'M472 State Variable Equalizer'",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_in"
-    ],
-    "dur": [
-     9.07,
-     16.03
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     88,
-     84
-    ]
-   }
-  },
-  {
-   "id": "card:Where they went",
-   "n": 77,
-   "label": "Where they went",
-   "fields": {
-    "dur": [
-     12.17,
-     24.73
-    ]
-   }
-  },
-  {
-   "id": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-02-006 - FILTER EFFECTS SWITCHER INPUTS.jpg",
-   "n": 78,
-   "label": "790236: M464 filter in the effects switcher",
-   "fields": {
-    "dur": [
-     6.0,
-     12.0
-    ],
-    "cue": [
-     17,
-     23
-    ]
-   }
-  },
-  {
-   "id": "Consoles/1970-1979/77012 - 04-002 L2042 layout iss 5/1977 - 77012-04-002 - WBS L2042 CONSOLE AUDIO CONSOLE LAYOUT - DRN DNW - ISS 3.jpg",
-   "n": 79,
-   "label": "L2042 console layout, job 77012, 1977|10",
-   "fields": {
-    "move": [
-     "dive",
-     "sweep_up"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     3,
-     2
-    ],
-    "cue": [
-     19,
-     26
-    ]
-   }
-  },
-  {
-   "id": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - L3242A (2).jpg",
-   "n": 80,
-   "label": "Maryland Center for Public Broadcasting, L3242A, project 790236, 1979|12",
-   "fields": {
-    "move": [
-     "scroll",
-     "settle_in"
-    ],
-    "dur": [
-     4.0,
-     18.43
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     24,
-     32
-    ]
-   }
-  },
-  {
-   "id": "card:Ward-Beck's word for it",
-   "n": 82,
-   "label": "Ward-Beck's word for it",
-   "fields": {
-    "dur": [
-     17.63,
-     31.5
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M464/19xx - M464 - DOC - 023.jpg",
-   "n": 83,
-   "label": "ST2442/ST3642 brochure: 'four band parametric unit', 1984|17",
-   "fields": {
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "cue": [
-     36,
-     43
-    ]
-   }
-  },
-  {
-   "id": "card:Close: after the seventies",
-   "n": 86,
-   "label": "Close: after the seventies",
-   "fields": {
-    "dur": [
-     3.5,
-     9.4
-    ]
-   }
-  },
-  {
-   "id": "xfade:Modules/FILTERS/M522/19xx - M522 - DOC - 522-04-001 - FRONT PANEL LAYOU.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-1.jpg",
-   "n": 87,
-   "label": "M522: from the drawing to the module",
-   "fields": {
-    "dur": [
-     5.5,
-     11.0
-    ],
-    "cue": [
-     7,
-     11
-    ]
-   }
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
-   "n": 90,
-   "label": "'Converting an M462A Equalizer to an M522'",
-   "fields": {
-    "move": [
-     "push",
-     "settle_top"
-    ],
-    "dur": [
-     4.0,
-     8.0
-    ],
-    "keys": [
-     2,
-     3
-    ],
-    "cue": [
-     32,
-     35
-    ]
-   }
-  },
-  {
-   "id": "card:Anthony Peter Kuzub",
-   "n": 91,
-   "label": "Anthony Peter Kuzub",
-   "fields": {
-    "dur": [
-     6.2,
-     21.3
+     23.07,
+     11.53
     ]
    }
   }
  ],
- "moved": [
-  {
-   "id": "card:Inside the M404",
-   "label": "Inside the M404",
-   "was": 6,
-   "now": 5
-  },
-  {
-   "id": "card:1968: the effects equalizer",
-   "label": "1968: the effects equalizer",
-   "was": 12,
-   "now": 10
-  },
-  {
-   "id": "Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
-   "label": "M402A · B 402-02-010 · M402A Effects · Equalizer Schematic · 1968|1",
-   "was": 44,
-   "now": 13
-  },
-  {
-   "id": "card:Set it up, then punch it in",
-   "label": "Set it up, then punch it in",
-   "was": 15,
-   "now": 14
-  },
-  {
-   "id": "Modules/FILTERS/M462/1974 - M462 - 4-111-06-001 - COHPONENT SIDE FOR SCHEMATIC SEE.jpg",
-   "label": "M462 · 4-111-06-001 · Cohponent Side For Schematic See · 1974|7",
-   "was": 11,
-   "now": 43
-  },
-  {
-   "id": "card:The M464: 18 decibels per octave",
-   "label": "The M464: 18 decibels per octave",
-   "was": 45,
-   "now": 44
-  },
-  {
-   "id": "Modules/FILTERS/M464/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg",
-   "label": "M464 · High Pass Low Pass Filter Component Layout · 1976|9",
-   "was": 5,
-   "now": 48
-  }
- ],
- "beats": [
-  {
-   "n": 1,
-   "title": "Cold open: something to crow about",
-   "was": "Spring 1969. A Ward-Beck ad in Broadcasting and Communications shows a rooster and a console. The headline says 'Something to crow about!' The customer was Pathé-Humphries of Canada, and the console was the M1006. The ad lists what was inside: eighteen M402 effects equalizers, four M404 hi-lo equalizers, two M406A film compressors. Eighteen equalizers in one desk, from a company that was not yet two years old. This episode is about those equalizers and filters, and about 1974, when Ward-Beck's equalizer knobs stopped clicking and started to turn.",
-   "now": "Spring, 1969. In the pages of Broadcasting and Communications, a bold national advertisement featured a barnyard rooster alongside an imposing audio desk. The headline proclaimed: 'Something to crow about!' The client was Pathé-Humphries of Canada, and the machine was the M1006. The published bill of materials revealed its formidable firepower: eighteen M402 effects equalizers, four M404 hi-lo equalizers, and two M406A film compressors. Eighteen active equalizers housed within a single custom console, delivered by a Canadian manufacturer barely twenty-four months old. Tonight, our special report examines those filters, and the pivotal year of 1974, when Ward-Beck's tone controls ceased clicking and began to continuously turn."
-  },
-  {
-   "n": 2,
-   "title": "Inside the M404",
-   "was": "The M404 has three active sections: a low-noise preamplifier fed through a shielded input transformer, the filter networks, and an integrated-circuit output amplifier with an actively balanced output. The filters sit between them at unity gain, and a switch can take them out so the card works as a flat amplifier. Each filter is built in two parts. A simple resistor and capacitor network gives the first 6 decibels per octave. Then a pair of field-effect transistors forms a high-impedance isolation amplifier, and positive feedback around it adds another 12 decibels per octave, for an 18 decibel per octave cut. Only resistors are switched to change the frequency. A diode protects the card if the 48 volt supply is connected backwards.",
-   "now": "Investigating the circuit architecture of the M404 active filter, our engineering analysis reveals three distinct stages: a low-noise preamplifier stage fed through a shielded input transformer, the filter networks, and an integrated-circuit output amplifier with an actively balanced output. The filter blocks operate at unity gain and can be bypassed completely via front-panel control, converting the module into a flat amplifier. Each active filter section operates in two cascaded stages: an initial resistor-capacitor network providing a 6-decibel-per-octave slope, followed by an isolation amplifier built with dual field-effect transistors where positive feedback adds a further 12 decibels per octave, producing the sharp 18-decibel-per-octave rolloff. Frequency selection is accomplished solely through switched precision resistors. A reverse-polarity protection diode safeguards the internal circuitry against inadvertent 48-volt supply reversal."
-  },
-  {
-   "n": 3,
-   "title": "1968: the effects equalizer",
-   "was": "Episode one met the M402A in passing. Here is where it came from. The M402A schematic, drawing 402-02-010, is dated July 1968 and checked by R. Beck. The archive also holds a manual for a plain M402, with plug connections drawn by C. S. O'Connell in August 1968. That copy is stamped 'Property of CFTO-TV Eng. Dept. Do not remove.' [ARCHIVIST: which came first, the M402 or the M402A, and how they differ beyond the connector.] The manual calls it 'a compact, active-lossless equalizer module.' It mounted on the console's control panel, in line with the channel's straight-line fader, behind a black anodized, photo-etched escutcheon.",
-   "now": "In our inaugural broadcast, we noted the M402A in passing. Tonight, the archival record reveals its origin. Schematic 402-02-010 is dated July 1968, certified by Chief Engineer Rodger Beck. The historical archives also preserve an original manual for the plain M402, with connection diagrams drafted by C. S. O'Connell in August 1968. That specific document carries the official red stamp: 'Property of CFTO-TV Eng. Dept. Do not remove.' [ARCHIVIST: which came first, the M402 or the M402A, and how they differ beyond the connector.] The official handbook designates it 'a compact, active-lossless equalizer module.' Installed upon the console operating face directly in line with the channel's straight-line fader, it was housed behind a black anodized, photo-etched aluminum escutcheon."
-  },
-  {
-   "n": 4,
-   "title": "Set it up, then punch it in",
-   "was": "Every control was a switch. Three stacks of concentric knobs gave high and low boost or cut, a presence boost at five frequencies from 700 hertz to 5 kilohertz, a mid-low platform, and a 60 hertz notch. Ward-Beck called the switches transient-free, and the manual explains how they were meant to be used. With the equalizer switched OUT, the operator sets up the curve while the program stays flat. Then, 'at the prescribed time,' the selector goes to IN and the pre-set response modifies the program. That is what an effects equalizer was: a sound you prepare, then cut to.",
-   "now": "Every operational control on the module was a rotary switch. Three concentric knob assemblies governed low and high boost or cut, presence boost at five calibrated frequencies from 700 hertz to 5 kilohertz, a mid-low shelf, and a 60 hertz notch filter. Ward-Beck guaranteed these switches were completely transient-free. The operating manual explained the studio protocol: with the equalizer switched to OUT, the audio technician configured the equalization curve while the live program remained unaffected. Then, 'at the prescribed time,' the switch was thrown to IN, instantly imposing the prepared acoustic profile onto the broadcast feed. That was the essence of an effects equalizer: an acoustic treatment prepared in advance, then introduced on cue."
-  },
-  {
-   "n": 5,
-   "title": "The M404 hi-lo pass equalizer",
-   "was": "Its partner was the M404, the active hi-lo pass equalizer, also 1968. Same case, same panel cutout, same plug. One knob picks a low cut from 70 hertz to 5 kilohertz. Another picks a high cut from 500 hertz to 12 kilohertz. Both roll off at 18 decibels per octave. A third knob chooses HI, LO, or both, and with both in, the manual says, you get a pass-band 'such as telephone effect.' While one filter is on air, the other can be set up for the next cue.",
-   "now": "Operating in tandem was the companion M404 active hi-lo pass equalizer, introduced in 1968. Identical chassis dimensions, matching panel cutout, interchangeable connector. One rotary selector governed low-frequency cutoff from 70 hertz to 5 kilohertz. A second governed high-frequency cutoff from 500 hertz to 12 kilohertz. Both circuits exhibited a steep attenuation rate of 18 decibels per octave. A third selector engaged high, low, or simultaneous filtering—producing, in the manual's words, a restricted pass-band 'such as telephone effect.' While one filter handled the live transmission, the second could be pre-aligned for the subsequent program cue."
-  },
-  {
-   "n": 6,
-   "title": "Equalizers by the desk",
-   "was": "The ads sold these cards by the desk. The M1024 TV audio production console ad says 'solid-state equalizers, filters, compressors, 20W monitor amplifiers are standard,' and calls the M1024 'first choice for the progressive TV studio of the 70's.' The 1968 system wiring drawing shows how the equalizers went in: each one on a separate power supply from the program amplifiers, shields grounded at one end only, and the system ground bar run to the station's water pipe.",
-   "now": "Commercial bulletins marketed these modules as integrated station suites. An advertisement for the M1024 television audio production console emphasized that 'solid-state equalizers, filters, compressors, 20W monitor amplifiers are standard,' declaring the M1024 the 'first choice for the progressive TV studio of the 70's.' Studio wiring blueprints from 1968 confirm the meticulous grounding methodology: each equalizer bank received independent power supplies isolated from program amplifiers, cable shields were grounded at a single point only, and the central system ground bus was securely bonded to the municipal cold-water main."
-  },
-  {
-   "n": 7,
-   "title": "A and B: the rework",
-   "was": "In January 1970 a draftsman with the initials DJG drew new plug connections for the 'M402A and M404A.' The A versions used a 22-pin connector and a panel status lamp, and the data sheet describes a 'unique solid-state audio switch' to insert the equalizer. The M404A outline drawing, February 1970, notes the cases were designed for side-by-side mounting. Then came the M402B, its schematic redrawn in 1971 by PHL. The B dropped the 60 hertz notch and the mid-low platform. It added presence cut as well as boost, and a high-pass filter to remove low frequency noise. Its brochure gives a second address: Ward-Beck Systems Inc., Larkin Street, Buffalo.",
-   "now": "In January of 1970, engineering draftsman DJG completed revised interconnect blueprints for the 'M402A and M404A.' These upgraded A revisions introduced a 22-pin gold-plated connector, an illuminated status indicator, and a proprietary solid-state audio switch for channel insertion. Outline diagrams from February 1970 confirm the modules were mechanically profiled for side-by-side array mounting. By 1971, draftsman PHL redrew schematic 402-02-013 for the M402B. The B variant retired the 60 hertz notch and mid-low platform, introducing both presence cut and boost, alongside a dedicated high-pass filter to attenuate low-end ambient studio rumble. Its published brochure listed an American subsidiary: Ward-Beck Systems Inc., Larkin Street, Buffalo, New York."
-  },
-  {
-   "n": 8,
-   "title": "Steps, not sweeps",
-   "was": "All of these were stepped: five presence frequencies, ten or eleven cut-off points, two decibels a click. Steps are precise and repeatable, and an operator could reset a show from notes. But if the problem sat at 3 kilohertz and the switch offered 2.5 or 3.4, you lived with it. In the May 1975 US price list the M402B and the M404A still sell for 415 dollars each.",
-   "now": "These early equalization modules relied strictly on stepped detents: five presence selections, ten or eleven discrete cutoff points, calibrated at two decibels per click. Stepped switches ensured absolute repeatability; a control room operator could restore an exact acoustic balance from written log sheets. Yet if an acoustic anomaly occurred at 3 kilohertz and the switch provided only 2.5 or 3.4 kilohertz, the engineer was forced to compromise. In the May 1975 US price list, the M402B and the M404A commanded 415 dollars apiece."
-  },
-  {
-   "n": 9,
-   "title": "1974: the knobs start to turn",
-   "was": "In July 1974 a draftsman with the initials DM drew the 4-126 equalizer filter board, the heart of the M462 equalizer. Episode two looked inside it. What matters here is the front panel. Every band has three controls, and none of them click: a frequency knob that sweeps continuously, a Q knob that sets how narrow the bell is, and a boost-cut knob worth 15 decibels either way. A pushbutton turns the high and low bands from peaking to shelving. That is what we now call a parametric equalizer: you choose the frequency, the width and the amount.",
-   "now": "In July of 1974, draftsman DM released drawing 4-126 for the equalizer filter board—the circuit heart of the revolutionary M462 equalizer. Moving beyond stepped switches, the front panel presented continuous potentiometers. Each band featured three rotary controls: a continuously variable frequency sweep, a variable Q control adjusting resonance bandwidth from broad to needle-sharp, and a boost-cut control providing 15 decibels in either direction. Dedicated pushbuttons converted high and low frequency bands between peaking and shelving curves. Here was the birth of what modern engineering designates the parametric equalizer: continuous mastery of frequency, bandwidth, and amplitude."
-  },
-  {
-   "n": 10,
-   "title": "Three levels of equalizer",
-   "was": "Ward-Beck offered it at three levels. The M462A was the simplest: shelving lows and highs, and a sweeping mid with variable Q, 'ideal for use in recording and production audio consoles in all but the most sophisticated systems.' The M462 put variable Q and peaking or shelving on all three bands. The M462B went to four bands, splitting the middle into two overlapping sections that reach from 100 hertz to 12.8 kilohertz. Its component layout is dated September 1974. A later Ward-Beck brochure says the B gives 'sophistication and flexibility not attainable from any other console channel equalizer at the marketplace,' with curves that 'exceed those of most graphic equalizers.'",
-   "now": "Ward-Beck manufactured this continuous circuit in three distinct tiers. The M462A offered the fundamental configuration: shelving lows and highs with a sweeping mid featuring variable Q, described as 'ideal for use in recording and production audio consoles in all but the most sophisticated systems.' The fully featured M462 provided variable Q and selectable peaking or shelving across all three bands. At the top of the line, the four-band M462B partitioned the midrange into two overlapping sweep sections spanning 100 hertz to 12.8 kilohertz. Its engineering assembly blueprint was completed in September 1974. Official brochures stated the M462B delivered 'sophistication and flexibility not attainable from any other console channel equalizer at the marketplace,' with curves that 'exceed those of most graphic equalizers.'"
-  },
-  {
-   "n": 11,
-   "title": "One filter, many modules",
-   "was": "The 4-126 board did not stay in one module. The same drawing turns up in the manuals for the M460 input modules and the M463 submaster, so the channel strip and the stand-alone equalizer shared one filter design. The stand-alone cards were made to be patched. A Ward-Beck console specification offers 'patchable audio processing modules, up to a maximum of 12 devices,' in any mix of M462, M462A, M462B, M464, M466 and M467.",
-   "now": "The underlying 4-126 circuit board was engineered for widespread deployment across the Ward-Beck line. The identical schematic appears in documentation for the M460 channel input modules and the M463 submaster, demonstrating how channel strips and outboard processors shared a unified acoustic foundation. These outboard units were designed for flexible patchbay routing. Official Ward-Beck specifications allowed stations to order 'patchable audio processing modules, up to a maximum of 12 devices,' in any mix of M462, M462A, M462B, M464, M466 and M467."
-  },
-  {
-   "n": 12,
-   "title": "Inside the M464",
-   "was": "In the M464 the signal enters a preamplifier trimmed for unity gain, then meets the low frequency cut. An isolation amplifier feeds the first section of the high-pass filter, worth 6 decibels per octave, and a second, 12 decibel section follows, for 18 in all. A rotary switch picks one of eleven corner frequencies. The low pass filter is built the same way, 6 plus 12, with its own eleven corners from 500 hertz to 15 kilohertz. Two insert switches, each with an LED, put either filter in the path in any combination. A separate output amplifier card gives an actively balanced output, and transistors in the supply decoupling limit the current if a part fails.",
-   "now": "Within the chassis of the M464, incoming program audio enters a preamplifier trimmed for unity gain before reaching the high-pass filter stage. An isolation amplifier feeds the initial 6-decibel stage, immediately cascaded into an active 12-decibel section to establish the complete 18-decibel-per-octave attenuation. A heavy-duty rotary switch selects one of eleven precision corner frequencies. The companion low-pass filter is mirrored in design, cascading 6 and 12-decibel stages across eleven cutoff selections from 500 hertz to 15 kilohertz. Dual illuminated pushbutton switches, each with an LED, put either or both filters into the path in any combination. A separate output amplifier card gives an actively balanced output, and transistors in the supply decoupling limit the current if a part fails."
-  },
-  {
-   "n": 13,
-   "title": "The M464: 18 decibels per octave",
-   "was": "The filter got its new card too. The M464 high-pass low-pass filter has a schematic dated November 1976 and a front panel drawn in February 1977. It keeps the 1968 slope, 18 decibels per octave, with eleven switched corner frequencies on each side: from 27 hertz for the low cut, and from 500 hertz to 15 kilohertz for the high cut. Each section now has its own insert pushbutton with an LED. Ward-Beck listed the uses plainly: simulating 'limited frequency program paths' such as telephone circuits, and rolling off rumble, hum or tape hiss.",
-   "now": "The filtering circuitry simultaneously received its next-generation platform. The M464 high-pass low-pass filter was certified by schematic in November 1976, with front-panel mechanicals drawn in February 1977. It maintained the steep 18-decibel-per-octave slope of 1968, upgraded to eleven selectable corners per side: from 27 hertz for low cut, and from 500 hertz to 15 kilohertz for high cut. Each filter section now featured an independent pushbutton insert with an illuminated LED. Operational documents outlined their primary broadcast functions: eliminating studio rumble, hum or tape hiss, or deliberately simulating 'limited frequency program paths' such as remote telephone reports."
-  },
-  {
-   "n": 14,
-   "title": "The M472: a sweep in every channel",
-   "was": "In 1977 the L-series consoles needed an equalizer in every input. The M472 schematic is dated June 1977, drawn by MRW, and the functional diagram carries the engineering initials RKB. [ARCHIVIST: confirm RKB is Rodger K. Beck.] It is a smaller card than the M462: a high shelf with a fixed knee at 10 kilohertz, a peaking mid that sweeps from 400 to 6,400 hertz with a HIGH-LOW Q button, and a low shelf whose knee sweeps from 50 to 200 hertz. It plugs into the insert point of the M470 input module. The L2042 specification says each of the twenty inputs 'may be fitted' with one, and that it can be left out 'for reasons of economy.'",
-   "now": "By 1977, the L-series production consoles demanded an integrated sweep equalizer in every channel position. The M472 blueprint was drafted in June 1977 by MRW, with functional oversight logged by RKB—Chief Engineer Rodger K. Beck. [ARCHIVIST: confirm RKB is Rodger K. Beck.] Configured as a compact plug-in card for the M470 input module insert, it provided a 10-kilohertz high shelf, a peaking midrange sweeping from 400 to 6,400 hertz with a HIGH-LOW Q button, and a low shelf sweeping from 50 to 200 hertz. The technical specification for the L2042 noted each of the twenty inputs 'may be fitted' with an M472, though it could be omitted 'for reasons of economy.'"
-  },
-  {
-   "n": 15,
-   "title": "Where they went",
-   "was": "The job records show where the 1970s equalizers went. CFTO's job 76045 used the M462, M462A and M464. The L2042, job 77012, and the L3242, job 77038, carried M472s, with M462s alongside. The Maryland Center for Public Broadcasting's L3242A, project 790236, used the M462, M462B, M464 and M472, and one of its drawings puts an M464 in the effects switcher. The cards kept working long after: TVOntario's M1204B in 1988 and CHIN Radio in 1990 both list the M462A.",
-   "now": "Network delivery manifests document the widespread adoption of these 1970s equalizers. Toronto flagship CFTO, on contract 76045, deployed banks of M462, M462A, and M464 units. The L2042 on job 77012 and the L3242 on job 77038 carried M472 modules alongside M462s. The Maryland Center for Public Broadcasting's L3242A, project 790236, incorporated M462, M462B, M464, and M472 cards, with an M464 assigned directly to the video effects switcher. These components remained on active network duty for decades: TVOntario's M1204B in 1988 and multicultural broadcaster CHIN Radio in 1990 both continued to operate with M462A equalizers."
-  },
-  {
-   "n": 16,
-   "title": "Ward-Beck's word for it",
-   "was": "Ward-Beck rarely said 'parametric.' Its manuals and brochures say 'state variable equalizer,' after the filter circuit inside, and the LS series brochure calls them 'SVE equalizers.' The word does appear in the 1984 brochure for the ST2442 and ST3642 consoles: the M462 series is offered 'up to comprehensive four band parametric unit, featuring continuous resolution control of frequency, bandwidth, and amplitude.' By then the design was ten years old.",
-   "now": "Notably, Ward-Beck technical literature rarely used the commercial label 'parametric.' Technical manuals consistently designated them 'state variable equalizer,' after the filter circuit inside, while the LS series catalog termed them 'SVE equalizers.' The term 'parametric' did appear in the 1984 prospectus for the ST2442 and ST3642 consoles: the M462 series was offered as a 'comprehensive four band parametric unit, featuring continuous resolution control of frequency, bandwidth, and amplitude.' By that date, the underlying circuit had served the broadcast industry for a full decade."
-  },
-  {
-   "n": 17,
-   "title": "Close: after the seventies",
-   "was": "The family kept going. By 1984 the M522 was the channel equalizer, with a button for Q instead of a knob. A note in the archive explains how to convert an older M462A into an M522, and says the converted card has 'the added advantage of adjustable, rather than fixed, Q control.' [ARCHIVIST: who wrote the M462A to M522 conversion note, and when.] Stereo versions followed: the M462C and M562C in 1985, the M472A in 1986, and the M922 in 1994. But the idea of a filter you could tune by ear, live, on a plug-in card, goes back to a board drawn in July 1974.",
-   "now": "The state variable topology continued into future generations. In 1984, the M522 became the primary channel equalizer, replacing the continuous Q pot with a dual-setting pushbutton. Archival engineering memos describe the procedure for upgrading legacy M462A units into M522 cards, emphasizing the resulting benefit of adjustable Q control. [ARCHIVIST: who wrote the M462A to M522 conversion note, and when.] Stereo versions followed: the M462C and M562C in 1985, the M472A in 1986, and the M922 in 1994. Yet the fundamental concept of a high-fidelity filter tuned by ear during live broadcast originated with that modest circuit board drawn in July of 1974. And that is the way it was."
-  }
- ],
+ "moved": [],
+ "beats": [],
  "broll": {
   "added": [
    {
-    "id": "broll:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 012.jpg | Modules/FILTERS/M462A/1974 - M462A - 3 BAND PROGRAM EQUALIZER.jpg | Modules/FILTERS/M462A/1974 - M462A - EQ _5667.jpg",
+    "id": "broll:Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600-7.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - #EQ #Photos-l1600.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - IMG_3486.jpg",
     "beat": 1,
     "start": 0.0,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M522/PHOTOS/19xx - M522 - IMG_3490.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - IMG_3493.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - IMG_3497.jpg | Modules/FILTERS/M522/PHOTOS/19xx - M522 - IMG_3499.jpg",
+    "beat": 1,
+    "start": 45.0,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 001.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 002.jpg",
+    "beat": 2,
+    "start": 73.767,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 003.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 004.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 005.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 006.jpg",
+    "beat": 2,
+    "start": 121.767,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2967.jpg | Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2968.jpg | Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2970.jpg",
+    "beat": 3,
+    "start": 160.0,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2972.jpg | Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2974.jpg",
+    "beat": 4,
+    "start": 241.5,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2975.jpg | Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2976.jpg | Modules/FILTERS/M562C/PHOTOS/1985 - M562C - IMG_2981.jpg",
+    "beat": 4,
+    "start": 300.533,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/MODULES.FILTERS.M404-Equalizer/PHOTOS/1968 - M404 - IMG_0245.jpg | Modules/FILTERS/M462B/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 011.jpg | Modules/FILTERS/M522/PHOTOS/FORUM/2009 - forum 247 - IMG_6579.jpg | Modules/FILTERS/M522B/PHOTOS/19xx - M522B - wbsps - module - m522b equlizer 007.jpg",
+    "beat": 5,
+    "start": 312.333,
+    "label": "FORUM · PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M402A/MANUALS/1968 - M402A - Ward Beck Systems M402A 4.jpg | Modules/FILTERS/M402A/PHOTOS/1968 - M402A - Ward Beck Systems M402A 3.jpg",
+    "beat": 6,
+    "start": 380.267,
+    "label": "MANUALS · PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M402B/SCHEMATICS/1971 - 1-139-06-001 - EQUALIZER MODULE PCB COMPONENT LAYOUT - DRN PHL - ISS 2.jpg | Modules/FILTERS/M402B/MANUALS/1970 - M402B - P1.jpg | Modules/FILTERS/M402B/MANUALS/1970 - M402B - P10.jpg | Modules/FILTERS/M402B/MANUALS/1970 - M402B - P11.jpg",
+    "beat": 7,
+    "start": 441.133,
+    "label": "MANUALS · SCHEMATICS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M402A/PHOTOS/1968 - M402A - wbsps - module - m402a eq - 003.jpg | Modules/FILTERS/M402A/PHOTOS/1968 - M402A - wbsps - module - m402a eq - 004.jpg",
+    "beat": 8,
+    "start": 524.267,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M404A/MANUALS/1968 - M404A - Ward Beck Systems M404A.jpg | Modules/FILTERS/M404A/MANUALS/1968 - M404A - wbsps - module - m404a hplp filter - front.jpg | Modules/FILTERS/M404A/MANUALS/1968 - M404A - 1.jpg",
+    "beat": 9,
+    "start": 589.767,
+    "label": "MANUALS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M404A/MANUALS/1968 - M404A - 10.jpg | Modules/FILTERS/M404A/MANUALS/1968 - M404A - 11.jpg | Modules/FILTERS/M404A/MANUALS/1968 - M404A - 12.jpg | Modules/FILTERS/M404A/MANUALS/1968 - M404A - 2.jpg",
+    "beat": 10,
+    "start": 657.0,
+    "label": "MANUALS"
+   },
+   {
+    "id": "broll:Modules/SUMMING/M463/MECHANICAL/1976 - 463-04-008 - M463M SUB MASTER MODULE ASSEMBLY (LAYOUT) - DRN MING - ISS 1.jpg | Modules/SUMMING/M463/SCHEMATICS/1974 - LB 463-02 - SUB-MASTER SCHEMATIC - DRN DM.jpg | Modules/SUMMING/M463/SCHEMATICS/1976 - 4-109-02-004 - 4-109C BOOSTER AMPLIFIER SCHEMATIC - DRN PWC - ISS 2.png | Modules/SUMMING/M463/SCHEMATICS/1976 - 4-126-02-001 - 4-126 EQUALIZER FILTER AMPLIFIER SCHEMATIC - DRN GEB - ISS 4.jpg",
+    "beat": 11,
+    "start": 739.233,
+    "label": "MECHANICAL · SCHEMATICS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M402/MECHANICAL/1971 - 402-03-003 - ESCUTCHEON DRILLING DETAIL - DRN WWH - ISS 7.jpg | Modules/FILTERS/M402/MECHANICAL/1971 - 402-04-005 - M402B EQUALIZER MODULE LAYOUT - DRN PHL - ISS 1.jpg | Modules/FILTERS/M402/PINOUTS/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL.jpg",
+    "beat": 12,
+    "start": 806.467,
+    "label": "MECHANICAL · PINOUTS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M402/SCHEMATICS/1970 - 402-02-012 - M402A AND M404A SYSTEM WIRING - DRN DJG - ISS 2.jpg | Modules/FILTERS/M402/SCHEMATICS/1970 - 402-02-012 - M402A(B) & M404A SYSTEM WIRING - DRN DJG - ISS 5.jpg",
+    "beat": 12,
+    "start": 858.267,
+    "label": "SCHEMATICS"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - HIGH PASS LOW PASS FILTER COMPONENT LAYOUT.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1977 - M464 - 464-01-001 - HIGH PASS LOW PASS FILTER FUNCTIONAL DIAGRAM FIMISH.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/SCHEMATICS/1976 - M464 - DOC - 464-02-001 - HIGH PASS LOW PASS FILTER SCHEMATIC INISH TAAHMTA.jpg",
+    "beat": 13,
+    "start": 882.433,
+    "label": "SCHEMATICS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M472/SCHEMATICS/1977 - 472-06-001 - EQUALIZER MODULE COMPONENT LAYOUT - DRN MRW - ISS 6.jpg | Modules/FILTERS/M472/SCHEMATICS/1977 - M472 - Functional Diagram.jpg | Modules/FILTERS/M472/SCHEMATICS/19xx - 472-01-002 - EQUALIZER MODULE FUNCTIONAL - ISS 1.jpg | Modules/FILTERS/M472/SCHEMATICS/19xx - 472-02-002 - EQUALIZER MODULE SCHEMATIC - ISS 1.jpg",
+    "beat": 14,
+    "start": 951.233,
+    "label": "SCHEMATICS"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 01 - Cover.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 02.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 04 - Warranty.jpg | Github.WardBeckSystems/MODULES.FILTERS.M464-High-Pass-Low-Pass-Filter/MANUALS/1976 - M464 - 05 - 1-1.jpg",
+    "beat": 16,
+    "start": 1115.133,
+    "label": "MANUALS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M522B/SCHEMATICS/19xx - M522B - P20 - EQ Schematic.jpg | Modules/FILTERS/M522B/SCHEMATICS/19xx - M522B - P22 - Component Layout.jpg | Modules/FILTERS/M522B/SCHEMATICS/19xx - M522B - [DWG 14-152-02-002] - P19 - Filter Schematic.jpg",
+    "beat": 17,
+    "start": 1176.633,
+    "label": "SCHEMATICS"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/FILTERS/M462A/1974 - M462A - wbsps - module - m462a equalizer 012.jpg | Modules/FILTERS/M462A/1974 - M462A - 3 BAND PROGRAM EQUALIZER.jpg | Modules/FILTERS/M462A/1974 - M462A - EQ _5667.jpg",
+    "beat": 1,
     "label": "M462A"
    },
    {
     "id": "broll:Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 001.jpg | Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 002.jpg | Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 003.jpg | Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 004.jpg",
     "beat": 1,
-    "start": 49.0,
     "label": "M522B"
    },
    {
     "id": "broll:Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600-7.jpg | Modules/FILTERS/M522/19xx - M522 - #EQ #Photos-l1600.jpg",
     "beat": 2,
-    "start": 73.767,
     "label": "M522"
    },
    {
     "id": "broll:Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 005.jpg | Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 006.jpg | Modules/FILTERS/M522B/19xx - M522B - wbsps - module - m522b equlizer 007.jpg",
     "beat": 3,
-    "start": 160.0,
     "label": "M522B"
    },
    {
     "id": "broll:Modules/FILTERS/M562C/1985 - M562C - IMG_2974.jpg | Modules/FILTERS/M562C/1985 - M562C - IMG_2975.jpg",
     "beat": 4,
-    "start": 241.5,
     "label": "M562C"
    },
    {
     "id": "broll:Modules/FILTERS/M404A/Ward Beck Systems M404A 2(1).jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 011.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - WBS sign.jpg",
     "beat": 5,
-    "start": 312.333,
     "label": "M404A · M462B · NAB photos"
    },
    {
     "id": "broll:Modules/FILTERS/M462/1976 - 462-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN GEB - ISS 2 (2).jpg | Modules/FILTERS/M462/1976 - 462-01-003 - M462B EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN GEB - ISS 2 (2).jpg",
     "beat": 6,
-    "start": 380.267,
     "label": "M462"
    },
    {
     "id": "broll:Modules/FILTERS/M402/1968 - 402-09-001 - & 404 EQUALIZER PLUG CONNECTIONS - DRN C.S. O'CONNELL.jpg | Modules/FILTERS/M402/1968 - M402 - 144-06-001 - EATERTAL COMPONENT LAYOUT.jpg | Modules/FILTERS/M402/1970 - 402-02-012 - M402A AND M404A SYSTEM WIRING - DRN DJG - ISS 2.jpg | Modules/FILTERS/M402/1970 - 402-02-012 - M402A(B) & M404A SYSTEM WIRING - DRN DJG - ISS 5.jpg",
     "beat": 7,
-    "start": 441.133,
     "label": "M402"
    },
    {
     "id": "broll:Modules/FILTERS/M402B/1971 - 1-139-02-001 - EQUALIZER MODULE PCB SCHEMATIC - DRN PHL - ISS 4.jpg | Modules/FILTERS/M402B/1971 - 1-139-06-001 - EQUALIZER MODULE PCB COMPONENT LAYOUT - DRN PHL - ISS 2.jpg",
     "beat": 8,
-    "start": 524.267,
     "label": "M402B"
    },
    {
     "id": "broll:Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 3.jpg | Modules/FILTERS/M402A/1968 - M402A - Ward Beck Systems M402A 4.jpg | Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a eq - 002.jpg",
     "beat": 9,
-    "start": 586.767,
     "label": "M402A"
    },
    {
     "id": "broll:Modules/FILTERS/M462B/1974 - M462B - 462-02-003 - EQUALIZER MODULE COMPONENT LAYOUT.jpg | Modules/FILTERS/M462B/1974 - M462B - 8-109-02-002 - OUTPUT AMPLIFIER SCHEMATIC.jpg | Modules/FILTERS/M462B/1974 - M462B - P37 - Output Amp Layout.jpg | Modules/FILTERS/M462B/1974 - M462B - P38 - EQ Filer Schematic.jpg",
     "beat": 10,
-    "start": 654.0,
     "label": "M462B"
    },
    {
     "id": "broll:Modules/SUMMING/M463/1974 - 4-141-02-001 - 4-141 SUMMING AMPLIFIER SCHEMATIC - DRN DM - ISS 7.jpg | Modules/SUMMING/M463/1974 - LB 463-02 - SUB-MASTER SCHEMATIC - DRN DM.jpg | Modules/SUMMING/M463/1976 - 4-109-02-004 - 4-109C BOOSTER AMPLIFIER SCHEMATIC - DRN PWC - ISS 2.png | Modules/SUMMING/M463/1976 - 4-126-02-001 - 4-126 EQUALIZER FILTER AMPLIFIER SCHEMATIC - DRN GEB - ISS 4.jpg",
     "beat": 11,
-    "start": 736.233,
     "label": "M463"
    },
    {
     "id": "broll:Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a eq - 003.jpg | Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a eq - 004.jpg | Modules/FILTERS/M402A/1968 - M402A - wbsps - promo - m402a eq - 006.jpg",
     "beat": 12,
-    "start": 819.433,
     "label": "M402A"
    },
    {
     "id": "broll:Modules/FILTERS/M404A/1968 - M404A - Ward Beck Systems M404A.jpg | Modules/FILTERS/M404A/1968 - M404A - wbsps - module - m404a hplp filter - front.jpg",
     "beat": 12,
-    "start": 865.433,
     "label": "M404A"
    },
    {
     "id": "broll:Modules/FILTERS/M404A/1968 - M404A - 1.jpg | Modules/FILTERS/M404A/1968 - M404A - 10.jpg | Modules/FILTERS/M404A/1968 - M404A - 11.jpg",
     "beat": 13,
-    "start": 895.4,
     "label": "M404A"
    },
    {
     "id": "broll:Modules/FILTERS/M472/1977 - 472-02-001 - EQUALIZER MODULE SCHEMATIC - DRN MRW - ISS 6.jpg | Modules/FILTERS/M472/1977 - 472-06-001 - EQUALIZER MODULE COMPONENT LAYOUT - DRN MRW - ISS 6.jpg | Modules/FILTERS/M472/1977 - M472 - Functional Diagram.jpg | Modules/FILTERS/M472/19xx - 472-01-002 - EQUALIZER MODULE FUNCTIONAL - ISS 1.jpg",
     "beat": 14,
-    "start": 964.2,
     "label": "M472"
-   },
-   {
-    "id": "broll:Consoles/1970-1979/790236 - Maryland L3242A/1978 - 790236-01-002 - L3242A DC TALLY & LOGIC FUNCTIONAL & WIRING DIAGRAM - DRN ELJ - ENG ELJ - ISS 1 (2).jpg | Consoles/1970-1979/790236 - Maryland L3242A/1978 - 790236-02-006 - EFFECTS SWITCHER SCHEMATIC - DRN SRH - ENG SRH - ISS 2.jpg",
-    "beat": 15,
-    "start": 1032.667,
-    "label": "790236 - Maryland L3242A"
    },
    {
     "id": "broll:Modules/FILTERS/M402B/1970 - M402B - 404-09-002 - BEND RAD UNLESS SPECIFIED.jpg | Modules/FILTERS/M402B/1970 - M402B - P1.jpg | Modules/FILTERS/M402B/1970 - M402B - P10.jpg | Modules/FILTERS/M402B/1970 - M402B - P11.jpg",
     "beat": 16,
-    "start": 1128.1,
     "label": "M402B"
    },
    {
     "id": "broll:Modules/FILTERS/M462C/1985 - M462C - 14-109-02-002 - UNIVERSAL AMPLIFIER ASSEMBLY SCHEMATIC.jpg | Modules/FILTERS/M462C/1985 - M462C - 14-109-06-002 - UNIVERSAL AMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg | Modules/FILTERS/M462C/1985 - M462C - 462-01-004 - STEREO EQUALIZER MODULE FUNCTIONAL.jpg",
     "beat": 17,
-    "start": 1189.6,
     "label": "M462C"
    }
   ],
-  "removed": [],
-  "changed": []
+  "changed": [
+   {
+    "id": "broll:Consoles/1970-1979/790236 - Maryland L3242A/1978 - 790236-01-002 - L3242A DC TALLY & LOGIC FUNCTIONAL & WIRING DIAGRAM - DRN ELJ - ENG ELJ - ISS 1 (2).jpg | Consoles/1970-1979/790236 - Maryland L3242A/1978 - 790236-02-006 - EFFECTS SWITCHER SCHEMATIC - DRN SRH - ENG SRH - ISS 2.jpg",
+    "label": "790236 - Maryland L3242A",
+    "fields": {
+     "start": [
+      1032.667,
+      1019.7
+     ]
+    }
+   }
+  ]
  },
- "summary": "12:22.2 → 21:01.3; 29 added, 48 removed, 62 changed, 7 moved, 17 chapters rewritten, V2 19 changes",
- "at": "2026-11-22 12:21:48",
- "stamp": "20261122-122148"
+ "summary": "21:01.3 → 20:48.3; 63 added, 63 removed, 3 changed, 0 moved, 0 chapters rewritten, V2 39 changes",
+ "at": "2026-11-28 11:26:34",
+ "stamp": "20261128-112634"
 }

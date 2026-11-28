@@ -18,8 +18,7 @@ EPISODE = {
             1975,
             ('M495 stereo monitor module: monitor select with mute assign. It runs in radio jobs into the '
              '1990s.'),
-            ('Modules/MONITORING/M495/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - '
-             'ISS 1.jpg'),
+            ('Github.WardBeckSystems/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
         ),
         (1987, 'Job 870284 CFBK Huntsville announce turret.', None),
         (1989, 'Job 890407 CBC Toronto custom announcer turrets.', None),
@@ -39,7 +38,7 @@ EPISODE = {
             1993,
             ('8200 series line (M8200 mic preamp, first brochure 1989). Toronto Broadcast Centre, CBC '
              'Fredericton, St. Olaf College, TVNZ, TTC.'),
-            'Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+            'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
         ),
         (
             1994,
@@ -109,7 +108,7 @@ EPISODE = {
                     'Timer reset, tally selector',
                 ),
                 (
-                    'Consoles/1990-1999/R2K/1994 - R2K - ConsoleManual2.pdf',
+                    'Consoles/Models/R series (Renaissance)/R2K/1994 - R2K - ConsoleManual2.pdf',
                     "R2K console manual: 'generates timer reset and mute control'",
                 ),
             ],
@@ -119,22 +118,19 @@ EPISODE = {
             "The mute bus is pure genius. Slide that fader up, and relays instantly kill the studio speakers, illuminate the glowing red 'ON AIR' tally outside the door, and route headphones to the DJ. Total control in a single motion.",
             [
                 (
-                    ('Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA '
-                     'TIC.jpg'),
+                    ('Consoles/Models/R series (Renaissance)/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg'),
                     '14-295 opto-isolator assembly: the external mute',
                 ),
                 (
-                    ('Consoles/1990-1999/Renaisance/1994 - Renaisance - 8905-02-001 - CONTROL ROOM MONITOR MODULE '
-                     'SCHEMATIC.jpg'),
+                    ('Consoles/Models/R series (Renaissance)/Renaisance/1994 - Renaisance - 8905-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg'),
                     'Control room monitor module',
                 ),
                 (
-                    'Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg',
+                    'Consoles/Models/R series (Renaissance)/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg',
                     'WBZ studio monitor module',
                 ),
                 (
-                    ('Modules/MONITORING/M495/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - '
-                     'ISS 1.jpg'),
+                    ('Github.WardBeckSystems/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
                     'M495 stereo monitor module, 1978',
                 ),
             ],
@@ -153,7 +149,7 @@ EPISODE = {
                      'FUNCTIONAL - DRN PAS - ENG SM - ISS 1.jpg'),
                     'WBZ news air studio, Renaissance MK I functional',
                 ),
-                ('Consoles/1990-1999/R2K/1994 - R2K - Guest Turret.pdf', 'R2K guest turret'),
+                ('Consoles/Models/R series (Renaissance)/R2K/1994 - R2K - Guest Turret.pdf', 'R2K guest turret'),
             ],
         ),
         (
@@ -173,7 +169,7 @@ EPISODE = {
             "The 8200 series brought modular radio into the 90s: compact channel strips, electronic input switching, and precision cue buses that let DJs cue up tracks and chat with callers with effortless style.",
             [
                 (
-                    'Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
                     'M8200 brochure, 1989',
                 ),
             ],
@@ -195,7 +191,7 @@ EPISODE = {
                     "'So, why choose Renaissance?'",
                 ),
                 (
-                    'Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 4.png',
+                    'Consoles/Models/R series (Renaissance)/WBS renaisance console/1994 - WBS renaisance console - Picture 4.png',
                     'Renaissance modules, R badge',
                 ),
             ],
@@ -205,11 +201,11 @@ EPISODE = {
             "Inside the Renaissance ran the 900-series cards: transformerless input stages, active balanced summing, and low-noise operational circuitry that gave 90s FM radio its fat, punchy, unmistakable presence.",
             [
                 (
-                    'Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg',
+                    'Consoles/Models/R series (Renaissance)/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg',
                     'WBZ studio monitor module (940444)',
                 ),
                 (
-                    'Modules/UNSORTED/M924/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg',
+                    'Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg',
                     'M924B power supply front panel',
                 ),
             ],
@@ -230,15 +226,15 @@ EPISODE = {
             "In the 90s, high-speed op-amps allowed designers to retire heavy audio transformers in favor of active differential input stages\u2014delivering wider bandwidth, faster transients, and crystal-clear high end.",
             [
                 (
-                    'Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
+                    'Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg',
                     "M8200 transformerless preamp: 'the first of its kind'",
                 ),
                 (
-                    'Consoles/1990-1999/R2K/1994 - R2K - DIP SWITCH SETTINGS.docx',
+                    'Consoles/Models/R series (Renaissance)/R2K/1994 - R2K - DIP SWITCH SETTINGS.docx',
                     'R2K DIP switch settings',
                 ),
                 (
-                    'Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 7.png',
+                    'Consoles/Models/R series (Renaissance)/WBS renaisance console/1994 - WBS renaisance console - Picture 7.png',
                     'Renaissance card',
                 ),
             ],
@@ -318,8 +314,7 @@ CIRCUITS = [
         ],
         'pictures': [
             [
-                ('Modules/MONITORING/M495/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - '
-                 'ISS 1.jpg'),
+                ('Github.WardBeckSystems/MODULES.MONITORING.M495-Stereo-Monitor-Module/SCHEMATICS/1978 - 495-01-001 - STEREO MONITOR MODULE FUNCTIONAL DIAGRAM - DRN MRW - ISS 1.jpg'),
                 'M495 functional diagram: mute control and mute assign',
             ],
             ['Modules/MONITORING/M495/1975 - M495 - P003 - 2-1.jpg', "The manual's circuit description page"],
@@ -457,8 +452,7 @@ CIRCUITS = [
                 'CKWX Radio, Renaissance Mark Two functional',
             ],
             [
-                ('Consoles/1990-1999/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA '
-                 'TIC.jpg'),
+                ('Consoles/Models/R series (Renaissance)/Renaisance/1994 - Renaisance - 14-295-02-001 - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg'),
                 "Renaissance opto-isolator assembly schematic, part of the console's control logic",
             ],
             [

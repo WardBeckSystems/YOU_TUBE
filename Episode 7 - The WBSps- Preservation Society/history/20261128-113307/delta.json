@@ -1,0 +1,31 @@
+{
+ "duration": [
+  845.867,
+  845.867
+ ],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor section.jpg",
+   "n": 62,
+   "label": "Still working: WILMA's monitor section",
+   "fields": {
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "14:05.9 → 14:05.9; 0 added, 0 removed, 1 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-28 11:33:07",
+ "stamp": "20261128-113307"
+}

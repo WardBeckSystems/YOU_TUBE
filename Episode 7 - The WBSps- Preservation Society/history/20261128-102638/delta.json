@@ -1,0 +1,1057 @@
+{
+ "duration": [
+  851.367,
+  829.433
+ ],
+ "added": [
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/APK/My Ward Beck/Take down - May 9 - 2003/CBC - Guys Looking at snakes.jpg",
+   "n": 2,
+   "beat": 1,
+   "kind": "pic",
+   "label": "Every module pulled and packed: the crew and the snakes, May 2003|36",
+   "start": 8.7
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/APK/My Ward Beck/The move - May 14/Moving - Off the Truck.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "Off the truck, still in its poly, May 14, 2003|36",
+   "start": 27.733
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/APK/My Ward Beck/The move - May 14/Moving - View of console through window.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "pic",
+   "label": "In the room it was going to, with the inches to spare, 2003|36",
+   "start": 46.767
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/APK/My Ward Beck/The move - May 14/Moving - Tony Laying on frame.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Tony on the frame, the day it moved in, May 14, 2003|36",
+   "start": 72.8
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/APK/Tony Console and Rack.jpg",
+   "n": 7,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Tony's console and rack, from his members page",
+   "start": 80.8
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/APK/My Ward Beck/Full frontal - Big.jpg",
+   "n": 8,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Set up and wired, May 19, 2003|36",
+   "start": 93.5
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg | ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 128.633
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 139.633
+  },
+  {
+   "id": "xfade:Products/PODS/POD22A/2014 - POD22A - Information Sheet.jpg | Products/PODS/POD22A/2014 - POD22A - Rear.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "xfade",
+   "label": "POD22A: from the drawing to the module",
+   "start": 150.633
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/MANUALS/1976 - M466 - P01 - Cover.jpg",
+   "n": 13,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M466 compressor-limiter manual: fifty pages, scanned August 2003|36",
+   "start": 163.833
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M470-Input-Module/SCHEMATICS/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M470E functional diagram, engineer ELJ, 1984|17",
+   "start": 184.4
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M468N assign module schematic, drawn by ELJ, 1976|9",
+   "start": 194.933
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/Wayne/MVC-029S.JPG",
+   "n": 19,
+   "beat": 5,
+   "kind": "pic",
+   "label": "Wayne Barron's console, from his members page",
+   "start": 226.1
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/Len/reBECKa 1.jpg",
+   "n": 20,
+   "beat": 5,
+   "kind": "pic",
+   "label": "reBECKa: Lenny Milne's L2042, from his members page",
+   "start": 236.2
+  },
+  {
+   "id": "triple:Github.WardBeckSystems/DOCUMENTS/Members/Mark/ControlRoomConsoleWeb.jpg | Github.WardBeckSystems/DOCUMENTS/Members/Ian/equipment rack.jpg",
+   "n": 21,
+   "beat": 5,
+   "kind": "triple",
+   "label": "Ian · Mark",
+   "start": 246.3
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/Dave/WB24x8x2pic1.jpg",
+   "n": 23,
+   "beat": 6,
+   "kind": "pic",
+   "label": "Dave Thomas's console, before it was taken apart, from his members page",
+   "start": 268.467
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/Dave/19xx - DOC - WBSrackedM460Modules.jpg",
+   "n": 24,
+   "beat": 6,
+   "kind": "pic",
+   "label": "Racked pair of M460 modules, from Dave's members page",
+   "start": 279.633
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/old website/Rackmounting/19xx - DOC - WardBeckMn.jpg",
+   "n": 26,
+   "beat": 7,
+   "kind": "pic",
+   "label": "Racked modules, from the old site's rack-mounting page",
+   "start": 303.0
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/old website/Consoles/19xx - DOC - L3242 - Ad.jpg",
+   "n": 27,
+   "beat": 7,
+   "kind": "pic",
+   "label": "L3242, from the old site's consoles page",
+   "start": 315.167
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Members/Forum/19xx - DOC - 718 c51641467c6c840430c845c15f1f98190e3d1020.jpg",
+   "n": 29,
+   "beat": 8,
+   "kind": "pic",
+   "label": "Posted to the forum: a Ward-Beck desk and the people around it",
+   "start": 336.6
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
+   "n": 30,
+   "beat": 8,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS",
+   "start": 345.833
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - made to measure.jpg",
+   "n": 34,
+   "beat": 9,
+   "kind": "pic",
+   "label": "'Made to Measure!': from the site's history pictures",
+   "start": 392.767
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/RAW Photos/WBS BINDER SPINE PICTURES/19xx - DOC - IMG_2048-2013-04-08.jpg",
+   "n": 35,
+   "beat": 10,
+   "kind": "pic",
+   "label": "Binder spine: CTV 48 x 48 MicroCOM II, project 910251, photographed 2013|46",
+   "start": 405.2
+  },
+  {
+   "id": "triple:Github.WardBeckSystems/PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png | Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg | Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "n": 36,
+   "beat": 10,
+   "kind": "triple",
+   "label": "Photos",
+   "start": 422.667
+  },
+  {
+   "id": "triple:Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg | Github.WardBeckSystems/PHOTOS/Photos/20xx - PHOTO - Console wrapped in a moving blanket - IMG_1900.jpg",
+   "n": 37,
+   "beat": 10,
+   "kind": "triple",
+   "label": "Photos",
+   "start": 440.133
+  },
+  {
+   "id": "triple:Github.WardBeckSystems/PHOTOS/Photos/IMG_0491-2015-03-04.jpg | Github.WardBeckSystems/PHOTOS/Photos/IMG_1101.jpg | Github.WardBeckSystems/PHOTOS/Photos/IMG_1251.jpg",
+   "n": 39,
+   "beat": 11,
+   "kind": "triple",
+   "label": "Photos",
+   "start": 472.767
+  },
+  {
+   "id": "triple:Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - IMG_2199.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_003.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_004.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_005.jpg",
+   "n": 42,
+   "beat": 12,
+   "kind": "triple",
+   "label": "Antoinette - WBSps project",
+   "start": 504.033
+  },
+  {
+   "id": "triple:Github.WardBeckSystems/PHOTOS/Photos/IMG_1293-2015-04-29.jpg | Github.WardBeckSystems/PHOTOS/Photos/IMG_1298-2015-04-29.jpg",
+   "n": 44,
+   "beat": 13,
+   "kind": "triple",
+   "label": "Photos",
+   "start": 533.633
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/1973 - 1-120-02-001 - EXTENDED RANGE VU SCHEMATIC - DRN GEB - ISS 7.jpg",
+   "n": 51,
+   "beat": 16,
+   "kind": "pic",
+   "label": "Extended range VU schematic, drawn by GEB, 1973|6: one of the traced drawings",
+   "start": 632.7
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1970 - DOC - WBSps.ca 20210320 - Scans.jpg",
+   "n": 52,
+   "beat": 16,
+   "kind": "pic",
+   "label": "A 2021|54 scan, read and filed",
+   "start": 648.133
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Site tour 2026/2026 - Site tour - 01 Home.png",
+   "n": 54,
+   "beat": 17,
+   "kind": "pic",
+   "label": "WBSps.ca, volume 2026|59",
+   "start": 674.767
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Site tour 2026/2026 - Site tour - 02 Search.png",
+   "n": 55,
+   "beat": 17,
+   "kind": "pic",
+   "label": "Archive search",
+   "start": 685.933
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+   "n": 57,
+   "beat": 18,
+   "kind": "pic",
+   "label": "60-1 input transformer, drawn by R. Beck, 1967|0",
+   "start": 705.467
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.SUMMING.M463-Submaster-Module/SCHEMATICS/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
+   "n": 58,
+   "beat": 18,
+   "kind": "pic",
+   "label": "8-109A output amplifier: drawn by GEB, engineer MRW, 1978|11",
+   "start": 713.833
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - communications in the digital world.jpg",
+   "n": 61,
+   "beat": 19,
+   "kind": "pic",
+   "label": "'Communications in the digital world'",
+   "start": 753.233
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg",
+   "n": 62,
+   "beat": 19,
+   "kind": "pic",
+   "label": "A Ward-Beck console under the WBS banner",
+   "start": 764.1
+  },
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor section.jpg",
+   "n": 63,
+   "beat": 19,
+   "kind": "pic",
+   "label": "Still working: WILMA's monitor section",
+   "start": 775.0
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
+   "n": 64,
+   "beat": 19,
+   "kind": "pic",
+   "label": "M1204B · 20170522_121429_013",
+   "start": 785.867
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
+   "n": 65,
+   "beat": 19,
+   "kind": "pic",
+   "label": "20170522_121429_001",
+   "start": 796.767
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
+   "n": 66,
+   "beat": 19,
+   "kind": "pic",
+   "label": "20170522_121429_002",
+   "start": 807.633
+  }
+ ],
+ "removed": [
+  {
+   "id": "DOCUMENTS/Members/Tony/2003 - DOC - Take down - May 9 - 2003 - CBC - Guys Looking at snakes.jpg",
+   "n": 2,
+   "beat": 1,
+   "kind": "pic",
+   "label": "Every module pulled and packed: the crew and the snakes, May 2003|36"
+  },
+  {
+   "id": "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Off the Truck.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "Off the truck, still in its poly, May 14, 2003|36"
+  },
+  {
+   "id": "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - View of console through window.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "pic",
+   "label": "In the room it was going to, with the inches to spare, 2003|36"
+  },
+  {
+   "id": "DOCUMENTS/Members/Tony/19xx - DOC - The move - May 14 - Moving - Tony Laying on frame.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Tony on the frame, the day it moved in, May 14, 2003|36"
+  },
+  {
+   "id": "DOCUMENTS/Members/Tony/19xx - DOC - Tony Console and Rack.jpg",
+   "n": 7,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Tony's console and rack, from his members page"
+  },
+  {
+   "id": "DOCUMENTS/Members/Tony/2003 - DOC - the setup - May 19 - May 19 - 2003 - Full frontal.jpg",
+   "n": 8,
+   "beat": 2,
+   "kind": "pic",
+   "label": "Set up and wired, May 19, 2003|36"
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg | ADVERTISEMENTS/19xx - AD - Renaissance.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg",
+   "n": 10,
+   "beat": 3,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS"
+  },
+  {
+   "id": "Modules/DYNAMICS/M466/1976 - M466 - P01 - Cover.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M466 compressor-limiter manual: fifty pages, scanned August 2003|36"
+  },
+  {
+   "id": "xfade:Modules/DYNAMICS/M466/1976 - M466 - P45 - Front Panel.jpg | Modules/DYNAMICS/M466/1976 - M466 - IMG_4628.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "xfade",
+   "label": "M466: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/DYNAMICS/M466/1976 - M466 - wbsps - module - m466 compressor 006.jpg | Modules/DYNAMICS/M466/1976 - M466 - wbsps - module - m466 compressor 007.jpg",
+   "n": 13,
+   "beat": 3,
+   "kind": "triple",
+   "label": "M466"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M470/1984 - 470-01-006 - M470E INPUT MODULE FUNCTIONAL DIAGRAM - DRN JP - ENG ELJ - ISS 1.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M470E functional diagram, engineer ELJ, 1984|17"
+  },
+  {
+   "id": "xfade:Modules/ROUTING/M468/1970 - 468-02-002 - 8 WAY RELAY SWITCHER SCHEMATIC - DRN DJG - ISS 3.jpg | Modules/ROUTING/M468/19xx - M468AK - Four M468AK modules.jpg",
+   "n": 16,
+   "beat": 4,
+   "kind": "xfade",
+   "label": "M468: from the drawing to the module"
+  },
+  {
+   "id": "Modules/ROUTING/M468/1976 - 468-02-026 - M468N ASSIGN MODULE SCHEMATIC - DRN ELJ - ISS 1.jpg",
+   "n": 17,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M468N assign module schematic, drawn by ELJ, 1976|9"
+  },
+  {
+   "id": "DOCUMENTS/Members/Wayne/19xx - DOC - MVC-029S.jpg",
+   "n": 19,
+   "beat": 5,
+   "kind": "pic",
+   "label": "Wayne Barron's console, from his members page"
+  },
+  {
+   "id": "triple:Consoles/1980-1989/1980-1989/1980 - 1980-1989 - L2042 - Picture.jpg | Consoles/1980-1989/1980-1989/1980 - 1980-1989 - Ward Beck Systems 24x12 C.jpg | Consoles/1980-1989/1980-1989/1980 - 1980-1989 - wbsps - console - cfqc - 7.jpg | Consoles/1980-1989/1980-1989/1980 - 1980-1989 - wbsps - console - t1202-00.jpg",
+   "n": 20,
+   "beat": 5,
+   "kind": "triple",
+   "label": "1980-1989"
+  },
+  {
+   "id": "triple:DOCUMENTS/Members/Ian/equipment rack.jpg | DOCUMENTS/Members/Mark/ControlRoomConsoleWeb.jpg",
+   "n": 21,
+   "beat": 5,
+   "kind": "triple",
+   "label": "Ian · Mark"
+  },
+  {
+   "id": "DOCUMENTS/Members/Dave/19xx - DOC - WB24x8x2pic1.jpg",
+   "n": 23,
+   "beat": 6,
+   "kind": "pic",
+   "label": "Dave Thomas's console, before it was taken apart, from his members page"
+  },
+  {
+   "id": "DOCUMENTS/Members/Dave/19xx - DOC - WBSrackedM460Modules.jpg",
+   "n": 24,
+   "beat": 6,
+   "kind": "pic",
+   "label": "Racked pair of M460 modules, from Dave's members page"
+  },
+  {
+   "id": "DOCUMENTS/old website/Rackmounting/19xx - DOC - WardBeckMn.jpg",
+   "n": 26,
+   "beat": 7,
+   "kind": "pic",
+   "label": "Racked modules, from the old site's rack-mounting page"
+  },
+  {
+   "id": "DOCUMENTS/old website/Consoles/19xx - DOC - L3242 - Ad.jpg",
+   "n": 27,
+   "beat": 7,
+   "kind": "pic",
+   "label": "L3242, from the old site's consoles page"
+  },
+  {
+   "id": "DOCUMENTS/Members/Forum/19xx - DOC - 718 c51641467c6c840430c845c15f1f98190e3d1020.jpg",
+   "n": 29,
+   "beat": 8,
+   "kind": "pic",
+   "label": "Posted to the forum: a Ward-Beck desk and the people around it"
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
+   "n": 30,
+   "beat": 8,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS"
+  },
+  {
+   "id": "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - made to measure.jpg",
+   "n": 34,
+   "beat": 9,
+   "kind": "pic",
+   "label": "'Made to Measure!': from the site's history pictures"
+  },
+  {
+   "id": "DOCUMENTS/RAW Photos/WBS BINDER SPINE PICTURES/19xx - DOC - IMG_2048-2013-04-08.jpg",
+   "n": 35,
+   "beat": 10,
+   "kind": "pic",
+   "label": "Binder spine: CTV 48 x 48 MicroCOM II, project 910251, photographed 2013|46"
+  },
+  {
+   "id": "triple:PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png | PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg",
+   "n": 36,
+   "beat": 10,
+   "kind": "triple",
+   "label": "Photos"
+  },
+  {
+   "id": "triple:PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg | PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg | PHOTOS/Photos/20xx - PHOTO - Console wrapped in a moving blanket - IMG_1900.jpg",
+   "n": 37,
+   "beat": 10,
+   "kind": "triple",
+   "label": "Photos"
+  },
+  {
+   "id": "triple:PHOTOS/Photos/IMG_0491-2015-03-04.jpg | PHOTOS/Photos/IMG_1101.jpg | PHOTOS/Photos/IMG_1251.jpg | PHOTOS/Photos/IMG_1293-2015-04-29.jpg",
+   "n": 39,
+   "beat": 11,
+   "kind": "triple",
+   "label": "Photos"
+  },
+  {
+   "id": "triple:Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - IMG_2199.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_003.jpg",
+   "n": 42,
+   "beat": 12,
+   "kind": "triple",
+   "label": "Antoinette - WBSps project"
+  },
+  {
+   "id": "PHOTOS/Photos/WBS console Value copy 2.png",
+   "n": 44,
+   "beat": 13,
+   "kind": "pic",
+   "label": "A console's restoration, line by line"
+  },
+  {
+   "id": "PHOTOS/Drawings/1973 - 1-120-02-001 - EXTENDED RANGE VU SCHEMATIC - DRN GEB - ISS 7.jpg",
+   "n": 51,
+   "beat": 16,
+   "kind": "pic",
+   "label": "Extended range VU schematic, drawn by GEB, 1973|6: one of the traced drawings"
+  },
+  {
+   "id": "DOCUMENTS/RECENT SCANS/WBSps.ca 20210320 - Scans/1970 - DOC - WBSps.ca 20210320 - Scans.jpg",
+   "n": 52,
+   "beat": 16,
+   "kind": "pic",
+   "label": "A 2021|54 scan, read and filed"
+  },
+  {
+   "id": "PHOTOS/Site tour 2026/2026 - Site tour - 01 Home.png",
+   "n": 54,
+   "beat": 17,
+   "kind": "pic",
+   "label": "WBSps.ca, volume 2026|59"
+  },
+  {
+   "id": "PHOTOS/Site tour 2026/2026 - Site tour - 02 Search.png",
+   "n": 55,
+   "beat": 17,
+   "kind": "pic",
+   "label": "Archive search"
+  },
+  {
+   "id": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+   "n": 57,
+   "beat": 18,
+   "kind": "pic",
+   "label": "60-1 input transformer, drawn by R. Beck, 1967|0"
+  },
+  {
+   "id": "PHOTOS/Drawings/1978 - 8-109-02-002 - 8-109A OUTPUT AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg",
+   "n": 58,
+   "beat": 18,
+   "kind": "pic",
+   "label": "8-109A output amplifier: drawn by GEB, engineer MRW, 1978|11"
+  },
+  {
+   "id": "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - communications in the digital world.jpg",
+   "n": 61,
+   "beat": 19,
+   "kind": "pic",
+   "label": "'Communications in the digital world'"
+  },
+  {
+   "id": "PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg",
+   "n": 62,
+   "beat": 19,
+   "kind": "pic",
+   "label": "A Ward-Beck console under the WBS banner"
+  },
+  {
+   "id": "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - monitor section.jpg",
+   "n": 63,
+   "beat": 19,
+   "kind": "pic",
+   "label": "Still working: WILMA's monitor section"
+  },
+  {
+   "id": "DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - 600 series.jpg",
+   "n": 64,
+   "beat": 19,
+   "kind": "pic",
+   "label": "ad · 600 series"
+  },
+  {
+   "id": "DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - Aux and main summing.jpg",
+   "n": 65,
+   "beat": 19,
+   "kind": "pic",
+   "label": "Wilma · Aux and main summing"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:August 2003: the box from Toronto",
+   "n": 9,
+   "label": "August 2003: the box from Toronto",
+   "fields": {
+    "dur": [
+     22.33,
+     10.73
+    ]
+   }
+  },
+  {
+   "id": "card:The engineer who kept the files",
+   "n": 14,
+   "label": "The engineer who kept the files",
+   "fields": {
+    "dur": [
+     10.7,
+     10.53
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg",
+   "n": 17,
+   "label": "71050 · 20170522_122029_021 · 1971|4",
+   "fields": {
+    "beat": [
+     19,
+     4
+    ],
+    "dur": [
+     10.8,
+     10.53
+    ]
+   }
+  },
+  {
+   "id": "card:The members",
+   "n": 18,
+   "label": "The members",
+   "fields": {
+    "dur": [
+     9.97,
+     10.1
+    ]
+   }
+  },
+  {
+   "id": "card:Dr. Beck",
+   "n": 22,
+   "label": "Dr. Beck",
+   "fields": {
+    "dur": [
+     11.43,
+     11.17
+    ]
+   }
+  },
+  {
+   "id": "card:Racked, parted out, rescued",
+   "n": 25,
+   "label": "Racked, parted out, rescued",
+   "fields": {
+    "dur": [
+     12.93,
+     12.2
+    ]
+   }
+  },
+  {
+   "id": "card:The forum",
+   "n": 28,
+   "label": "The forum",
+   "fields": {
+    "dur": [
+     9.53,
+     9.23
+    ]
+   }
+  },
+  {
+   "id": "card:Permission, 2009",
+   "n": 32,
+   "label": "Permission, 2009",
+   "fields": {
+    "dur": [
+     12.27,
+     12.47
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+   "n": 33,
+   "label": "'We've moved': Ward-Beck's change-of-address card",
+   "fields": {
+    "dur": [
+     12.23,
+     12.47
+    ]
+   }
+  },
+  {
+   "id": "card:Back at Ward-Beck",
+   "n": 38,
+   "label": "Back at Ward-Beck",
+   "fields": {
+    "dur": [
+     15.0,
+     15.17
+    ]
+   }
+  },
+  {
+   "id": "card:WBSps projects: Antoinette and WSVN",
+   "n": 40,
+   "label": "WBSps projects: Antoinette and WSVN",
+   "fields": {
+    "dur": [
+     8.27,
+     8.13
+    ]
+   }
+  },
+  {
+   "id": "card:Keeping them working",
+   "n": 43,
+   "label": "Keeping them working",
+   "fields": {
+    "dur": [
+     17.13,
+     16.97
+    ]
+   }
+  },
+  {
+   "id": "card:Scanning days",
+   "n": 45,
+   "label": "Scanning days",
+   "fields": {
+    "dur": [
+     12.0,
+     12.73
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_015.jpg",
+   "n": 46,
+   "label": "Old NAB photo, captured 2017|50",
+   "fields": {
+    "dur": [
+     12.03,
+     12.73
+    ]
+   }
+  },
+  {
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+   "n": 48,
+   "label": "RTO-144 issue 1: card edge, QTP-A and QTP-B",
+   "fields": {
+    "dur": [
+     16.6,
+     16.23
+    ]
+   }
+  },
+  {
+   "id": "Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg",
+   "n": 49,
+   "label": "Dual M460A in an RTO rack, 2020|53",
+   "fields": {
+    "dur": [
+     18.13,
+     17.93
+    ]
+   }
+  },
+  {
+   "id": "card:A tour of the new site",
+   "n": 53,
+   "label": "A tour of the new site",
+   "fields": {
+    "dur": [
+     11.53,
+     11.17
+    ]
+   }
+  },
+  {
+   "id": "card:The people on the drawings",
+   "n": 56,
+   "label": "The people on the drawings",
+   "fields": {
+    "dur": [
+     8.23,
+     8.37
+    ]
+   }
+  },
+  {
+   "id": "Consoles/1990-1999/950272 - TTC/1995 - 950272-01-001 - TTC DISPATCH -D- JACKFIELD POSITION FUNCTIONAL - DRN WKW - ENG WKW - ISS 2.jpg",
+   "n": 59,
+   "label": "TTC dispatch jackfield, drawn and engineered by Wai Keung Wong (WKW), 1995|28",
+   "fields": {
+    "dur": [
+     19.93,
+     20.17
+    ]
+   }
+  },
+  {
+   "id": "card:Close: do you have one?",
+   "n": 60,
+   "label": "Close: do you have one?",
+   "fields": {
+    "dur": [
+     10.83,
+     10.9
+    ]
+   }
+  },
+  {
+   "id": "card:Anthony Peter Kuzub",
+   "n": 67,
+   "label": "Anthony Peter Kuzub",
+   "fields": {
+    "dur": [
+     10.83,
+     10.9
+    ]
+   }
+  }
+ ],
+ "moved": [
+  {
+   "id": "ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg",
+   "label": "71050 · 20170522_122029_021 · 1971|4",
+   "was": 26,
+   "now": 5
+  },
+  {
+   "id": "card:The members",
+   "label": "The members",
+   "was": 5,
+   "now": 6
+  }
+ ],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "NAB photos"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/DOCUMENTS/APK/wbs 001/19xx - DOC - IMG_7052 copy.jpg | Github.WardBeckSystems/DOCUMENTS/APK/wbs 001/19xx - DOC - P1010006_80 copy.jpg",
+    "beat": 2,
+    "start": 65.8,
+    "label": "wbs 001"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg",
+    "beat": 3,
+    "start": 117.9,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1970 - 468-02-002 - 8 WAY RELAY SWITCHER SCHEMATIC - DRN DJG - ISS 3.jpg | Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1970 - B 468 - RELAY SWI... SCHEMATIC - DRN DJG.jpg | Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1974 - 468-02-021 - M468H TAPE INPUT SWITCHER - DRN DM - ISS 2.png | Github.WardBeckSystems/MODULES.ROUTING.M468/SCHEMATICS/1976 - 468-02-023 - M468K & M468X ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1.png",
+    "beat": 4,
+    "start": 173.867,
+    "label": "SCHEMATICS"
+   },
+   {
+    "id": "broll:Consoles/Models/L1202A/1979 - B 12001 - PENNY & GILES FADER SCHEMATIC AND LAYOUT - DRN EH - ISS 5.jpg | Consoles/Models/L1202A/1980 - 14-001-02-001 - 14-001 CUE LINE SELECTOR SCHEMATIC - DRN P. MAHONEY - ENG MRW - ISS 2.jpg",
+    "beat": 5,
+    "start": 216.0,
+    "label": "L1202A"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/DOCUMENTS/Members/Dave/WB460LAfunctions.jpg | Github.WardBeckSystems/DOCUMENTS/Members/Dave/WardBeck24x6x2.JPG",
+    "beat": 6,
+    "start": 257.3,
+    "label": "Dave"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/DOCUMENTS/Members/Forum/19xx - DOC - 684 ee3bcfb69b78549c7d8fd38aa20b46abb405fe94.jpg | Github.WardBeckSystems/DOCUMENTS/Members/Forum/19xx - DOC - 717 dba165b67f9ba221ecaa48eda704fb0331b4618d.jpg",
+    "beat": 7,
+    "start": 290.8,
+    "label": "Forum"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 003.jpg | Github.WardBeckSystems/DOCUMENTS/Photos/History/19xx - DOC - wbsps - ad - 600 series.jpg",
+    "beat": 8,
+    "start": 327.367,
+    "label": "ADVERTISEMENTS · History"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/DOCUMENTS/RAW Photos/WBS BINDER SPINE PICTURES/19xx - DOC - IMG_2049-2013-04-08.jpg | Github.WardBeckSystems/DOCUMENTS/RAW Photos/WBS BINDER SPINE PICTURES/19xx - DOC - IMG_2050-2013-04-08.jpg | Github.WardBeckSystems/DOCUMENTS/RAW Photos/WBS BINDER SPINE PICTURES/19xx - DOC - IMG_2052-2013-04-08.jpg",
+    "beat": 9,
+    "start": 367.833,
+    "label": "WBS BINDER SPINE PICTURES"
+   },
+   {
+    "id": "broll:Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_006.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_007.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_008.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_010.jpg",
+    "beat": 10,
+    "start": 405.2,
+    "label": "Antoinette - WBSps project"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "beat": 12,
+    "start": 487.9,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - BitKit Marketing Sheet.jpg | Github.WardBeckSystems/DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - Commonly Requested Parts _ Accessories.jpg | Github.WardBeckSystems/DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - MP Series Information Sheet.jpg",
+    "beat": 14,
+    "start": 550.6,
+    "label": "2021 Information sheets"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | Github.WardBeckSystems/PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
+    "beat": 15,
+    "start": 576.067,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg",
+    "beat": 16,
+    "start": 617.233,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Photos/4-110 Pre-Amp - HP Filter Schematic.jpg | Github.WardBeckSystems/DOCUMENTS/APK/Wilma RAW/19xx - DOC - WILMA - Aux and main summing.jpg",
+    "beat": 17,
+    "start": 663.6,
+    "label": "Photos · Wilma RAW"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
+    "beat": 1,
+    "label": "NAB photos"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg",
+    "beat": 2,
+    "label": "NAB photos"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M466/1976 - M466 - wbsps - module - m466 compressor 008.jpg | Products/PODS/POD22A/2014 - POD22A - Rear.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_009 copy.jpg",
+    "beat": 3,
+    "label": "M466 · NAB photos · POD22A"
+   },
+   {
+    "id": "broll:PHOTOS/Photos/IMG_1298-2015-04-29.jpg | DOCUMENTS/Members/Dave/WB460LAfunctions.jpg",
+    "beat": 4,
+    "label": "Dave · Photos"
+   },
+   {
+    "id": "broll:DOCUMENTS/APK/wbs 001/19xx - DOC - IMG_7052 copy.jpg | DOCUMENTS/APK/wbs 001/19xx - DOC - P1010006_80 copy.jpg",
+    "beat": 5,
+    "label": "wbs 001"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M466/1976 - 466-02-003 - COMPRESSOR METER MODULE SCHEMATIC - DRN GEB - ISS 1.jpg | Modules/DYNAMICS/M466/1976 - 466-02-003 - M466M COMPRESSOR METER MODULE SCHEMATIC - DRN GEB - ISS 1.png | Modules/DYNAMICS/M466/1976 - 6-106-02-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER SCHEMATIC - DRN MRW - ISS 5.jpg | Modules/DYNAMICS/M466/1976 - 6-106-06-001 - 6-106 COMPRESSOR CONTROL AMPLIFIER COMPONENT LAYOUT - DRN MRW - ISS 5.jpg",
+    "beat": 6,
+    "label": "M466"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M466/1976 - M466 - 8-109-06-005 - OUT PUT AMPLIFIER COMPONENT LAYOUT.jpg | Modules/DYNAMICS/M466/1976 - M466 - MIMISA COMPRESSOR-LIMITER COMPONENT LAYOUT.jpg | Modules/DYNAMICS/M466/1976 - M466 - OUTPUT AMPLIFIER SCHEMATIC ISSU IOO.jpg",
+    "beat": 7,
+    "label": "M466"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg",
+    "beat": 8,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470/1977 - 470-01-001 - INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG RKB - ISS 3.jpg | Modules/INPUT-PRE-AMPS/M470/1977 - 470-01-002 - M470A INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG RKB - ISS 3.jpg | Modules/INPUT-PRE-AMPS/M470/1977 - 470-03-100 - INPUT MODULE EXTRUSION - DRN GEB - ISS 6.jpg",
+    "beat": 9,
+    "label": "M470"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470/1977 - 470-03-101 - B&C INPUT MODULE ESCUTCHEON - DRN GEB - ISS 6.jpg | Modules/INPUT-PRE-AMPS/M470/1988 - WBS 10-014 - WBS STANDARD PARTS POTENTIOMETER SINGLE 7K5 OHM RZ (B) TAPER - DRN GEB.jpg | Modules/INPUT-PRE-AMPS/M470/1977 - M470 - 20130218 - M470 and M472 hookup.png | Modules/INPUT-PRE-AMPS/M470/1977 - M470 - 470-04-003 - TNE FADER AND CHANNEL.jpg",
+    "beat": 10,
+    "label": "M470"
+   },
+   {
+    "id": "broll:Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_004.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_005.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_006.jpg | Consoles/2000-2009/Antoinette - WBSps project/2009 - Antoinette - APK_20091218-Antoinette_007.jpg",
+    "beat": 12,
+    "label": "Antoinette - WBSps project"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "beat": 13,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - BitKit Marketing Sheet.jpg | DOCUMENTS/RAW Photos/2021 Information sheets/19xx - DOC - Commonly Requested Parts _ Accessories.jpg",
+    "beat": 14,
+    "label": "2021 Information sheets"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1973 - 468-03-003 - ESCUTCHEON. (SCHADOW SWITCH) - DRN ALF - ISS 3.jpg | Modules/ROUTING/M468/1974 - 468-02-021 - M468H TAPE INPUT SWITCHER - DRN DM - ISS 2.png | Modules/ROUTING/M468/1976 - 468-02-023 - M468K & M468X ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1.png",
+    "beat": 15,
+    "label": "M468"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg | PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg",
+    "beat": 16,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1976 - 468-02-025 - M468M ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1 (2).jpg | Modules/ROUTING/M468/1976 - 468-02-027 - M468P ASSIGN MODULE SCHEMATIC - DRN PA - ISS 1.jpg",
+    "beat": 17,
+    "label": "M468"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+    "beat": 18,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1976 - 468-03-035 - M468P ESCUTCHEON - DRN MING - ISS 2.jpg | Modules/ROUTING/M468/1976 - 468-03-036 - M468N ESCUTCHEON - DRN A-F - ISS 2.jpg | Modules/ROUTING/M468/1977 - 468-02-024 - M468L ASSIGNMENT MODULE SCHEMATIC - DRN DB - ENG PA - ISS 1.png",
+    "beat": 19,
+    "label": "M468"
+   },
+   {
+    "id": "broll:Modules/ROUTING/M468/1978 - 468-02-033 - M468V REVERB ASSIGN MODULE SCHEMATIC - DRN MRW - ISS 1.jpg | Modules/ROUTING/M468/1982 - 468-02-104 - AE ASSIGNMENT MODULE SCHEMATIC - DRN JP - ENG EIJ - ISS 1.jpg",
+    "beat": 19,
+    "label": "M468"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "14:11.4 → 13:49.4; 40 added, 40 removed, 21 changed, 2 moved, 0 chapters rewritten, V2 34 changes",
+ "at": "2026-11-28 10:26:38",
+ "stamp": "20261128-102638"
+}

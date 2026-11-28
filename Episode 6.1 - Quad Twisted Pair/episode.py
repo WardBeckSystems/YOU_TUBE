@@ -20,7 +20,7 @@ EPISODE = {
         (
             2016,
             'April 2016: QTP-BAC encoder PCB, revision 17.1, drawn MPK.',
-            'PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png',
+            'Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png',
         ),
         (
             2018,
@@ -46,7 +46,7 @@ EPISODE = {
             'The QTP series  [ARCHIVIST: first QTP product and year]',
             "Ward-Beck launched the Quad Twisted Pair series: a complete ecosystem turning everyday network cable into professional broadcast audio snakes. [ARCHIVIST: first QTP product and release year.]",
             [
-                ('PHOTOS/Drawings/19xx - QTP-PATCHBAY.png', 'QTP patchbay wiring'),
+                ('Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png', 'QTP patchbay wiring'),
             ],
         ),
         (
@@ -61,7 +61,7 @@ EPISODE = {
             'From the XLR',
             "Breakout boxes that convert four XLRs to a single RJ45 jack in an ultra-rugged steel enclosure. Throw it on stage, plug in one Cat5, and your four-channel snake is done.",
             [
-                ('PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png', 'QTP-BAC encoder PCB, rev 17.1 · 2016|49'),
+                ('Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png', 'QTP-BAC encoder PCB, rev 17.1 · 2016|49'),
                 ('PARTS/Footprints/Neutrik A - for QTP #footprint/QTP - Drawing+NC3FAH-0.pdf', 'Neutrik NC3FAH, marked for QTP'),
             ],
         ),
@@ -69,7 +69,7 @@ EPISODE = {
             'Sun, sky, grass and earth  [ARCHIVIST: confirm the colour mapping]',
             "The color-coded pairs: Sun, sky, grass, and earth\u2014orange, blue, green, and brown. An intuitive, elegant wiring philosophy that made field setup foolproof.",
             [
-                ('PHOTOS/Drawings/19xx - QTP-PATCHBAY.png', 'QTP patchbay: sun, sky, grass, earth'),
+                ('Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png', 'QTP patchbay: sun, sky, grass, earth'),
             ],
         ),
         (

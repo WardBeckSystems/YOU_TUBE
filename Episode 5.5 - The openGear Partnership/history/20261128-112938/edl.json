@@ -1,0 +1,2912 @@
+{
+ "fps": 30,
+ "duration": 249.9,
+ "voice": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/voice.wav",
+ "dissolve": 4.0,
+ "fade": 3.0,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: the box comes first",
+   "text": "Before you can change an industry, you have to create the platform. In 2006, proprietary broadcast terminal gear was an absolute mess. Every vendor had their own overpriced, closed frame. We said: this is completely insane. Let's create an open platform.",
+   "start": 0.0,
+   "dur": 32.666666666666664,
+   "voice": 27.664,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Before",
+     "t": 1.5
+    },
+    {
+     "w": "you",
+     "t": 2.262
+    },
+    {
+     "w": "can",
+     "t": 2.698
+    },
+    {
+     "w": "change",
+     "t": 3.134
+    },
+    {
+     "w": "an",
+     "t": 3.896
+    },
+    {
+     "w": "industry",
+     "t": 4.223
+    },
+    {
+     "w": "you",
+     "t": 5.312
+    },
+    {
+     "w": "have",
+     "t": 5.748
+    },
+    {
+     "w": "to",
+     "t": 6.292
+    },
+    {
+     "w": "create",
+     "t": 6.619
+    },
+    {
+     "w": "the",
+     "t": 7.381
+    },
+    {
+     "w": "platform",
+     "t": 7.817
+    },
+    {
+     "w": "In",
+     "t": 8.906
+    },
+    {
+     "w": "2006",
+     "t": 9.233
+    },
+    {
+     "w": "proprietary",
+     "t": 9.886
+    },
+    {
+     "w": "broadcast",
+     "t": 11.193
+    },
+    {
+     "w": "terminal",
+     "t": 12.283
+    },
+    {
+     "w": "gear",
+     "t": 13.263
+    },
+    {
+     "w": "was",
+     "t": 13.807
+    },
+    {
+     "w": "an",
+     "t": 14.243
+    },
+    {
+     "w": "absolute",
+     "t": 14.57
+    },
+    {
+     "w": "mess",
+     "t": 15.55
+    },
+    {
+     "w": "Every",
+     "t": 16.203
+    },
+    {
+     "w": "vendor",
+     "t": 16.857
+    },
+    {
+     "w": "had",
+     "t": 17.619
+    },
+    {
+     "w": "their",
+     "t": 18.055
+    },
+    {
+     "w": "own",
+     "t": 18.708
+    },
+    {
+     "w": "overpriced",
+     "t": 19.144
+    },
+    {
+     "w": "closed",
+     "t": 20.451
+    },
+    {
+     "w": "frame",
+     "t": 21.213
+    },
+    {
+     "w": "We",
+     "t": 21.976
+    },
+    {
+     "w": "said",
+     "t": 22.303
+    },
+    {
+     "w": "this",
+     "t": 22.956
+    },
+    {
+     "w": "is",
+     "t": 23.501
+    },
+    {
+     "w": "completely",
+     "t": 23.827
+    },
+    {
+     "w": "insane",
+     "t": 25.025
+    },
+    {
+     "w": "Let",
+     "t": 25.897
+    },
+    {
+     "w": "create",
+     "t": 26.55
+    },
+    {
+     "w": "an",
+     "t": 27.313
+    },
+    {
+     "w": "open",
+     "t": 27.639
+    },
+    {
+     "w": "platform",
+     "t": 28.184
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The shielding enclosure  [ARCHIVIST: year and who at Ross]",
+   "text": "Ward-Beck took on the heavy lifting: the precision mechanical and electro-mechanical engineering of the 2RU shielding enclosure that became openGear. [ARCHIVIST: year and collaborators at Ross Video.] Uncompromising thermal cooling, redundant hot-swap power, and flawless RF isolation.",
+   "start": 32.667,
+   "dur": 25.6,
+   "voice": 20.593,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 1.5
+    },
+    {
+     "w": "took",
+     "t": 2.38
+    },
+    {
+     "w": "on",
+     "t": 2.82
+    },
+    {
+     "w": "the",
+     "t": 3.084
+    },
+    {
+     "w": "heavy",
+     "t": 3.436
+    },
+    {
+     "w": "lifting",
+     "t": 3.964
+    },
+    {
+     "w": "the",
+     "t": 4.756
+    },
+    {
+     "w": "precision",
+     "t": 5.108
+    },
+    {
+     "w": "mechanical",
+     "t": 5.988
+    },
+    {
+     "w": "and",
+     "t": 6.956
+    },
+    {
+     "w": "electro-mechanical",
+     "t": 7.308
+    },
+    {
+     "w": "engineering",
+     "t": 8.98
+    },
+    {
+     "w": "of",
+     "t": 10.036
+    },
+    {
+     "w": "the",
+     "t": 10.3
+    },
+    {
+     "w": "2RU",
+     "t": 10.652
+    },
+    {
+     "w": "shielding",
+     "t": 11.004
+    },
+    {
+     "w": "enclosure",
+     "t": 11.884
+    },
+    {
+     "w": "that",
+     "t": 12.764
+    },
+    {
+     "w": "became",
+     "t": 13.204
+    },
+    {
+     "w": "openGear",
+     "t": 13.82
+    },
+    {
+     "w": "Uncompromising",
+     "t": 14.701
+    },
+    {
+     "w": "thermal",
+     "t": 16.021
+    },
+    {
+     "w": "cooling",
+     "t": 16.725
+    },
+    {
+     "w": "redundant",
+     "t": 17.517
+    },
+    {
+     "w": "hot-swap",
+     "t": 18.397
+    },
+    {
+     "w": "power",
+     "t": 19.189
+    },
+    {
+     "w": "and",
+     "t": 19.805
+    },
+    {
+     "w": "flawless",
+     "t": 20.157
+    },
+    {
+     "w": "RF",
+     "t": 20.949
+    },
+    {
+     "w": "isolation",
+     "t": 21.213
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "An open standard",
+   "text": "Think about this: an open standard. Any manufacturer could design a card for the openGear frame. No licensing fees. No artificial walls. It revolutionized television terminal equipment overnight.",
+   "start": 58.267,
+   "dur": 26.1,
+   "voice": 21.116,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Think",
+     "t": 1.5
+    },
+    {
+     "w": "about",
+     "t": 2.15
+    },
+    {
+     "w": "this",
+     "t": 2.799
+    },
+    {
+     "w": "an",
+     "t": 3.449
+    },
+    {
+     "w": "open",
+     "t": 3.774
+    },
+    {
+     "w": "standard",
+     "t": 4.315
+    },
+    {
+     "w": "Any",
+     "t": 5.398
+    },
+    {
+     "w": "manufacturer",
+     "t": 5.832
+    },
+    {
+     "w": "could",
+     "t": 7.239
+    },
+    {
+     "w": "design",
+     "t": 7.889
+    },
+    {
+     "w": "a",
+     "t": 8.647
+    },
+    {
+     "w": "card",
+     "t": 8.864
+    },
+    {
+     "w": "for",
+     "t": 9.405
+    },
+    {
+     "w": "the",
+     "t": 9.838
+    },
+    {
+     "w": "openGear",
+     "t": 10.271
+    },
+    {
+     "w": "frame",
+     "t": 11.246
+    },
+    {
+     "w": "No",
+     "t": 12.004
+    },
+    {
+     "w": "licensing",
+     "t": 12.329
+    },
+    {
+     "w": "fees",
+     "t": 13.412
+    },
+    {
+     "w": "No",
+     "t": 14.061
+    },
+    {
+     "w": "artificial",
+     "t": 14.386
+    },
+    {
+     "w": "walls",
+     "t": 15.577
+    },
+    {
+     "w": "It",
+     "t": 16.335
+    },
+    {
+     "w": "revolutionized",
+     "t": 16.66
+    },
+    {
+     "w": "television",
+     "t": 18.285
+    },
+    {
+     "w": "terminal",
+     "t": 19.476
+    },
+    {
+     "w": "equipment",
+     "t": 20.45
+    },
+    {
+     "w": "overnight",
+     "t": 21.533
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Distribution, the old business on a new card",
+   "text": "Ward-Beck immediately populated the frame with next-generation distribution cards: analog audio, AES/EBU digital, and HD-SDI. Decades of signal distribution pedigree, engineered onto sleek 2RU plug-in blades.",
+   "start": 84.367,
+   "dur": 25.7,
+   "voice": 20.709,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 1.5
+    },
+    {
+     "w": "immediately",
+     "t": 2.496
+    },
+    {
+     "w": "populated",
+     "t": 3.69
+    },
+    {
+     "w": "the",
+     "t": 4.686
+    },
+    {
+     "w": "frame",
+     "t": 5.084
+    },
+    {
+     "w": "with",
+     "t": 5.682
+    },
+    {
+     "w": "next-generation",
+     "t": 6.179
+    },
+    {
+     "w": "distribution",
+     "t": 7.772
+    },
+    {
+     "w": "cards",
+     "t": 9.067
+    },
+    {
+     "w": "analog",
+     "t": 9.764
+    },
+    {
+     "w": "audio",
+     "t": 10.461
+    },
+    {
+     "w": "AES",
+     "t": 11.158
+    },
+    {
+     "w": "EBU",
+     "t": 11.556
+    },
+    {
+     "w": "digital",
+     "t": 11.954
+    },
+    {
+     "w": "and",
+     "t": 12.85
+    },
+    {
+     "w": "HD-SDI",
+     "t": 13.248
+    },
+    {
+     "w": "Decades",
+     "t": 14.045
+    },
+    {
+     "w": "of",
+     "t": 14.841
+    },
+    {
+     "w": "signal",
+     "t": 15.14
+    },
+    {
+     "w": "distribution",
+     "t": 15.837
+    },
+    {
+     "w": "pedigree",
+     "t": 17.131
+    },
+    {
+     "w": "engineered",
+     "t": 18.127
+    },
+    {
+     "w": "onto",
+     "t": 19.222
+    },
+    {
+     "w": "sleek",
+     "t": 19.72
+    },
+    {
+     "w": "2RU",
+     "t": 20.317
+    },
+    {
+     "w": "plug-in",
+     "t": 20.716
+    },
+    {
+     "w": "blades",
+     "t": 21.512
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Analog and digital, both ways",
+   "text": "Bridging the legacy past and the digital future: pristine A-to-D and D-to-A converters that allowed stations to transition gracefully without ripping out existing analog infrastructure.",
+   "start": 110.067,
+   "dur": 20.166666666666668,
+   "voice": 15.178,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Bridging",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 2.238
+    },
+    {
+     "w": "legacy",
+     "t": 2.567
+    },
+    {
+     "w": "past",
+     "t": 3.141
+    },
+    {
+     "w": "and",
+     "t": 3.551
+    },
+    {
+     "w": "the",
+     "t": 3.879
+    },
+    {
+     "w": "digital",
+     "t": 4.208
+    },
+    {
+     "w": "future",
+     "t": 4.864
+    },
+    {
+     "w": "pristine",
+     "t": 5.52
+    },
+    {
+     "w": "A-to-D",
+     "t": 6.259
+    },
+    {
+     "w": "and",
+     "t": 6.833
+    },
+    {
+     "w": "D-to-A",
+     "t": 7.161
+    },
+    {
+     "w": "converters",
+     "t": 7.735
+    },
+    {
+     "w": "that",
+     "t": 8.638
+    },
+    {
+     "w": "allowed",
+     "t": 9.048
+    },
+    {
+     "w": "stations",
+     "t": 9.705
+    },
+    {
+     "w": "to",
+     "t": 10.443
+    },
+    {
+     "w": "transition",
+     "t": 10.689
+    },
+    {
+     "w": "gracefully",
+     "t": 11.592
+    },
+    {
+     "w": "without",
+     "t": 12.494
+    },
+    {
+     "w": "ripping",
+     "t": 13.15
+    },
+    {
+     "w": "out",
+     "t": 13.807
+    },
+    {
+     "w": "existing",
+     "t": 14.135
+    },
+    {
+     "w": "analog",
+     "t": 14.873
+    },
+    {
+     "w": "infrastructure",
+     "t": 15.448
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Video, for the first time",
+   "text": "For the first time in company history, Ward-Beck designed video terminal equipment! HD-SDI distribution amplifiers, optical transmitters, and video re-clockers, all meeting broadcast transmission tolerances.",
+   "start": 130.233,
+   "dur": 26.8,
+   "voice": 21.8,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "For",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 1.921
+    },
+    {
+     "w": "first",
+     "t": 2.343
+    },
+    {
+     "w": "time",
+     "t": 2.974
+    },
+    {
+     "w": "in",
+     "t": 3.501
+    },
+    {
+     "w": "company",
+     "t": 3.817
+    },
+    {
+     "w": "history",
+     "t": 4.659
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 5.607
+    },
+    {
+     "w": "designed",
+     "t": 6.66
+    },
+    {
+     "w": "video",
+     "t": 7.608
+    },
+    {
+     "w": "terminal",
+     "t": 8.24
+    },
+    {
+     "w": "equipment",
+     "t": 9.188
+    },
+    {
+     "w": "HD-SDI",
+     "t": 10.346
+    },
+    {
+     "w": "distribution",
+     "t": 11.084
+    },
+    {
+     "w": "amplifiers",
+     "t": 12.453
+    },
+    {
+     "w": "optical",
+     "t": 13.717
+    },
+    {
+     "w": "transmitters",
+     "t": 14.559
+    },
+    {
+     "w": "and",
+     "t": 16.034
+    },
+    {
+     "w": "video",
+     "t": 16.455
+    },
+    {
+     "w": "re-clockers",
+     "t": 17.087
+    },
+    {
+     "w": "all",
+     "t": 18.456
+    },
+    {
+     "w": "meeting",
+     "t": 18.877
+    },
+    {
+     "w": "broadcast",
+     "t": 19.72
+    },
+    {
+     "w": "transmission",
+     "t": 20.773
+    },
+    {
+     "w": "tolerances",
+     "t": 22.142
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Audio inside the picture",
+   "text": "SDI embedders and de-embedders. Taking sixteen channels of uncompressed broadcast audio and weaving them directly into the high-definition video transport stream. Elegant. Seamless. Invisible.",
+   "start": 157.033,
+   "dur": 28.1,
+   "voice": 23.101,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "SDI",
+     "t": 1.5
+    },
+    {
+     "w": "embedders",
+     "t": 1.981
+    },
+    {
+     "w": "and",
+     "t": 3.184
+    },
+    {
+     "w": "de-embedders",
+     "t": 3.666
+    },
+    {
+     "w": "Taking",
+     "t": 5.35
+    },
+    {
+     "w": "sixteen",
+     "t": 6.192
+    },
+    {
+     "w": "channels",
+     "t": 7.155
+    },
+    {
+     "w": "of",
+     "t": 8.238
+    },
+    {
+     "w": "uncompressed",
+     "t": 8.599
+    },
+    {
+     "w": "broadcast",
+     "t": 10.163
+    },
+    {
+     "w": "audio",
+     "t": 11.366
+    },
+    {
+     "w": "and",
+     "t": 12.088
+    },
+    {
+     "w": "weaving",
+     "t": 12.569
+    },
+    {
+     "w": "them",
+     "t": 13.532
+    },
+    {
+     "w": "directly",
+     "t": 14.134
+    },
+    {
+     "w": "into",
+     "t": 15.217
+    },
+    {
+     "w": "the",
+     "t": 15.818
+    },
+    {
+     "w": "high-definition",
+     "t": 16.299
+    },
+    {
+     "w": "video",
+     "t": 18.225
+    },
+    {
+     "w": "transport",
+     "t": 18.946
+    },
+    {
+     "w": "stream",
+     "t": 20.15
+    },
+    {
+     "w": "Elegant",
+     "t": 21.112
+    },
+    {
+     "w": "Seamless",
+     "t": 22.195
+    },
+    {
+     "w": "Invisible",
+     "t": 23.398
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Dolby E",
+   "text": "Decoding multichannel cinema audio on television: Ward-Beck introduced dedicated openGear Dolby E decoder and alignment modules, synchronizing 5.1 surround sound with video metadata.",
+   "start": 185.133,
+   "dur": 21.4,
+   "voice": 16.386,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Decoding",
+     "t": 1.5
+    },
+    {
+     "w": "multichannel",
+     "t": 2.31
+    },
+    {
+     "w": "cinema",
+     "t": 3.481
+    },
+    {
+     "w": "audio",
+     "t": 4.111
+    },
+    {
+     "w": "on",
+     "t": 4.651
+    },
+    {
+     "w": "television",
+     "t": 4.921
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 6.002
+    },
+    {
+     "w": "introduced",
+     "t": 6.902
+    },
+    {
+     "w": "dedicated",
+     "t": 7.892
+    },
+    {
+     "w": "openGear",
+     "t": 8.793
+    },
+    {
+     "w": "Dolby",
+     "t": 9.603
+    },
+    {
+     "w": "E",
+     "t": 10.143
+    },
+    {
+     "w": "decoder",
+     "t": 10.323
+    },
+    {
+     "w": "and",
+     "t": 11.043
+    },
+    {
+     "w": "alignment",
+     "t": 11.404
+    },
+    {
+     "w": "modules",
+     "t": 12.304
+    },
+    {
+     "w": "synchronizing",
+     "t": 13.114
+    },
+    {
+     "w": "5",
+     "t": 14.375
+    },
+    {
+     "w": "1",
+     "t": 14.555
+    },
+    {
+     "w": "surround",
+     "t": 14.735
+    },
+    {
+     "w": "sound",
+     "t": 15.545
+    },
+    {
+     "w": "with",
+     "t": 16.085
+    },
+    {
+     "w": "video",
+     "t": 16.535
+    },
+    {
+     "w": "metadata",
+     "t": 17.076
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Close: the frame and the network",
+   "text": "The openGear frame proved that openness and obsessive build quality win every single time. It became the global standard for terminal hardware across every major broadcast facility on Earth.",
+   "start": 206.533,
+   "dur": 21.366666666666667,
+   "voice": 16.367,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "openGear",
+     "t": 1.845
+    },
+    {
+     "w": "frame",
+     "t": 2.62
+    },
+    {
+     "w": "proved",
+     "t": 3.137
+    },
+    {
+     "w": "that",
+     "t": 3.74
+    },
+    {
+     "w": "openness",
+     "t": 4.17
+    },
+    {
+     "w": "and",
+     "t": 4.946
+    },
+    {
+     "w": "obsessive",
+     "t": 5.29
+    },
+    {
+     "w": "build",
+     "t": 6.152
+    },
+    {
+     "w": "quality",
+     "t": 6.668
+    },
+    {
+     "w": "win",
+     "t": 7.358
+    },
+    {
+     "w": "every",
+     "t": 7.702
+    },
+    {
+     "w": "single",
+     "t": 8.219
+    },
+    {
+     "w": "time",
+     "t": 8.822
+    },
+    {
+     "w": "It",
+     "t": 9.339
+    },
+    {
+     "w": "became",
+     "t": 9.597
+    },
+    {
+     "w": "the",
+     "t": 10.2
+    },
+    {
+     "w": "global",
+     "t": 10.545
+    },
+    {
+     "w": "standard",
+     "t": 11.148
+    },
+    {
+     "w": "for",
+     "t": 11.923
+    },
+    {
+     "w": "terminal",
+     "t": 12.268
+    },
+    {
+     "w": "hardware",
+     "t": 13.043
+    },
+    {
+     "w": "across",
+     "t": 13.818
+    },
+    {
+     "w": "every",
+     "t": 14.421
+    },
+    {
+     "w": "major",
+     "t": 14.938
+    },
+    {
+     "w": "broadcast",
+     "t": 15.455
+    },
+    {
+     "w": "facility",
+     "t": 16.316
+    },
+    {
+     "w": "on",
+     "t": 17.092
+    },
+    {
+     "w": "Earth",
+     "t": 17.35
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "End card",
+   "text": "That's openGear: open architecture, precision Canadian mechanical engineering, and a revolutionary vision that redefined modern broadcast infrastructure.",
+   "start": 227.9,
+   "dur": 22.0,
+   "voice": 12.868,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "That",
+     "t": 1.5
+    },
+    {
+     "w": "openGear",
+     "t": 2.089
+    },
+    {
+     "w": "open",
+     "t": 2.93
+    },
+    {
+     "w": "architecture",
+     "t": 3.35
+    },
+    {
+     "w": "precision",
+     "t": 4.528
+    },
+    {
+     "w": "Canadian",
+     "t": 5.369
+    },
+    {
+     "w": "mechanical",
+     "t": 6.126
+    },
+    {
+     "w": "engineering",
+     "t": 7.051
+    },
+    {
+     "w": "and",
+     "t": 8.144
+    },
+    {
+     "w": "a",
+     "t": 8.481
+    },
+    {
+     "w": "revolutionary",
+     "t": 8.649
+    },
+    {
+     "w": "vision",
+     "t": 9.826
+    },
+    {
+     "w": "that",
+     "t": 10.415
+    },
+    {
+     "w": "redefined",
+     "t": 10.836
+    },
+    {
+     "w": "modern",
+     "t": 11.677
+    },
+    {
+     "w": "broadcast",
+     "t": 12.265
+    },
+    {
+     "w": "infrastructure",
+     "t": 13.106
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "The openGear Partnership",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 5.5",
+   "sub": "2008|41 \u2013 2015|48",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 8.166666666666666,
+   "start": 0.0,
+   "id": "card:The openGear Partnership",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-2f601da944400fdb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32820977777777777,
+     0.94,
+     0.34358044444444447
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.3393761422222222,
+     0.8103583333333333,
+     0.32482667851851854
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/001-9632eedbe63f9ad8.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "The box comes first",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 8.166666666666666,
+   "start": 8.167,
+   "id": "card:The box comes first",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-2f601da944400fdb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32820977777777777,
+     0.94,
+     0.34358044444444447
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.3393761422222222,
+     0.8103583333333333,
+     0.32482667851851854
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/002-e43191d1eefc3f08.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "MF6 equipment mounting frame",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 8.166666666666666,
+   "start": 16.333,
+   "id": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "auto": false,
+   "frame": {
+    "view": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-891c9ee683cc3dbd.jpg",
+    "pic": [
+     0.295568164595332,
+     0.03000000000000003,
+     0.4088636708093361,
+     0.94
+    ],
+    "ink": [
+     0.32589222018035774,
+     0.16825833333333334,
+     0.31414358707183987,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 3,
+   "src": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/003-a3d01e313318f520.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "D6201B card and rear module",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.033
+    ],
+    [
+     1,
+     0.526,
+     0.478,
+     0.349
+    ]
+   ],
+   "dur": 8.166666666666666,
+   "start": 24.5,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-2f601da944400fdb.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32820977777777777,
+     0.94,
+     0.34358044444444447
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.3393761422222222,
+     0.8103583333333333,
+     0.32482667851851854
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/004-0913793627bc9071.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "The shielding enclosure",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 12.8,
+   "start": 32.667,
+   "id": "card:The shielding enclosure",
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-147e6cea7faf2036.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32453333333333334,
+     0.94,
+     0.3509333333333333
+    ],
+    "ink": [
+     0.05075833333333334,
+     0.35056088888888887,
+     0.8789,
+     0.3098448888888889
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 5,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/005-67a8d91216eaad85.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "AA6201A with its rear module",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.596,
+     0.404,
+     1.611
+    ],
+    [
+     1,
+     0.578,
+     0.422,
+     1.275
+    ]
+   ],
+   "dur": 12.8,
+   "start": 45.467,
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-147e6cea7faf2036.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32453333333333334,
+     0.94,
+     0.3509333333333333
+    ],
+    "ink": [
+     0.05075833333333334,
+     0.35056088888888887,
+     0.8789,
+     0.3098448888888889
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 6,
+   "src": "Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/006-fd1d88f5fca4aa4c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "An open standard",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 13.066666666666666,
+   "start": 58.267,
+   "id": "card:An open standard",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 7,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/007-e8857d28971084f0.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "D6201B information sheet: \"housed in the openGear OG3-FR-C series frames\"",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 13.033333333333333,
+   "start": 71.333,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 8,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/008-354f6f4aee13cc2f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "Distribution, the old business on a new card",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 12.866666666666667,
+   "start": 84.367,
+   "id": "card:Distribution, the old business on a new card",
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-94dfa8c9fecc4e26.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.302211486849168,
+     0.94,
+     0.39557702630166397
+    ],
+    "ink": [
+     0.089925,
+     0.3645148684916801,
+     0.8299416666666667,
+     0.32453798532832345
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 9,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/009-ff2aaec5bcc9b59c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "AA6201A analog audio DA, issue 5",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.045
+    ],
+    [
+     1,
+     0.536,
+     0.47,
+     0.483
+    ]
+   ],
+   "dur": 12.833333333333334,
+   "start": 97.233,
+   "id": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-94dfa8c9fecc4e26.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.302211486849168,
+     0.94,
+     0.39557702630166397
+    ],
+    "ink": [
+     0.089925,
+     0.3645148684916801,
+     0.8299416666666667,
+     0.32453798532832345
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 10,
+   "src": "Products/OPENGEAR/AA6201A/2015 - AA6201A - , ISS5 resize.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/010-66caf5817abb4807.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "Analog and digital, both ways",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.1,
+   "start": 110.067,
+   "id": "card:Analog and digital, both ways",
+   "frame": {
+    "view": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-46ec5ba3f9e2cb09.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.29849946409431943,
+     0.94,
+     0.4030010718113612
+    ],
+    "ink": [
+     0.1193,
+     0.3451804215791354,
+     0.8299416666666667,
+     0.3474205073240443
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 11,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/011-0a610a6a31e0e417.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "D6203A analog to AES converter",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.596,
+     0.404,
+     1.609
+    ],
+    [
+     1,
+     0.582,
+     0.418,
+     1.328
+    ]
+   ],
+   "dur": 10.066666666666666,
+   "start": 120.167,
+   "id": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-46ec5ba3f9e2cb09.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.29849946409431943,
+     0.94,
+     0.4030010718113612
+    ],
+    "ink": [
+     0.1193,
+     0.3451804215791354,
+     0.8299416666666667,
+     0.3474205073240443
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 12,
+   "src": "Products/OPENGEAR/D6203A/2015 - D6203A - , Iss4 Resize.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/012-c8678f5bbb02938f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "Video, for the first time",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 13.4,
+   "start": 130.233,
+   "id": "card:Video, for the first time",
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-d5522deed62b3adf.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.30080355555555555,
+     0.94,
+     0.3983928888888889
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.35110065777777777,
+     0.8984833333333334,
+     0.3475977955555556
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 13,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/013-fb7837b091f9721d.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "AV6201A analog video DA",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.328,
+     0.348,
+     1.546
+    ],
+    [
+     1,
+     0.615,
+     0.579,
+     1.454
+    ]
+   ],
+   "dur": 13.4,
+   "start": 143.633,
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-d5522deed62b3adf.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.30080355555555555,
+     0.94,
+     0.3983928888888889
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.35110065777777777,
+     0.8984833333333334,
+     0.3475977955555556
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 14,
+   "src": "Products/OPENGEAR/AV6201A/2015 - AV6201A - , Iss3 resize.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/014-f1eea0323d05e0e1.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "Audio inside the picture",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 157.033,
+   "id": "card:Audio inside the picture",
+   "frame": {
+    "view": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-13cb095e55bc22a0.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.09971666666666669,
+     0.35222961647727263,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 15,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/015-61fd697d2720c9f1.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "M6202A SDI audio demultiplexer",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.22,
+     1.45
+    ],
+    [
+     1,
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "dur": 21.1,
+   "start": 164.033,
+   "id": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "cue": 0,
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-13cb095e55bc22a0.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.09971666666666669,
+     0.35222961647727263,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    0
+   ],
+   "n": 16,
+   "src": "Products/OPENGEAR/M6202A/2015 - M6202A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/016-d620bf42aaa2ab2a.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "Dolby E",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.3,
+   "start": 185.133,
+   "id": "card:Dolby E",
+   "frame": {
+    "view": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-4b2c317dee9a30b7.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.3564856534090909,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.11666666666666667,
+     0.9459459459459459,
+     0.25833333333333336
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 17,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/017-72c25651cea3baf3.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "D6207A Dolby E / AC-3 decoder",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.524,
+     0.194,
+     0.736
+    ],
+    [
+     0.18,
+     0.524,
+     0.194,
+     0.736
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 12.1,
+   "start": 194.433,
+   "id": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "cue": 10,
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-4b2c317dee9a30b7.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.3564856534090909,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.03783783783783784,
+     0.11666666666666667,
+     0.9459459459459459,
+     0.25833333333333336
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    10
+   ],
+   "n": 18,
+   "src": "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/018-e333ec5528d5eed5.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "Close: the frame and the network",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.7,
+   "start": 206.533,
+   "id": "card:Close: the frame and the network",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-9b603cd905b004c3.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3058867545511613,
+     0.94,
+     0.38822649089767736
+    ],
+    "ink": [
+     0.1193,
+     0.3265921673990374,
+     0.8299416666666667,
+     0.3589477430424775
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 19,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/019-64c44d2ad46f2dd0.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "D6201B",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.323,
+     0.343,
+     1.539
+    ],
+    [
+     1,
+     0.565,
+     0.539,
+     1.461
+    ]
+   ],
+   "dur": 10.666666666666666,
+   "start": 217.233,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-9b603cd905b004c3.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3058867545511613,
+     0.94,
+     0.38822649089767736
+    ],
+    "ink": [
+     0.1193,
+     0.3265921673990374,
+     0.8299416666666667,
+     0.3589477430424775
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 20,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/020-a96de37e7d467ea0.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "card",
+   "title": "End card",
+   "top": "Episode 5.5 \u00b7 The openGear Partnership",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 227.9,
+   "id": "card:End card",
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-dd4a47166a2f7f4b.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32214603174603174,
+     0.94,
+     0.35570793650793653
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.3707594497354497,
+     0.908275,
+     0.29182871957671963
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 21,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/021-8c35414936b03d22.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "AV6201A \u00b7 +RM resize \u00b7 2015|48",
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.54,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 8.0,
+   "start": 234.9,
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-dd4a47166a2f7f4b.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32214603174603174,
+     0.94,
+     0.35570793650793653
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.3707594497354497,
+     0.908275,
+     0.29182871957671963
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 22,
+   "src": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/022-62fb5a56143aa9b9.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "card",
+   "title": "Anthony Peter Kuzub",
+   "top": "Unmistakably Ward-Beck",
+   "sub": "WBSps.ca \u00b7 WBSps.Kuzub.com \u00b7 from the Ward-Beck Systems archive",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 242.9,
+   "id": "card:Anthony Peter Kuzub",
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-dd4a47166a2f7f4b.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.32214603174603174,
+     0.94,
+     0.35570793650793653
+    ],
+    "ink": [
+     0.060550000000000014,
+     0.3707594497354497,
+     0.908275,
+     0.29182871957671963
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 23,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/AV6201A/2015 - AV6201A - +RM resize.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/023-6cebddca8210412f.mp4",
+   "rendered": false,
+   "lift": false
+  }
+ ],
+ "broll": [
+  {
+   "id": "broll:Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg | Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg",
+   "beat": 1,
+   "start": 0.0,
+   "dur": 36.667,
+   "srcs": [
+    "Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg",
+    "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg"
+   ],
+   "layout": null,
+   "caption": "AV6202A \u00b7 M6205A-3G",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-2939b98d09d5cf9e.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg | Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg",
+   "beat": 2,
+   "start": 32.667,
+   "dur": 29.6,
+   "srcs": [
+    "Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg",
+    "Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg"
+   ],
+   "layout": null,
+   "caption": "D6207A \u00b7 M6205A",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-6f5f585529cf99da.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+   "beat": 3,
+   "start": 58.267,
+   "dur": 30.1,
+   "srcs": [
+    "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
+    "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
+    "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+    "Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg"
+   ],
+   "layout": null,
+   "caption": "AV6201A \u00b7 D6203A \u00b7 D6204A \u00b7 M6204A",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-f7aca1b31a56bbfe.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg",
+   "beat": 4,
+   "start": 84.367,
+   "dur": 29.7,
+   "srcs": [
+    "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg",
+    "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg"
+   ],
+   "layout": null,
+   "caption": "M6205A-3G \u00b7 MF6---EQUIPMENT-MOUNTING-FRAME",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-286904cfe4a7988a.mp4",
+   "rendered": false
+  }
+ ],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "settle": [
+   [
+    0,
+    0.3,
+    0.32,
+    1.5
+   ],
+   [
+    0.45,
+    0.33,
+    0.35,
+    1.55
+   ],
+   [
+    1,
+    0.64,
+    0.6,
+    1.45
+   ]
+  ],
+  "settle_b": [
+   [
+    0,
+    0.7,
+    0.66,
+    1.5
+   ],
+   [
+    0.45,
+    0.67,
+    0.63,
+    1.55
+   ],
+   [
+    1,
+    0.36,
+    0.4,
+    1.45
+   ]
+  ],
+  "settle_up": [
+   [
+    0,
+    0.36,
+    0.72,
+    1.5
+   ],
+   [
+    0.45,
+    0.38,
+    0.69,
+    1.55
+   ],
+   [
+    1,
+    0.62,
+    0.3,
+    1.45
+   ]
+  ],
+  "settle_out": [
+   [
+    0,
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.58,
+    0.42,
+    1.65
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.1
+   ]
+  ],
+  "settle_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.1
+   ],
+   [
+    0.5,
+    0.42,
+    0.4,
+    1.3
+   ],
+   [
+    1,
+    0.43,
+    0.41,
+    1.36
+   ]
+  ],
+  "settle_top": [
+   [
+    0,
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.45,
+    0.5,
+    0.22,
+    1.45
+   ],
+   [
+    1,
+    0.5,
+    0.55,
+    1.2
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

@@ -1,0 +1,3969 @@
+{
+ "fps": 30,
+ "duration": 348.4,
+ "voice": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/voice.wav",
+ "dissolve": 4.0,
+ "fade": 3.0,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: a used-price list",
+   "text": "Every once in a while, a product comes along that refuses to die. In the early 2000s, broadcast accountants were depreciating analog consoles to zero. But musicians, producers, and audio purists looked at those price lists and saw pure gold. Insanely great analog iron, finding a whole new generation of creators.",
+   "start": 0.0,
+   "dur": 39.0,
+   "voice": 32.316,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Every",
+     "t": 1.5
+    },
+    {
+     "w": "once",
+     "t": 2.119
+    },
+    {
+     "w": "in",
+     "t": 2.636
+    },
+    {
+     "w": "a",
+     "t": 2.945
+    },
+    {
+     "w": "while",
+     "t": 3.152
+    },
+    {
+     "w": "a",
+     "t": 3.875
+    },
+    {
+     "w": "product",
+     "t": 4.081
+    },
+    {
+     "w": "comes",
+     "t": 4.907
+    },
+    {
+     "w": "along",
+     "t": 5.527
+    },
+    {
+     "w": "that",
+     "t": 6.146
+    },
+    {
+     "w": "refuses",
+     "t": 6.662
+    },
+    {
+     "w": "to",
+     "t": 7.488
+    },
+    {
+     "w": "die",
+     "t": 7.798
+    },
+    {
+     "w": "In",
+     "t": 8.314
+    },
+    {
+     "w": "the",
+     "t": 8.624
+    },
+    {
+     "w": "early",
+     "t": 9.037
+    },
+    {
+     "w": "2000s",
+     "t": 9.656
+    },
+    {
+     "w": "broadcast",
+     "t": 10.379
+    },
+    {
+     "w": "accountants",
+     "t": 11.412
+    },
+    {
+     "w": "were",
+     "t": 12.65
+    },
+    {
+     "w": "depreciating",
+     "t": 13.167
+    },
+    {
+     "w": "analog",
+     "t": 14.509
+    },
+    {
+     "w": "consoles",
+     "t": 15.232
+    },
+    {
+     "w": "to",
+     "t": 16.161
+    },
+    {
+     "w": "zero",
+     "t": 16.471
+    },
+    {
+     "w": "But",
+     "t": 17.09
+    },
+    {
+     "w": "musicians",
+     "t": 17.503
+    },
+    {
+     "w": "producers",
+     "t": 18.639
+    },
+    {
+     "w": "and",
+     "t": 19.774
+    },
+    {
+     "w": "audio",
+     "t": 20.187
+    },
+    {
+     "w": "purists",
+     "t": 20.807
+    },
+    {
+     "w": "looked",
+     "t": 21.633
+    },
+    {
+     "w": "at",
+     "t": 22.355
+    },
+    {
+     "w": "those",
+     "t": 22.665
+    },
+    {
+     "w": "price",
+     "t": 23.285
+    },
+    {
+     "w": "lists",
+     "t": 23.904
+    },
+    {
+     "w": "and",
+     "t": 24.524
+    },
+    {
+     "w": "saw",
+     "t": 24.937
+    },
+    {
+     "w": "pure",
+     "t": 25.35
+    },
+    {
+     "w": "gold",
+     "t": 25.866
+    },
+    {
+     "w": "Insanely",
+     "t": 26.485
+    },
+    {
+     "w": "great",
+     "t": 27.414
+    },
+    {
+     "w": "analog",
+     "t": 28.034
+    },
+    {
+     "w": "iron",
+     "t": 28.757
+    },
+    {
+     "w": "finding",
+     "t": 29.376
+    },
+    {
+     "w": "a",
+     "t": 30.202
+    },
+    {
+     "w": "whole",
+     "t": 30.409
+    },
+    {
+     "w": "new",
+     "t": 31.028
+    },
+    {
+     "w": "generation",
+     "t": 31.441
+    },
+    {
+     "w": "of",
+     "t": 32.577
+    },
+    {
+     "w": "creators",
+     "t": 32.886
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Act 1, 2000\u20132010: the consoles' second lives",
+   "text": "Here's what happened: while the networks were rushing into fragile, uninspiring digital boards, artists were rescuing Ward-Beck strips. Racking them. Turning them into boutique studio preamps. The consoles didn't end\u2014they evolved into coveted studio legends.",
+   "start": 39.0,
+   "dur": 29.633333333333333,
+   "voice": 24.618,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Here",
+     "t": 1.5
+    },
+    {
+     "w": "what",
+     "t": 2.168
+    },
+    {
+     "w": "happened",
+     "t": 2.645
+    },
+    {
+     "w": "while",
+     "t": 3.599
+    },
+    {
+     "w": "the",
+     "t": 4.172
+    },
+    {
+     "w": "networks",
+     "t": 4.553
+    },
+    {
+     "w": "were",
+     "t": 5.412
+    },
+    {
+     "w": "rushing",
+     "t": 5.889
+    },
+    {
+     "w": "into",
+     "t": 6.653
+    },
+    {
+     "w": "fragile",
+     "t": 7.13
+    },
+    {
+     "w": "uninspiring",
+     "t": 7.989
+    },
+    {
+     "w": "digital",
+     "t": 9.134
+    },
+    {
+     "w": "boards",
+     "t": 9.897
+    },
+    {
+     "w": "artists",
+     "t": 10.66
+    },
+    {
+     "w": "were",
+     "t": 11.424
+    },
+    {
+     "w": "rescuing",
+     "t": 11.901
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 12.76
+    },
+    {
+     "w": "strips",
+     "t": 13.714
+    },
+    {
+     "w": "Racking",
+     "t": 14.477
+    },
+    {
+     "w": "them",
+     "t": 15.24
+    },
+    {
+     "w": "Turning",
+     "t": 15.813
+    },
+    {
+     "w": "them",
+     "t": 16.576
+    },
+    {
+     "w": "into",
+     "t": 17.053
+    },
+    {
+     "w": "boutique",
+     "t": 17.53
+    },
+    {
+     "w": "studio",
+     "t": 18.389
+    },
+    {
+     "w": "preamps",
+     "t": 19.057
+    },
+    {
+     "w": "The",
+     "t": 19.916
+    },
+    {
+     "w": "consoles",
+     "t": 20.298
+    },
+    {
+     "w": "didn't",
+     "t": 21.156
+    },
+    {
+     "w": "end",
+     "t": 21.824
+    },
+    {
+     "w": "they",
+     "t": 22.206
+    },
+    {
+     "w": "evolved",
+     "t": 22.683
+    },
+    {
+     "w": "into",
+     "t": 23.446
+    },
+    {
+     "w": "coveted",
+     "t": 23.924
+    },
+    {
+     "w": "studio",
+     "t": 24.687
+    },
+    {
+     "w": "legends",
+     "t": 25.355
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The company in the 2000s  [ARCHIVIST: fill in]",
+   "text": "Ward-Beck didn't look backwards. The company restructured, streamlined, and focused on pure broadcast problem solving. [ARCHIVIST: fill in details of ownership transition and product refocus.] They asked: how do we take thirty years of precision signal integrity and compress it into compact, digital-era tools?",
+   "start": 68.633,
+   "dur": 25.966666666666665,
+   "voice": 20.98,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 1.5
+    },
+    {
+     "w": "didn't",
+     "t": 2.385
+    },
+    {
+     "w": "look",
+     "t": 3.005
+    },
+    {
+     "w": "backwards",
+     "t": 3.448
+    },
+    {
+     "w": "The",
+     "t": 4.421
+    },
+    {
+     "w": "company",
+     "t": 4.775
+    },
+    {
+     "w": "restructured",
+     "t": 5.484
+    },
+    {
+     "w": "streamlined",
+     "t": 6.723
+    },
+    {
+     "w": "and",
+     "t": 7.874
+    },
+    {
+     "w": "focused",
+     "t": 8.228
+    },
+    {
+     "w": "on",
+     "t": 8.936
+    },
+    {
+     "w": "pure",
+     "t": 9.202
+    },
+    {
+     "w": "broadcast",
+     "t": 9.644
+    },
+    {
+     "w": "problem",
+     "t": 10.529
+    },
+    {
+     "w": "solving",
+     "t": 11.238
+    },
+    {
+     "w": "They",
+     "t": 12.034
+    },
+    {
+     "w": "asked",
+     "t": 12.477
+    },
+    {
+     "w": "how",
+     "t": 13.097
+    },
+    {
+     "w": "do",
+     "t": 13.451
+    },
+    {
+     "w": "we",
+     "t": 13.716
+    },
+    {
+     "w": "take",
+     "t": 13.982
+    },
+    {
+     "w": "thirty",
+     "t": 14.424
+    },
+    {
+     "w": "years",
+     "t": 15.044
+    },
+    {
+     "w": "of",
+     "t": 15.575
+    },
+    {
+     "w": "precision",
+     "t": 15.841
+    },
+    {
+     "w": "signal",
+     "t": 16.726
+    },
+    {
+     "w": "integrity",
+     "t": 17.346
+    },
+    {
+     "w": "and",
+     "t": 18.231
+    },
+    {
+     "w": "compress",
+     "t": 18.585
+    },
+    {
+     "w": "it",
+     "t": 19.382
+    },
+    {
+     "w": "into",
+     "t": 19.647
+    },
+    {
+     "w": "compact",
+     "t": 20.09
+    },
+    {
+     "w": "digital-era",
+     "t": 20.887
+    },
+    {
+     "w": "tools",
+     "t": 21.949
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Act 2, 2010 onward: metering",
+   "text": "Metering had become clumsy and boring. Ward-Beck said: no. Metering should be precise, elegant, and definitive. They built advanced audio and loudness monitoring that gave broadcast operators total clarity over loudness compliance and multichannel phase.",
+   "start": 94.6,
+   "dur": 30.466666666666665,
+   "voice": 25.477,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Metering",
+     "t": 1.5
+    },
+    {
+     "w": "had",
+     "t": 2.403
+    },
+    {
+     "w": "become",
+     "t": 2.804
+    },
+    {
+     "w": "clumsy",
+     "t": 3.506
+    },
+    {
+     "w": "and",
+     "t": 4.208
+    },
+    {
+     "w": "boring",
+     "t": 4.609
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 5.412
+    },
+    {
+     "w": "said",
+     "t": 6.415
+    },
+    {
+     "w": "no",
+     "t": 7.017
+    },
+    {
+     "w": "Metering",
+     "t": 7.418
+    },
+    {
+     "w": "should",
+     "t": 8.321
+    },
+    {
+     "w": "be",
+     "t": 9.023
+    },
+    {
+     "w": "precise",
+     "t": 9.324
+    },
+    {
+     "w": "elegant",
+     "t": 10.227
+    },
+    {
+     "w": "and",
+     "t": 11.129
+    },
+    {
+     "w": "definitive",
+     "t": 11.53
+    },
+    {
+     "w": "They",
+     "t": 12.734
+    },
+    {
+     "w": "built",
+     "t": 13.236
+    },
+    {
+     "w": "advanced",
+     "t": 13.837
+    },
+    {
+     "w": "audio",
+     "t": 14.74
+    },
+    {
+     "w": "and",
+     "t": 15.342
+    },
+    {
+     "w": "loudness",
+     "t": 15.743
+    },
+    {
+     "w": "monitoring",
+     "t": 16.646
+    },
+    {
+     "w": "that",
+     "t": 17.749
+    },
+    {
+     "w": "gave",
+     "t": 18.251
+    },
+    {
+     "w": "broadcast",
+     "t": 18.752
+    },
+    {
+     "w": "operators",
+     "t": 19.755
+    },
+    {
+     "w": "total",
+     "t": 20.758
+    },
+    {
+     "w": "clarity",
+     "t": 21.36
+    },
+    {
+     "w": "over",
+     "t": 22.163
+    },
+    {
+     "w": "loudness",
+     "t": 22.664
+    },
+    {
+     "w": "compliance",
+     "t": 23.567
+    },
+    {
+     "w": "and",
+     "t": 24.67
+    },
+    {
+     "w": "multichannel",
+     "t": 25.072
+    },
+    {
+     "w": "phase",
+     "t": 26.376
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Inside the M405C",
+   "text": "The M405C distribution card brings active differential line driving to modern studio networks with vanishingly low distortion and ultra-wide dynamic range.",
+   "start": 125.067,
+   "dur": 18.033333333333335,
+   "voice": 13.031,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "M405C",
+     "t": 1.836
+    },
+    {
+     "w": "distribution",
+     "t": 2.341
+    },
+    {
+     "w": "card",
+     "t": 3.434
+    },
+    {
+     "w": "brings",
+     "t": 3.854
+    },
+    {
+     "w": "active",
+     "t": 4.442
+    },
+    {
+     "w": "differential",
+     "t": 5.031
+    },
+    {
+     "w": "line",
+     "t": 6.124
+    },
+    {
+     "w": "driving",
+     "t": 6.544
+    },
+    {
+     "w": "to",
+     "t": 7.217
+    },
+    {
+     "w": "modern",
+     "t": 7.469
+    },
+    {
+     "w": "studio",
+     "t": 8.057
+    },
+    {
+     "w": "networks",
+     "t": 8.646
+    },
+    {
+     "w": "with",
+     "t": 9.402
+    },
+    {
+     "w": "vanishingly",
+     "t": 9.823
+    },
+    {
+     "w": "low",
+     "t": 10.832
+    },
+    {
+     "w": "distortion",
+     "t": 11.168
+    },
+    {
+     "w": "and",
+     "t": 12.093
+    },
+    {
+     "w": "ultra-wide",
+     "t": 12.429
+    },
+    {
+     "w": "dynamic",
+     "t": 13.354
+    },
+    {
+     "w": "range",
+     "t": 14.026
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Inside the 32ME",
+   "text": "The 32ME metering engine features high-precision digital ballistic processing, delivering simultaneous peak and average loudness displays with instant visual clarity.",
+   "start": 143.1,
+   "dur": 21.433333333333334,
+   "voice": 16.421,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "32ME",
+     "t": 1.896
+    },
+    {
+     "w": "metering",
+     "t": 2.39
+    },
+    {
+     "w": "engine",
+     "t": 3.281
+    },
+    {
+     "w": "features",
+     "t": 3.973
+    },
+    {
+     "w": "high-precision",
+     "t": 4.863
+    },
+    {
+     "w": "digital",
+     "t": 6.347
+    },
+    {
+     "w": "ballistic",
+     "t": 7.138
+    },
+    {
+     "w": "processing",
+     "t": 8.128
+    },
+    {
+     "w": "delivering",
+     "t": 9.315
+    },
+    {
+     "w": "simultaneous",
+     "t": 10.403
+    },
+    {
+     "w": "peak",
+     "t": 11.689
+    },
+    {
+     "w": "and",
+     "t": 12.183
+    },
+    {
+     "w": "average",
+     "t": 12.579
+    },
+    {
+     "w": "loudness",
+     "t": 13.37
+    },
+    {
+     "w": "displays",
+     "t": 14.261
+    },
+    {
+     "w": "with",
+     "t": 15.151
+    },
+    {
+     "w": "instant",
+     "t": 15.646
+    },
+    {
+     "w": "visual",
+     "t": 16.437
+    },
+    {
+     "w": "clarity",
+     "t": 17.129
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Inside the MLC8",
+   "text": "The MLC8 multi-channel loudness controller monitors eight streams in parallel, applying intelligent DSP leveling to ensure absolute broadcast compliance without artifacts.",
+   "start": 164.533,
+   "dur": 19.433333333333334,
+   "voice": 14.435,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "MLC8",
+     "t": 1.838
+    },
+    {
+     "w": "multi-channel",
+     "t": 2.26
+    },
+    {
+     "w": "loudness",
+     "t": 3.442
+    },
+    {
+     "w": "controller",
+     "t": 4.201
+    },
+    {
+     "w": "monitors",
+     "t": 5.13
+    },
+    {
+     "w": "eight",
+     "t": 5.89
+    },
+    {
+     "w": "streams",
+     "t": 6.396
+    },
+    {
+     "w": "in",
+     "t": 7.072
+    },
+    {
+     "w": "parallel",
+     "t": 7.325
+    },
+    {
+     "w": "applying",
+     "t": 8.169
+    },
+    {
+     "w": "intelligent",
+     "t": 8.929
+    },
+    {
+     "w": "DSP",
+     "t": 9.942
+    },
+    {
+     "w": "leveling",
+     "t": 10.279
+    },
+    {
+     "w": "to",
+     "t": 11.039
+    },
+    {
+     "w": "ensure",
+     "t": 11.292
+    },
+    {
+     "w": "absolute",
+     "t": 11.883
+    },
+    {
+     "w": "broadcast",
+     "t": 12.643
+    },
+    {
+     "w": "compliance",
+     "t": 13.487
+    },
+    {
+     "w": "without",
+     "t": 14.416
+    },
+    {
+     "w": "artifacts",
+     "t": 15.091
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Enter the PODs",
+   "text": "Then came the PODs. Look at this industrial design. Point-of-distribution audio boxes built like miniature brick tanks. Ultra-rugged extruded aluminum, self-contained power, and pristine signal conversion. Plug it in. It just works. Boom.",
+   "start": 183.967,
+   "dur": 35.13333333333333,
+   "voice": 30.145,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Then",
+     "t": 1.5
+    },
+    {
+     "w": "came",
+     "t": 2.133
+    },
+    {
+     "w": "the",
+     "t": 2.767
+    },
+    {
+     "w": "PODs",
+     "t": 3.273
+    },
+    {
+     "w": "Look",
+     "t": 4.033
+    },
+    {
+     "w": "at",
+     "t": 4.667
+    },
+    {
+     "w": "this",
+     "t": 5.047
+    },
+    {
+     "w": "industrial",
+     "t": 5.68
+    },
+    {
+     "w": "design",
+     "t": 7.073
+    },
+    {
+     "w": "Point-of-distribution",
+     "t": 8.086
+    },
+    {
+     "w": "audio",
+     "t": 10.873
+    },
+    {
+     "w": "boxes",
+     "t": 11.633
+    },
+    {
+     "w": "built",
+     "t": 12.393
+    },
+    {
+     "w": "like",
+     "t": 13.153
+    },
+    {
+     "w": "miniature",
+     "t": 13.786
+    },
+    {
+     "w": "brick",
+     "t": 15.053
+    },
+    {
+     "w": "tanks",
+     "t": 15.813
+    },
+    {
+     "w": "Ultra-rugged",
+     "t": 16.699
+    },
+    {
+     "w": "extruded",
+     "t": 18.346
+    },
+    {
+     "w": "aluminum",
+     "t": 19.486
+    },
+    {
+     "w": "self-contained",
+     "t": 20.753
+    },
+    {
+     "w": "power",
+     "t": 22.653
+    },
+    {
+     "w": "and",
+     "t": 23.539
+    },
+    {
+     "w": "pristine",
+     "t": 24.046
+    },
+    {
+     "w": "signal",
+     "t": 25.186
+    },
+    {
+     "w": "conversion",
+     "t": 26.072
+    },
+    {
+     "w": "Plug",
+     "t": 27.592
+    },
+    {
+     "w": "it",
+     "t": 28.226
+    },
+    {
+     "w": "in",
+     "t": 28.606
+    },
+    {
+     "w": "It",
+     "t": 29.112
+    },
+    {
+     "w": "just",
+     "t": 29.492
+    },
+    {
+     "w": "works",
+     "t": 30.126
+    },
+    {
+     "w": "Boom",
+     "t": 31.012
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "The PODs grow up",
+   "text": "The POD family expanded: AES to analog, analog to AES, distribution, optical conversion, and level monitoring. Over thirty specialized models, deployed in Olympic broadcast centers and transmission trucks worldwide. Radical utility in an elegant form factor.",
+   "start": 219.1,
+   "dur": 32.0,
+   "voice": 26.994,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "POD",
+     "t": 1.919
+    },
+    {
+     "w": "family",
+     "t": 2.337
+    },
+    {
+     "w": "expanded",
+     "t": 3.069
+    },
+    {
+     "w": "AES",
+     "t": 4.116
+    },
+    {
+     "w": "to",
+     "t": 4.534
+    },
+    {
+     "w": "analog",
+     "t": 4.848
+    },
+    {
+     "w": "analog",
+     "t": 5.685
+    },
+    {
+     "w": "to",
+     "t": 6.418
+    },
+    {
+     "w": "AES",
+     "t": 6.731
+    },
+    {
+     "w": "distribution",
+     "t": 7.255
+    },
+    {
+     "w": "optical",
+     "t": 8.719
+    },
+    {
+     "w": "conversion",
+     "t": 9.556
+    },
+    {
+     "w": "and",
+     "t": 10.812
+    },
+    {
+     "w": "level",
+     "t": 11.23
+    },
+    {
+     "w": "monitoring",
+     "t": 11.858
+    },
+    {
+     "w": "Over",
+     "t": 13.114
+    },
+    {
+     "w": "thirty",
+     "t": 13.637
+    },
+    {
+     "w": "specialized",
+     "t": 14.369
+    },
+    {
+     "w": "models",
+     "t": 15.625
+    },
+    {
+     "w": "deployed",
+     "t": 16.462
+    },
+    {
+     "w": "in",
+     "t": 17.404
+    },
+    {
+     "w": "Olympic",
+     "t": 17.717
+    },
+    {
+     "w": "broadcast",
+     "t": 18.554
+    },
+    {
+     "w": "centers",
+     "t": 19.601
+    },
+    {
+     "w": "and",
+     "t": 20.438
+    },
+    {
+     "w": "transmission",
+     "t": 20.856
+    },
+    {
+     "w": "trucks",
+     "t": 22.216
+    },
+    {
+     "w": "worldwide",
+     "t": 22.949
+    },
+    {
+     "w": "Radical",
+     "t": 24.1
+    },
+    {
+     "w": "utility",
+     "t": 24.937
+    },
+    {
+     "w": "in",
+     "t": 25.774
+    },
+    {
+     "w": "an",
+     "t": 26.088
+    },
+    {
+     "w": "elegant",
+     "t": 26.402
+    },
+    {
+     "w": "form",
+     "t": 27.239
+    },
+    {
+     "w": "factor",
+     "t": 27.762
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Cards again: openGear and the 8200 D-series",
+   "text": "Ward-Beck returned to its modular card roots by co-founding openGear and launching the 8200 D-series. High-density digital distribution, embedded audio, and network monitoring, built on an open standard that transformed the entire industry.",
+   "start": 251.1,
+   "dur": 27.266666666666666,
+   "voice": 22.253,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 1.5
+    },
+    {
+     "w": "returned",
+     "t": 2.427
+    },
+    {
+     "w": "to",
+     "t": 3.262
+    },
+    {
+     "w": "its",
+     "t": 3.54
+    },
+    {
+     "w": "modular",
+     "t": 3.911
+    },
+    {
+     "w": "card",
+     "t": 4.653
+    },
+    {
+     "w": "roots",
+     "t": 5.116
+    },
+    {
+     "w": "by",
+     "t": 5.672
+    },
+    {
+     "w": "co-founding",
+     "t": 5.951
+    },
+    {
+     "w": "openGear",
+     "t": 7.063
+    },
+    {
+     "w": "and",
+     "t": 7.898
+    },
+    {
+     "w": "launching",
+     "t": 8.269
+    },
+    {
+     "w": "the",
+     "t": 9.196
+    },
+    {
+     "w": "8200",
+     "t": 9.567
+    },
+    {
+     "w": "D-series",
+     "t": 10.03
+    },
+    {
+     "w": "High-density",
+     "t": 10.958
+    },
+    {
+     "w": "digital",
+     "t": 12.163
+    },
+    {
+     "w": "distribution",
+     "t": 12.905
+    },
+    {
+     "w": "embedded",
+     "t": 14.203
+    },
+    {
+     "w": "audio",
+     "t": 15.037
+    },
+    {
+     "w": "and",
+     "t": 15.686
+    },
+    {
+     "w": "network",
+     "t": 16.057
+    },
+    {
+     "w": "monitoring",
+     "t": 16.799
+    },
+    {
+     "w": "built",
+     "t": 17.912
+    },
+    {
+     "w": "on",
+     "t": 18.468
+    },
+    {
+     "w": "an",
+     "t": 18.746
+    },
+    {
+     "w": "open",
+     "t": 19.024
+    },
+    {
+     "w": "standard",
+     "t": 19.488
+    },
+    {
+     "w": "that",
+     "t": 20.322
+    },
+    {
+     "w": "transformed",
+     "t": 20.786
+    },
+    {
+     "w": "the",
+     "t": 21.899
+    },
+    {
+     "w": "entire",
+     "t": 22.27
+    },
+    {
+     "w": "industry",
+     "t": 22.919
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Inside the POD33",
+   "text": "The POD33 dual-channel digital-to-analog converter packs pristine 24-bit conversion into an ultra-rugged extruded aluminum enclosure that survives the toughest mobile truck environments.",
+   "start": 278.367,
+   "dur": 21.966666666666665,
+   "voice": 16.966,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "POD33",
+     "t": 1.865
+    },
+    {
+     "w": "dual-channel",
+     "t": 2.412
+    },
+    {
+     "w": "digital-to-analog",
+     "t": 3.598
+    },
+    {
+     "w": "converter",
+     "t": 5.24
+    },
+    {
+     "w": "packs",
+     "t": 6.152
+    },
+    {
+     "w": "pristine",
+     "t": 6.699
+    },
+    {
+     "w": "24-bit",
+     "t": 7.52
+    },
+    {
+     "w": "conversion",
+     "t": 8.159
+    },
+    {
+     "w": "into",
+     "t": 9.162
+    },
+    {
+     "w": "an",
+     "t": 9.618
+    },
+    {
+     "w": "ultra-rugged",
+     "t": 9.892
+    },
+    {
+     "w": "extruded",
+     "t": 11.078
+    },
+    {
+     "w": "aluminum",
+     "t": 11.899
+    },
+    {
+     "w": "enclosure",
+     "t": 12.72
+    },
+    {
+     "w": "that",
+     "t": 13.632
+    },
+    {
+     "w": "survives",
+     "t": 14.088
+    },
+    {
+     "w": "the",
+     "t": 14.909
+    },
+    {
+     "w": "toughest",
+     "t": 15.274
+    },
+    {
+     "w": "mobile",
+     "t": 16.095
+    },
+    {
+     "w": "truck",
+     "t": 16.733
+    },
+    {
+     "w": "environments",
+     "t": 17.281
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Inside the D6201B",
+   "text": "The D6201B openGear digital audio distribution amplifier provides eight re-clocked balanced outputs with automatic cable equalization, setting the benchmark for modular digital transmission.",
+   "start": 300.333,
+   "dur": 21.9,
+   "voice": 16.908,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "D6201B",
+     "t": 1.856
+    },
+    {
+     "w": "openGear",
+     "t": 2.479
+    },
+    {
+     "w": "digital",
+     "t": 3.28
+    },
+    {
+     "w": "audio",
+     "t": 3.992
+    },
+    {
+     "w": "distribution",
+     "t": 4.526
+    },
+    {
+     "w": "amplifier",
+     "t": 5.683
+    },
+    {
+     "w": "provides",
+     "t": 6.572
+    },
+    {
+     "w": "eight",
+     "t": 7.373
+    },
+    {
+     "w": "re-clocked",
+     "t": 7.907
+    },
+    {
+     "w": "balanced",
+     "t": 8.886
+    },
+    {
+     "w": "outputs",
+     "t": 9.687
+    },
+    {
+     "w": "with",
+     "t": 10.399
+    },
+    {
+     "w": "automatic",
+     "t": 10.844
+    },
+    {
+     "w": "cable",
+     "t": 11.734
+    },
+    {
+     "w": "equalization",
+     "t": 12.268
+    },
+    {
+     "w": "setting",
+     "t": 13.514
+    },
+    {
+     "w": "the",
+     "t": 14.226
+    },
+    {
+     "w": "benchmark",
+     "t": 14.582
+    },
+    {
+     "w": "for",
+     "t": 15.472
+    },
+    {
+     "w": "modular",
+     "t": 15.828
+    },
+    {
+     "w": "digital",
+     "t": 16.539
+    },
+    {
+     "w": "transmission",
+     "t": 17.251
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Coda: WILMA",
+   "text": "And finally: WILMA\u2014the Western Institutional Legacy Mixing Apparatus. A restored, fully customized Ward-Beck console reimagined for the 21st century. It stands as living proof: true design excellence is timeless.",
+   "start": 322.233,
+   "dur": 26.166666666666668,
+   "voice": 21.178,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "And",
+     "t": 1.5
+    },
+    {
+     "w": "finally",
+     "t": 1.9
+    },
+    {
+     "w": "WILMA",
+     "t": 2.799
+    },
+    {
+     "w": "the",
+     "t": 3.398
+    },
+    {
+     "w": "Western",
+     "t": 3.798
+    },
+    {
+     "w": "Institutional",
+     "t": 4.597
+    },
+    {
+     "w": "Legacy",
+     "t": 5.995
+    },
+    {
+     "w": "Mixing",
+     "t": 6.694
+    },
+    {
+     "w": "Apparatus",
+     "t": 7.394
+    },
+    {
+     "w": "A",
+     "t": 8.493
+    },
+    {
+     "w": "restored",
+     "t": 8.692
+    },
+    {
+     "w": "fully",
+     "t": 9.691
+    },
+    {
+     "w": "customized",
+     "t": 10.291
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 11.389
+    },
+    {
+     "w": "console",
+     "t": 12.388
+    },
+    {
+     "w": "reimagined",
+     "t": 13.188
+    },
+    {
+     "w": "for",
+     "t": 14.286
+    },
+    {
+     "w": "the",
+     "t": 14.686
+    },
+    {
+     "w": "21st",
+     "t": 15.086
+    },
+    {
+     "w": "century",
+     "t": 15.585
+    },
+    {
+     "w": "It",
+     "t": 16.484
+    },
+    {
+     "w": "stands",
+     "t": 16.784
+    },
+    {
+     "w": "as",
+     "t": 17.483
+    },
+    {
+     "w": "living",
+     "t": 17.783
+    },
+    {
+     "w": "proof",
+     "t": 18.482
+    },
+    {
+     "w": "true",
+     "t": 19.181
+    },
+    {
+     "w": "design",
+     "t": 19.681
+    },
+    {
+     "w": "excellence",
+     "t": 20.38
+    },
+    {
+     "w": "is",
+     "t": 21.479
+    },
+    {
+     "w": "timeless",
+     "t": 21.778
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Third Generation and Beyond",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 5",
+   "sub": "2000|33 \u2013 2025|58",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.333333333333334,
+   "start": 0.0,
+   "id": "card:Third Generation and Beyond",
+   "frame": {
+    "view": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-b62945a922ff9e19.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/001-998e5f08d544a90e.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "A used-price list",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.333333333333334,
+   "start": 9.333,
+   "id": "card:A used-price list",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-19ae00cdb7447c65.jpg",
+    "pic": [
+     0.3239783031088083,
+     0.03000000000000003,
+     0.3520433937823834,
+     0.94
+    ],
+    "ink": [
+     0.4564346300194301,
+     0.14867500000000003,
+     0.17514158840673577,
+     0.6634833333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/002-6503f9571ffbf1b4.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "M460A, $250 used in 2005",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.597,
+     0.403,
+     1.609
+    ],
+    [
+     1,
+     0.583,
+     0.417,
+     1.342
+    ]
+   ],
+   "dur": 9.333333333333334,
+   "start": 18.667,
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-19ae00cdb7447c65.jpg",
+    "pic": [
+     0.3239783031088083,
+     0.03000000000000003,
+     0.3520433937823834,
+     0.94
+    ],
+    "ink": [
+     0.4564346300194301,
+     0.14867500000000003,
+     0.17514158840673577,
+     0.6634833333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 3,
+   "src": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/003-f887f80a8b65ff24.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "xfade",
+   "caption": "M460A: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.0,
+   "start": 28.0,
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - REV 12 Input Module Schematic.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+   "auto": true,
+   "frame": {
+    "view": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/up-3a94d215225040ff.png",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-411728f30338111c.jpg",
+    "pic": [
+     0.029999999999999954,
+     0.22269338959212373,
+     0.9400000000000001,
+     0.5546132208157525
+    ],
+    "ink": [
+     0.10950833333333329,
+     0.2927133087201125,
+     0.8299416666666668,
+     0.4723455930614159
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/up-3a94d215225040ff.png",
+     "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-411728f30338111c.jpg",
+     "pic": [
+      0.029999999999999954,
+      0.22269338959212373,
+      0.9400000000000001,
+      0.5546132208157525
+     ],
+     "ink": [
+      0.10950833333333329,
+      0.2927133087201125,
+      0.8299416666666668,
+      0.4723455930614159
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+     "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-6d19d04dd42115e4.jpg",
+     "pic": [
+      0.3239783031088083,
+      0.03000000000000003,
+      0.3520433937823834,
+      0.94
+     ],
+     "ink": [
+      0.3239783031088083,
+      0.03000000000000003,
+      0.24525689766839376,
+      0.37090833333333323
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - REV 12 Input Module Schematic.jpg",
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - REV 12 Input Module Schematic.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg"
+   ],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/004-099be0a723ef1e73.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "Act 1, 2000\u20132010: the consoles' second lives",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 14.8,
+   "start": 39.0,
+   "id": "card:Act 1, 2000\u20132010: the consoles' second lives",
+   "frame": {
+    "view": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-b62945a922ff9e19.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 5,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/005-a992fa94945d980c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "M2484B console",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.33,
+     0.35,
+     1.55
+    ],
+    [
+     1,
+     0.64,
+     0.6,
+     1.45
+    ]
+   ],
+   "dur": 14.833333333333334,
+   "start": 53.8,
+   "id": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-b62945a922ff9e19.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 6,
+   "src": "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b-2.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/006-66b6e2d2f47ea999.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "The company in the 2000s",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 13.0,
+   "start": 68.633,
+   "id": "card:The company in the 2000s",
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-8152dfc05a114538.jpg",
+    "pic": [
+     0.2955991438096682,
+     0.030000000000000086,
+     0.40880171238066365,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.3301769553151993,
+     0.07034166666666675,
+     0.3396460893696014,
+     0.8886916666666664
+    ],
+    "faces": [],
+    "figure": [
+     0.10270270270270271,
+     0.48333333333333334,
+     0.7891891891891892,
+     0.18333333333333332
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 7,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/007-b93ae9498190a73d.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "8200 series, continued into the 2000s",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.497,
+     0.563,
+     0.92
+    ],
+    [
+     0.18,
+     0.497,
+     0.563,
+     0.92
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 12.966666666666667,
+   "start": 81.633,
+   "id": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-8152dfc05a114538.jpg",
+    "pic": [
+     0.2955991438096682,
+     0.030000000000000086,
+     0.40880171238066365,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.3301769553151993,
+     0.07034166666666675,
+     0.3396460893696014,
+     0.8886916666666664
+    ],
+    "faces": [],
+    "figure": [
+     0.10270270270270271,
+     0.48333333333333334,
+     0.7891891891891892,
+     0.18333333333333332
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 8,
+   "src": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/008-f2655ee1534f0234.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "Act 2, 2010 onward: metering",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 15.233333333333333,
+   "start": 94.6,
+   "id": "card:Act 2, 2010 onward: metering",
+   "frame": {
+    "view": "Products/METERING/AMS16/2014 - AMS16 - Series Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-be0a32029906cd28.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3467283183804923,
+     0.94,
+     0.3065433632390154
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.3467283183804923,
+     0.94,
+     0.3065433632390154
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 9,
+   "src": null,
+   "srcs": [],
+   "under": "Products/METERING/AMS16/2014 - AMS16 - Series Front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/009-e4a36d961fd170b8.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "AMS16",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.595,
+     0.405,
+     1.612
+    ],
+    [
+     1,
+     0.575,
+     0.425,
+     1.228
+    ]
+   ],
+   "dur": 15.233333333333333,
+   "start": 109.833,
+   "id": "Products/METERING/AMS16/2014 - AMS16 - Series Front.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/METERING/AMS16/2014 - AMS16 - Series Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-be0a32029906cd28.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.3467283183804923,
+     0.94,
+     0.3065433632390154
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.3467283183804923,
+     0.94,
+     0.3065433632390154
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 10,
+   "src": "Products/METERING/AMS16/2014 - AMS16 - Series Front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/010-9c412af478f7a5ff.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "Inside the M405C",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 125.067,
+   "id": "card:Inside the M405C",
+   "frame": {
+    "view": "Modules/METER/M405C/1975 - M405C - P3.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-d546286b60f82872.jpg",
+    "pic": [
+     0.31299201369081575,
+     0.029999999999999978,
+     0.37401597261836855,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.36021153023388475,
+     0.12909166666666666,
+     0.2912649386765545,
+     0.4284833333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 11,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/METER/M405C/1975 - M405C - P3.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/011-73f8b77b77b76015.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "M405C circuit description page",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.215,
+     1.438
+    ],
+    [
+     1,
+     0.5,
+     0.463,
+     1.25
+    ]
+   ],
+   "dur": 11.033333333333333,
+   "start": 132.067,
+   "id": "Modules/METER/M405C/1975 - M405C - P3.jpg",
+   "cue": 1,
+   "auto": false,
+   "frame": {
+    "view": "Modules/METER/M405C/1975 - M405C - P3.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-d546286b60f82872.jpg",
+    "pic": [
+     0.31299201369081575,
+     0.029999999999999978,
+     0.37401597261836855,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.36021153023388475,
+     0.12909166666666666,
+     0.2912649386765545,
+     0.4284833333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    1
+   ],
+   "n": 12,
+   "src": "Modules/METER/M405C/1975 - M405C - P3.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/012-59a91dd3053524e4.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "Inside the 32ME",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 143.1,
+   "id": "card:Inside the 32ME",
+   "frame": {
+    "view": "Products/METERING/32ME/2014 - 32ME - MADI Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-5220546cbbde256c.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.31305158483530143,
+     0.94,
+     0.37389683032939713
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.31305158483530143,
+     0.94,
+     0.37389683032939713
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 13,
+   "src": null,
+   "srcs": [],
+   "under": "Products/METERING/32ME/2014 - 32ME - MADI Front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/013-46490512dc59a046.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "32ME-MADI front panel",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.329,
+     0.349,
+     1.549
+    ],
+    [
+     1,
+     0.634,
+     0.595,
+     1.451
+    ]
+   ],
+   "dur": 14.433333333333334,
+   "start": 150.1,
+   "id": "Products/METERING/32ME/2014 - 32ME - MADI Front.jpg",
+   "cue": 1,
+   "auto": false,
+   "frame": {
+    "view": "Products/METERING/32ME/2014 - 32ME - MADI Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-5220546cbbde256c.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.31305158483530143,
+     0.94,
+     0.37389683032939713
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.31305158483530143,
+     0.94,
+     0.37389683032939713
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    1
+   ],
+   "n": 14,
+   "src": "Products/METERING/32ME/2014 - 32ME - MADI Front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/014-b64e5fd6acb32185.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "Inside the MLC8",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.733333333333333,
+   "start": 164.533,
+   "id": "card:Inside the MLC8",
+   "frame": {
+    "view": "Products/METERING/MLC8A/2018 - MLC8A - Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-0b652f4da36d8ef5.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.4243802680044291,
+     0.94,
+     0.15123946399114185
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.4243802680044291,
+     0.94,
+     0.15123946399114185
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 15,
+   "src": null,
+   "srcs": [],
+   "under": "Products/METERING/MLC8A/2018 - MLC8A - Front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/015-aada8885f4603ef8.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "MLC8A front panel: meters and mute-equipped level controls",
+   "move": "settle_b",
+   "keys": [
+    [
+     0,
+     0.7,
+     0.66,
+     1.5
+    ],
+    [
+     0.45,
+     0.678,
+     0.638,
+     1.536
+    ],
+    [
+     1,
+     0.452,
+     0.47,
+     1.464
+    ]
+   ],
+   "dur": 9.7,
+   "start": 174.267,
+   "id": "Products/METERING/MLC8A/2018 - MLC8A - Front.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/METERING/MLC8A/2018 - MLC8A - Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-0b652f4da36d8ef5.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.4243802680044291,
+     0.94,
+     0.15123946399114185
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.4243802680044291,
+     0.94,
+     0.15123946399114185
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 16,
+   "src": "Products/METERING/MLC8A/2018 - MLC8A - Front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/016-52919bd64aa408b9.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "Enter the PODs",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 17.566666666666666,
+   "start": 183.967,
+   "id": "card:Enter the PODs",
+   "frame": {
+    "view": "Products/PODS/POD7/1994 - POD7 - Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-fb265f1e252bc954.jpg",
+    "pic": [
+     0.030000000000000072,
+     0.3355073993813784,
+     0.9399999999999998,
+     0.32898520123724323
+    ],
+    "ink": [
+     0.030000000000000072,
+     0.3355073993813784,
+     0.9399999999999998,
+     0.32898520123724323
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 17,
+   "src": null,
+   "srcs": [],
+   "under": "Products/PODS/POD7/1994 - POD7 - Front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/017-907e8bb77734b550.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "POD7",
+   "move": "pull",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.35
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 17.566666666666666,
+   "start": 201.533,
+   "id": "Products/PODS/POD7/1994 - POD7 - Front.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/PODS/POD7/1994 - POD7 - Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-fb265f1e252bc954.jpg",
+    "pic": [
+     0.030000000000000072,
+     0.3355073993813784,
+     0.9399999999999998,
+     0.32898520123724323
+    ],
+    "ink": [
+     0.030000000000000072,
+     0.3355073993813784,
+     0.9399999999999998,
+     0.32898520123724323
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 18,
+   "src": "Products/PODS/POD7/1994 - POD7 - Front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/018-62aee0e28a1de96f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "The PODs grow up",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 16.0,
+   "start": 219.1,
+   "id": "card:The PODs grow up",
+   "frame": {
+    "view": "Products/PODS/POD22/2014 - POD22 - pod22_front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-4b44476421ad3b69.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.08222222222222224,
+     0.94,
+     0.8355555555555555
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.1964148148148148,
+     0.8005666666666668,
+     0.5723555555555555
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 19,
+   "src": null,
+   "srcs": [],
+   "under": "Products/PODS/POD22/2014 - POD22 - pod22_front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/019-21dd77eea4048015.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "POD22",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.415,
+     0.365,
+     1.656
+    ],
+    [
+     1,
+     0.429,
+     0.394,
+     1.2
+    ]
+   ],
+   "dur": 16.0,
+   "start": 235.1,
+   "id": "Products/PODS/POD22/2014 - POD22 - pod22_front.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/PODS/POD22/2014 - POD22 - pod22_front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-4b44476421ad3b69.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.08222222222222224,
+     0.94,
+     0.8355555555555555
+    ],
+    "ink": [
+     0.12909166666666666,
+     0.1964148148148148,
+     0.8005666666666668,
+     0.5723555555555555
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 20,
+   "src": "Products/PODS/POD22/2014 - POD22 - pod22_front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/020-2c44045f7b45b2ea.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "card",
+   "title": "Cards again: openGear and the 8200 D-series",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 13.633333333333333,
+   "start": 251.1,
+   "id": "card:Cards again: openGear and the 8200 D-series",
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-cdc18bd20178e9a2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.12909166666666672,
+     0.34797357954545455,
+     0.7418166666666667
+    ],
+    "faces": [],
+    "figure": [
+     0.05405405405405406,
+     0.18333333333333332,
+     0.8972972972972973,
+     0.17083333333333334
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 21,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/021-89cc7bf3dc0a1b4c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "AV6201A openGear information sheet",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.528,
+     0.207,
+     0.776
+    ],
+    [
+     0.18,
+     0.528,
+     0.207,
+     0.776
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 13.633333333333333,
+   "start": 264.733,
+   "id": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-cdc18bd20178e9a2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.12909166666666672,
+     0.34797357954545455,
+     0.7418166666666667
+    ],
+    "faces": [],
+    "figure": [
+     0.05405405405405406,
+     0.18333333333333332,
+     0.8972972972972973,
+     0.17083333333333334
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 22,
+   "src": "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/022-32e9a121a38e83ac.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "card",
+   "title": "Inside the POD33",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 278.367,
+   "id": "card:Inside the POD33",
+   "frame": {
+    "view": "Products/PODS/POD33/2017 - POD33 - Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-dd1c4ebd1a8a905e.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.33420357420357416,
+     0.94,
+     0.33159285159285157
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.33420357420357416,
+     0.94,
+     0.33159285159285157
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 23,
+   "src": null,
+   "srcs": [],
+   "under": "Products/PODS/POD33/2017 - POD33 - Front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/023-3327a7273b875332.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "POD33 front panel with reference lights",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.453,
+     0.556,
+     0.5
+    ]
+   ],
+   "dur": 14.966666666666667,
+   "start": 285.367,
+   "id": "Products/PODS/POD33/2017 - POD33 - Front.jpg",
+   "cue": 1,
+   "auto": false,
+   "frame": {
+    "view": "Products/PODS/POD33/2017 - POD33 - Front.jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-dd1c4ebd1a8a905e.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.33420357420357416,
+     0.94,
+     0.33159285159285157
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.33420357420357416,
+     0.94,
+     0.33159285159285157
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    1
+   ],
+   "n": 24,
+   "src": "Products/PODS/POD33/2017 - POD33 - Front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/024-7935facf571d9c89.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "card",
+   "title": "Inside the D6201B",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 300.333,
+   "id": "card:Inside the D6201B",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 25,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/025-b5becc09ca93699b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "D6201B openGear information sheet",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 14.9,
+   "start": 307.333,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "cue": 1,
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    1
+   ],
+   "n": 26,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/026-8241dc23fa0dad25.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "Coda: WILMA",
+   "top": "Episode 5 \u00b7 Third Generation and Beyond",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 322.233,
+   "id": "card:Coda: WILMA",
+   "frame": {
+    "view": "PHOTOS/Drawings/2012 - Wilma.png",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-7315e4e9552653e2.jpg",
+    "pic": [
+     0.08407984477892759,
+     0.03000000000000003,
+     0.8318403104421448,
+     0.94
+    ],
+    "ink": [
+     0.1111146548682973,
+     0.22700833333333337,
+     0.639130638523048,
+     0.7429916666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 27,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/2012 - Wilma.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/027-306d9fcc64410e4f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "pic",
+   "caption": "Project WILMA, 2012",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.411,
+     0.361,
+     1.667
+    ],
+    [
+     1,
+     0.422,
+     0.383,
+     1.331
+    ]
+   ],
+   "dur": 8.0,
+   "start": 329.233,
+   "id": "PHOTOS/Drawings/2012 - Wilma.png",
+   "cue": 2,
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Drawings/2012 - Wilma.png",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-7315e4e9552653e2.jpg",
+    "pic": [
+     0.08407984477892759,
+     0.03000000000000003,
+     0.8318403104421448,
+     0.94
+    ],
+    "ink": [
+     0.1111146548682973,
+     0.22700833333333337,
+     0.639130638523048,
+     0.7429916666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    2
+   ],
+   "n": 28,
+   "src": "PHOTOS/Drawings/2012 - Wilma.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/028-8ff487b3023db1f6.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "Anthony Peter Kuzub",
+   "top": "Unmistakably Ward-Beck",
+   "sub": "WBSps.ca \u00b7 WBSps.Kuzub.com \u00b7 from the Ward-Beck Systems archive",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 11.166666666666666,
+   "start": 337.233,
+   "id": "card:Anthony Peter Kuzub",
+   "frame": {
+    "view": "PHOTOS/Drawings/2012 - Wilma.png",
+    "thumb": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/cache/thumb-7315e4e9552653e2.jpg",
+    "pic": [
+     0.08407984477892759,
+     0.03000000000000003,
+     0.8318403104421448,
+     0.94
+    ],
+    "ink": [
+     0.1111146548682973,
+     0.22700833333333337,
+     0.639130638523048,
+     0.7429916666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 29,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/2012 - Wilma.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/029-0f065da615f064c6.mp4",
+   "rendered": false,
+   "lift": false
+  }
+ ],
+ "broll": [
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg",
+   "beat": 1,
+   "start": 0.0,
+   "dur": 43.0,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-9457c5b276a66867.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b.jpg | Consoles/Models/M2484B/19xx - M2484B - AD - Screen Shot 2016-03-06 at 1.05.33 AM.png | Consoles/Models/M2484B/19xx - M2484B - AD - Screen Shot 2016-03-06 at 1.05.35 AM.png",
+   "beat": 2,
+   "start": 39.0,
+   "dur": 33.633,
+   "srcs": [
+    "Consoles/Models/M2484B/19xx - M2484B - wbsps - console - m2484b.jpg",
+    "Consoles/Models/M2484B/19xx - M2484B - AD - Screen Shot 2016-03-06 at 1.05.33 AM.png",
+    "Consoles/Models/M2484B/19xx - M2484B - AD - Screen Shot 2016-03-06 at 1.05.35 AM.png"
+   ],
+   "layout": null,
+   "caption": "M2484B",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-24af2039d4361b28.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg",
+   "beat": 3,
+   "start": 68.633,
+   "dur": 29.967,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-9c84a1f7c0852db6.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg",
+   "beat": 4,
+   "start": 94.6,
+   "dur": 34.467,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-30645f414380532e.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/METER/M405C/1975 - M405C - $_57-1.jpg | Modules/METER/M405C/1975 - M405C - $_57-2.jpg | Modules/METER/M405C/1975 - M405C - $_57-3.jpg | Modules/METER/M405C/1975 - M405C - $_57-4.jpg",
+   "beat": 5,
+   "start": 125.067,
+   "dur": 22.033,
+   "srcs": [
+    "Modules/METER/M405C/1975 - M405C - $_57-1.jpg",
+    "Modules/METER/M405C/1975 - M405C - $_57-2.jpg",
+    "Modules/METER/M405C/1975 - M405C - $_57-3.jpg",
+    "Modules/METER/M405C/1975 - M405C - $_57-4.jpg"
+   ],
+   "layout": null,
+   "caption": "M405C",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-d672dc9a3e09c4b7.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg",
+   "beat": 6,
+   "start": 143.1,
+   "dur": 25.433,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-09b5fb7bdd568620.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/METER/M405/1975 - M405 - 011 - Picture.jpg | Modules/METER/M405/1975 - M405 - wbsps - module - m405 - test meter.jpg",
+   "beat": 7,
+   "start": 164.533,
+   "dur": 23.433,
+   "srcs": [
+    "Modules/METER/M405/1975 - M405 - 011 - Picture.jpg",
+    "Modules/METER/M405/1975 - M405 - wbsps - module - m405 - test meter.jpg"
+   ],
+   "layout": null,
+   "caption": "M405",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-1a1aebfe8eff0cf6.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/METER/M405C/1975 - M405C - $_57-5.jpg | Modules/METER/M405C/1975 - M405C - $_57-6.jpg | Modules/METER/M405C/1975 - M405C - $_57-7.jpg",
+   "beat": 8,
+   "start": 183.967,
+   "dur": 39.133,
+   "srcs": [
+    "Modules/METER/M405C/1975 - M405C - $_57-5.jpg",
+    "Modules/METER/M405C/1975 - M405C - $_57-6.jpg",
+    "Modules/METER/M405C/1975 - M405C - $_57-7.jpg"
+   ],
+   "layout": null,
+   "caption": "M405C",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-5bb605211ee39e64.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3518.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3519.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3521.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3523.jpg",
+   "beat": 9,
+   "start": 219.1,
+   "dur": 36.0,
+   "srcs": [
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3518.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3519.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3521.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3523.jpg"
+   ],
+   "layout": null,
+   "caption": "M202",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-29797c059611d58f.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/8200 SERIES/M8245A/2015 - M8245A - Rear.jpg | Products/8200 SERIES/M8245A/2015 - M8245A - Three Quarter.jpg",
+   "beat": 10,
+   "start": 251.1,
+   "dur": 31.267,
+   "srcs": [
+    "Products/8200 SERIES/M8245A/2015 - M8245A - Rear.jpg",
+    "Products/8200 SERIES/M8245A/2015 - M8245A - Three Quarter.jpg"
+   ],
+   "layout": null,
+   "caption": "M8245A",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-e8d166390773293f.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3525.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3526.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3528.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3529.jpg",
+   "beat": 11,
+   "start": 278.367,
+   "dur": 25.967,
+   "srcs": [
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3525.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3526.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3528.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3529.jpg"
+   ],
+   "layout": null,
+   "caption": "M202",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-26a155ab7e73a29f.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3533.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3534.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3537.jpg",
+   "beat": 12,
+   "start": 300.333,
+   "dur": 25.9,
+   "srcs": [
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3533.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3534.jpg",
+    "Modules/LOGIC/M202/1979 - M202 - IMG_3537.jpg"
+   ],
+   "layout": null,
+   "caption": "M202",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-0895b6b2f08e7fb8.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/AMPLIFIERS/M8200/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg | Modules/AMPLIFIERS/M8200/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.54.58 AM.png",
+   "beat": 13,
+   "start": 322.233,
+   "dur": 30.167,
+   "srcs": [
+    "Modules/AMPLIFIERS/M8200/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg",
+    "Modules/AMPLIFIERS/M8200/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.54.58 AM.png"
+   ],
+   "layout": null,
+   "caption": "M8200",
+   "shot": "YOU_TUBE/Episode 5 - Third Generation and Beyond/video/shots/broll-8646df71b62c40cf.mp4",
+   "rendered": false
+  }
+ ],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "settle": [
+   [
+    0,
+    0.3,
+    0.32,
+    1.5
+   ],
+   [
+    0.45,
+    0.33,
+    0.35,
+    1.55
+   ],
+   [
+    1,
+    0.64,
+    0.6,
+    1.45
+   ]
+  ],
+  "settle_b": [
+   [
+    0,
+    0.7,
+    0.66,
+    1.5
+   ],
+   [
+    0.45,
+    0.67,
+    0.63,
+    1.55
+   ],
+   [
+    1,
+    0.36,
+    0.4,
+    1.45
+   ]
+  ],
+  "settle_up": [
+   [
+    0,
+    0.36,
+    0.72,
+    1.5
+   ],
+   [
+    0.45,
+    0.38,
+    0.69,
+    1.55
+   ],
+   [
+    1,
+    0.62,
+    0.3,
+    1.45
+   ]
+  ],
+  "settle_out": [
+   [
+    0,
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.58,
+    0.42,
+    1.65
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.1
+   ]
+  ],
+  "settle_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.1
+   ],
+   [
+    0.5,
+    0.42,
+    0.4,
+    1.3
+   ],
+   [
+    1,
+    0.43,
+    0.41,
+    1.36
+   ]
+  ],
+  "settle_top": [
+   [
+    0,
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.45,
+    0.5,
+    0.22,
+    1.45
+   ],
+   [
+    1,
+    0.5,
+    0.55,
+    1.2
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "duration": [
+  249.9,
+  249.9
+ ],
+ "added": [
+  {
+   "id": "Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "MF6 equipment mounting frame",
+   "start": 16.333
+  }
+ ],
+ "removed": [
+  {
+   "id": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "MF6 equipment mounting frame"
+  }
+ ],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+    "beat": 3,
+    "start": 58.267,
+    "label": "AV6201A · D6203A · D6204A · M6204A"
+   },
+   {
+    "id": "broll:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg",
+    "beat": 4,
+    "start": 84.367,
+    "label": "M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+    "beat": 3,
+    "label": "AV6201A · D6203A · D6204A · M6204A"
+   },
+   {
+    "id": "broll:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg",
+    "beat": 4,
+    "label": "M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "4:09.9 → 4:09.9; 1 added, 1 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 4 changes",
+ "at": "2026-11-28 11:29:38",
+ "stamp": "20261128-112938"
+}

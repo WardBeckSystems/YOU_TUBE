@@ -1,0 +1,36 @@
+{
+ "duration": [
+  1083.033,
+  1083.033
+ ],
+ "added": [
+  {
+   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "n": 40,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M406B: from the drawing to the module",
+   "start": 449.667
+  }
+ ],
+ "removed": [
+  {
+   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "n": 40,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M406B: from the drawing to the module"
+  }
+ ],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "summary": "18:03.0 → 18:03.0; 1 added, 1 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 0 changes",
+ "at": "2026-11-28 11:32:32",
+ "stamp": "20261128-113232"
+}

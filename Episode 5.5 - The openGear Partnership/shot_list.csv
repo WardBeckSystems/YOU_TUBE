@@ -1,7 +1,7 @@
 slide,beat,kind,caption,media_file,archive_file,layer_lift
 1,1,card,The openGear Partnership,,,
 2,1,card,The box comes first,,,
-3,1,pic,MF6 equipment mounting frame,003 - MF6 equipment mounting frame.jpg,DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg,
+3,1,pic,MF6 equipment mounting frame,003 - MF6 equipment mounting frame.jpg,Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg,
 4,1,pic,D6201B card and rear module,004 - D6201B card and rear module.jpg,Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg,
 5,2,card,The shielding enclosure,,,
 6,2,pic,AA6201A with its rear module,006 - AA6201A with its rear module.jpg,Products/OPENGEAR/AA6201A/2015 - AA6201A - +RM resize.jpg,
@@ -24,5 +24,5 @@ slide,beat,kind,caption,media_file,archive_file,layer_lift
 23,10,card,Anthony Peter Kuzub,,,
 24,1,broll,AV6202A · M6205A-3G,,Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg | Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - file.jpg,
 25,2,broll,D6207A · M6205A,,Products/OPENGEAR/D6207A/2015 - D6207A - file.jpg | Products/OPENGEAR/M6205A/2015 - M6205A - DTS.jpg,
-26,3,broll,AV6201A · D6203A · D6204A · M6204A,,Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg,
-27,4,broll,M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME,,Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg,
+26,3,broll,AV6201A · D6203A · D6204A · M6204A,,Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg,
+27,4,broll,M6205A-3G · MF6---EQUIPMENT-MOUNTING-FRAME,,Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg,

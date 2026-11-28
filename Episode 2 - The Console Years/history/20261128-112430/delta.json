@@ -1,0 +1,671 @@
+{
+ "duration": [
+  629.6,
+  606.7
+ ],
+ "added": [
+  {
+   "id": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 002.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "pic",
+   "label": "brochure 002 · 002",
+   "start": 23.133
+  },
+  {
+   "id": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 004.jpg",
+   "n": 5,
+   "beat": 1,
+   "kind": "pic",
+   "label": "brochure 002 · 004",
+   "start": 35.133
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
+   "n": 7,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M441M channel amplifier sheet",
+   "start": 52.267
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441/SCHEMATICS/1970 - 441-02-002 - M441A INPUT MODULE SCHEMATIC - DRN DJG.jpg | Modules/INPUT-PRE-AMPS/M441/PHOTOS/1971 - M441 - IMG_0276.jpg",
+   "n": 8,
+   "beat": 2,
+   "kind": "xfade",
+   "label": "M441: from the drawing to the module",
+   "start": 61.367
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M441/PHOTOS/1971 - M441 - IMG_0279.jpg | Modules/INPUT-PRE-AMPS/M441/PHOTOS/1971 - M441 - IMG_0282.jpg",
+   "n": 9,
+   "beat": 2,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 72.367
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg",
+   "n": 11,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M457 pre-mixer modules",
+   "start": 91.767
+  },
+  {
+   "id": "xfade:Modules/MONITORING/M451/MECHANICAL/1977 - M451 - P13 - Front Panel.jpg | Modules/MONITORING/M451/PHOTOS/FORUM/2007 - forum 28 - Image003.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "xfade",
+   "label": "M451: from the drawing to the module",
+   "start": 100.133
+  },
+  {
+   "id": "triple:Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 002.jpg | Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 003.jpg | Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - 004.jpg",
+   "n": 13,
+   "beat": 3,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 112.567
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4074.jpg",
+   "n": 15,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M460A · Img_4074 · 1976|9",
+   "start": 139.4
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460A/SCHEMATICS/1976 - M460A - 4-110-06-001 - PRE-AMPIHP FILTER GCALE COMPONENT LAYOUT.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4066.jpg",
+   "n": 18,
+   "beat": 5,
+   "kind": "xfade",
+   "label": "M460A: from the drawing to the module",
+   "start": 168.8
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4068.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4069.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4070.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4071.jpg",
+   "n": 19,
+   "beat": 5,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 179.8
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4072.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4073.jpg",
+   "n": 21,
+   "beat": 6,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 200.967
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg",
+   "n": 23,
+   "beat": 7,
+   "kind": "pic",
+   "label": "Circuit description, page 2-1",
+   "start": 224.9
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg",
+   "n": 30,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M461 input module",
+   "start": 286.633
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M461/SCHEMATICS/1975 - M461 - WBS 461 Schematic 2.jpg | Modules/INPUT-PRE-AMPS/M461/PHOTOS/1975 - M461 - IMG_3546.jpg",
+   "n": 31,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M461: from the drawing to the module",
+   "start": 294.633
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M470/SCHEMATICS/1977 - 470-01-001 - INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG RKB - ISS 3.jpg | Modules/INPUT-PRE-AMPS/M470/PHOTOS/FORUM/2009 - forum 241 - IMG_1527.JPG",
+   "n": 35,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "M470: from the drawing to the module",
+   "start": 339.8
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M470A/PHOTOS/1977 - M470A - wbsps - module - m470a input module 009.jpg | Modules/INPUT-PRE-AMPS/M470A/PHOTOS/1977 - M470A - wbsps - module - m470a input module 010.jpg | Modules/INPUT-PRE-AMPS/M470A/PHOTOS/1977 - M470A - wbsps - module - m470a input module 011.jpg | Modules/INPUT-PRE-AMPS/M470A/PHOTOS/1977 - M470A - wbsps - module - m470a input module 012.jpg",
+   "n": 36,
+   "beat": 10,
+   "kind": "triple",
+   "label": "PHOTOS",
+   "start": 350.8
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg",
+   "n": 39,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M490E stereo input",
+   "start": 380.533
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M490/MECHANICAL/1978 - 490-04-011 - M490C LINE INPUT MODULE FRONT PANEL - DRN GEB - ENG GEB.jpg | Modules/INPUT-PRE-AMPS/M490/PHOTOS/FORUM/2011 - forum 770 - 100_5976.JPG",
+   "n": 40,
+   "beat": 11,
+   "kind": "xfade",
+   "label": "M490: from the drawing to the module",
+   "start": 391.267
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M490F/MECHANICAL/1978 - M490F - 90-04-014 - STEREO INPUT MODULE FRONT PANEL.jpg | Modules/INPUT-PRE-AMPS/M490F/PHOTOS/1978 - M490F - Input Module.jpg",
+   "n": 42,
+   "beat": 12,
+   "kind": "xfade",
+   "label": "M490F: from the drawing to the module",
+   "start": 409.267
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4075.jpg",
+   "n": 45,
+   "beat": 13,
+   "kind": "pic",
+   "label": "M460A · Img_4075 · 1976|9",
+   "start": 450.833
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M520/SCHEMATICS/1988 - M520 - 520-01-001 - MONO INPUT MODULE FUNCTIONAL (2).jpg | Modules/INPUT-PRE-AMPS/M520/PHOTOS/FORUM/2009 - forum 247 - IMG_6579.jpg",
+   "n": 48,
+   "beat": 14,
+   "kind": "xfade",
+   "label": "M520: from the drawing to the module",
+   "start": 479.733
+  },
+  {
+   "id": "xfade:Modules/COMPUTERS/M524A/PHOTOS/1986 - M524A - IMG_3186.jpg | Modules/COMPUTERS/M524A/PHOTOS/1986 - M524A - IMG_3145.jpg",
+   "n": 53,
+   "beat": 15,
+   "kind": "xfade",
+   "label": "M524A: from the drawing to the module",
+   "start": 522.267
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4078.jpg",
+   "n": 57,
+   "beat": 16,
+   "kind": "pic",
+   "label": "M460A · Img_4078 · 1976|9",
+   "start": 560.4
+  },
+  {
+   "id": "triple:Consoles/Models/M1204/1988 - M1204 - $(KGrHqZHJ!wFBtR+el75BRbjZtu2+!~~60_57.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 001.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 002.jpg",
+   "n": 60,
+   "beat": 17,
+   "kind": "triple",
+   "label": "M1204",
+   "start": 586.5
+  }
+ ],
+ "removed": [
+  {
+   "id": "triple:ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg | ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS"
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - Renaissance.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
+   "n": 5,
+   "beat": 1,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS"
+  },
+  {
+   "id": "PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png",
+   "n": 6,
+   "beat": 1,
+   "kind": "pic",
+   "label": "A session at a Ward-Beck console"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg",
+   "n": 8,
+   "beat": 2,
+   "kind": "pic",
+   "label": "M441M channel amplifier sheet"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - 441-02-013 schematic M441M.pdf | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 001.jpg",
+   "n": 9,
+   "beat": 2,
+   "kind": "xfade",
+   "label": "M441M: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 002.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 003.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 004.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - promo - m441m pre-amp - 003.jpg",
+   "n": 10,
+   "beat": 2,
+   "kind": "triple",
+   "label": "M441M"
+  },
+  {
+   "id": "Modules/ROUTING/M457/1975 - M457 - IMG_3190.jpg",
+   "n": 12,
+   "beat": 3,
+   "kind": "pic",
+   "label": "M457 pre-mixer modules"
+  },
+  {
+   "id": "triple:Modules/SUMMING/M463A/1972 - M463A - 002.jpg | Modules/SUMMING/M463A/1972 - M463A - 003.jpg",
+   "n": 13,
+   "beat": 3,
+   "kind": "triple",
+   "label": "M463A"
+  },
+  {
+   "id": "triple:Modules/SUMMING/M463A/1972 - M463A - 004.jpg | Modules/SUMMING/M463A/1972 - M463A - 005.jpg | Modules/SUMMING/M463A/1972 - M463A - Submaster Module.jpg",
+   "n": 14,
+   "beat": 3,
+   "kind": "triple",
+   "label": "M463A"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M450/1975 - 450-01-001 - M450A PROGRAM SUMMING AMPLIFIER FUNCTIONAL DIAGRAM - DRN AAS - ISS 1.png",
+   "n": 16,
+   "beat": 4,
+   "kind": "pic",
+   "label": "M450A functional diagram"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460A/1978 - 8-109-02-001 - BOOSTER AMPLIFIER SCHEMATIC - DRN GEB - ENG MRW - ISS 1.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+   "n": 19,
+   "beat": 5,
+   "kind": "xfade",
+   "label": "M460A: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg",
+   "n": 20,
+   "beat": 5,
+   "kind": "triple",
+   "label": "M460A"
+  },
+  {
+   "id": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg",
+   "n": 21,
+   "beat": 5,
+   "kind": "pic",
+   "label": "M460A input module front panel, drawing 460-04-025"
+  },
+  {
+   "id": "Modules/ROUTING/M468/19xx - M468AK - Four M468AK modules.jpg",
+   "n": 22,
+   "beat": 5,
+   "kind": "pic",
+   "label": "Four M468AK modules"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 460-01-002 - CONTROL CONTROL COMMON.jpg",
+   "n": 24,
+   "beat": 6,
+   "kind": "pic",
+   "label": "M460A functional diagram"
+  },
+  {
+   "id": "Modules/FILTERS/M462/1976 - 462-01-001 - EQUALIZER MODULE FUNCTIONAL DIAGRAM - DRN GEB - ISS 2.jpg",
+   "n": 26,
+   "beat": 7,
+   "kind": "pic",
+   "label": "Equalizer module functional diagram"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3540.jpg",
+   "n": 33,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M461 input module"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M461/1975 - M461 - WBS 461 Schematic 2.jpg | Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3546.jpg",
+   "n": 34,
+   "beat": 9,
+   "kind": "xfade",
+   "label": "M461: from the drawing to the module"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P19 - Schematic.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 009.jpg",
+   "n": 38,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "M470A: from the drawing to the module"
+  },
+  {
+   "id": "triple:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 010.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 011.jpg",
+   "n": 39,
+   "beat": 10,
+   "kind": "triple",
+   "label": "M470A"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490E/1978 - M490E - wbsps - module - M490e 001.jpg",
+   "n": 42,
+   "beat": 11,
+   "kind": "pic",
+   "label": "M490E stereo input"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M490E/1978 - M490E - 001.jpg | Modules/INPUT-PRE-AMPS/M490E/1978 - M490E - wbsps - module - M490e 003.jpg",
+   "n": 43,
+   "beat": 11,
+   "kind": "xfade",
+   "label": "M490E: from the drawing to the module"
+  },
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M490F/1978 - M490F - 490-01-006 - MACHINE CONTROLS REVISED.jpg",
+   "n": 45,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M490F functional diagram"
+  },
+  {
+   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg | ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg",
+   "n": 48,
+   "beat": 13,
+   "kind": "triple",
+   "label": "ADVERTISEMENTS"
+  },
+  {
+   "id": "xfade:Modules/FILTERS/M562C/1985 - M562C - 14-109-02-002 - UNIVERSAL AMPLIFIER ASSEMBLY SCHEMATIC.jpg | Modules/FILTERS/M562C/1985 - M562C - IMG_2968.jpg",
+   "n": 51,
+   "beat": 14,
+   "kind": "xfade",
+   "label": "M562C: from the drawing to the module"
+  },
+  {
+   "id": "xfade:Modules/COMPUTERS/M524A/1986 - M524A - IMG_3186.jpg | Modules/COMPUTERS/M524A/1986 - M524A - IMG_3145.jpg",
+   "n": 56,
+   "beat": 15,
+   "kind": "xfade",
+   "label": "M524A: from the drawing to the module"
+  },
+  {
+   "id": "Modules/COMPUTERS/M5200/1985 - M5200 - TYPICAL M5200 SYSTEM INTERCONNECT FOR ST SERIES CONSOLES.jpg",
+   "n": 60,
+   "beat": 16,
+   "kind": "pic",
+   "label": "Typical M5200 system interconnect for ST series consoles"
+  },
+  {
+   "id": "triple:Consoles/Models/M1204/1988 - M1204 - $(KGrHqZHJ!wFBtR+el75BRbjZtu2+!~~60_57.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 001.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 002.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 003.jpg",
+   "n": 63,
+   "beat": 17,
+   "kind": "triple",
+   "label": "M1204"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:The Console Years",
+   "n": 1,
+   "label": "The Console Years",
+   "fields": {
+    "dur": [
+     7.0,
+     7.57
+    ]
+   }
+  },
+  {
+   "id": "card:Unmistakably Ward-Beck",
+   "n": 2,
+   "label": "Unmistakably Ward-Beck",
+   "fields": {
+    "dur": [
+     7.0,
+     7.57
+    ]
+   }
+  },
+  {
+   "id": "card:The 450s: summing and the service cards",
+   "n": 10,
+   "label": "The 450s: summing and the service cards",
+   "fields": {
+    "dur": [
+     10.4,
+     8.4
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the M450",
+   "n": 14,
+   "label": "Inside the M450",
+   "fields": {
+    "dur": [
+     7.0,
+     14.4
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - microcom.jpg",
+   "n": 44,
+   "label": "microCOM ad",
+   "fields": {
+    "move": [
+     "push",
+     "settle_out"
+    ],
+    "keys": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "card:Inside the M5200",
+   "n": 56,
+   "label": "Inside the M5200",
+   "fields": {
+    "dur": [
+     7.0,
+     11.13
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4079.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4081.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M441M/MANUALS/1973 - M441M - wbsps - promo - m441m pre-amp - 003.jpg | Modules/INPUT-PRE-AMPS/M441M/PHOTOS/1973 - M441M - wbsps - module - m441m PreAmp 001.jpg | Modules/INPUT-PRE-AMPS/M441M/PHOTOS/1973 - M441M - wbsps - module - m441m PreAmp 002.jpg",
+    "beat": 2,
+    "start": 43.133,
+    "label": "MANUALS · PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 002.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 004.jpg | Modules/FILTERS/M462/PHOTOS/1974 - M462 - wbsps - module - m462 equalizer 006.jpg",
+    "beat": 3,
+    "start": 83.367,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4082.jpg | Modules/INPUT-PRE-AMPS/M460A/PHOTOS/1976 - M460A - IMG_4084.jpg",
+    "beat": 4,
+    "start": 125.0,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 002.jpg | Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 003.jpg | Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 005.jpg | Modules/FILTERS/M464/PHOTOS/1976 - M464 - wbsps - module - m464 hp lp filters 006.jpg",
+    "beat": 5,
+    "start": 153.8,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M441M/PHOTOS/1973 - M441M - wbsps - module - m441m PreAmp 003.jpg | Modules/INPUT-PRE-AMPS/M441M/PHOTOS/1973 - M441M - wbsps - module - m441m PreAmp 004.jpg",
+    "beat": 7,
+    "start": 217.9,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 006.jpg | Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 007.jpg | Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 009.jpg",
+    "beat": 8,
+    "start": 240.633,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3547.jpg | Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3550.jpg | Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3551.jpg | Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3553.jpg",
+    "beat": 9,
+    "start": 279.633,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470A/PHOTOS/1977 - M470A - wbsps - module - m470a input module 013.jpg | Modules/INPUT-PRE-AMPS/M470A/PHOTOS/1977 - M470A - wbsps - module - m470a input module 014.jpg",
+    "beat": 10,
+    "start": 316.8,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 010.jpg | Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 011.jpg | Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 012.jpg | Modules/DYNAMICS/M466/PHOTOS/1976 - M466 - wbsps - module - m466 compressor 013.jpg",
+    "beat": 10,
+    "start": 361.8,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M467/PHOTOS/1976 - M467 - wbsps - module - m467 noise gate and meter module 003.jpg | Modules/DYNAMICS/M467/PHOTOS/1976 - M467 - wbsps - module - m467 noise gate and meter module 004.jpg | Modules/DYNAMICS/M467/PHOTOS/1976 - M467 - wbsps - module - m467 noise gate and meter module 005.jpg",
+    "beat": 11,
+    "start": 369.8,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M467/PHOTOS/1976 - M467 - wbsps - module - m467 noise gate and meter module 006.jpg | Modules/DYNAMICS/M467/PHOTOS/1976 - M467 - wbsps - module - m467 noise gate and meter module 007.jpg",
+    "beat": 13,
+    "start": 426.033,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M520/PHOTOS/FORUM/2009 - forum 249 - IMG_6581.jpg | Modules/INPUT-PRE-AMPS/M520/PHOTOS/FORUM/2009 - forum 251 - IMG_6594.png | Modules/INPUT-PRE-AMPS/M520/PHOTOS/FORUM/2009 - forum 253 - IMG_6627.png",
+    "beat": 14,
+    "start": 463.233,
+    "label": "FORUM"
+   },
+   {
+    "id": "broll:Modules/COMPUTERS/M524A/PHOTOS/1986 - M524A - IMG_3148.jpg | Modules/COMPUTERS/M524A/PHOTOS/1986 - M524A - IMG_3149.jpg | Modules/COMPUTERS/M524A/PHOTOS/1986 - M524A - IMG_3150.jpg | Modules/COMPUTERS/M524A/PHOTOS/1986 - M524A - IMG_3151.jpg",
+    "beat": 15,
+    "start": 506.733,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/METER/M405/PHOTOS/1975 - M405 - 011 - Picture.jpg | Modules/METER/M405/PHOTOS/1975 - M405 - wbsps - module - m405 - test meter.jpg",
+    "beat": 16,
+    "start": 549.267,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 003.jpg | Consoles/Models/M1204/1988 - M1204 - WARD BECK AUDIO MASTER Summing MIXING 004.jpg",
+    "beat": 17,
+    "start": 571.5,
+    "label": "M1204"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg",
+    "beat": 1,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0279.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0282.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0283.jpg",
+    "beat": 1,
+    "label": "M441"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg",
+    "beat": 2,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg",
+    "beat": 3,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg",
+    "beat": 4,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 007.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 008.jpg",
+    "beat": 5,
+    "label": "M462B"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg",
+    "beat": 5,
+    "label": "M462"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 003.jpg | Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 004.jpg | Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 005.jpg | Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 006.jpg",
+    "beat": 6,
+    "label": "M467"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3547.jpg | Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3550.jpg | Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3551.jpg",
+    "beat": 7,
+    "label": "M461"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 012.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 013.jpg",
+    "beat": 8,
+    "label": "M470A"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 009.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 010.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 011.jpg",
+    "beat": 9,
+    "label": "M462B"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 006.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 007.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 008.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 009.jpg",
+    "beat": 10,
+    "label": "M462"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M466/1976 - M466 - wbsps - module - m466 compressor 006.jpg | Modules/DYNAMICS/M466/1976 - M466 - wbsps - module - m466 compressor 007.jpg",
+    "beat": 10,
+    "label": "M466"
+   },
+   {
+    "id": "broll:Modules/FILTERS/M562C/1985 - M562C - IMG_2970.jpg | Modules/FILTERS/M562C/1985 - M562C - IMG_2972.jpg | Modules/FILTERS/M562C/1985 - M562C - IMG_2974.jpg | Modules/FILTERS/M562C/1985 - M562C - IMG_2975.jpg",
+    "beat": 11,
+    "label": "M562C"
+   },
+   {
+    "id": "broll:Modules/COMPUTERS/M524A/1986 - M524A - IMG_3148.jpg | Modules/COMPUTERS/M524A/1986 - M524A - IMG_3149.jpg | Modules/COMPUTERS/M524A/1986 - M524A - IMG_3150.jpg",
+    "beat": 12,
+    "label": "M524A"
+   },
+   {
+    "id": "broll:Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 007.jpg | Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 008.jpg",
+    "beat": 13,
+    "label": "M467"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 014.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 015.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 016.jpg",
+    "beat": 14,
+    "label": "M470A"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "10:29.6 → 10:06.7; 25 added, 28 removed, 6 changed, 0 moved, 0 chapters rewritten, V2 33 changes",
+ "at": "2026-11-28 11:24:30",
+ "stamp": "20261128-112430"
+}

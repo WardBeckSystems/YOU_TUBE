@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 426.433,
+ "duration": 422.0,
  "voice": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/voice.wav",
  "dissolve": 4.0,
  "fade": 3.0,
@@ -10,7 +10,7 @@
    "title": "Cold open: a voice in the right ear",
    "text": "Mmm... imagine a voice whispering right into your ear in the heat of a live broadcast. In television production, communication is pure intimacy. The director whispers to the cameraman, the floor manager whispers to the talent, and nobody on air suspects a thing. That's what intercom was, baby: a web of private desires holding a live show together.",
    "start": 0.0,
-   "dur": 48.266666666666666,
+   "dur": 42.266666666666666,
    "voice": 30.667,
    "lead": 1.5,
    "words": [
@@ -252,7 +252,7 @@
    "n": 2,
    "title": "1971: the CBC job",
    "text": "It all caught fire in 1971 with the CBC Montreal contract. The network needed a massive intercom matrix to link French and English studios across cameras, videotape, and telecine. While competitors proposed clunky mechanical relays, Ward-Beck whispered something much sexier: solid-state digital control.",
-   "start": 48.267,
+   "start": 42.267,
    "dur": 31.933333333333334,
    "voice": 26.924,
    "lead": 1.5,
@@ -435,7 +435,7 @@
    "n": 3,
    "title": "The crosspoint",
    "text": "At the core of every connection is the crosspoint. Touch a button on your turret, and a silent solid-state switch connects your microphone to their headset. Fast, seamless, and completely transparent.",
-   "start": 80.2,
+   "start": 74.2,
    "dur": 23.633333333333333,
    "voice": 18.635,
    "lead": 1.5,
@@ -570,7 +570,7 @@
    "n": 4,
    "title": "Inside the M712 crosspoint",
    "text": "The M712 crosspoint card formed the backbone of the 7000 series, pairing high-density switching arrays with gold-plated backplane connectors for rock-solid reliability.",
-   "start": 103.833,
+   "start": 97.833,
    "dur": 18.866666666666667,
    "voice": 13.855,
    "lead": 1.5,
@@ -669,7 +669,7 @@
    "n": 5,
    "title": "The 7000 series",
    "text": "In 1972, the 7000-series matrix arrived, and darling, it was built to satisfy. Modular matrix cards, plug-in distribution amps, and high-density frames that could route dozens of voices simultaneously without a single crossed wire.",
-   "start": 122.7,
+   "start": 116.7,
    "dur": 27.1,
    "voice": 22.114,
    "lead": 1.5,
@@ -816,7 +816,7 @@
    "n": 6,
    "title": "In and out: the 701, 702 and 703",
    "text": "Look at the cards that made it happen: the M701 line amplifier, the M702 headset station amp, and the M703 crosspoint matrix card. Built with discrete transistors and precision relays, they delivered silky smooth audio that sounded like talent was standing right next to you.",
-   "start": 149.8,
+   "start": 143.8,
    "dur": 28.533333333333335,
    "voice": 23.519,
    "lead": 1.5,
@@ -1007,8 +1007,8 @@
    "n": 7,
    "title": "Inside the M701",
    "text": "The M701 amplifier card provided calibrated intercom gain, combining balanced microphone preamplification with dynamic limiting so shouted commands came through crystal clear without deafening the listener.",
-   "start": 178.333,
-   "dur": 21.366666666666667,
+   "start": 172.333,
+   "dur": 22.666666666666668,
    "voice": 16.363,
    "lead": 1.5,
    "words": [
@@ -1122,8 +1122,8 @@
    "n": 8,
    "title": "Talkback in the console",
    "text": "Why keep talkback locked in an equipment rack? Ward-Beck built the intercom right into the console bolster! With illuminated pushbuttons at your fingertips, you could talk to studio floor, tape machines, or producer without ever leaning away from the faders.",
-   "start": 199.7,
-   "dur": 29.233333333333334,
+   "start": 195.0,
+   "dur": 29.5,
    "voice": 22.745,
    "lead": 1.5,
    "words": [
@@ -1293,7 +1293,7 @@
    "n": 9,
    "title": "Inside the M494",
    "text": "The M494 talkback module sat right beside the master faders, featuring illuminated momentary switches and flexible bus assignment for immediate studio coordination.",
-   "start": 228.933,
+   "start": 224.5,
    "dur": 19.866666666666667,
    "voice": 14.853,
    "lead": 1.5,
@@ -1392,7 +1392,7 @@
    "n": 10,
    "title": "microCOM: the matrix gets a brain",
    "text": "By 1980, the 80s brought microprocessors to the party with microCOM. Now the routing wasn't hardwired\u2014it was programmed! Any button could talk to any station, and reconfiguring the whole studio was as easy as touching a key.",
-   "start": 248.8,
+   "start": 244.367,
    "dur": 26.133333333333333,
    "voice": 21.143,
    "lead": 1.5,
@@ -1555,7 +1555,7 @@
    "n": 11,
    "title": "Inside microCOM",
    "text": "The original microCOM matrix utilized microprocessor-directed addressing logic to control analog crosspoints, blending digital smarts with analog audio warmth.",
-   "start": 274.933,
+   "start": 270.5,
    "dur": 18.966666666666665,
    "voice": 13.971,
    "lead": 1.5,
@@ -1642,7 +1642,7 @@
    "n": 12,
    "title": "microCOM II: configured from a PC",
    "text": "In the late 80s, microCOM II took things to another level. Plug in an IBM PC, run a sleek DOS program, and download your entire studio routing plan down a 1200-baud serial cable. Talk about total digital control, baby.",
-   "start": 293.9,
+   "start": 289.467,
    "dur": 29.833333333333332,
    "voice": 23.267,
    "lead": 1.5,
@@ -1809,7 +1809,7 @@
    "n": 13,
    "title": "Inside microCOM II",
    "text": "Inside microCOM II, distributed microcontrollers on each matrix card received serial configuration packets, allowing the system to maintain full communication even if the control computer went offline.",
-   "start": 323.733,
+   "start": 319.3,
    "dur": 21.9,
    "voice": 16.885,
    "lead": 1.5,
@@ -1928,7 +1928,7 @@
    "n": 14,
    "title": "IFB and the turrets",
    "text": "Let's talk about IFB\u2014Interruptible Foldback. That little earpiece in the anchor's ear where the director can cut in over program audio. Ward-Beck turrets featured dedicated IFB buttons, letting the producer whisper cues, jokes, or countdowns straight into talent's ear.",
-   "start": 345.633,
+   "start": 341.2,
    "dur": 29.633333333333333,
    "voice": 23.871,
    "lead": 1.5,
@@ -2099,7 +2099,7 @@
    "n": 15,
    "title": "TV intercom: M7840 and M7880",
    "text": "The big television production plants ran on the M7840 and M7880 matrix frames. Packed with hundreds of crosspoints, these units handled national election specials, Olympic coverage, and primetime variety shows without breaking a sweat.",
-   "start": 375.267,
+   "start": 370.833,
    "dur": 28.233333333333334,
    "voice": 23.217,
    "lead": 1.5,
@@ -2246,7 +2246,7 @@
    "n": 16,
    "title": "Minicom: the mainframe on the desk",
    "text": "For mobile trucks and compact studios, Ward-Beck created Minicom\u2014packing the power of a giant central matrix into a compact, desktop package. Small, seductive, and ready for action anywhere.",
-   "start": 403.5,
+   "start": 399.067,
    "dur": 22.933333333333334,
    "voice": 17.946,
    "lead": 1.5,
@@ -2396,8 +2396,8 @@
    "start": 0.0,
    "id": "card:Talkback: The Intercom Story",
    "frame": {
-    "view": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-5921b96164e138d0.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a2349131dc232af8.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -2424,9 +2424,9 @@
    "n": 1,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
+   "under": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/001-def5f8e923cd9158.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/001-4f2c8cb6fc67bb78.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2455,26 +2455,26 @@
    "start": 7.133,
    "id": "card:A voice in the right ear",
    "frame": {
-    "view": "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-886d5a7e735ba819.jpg",
+    "view": "ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-55adf9a81f382569.jpg",
     "pic": [
-     0.29755067567567567,
+     0.2950241712707182,
      0.03000000000000003,
-     0.40489864864864866,
+     0.4099516574585635,
      0.94
     ],
     "ink": [
-     0.34445143581081084,
-     0.03117500000000003,
-     0.31531482263513516,
-     0.8593166666666666
+     0.34678056802486185,
+     0.08013333333333336,
+     0.3192498532458563,
+     0.7711916666666666
     ],
     "faces": [],
     "figure": [
-     0.08743169398907104,
-     0.20416666666666666,
-     0.8360655737704918,
-     0.6208333333333333
+     0.13440860215053763,
+     0.0875,
+     0.7741935483870968,
+     0.19583333333333333
     ],
     "figure_v": 2
    },
@@ -2483,9 +2483,9 @@
    "n": 2,
    "src": null,
    "srcs": [],
-   "under": "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
+   "under": "ADVERTISEMENTS/1972 - AD - wbsps - ad - 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/002-067214627ecdcd1c.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/002-d5017d5a60b70200.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2549,213 +2549,125 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/003-1c3bcfe85f089d61.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/003-4feb3a62881e0e95.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 1,
-   "kind": "triple",
-   "caption": "ADVERTISEMENTS",
-   "move": "triple",
-   "keys": [],
-   "dur": 11.0,
+   "kind": "pic",
+   "caption": "microCOM II \u00b7 Img_2050-2013-04-08",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.597,
+     0.403,
+     1.608
+    ],
+    [
+     1,
+     0.585,
+     0.415,
+     1.368
+    ]
+   ],
+   "dur": 8.0,
    "start": 26.267,
-   "id": "triple:ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg | ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2050-2013-04-08.jpg",
    "auto": true,
    "frame": {
-    "view": "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-010dded4bd54848c.jpg",
+    "view": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2050-2013-04-08.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-4ba9a07d0b927c38.jpg",
     "pic": [
-     0.29755067567567567,
-     0.03000000000000003,
-     0.40489864864864866,
-     0.94
+     0.3025347222222222,
+     0.029999999999999978,
+     0.39493055555555556,
+     0.9400000000000001
     ],
     "ink": [
-     0.35288682432432433,
-     0.08992500000000003,
-     0.33640329391891893,
-     0.8103583333333333
-    ],
-    "faces": [],
-    "figure": [
-     0.12021857923497267,
-     0.1625,
-     0.8032786885245902,
-     0.325
-    ],
-    "figure_v": 2
-   },
-   "frames": [
-    {
-     "view": "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-010dded4bd54848c.jpg",
-     "pic": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "ink": [
-      0.35288682432432433,
-      0.08992500000000003,
-      0.33640329391891893,
-      0.8103583333333333
-     ],
-     "faces": [],
-     "figure": [
-      0.12021857923497267,
-      0.1625,
-      0.8032786885245902,
-      0.325
-     ],
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-886d5a7e735ba819.jpg",
-     "pic": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "ink": [
-      0.34445143581081084,
-      0.03117500000000003,
-      0.31531482263513516,
-      0.8593166666666666
-     ],
-     "faces": [],
-     "figure": [
-      0.08743169398907104,
-      0.20416666666666666,
-      0.8360655737704918,
-      0.6208333333333333
-     ],
-     "figure_v": 2
-    }
-   ],
-   "traceable": false,
-   "named": [],
-   "n": 4,
-   "src": "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg",
-   "srcs": [
-    "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg",
-    "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg"
-   ],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/004-ba56270db57932af.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 1,
-   "kind": "triple",
-   "caption": "ADVERTISEMENTS",
-   "move": "triple",
-   "keys": [],
-   "dur": 11.0,
-   "start": 37.267,
-   "id": "triple:ADVERTISEMENTS/19xx - AD - Renaissance.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg",
-   "auto": true,
-   "frame": {
-    "view": "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-60b6902643f62a19.jpg",
-    "pic": [
-     0.40244374420043305,
-     0.03000000000000003,
-     0.19511251159913393,
-     0.94
-    ],
-    "ink": [
-     0.4087849008274049,
-     0.12909166666666672,
-     0.1621059783869471,
-     0.8103583333333333
+     0.3482808449074074,
+     0.20742499999999997,
+     0.26229971064814817,
+     0.5753583333333335
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
-   "frames": [
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-60b6902643f62a19.jpg",
-     "pic": [
-      0.40244374420043305,
-      0.03000000000000003,
-      0.19511251159913393,
-      0.94
-     ],
-     "ink": [
-      0.4087849008274049,
-      0.12909166666666672,
-      0.1621059783869471,
-      0.8103583333333333
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-0bca1dd0de9e3912.jpg",
-     "pic": [
-      0.10303644569174762,
-      0.03000000000000003,
-      0.7939271086165047,
-      0.94
-     ],
-     "ink": [
-      0.12056900267369543,
-      0.10950833333333335,
-      0.700971476315989,
-      0.8299416666666667
-     ],
-     "faces": [],
-     "figure": [
-      0.05,
-      0.3710691823899371,
-      0.42916666666666664,
-      0.2641509433962264
-     ],
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-3076a16003e3b9e6.jpg",
-     "pic": [
-      0.10053582317073169,
-      0.029999999999999978,
-      0.7989283536585366,
-      0.9400000000000001
-     ],
-     "ink": [
-      0.10053582317073169,
-      0.07034166666666666,
-      0.33188815358231705,
-      0.849525
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    }
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2050-2013-04-08.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/004-83d1cb1859b58483.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "microCOM II \u00b7 Img_2051-2013-04-08",
+   "move": "settle_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.484,
+     0.48,
+     0.34
+    ],
+    [
+     1,
+     0.486,
+     0.482,
+     0.352
+    ]
    ],
+   "dur": 8.0,
+   "start": 34.267,
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2051-2013-04-08.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2051-2013-04-08.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-1a4c20b5a576fd6e.jpg",
+    "pic": [
+     0.3025347222222222,
+     0.029999999999999978,
+     0.39493055555555556,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.3318254050925926,
+     0.19763333333333333,
+     0.34869076967592594,
+     0.5753583333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
    "traceable": false,
    "named": [],
    "n": 5,
-   "src": "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
-   "srcs": [
-    "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg"
-   ],
+   "src": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2051-2013-04-08.jpg",
+   "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/005-fb181287f46b3af7.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/005-23854e2c5031e911.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2781,11 +2693,11 @@
     ]
    ],
    "dur": 7.0,
-   "start": 48.267,
+   "start": 42.267,
    "id": "card:1971: the CBC job",
    "frame": {
-    "view": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-f667294033e7e5e5.jpg",
+    "view": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-385e22557f3bb90f.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -2793,17 +2705,17 @@
      0.94
     ],
     "ink": [
-     0.35710451858108105,
-     0.0703416666666667,
-     0.3279679054054054,
-     0.8691083333333333
+     0.34023374155405406,
+     0.03000000000000003,
+     0.3490563766891892,
+     0.5961166666666666
     ],
     "faces": [],
     "figure": [
-     0.15846994535519127,
-     0.058333333333333334,
-     0.7704918032786885,
-     0.20833333333333334
+     0.060109289617486336,
+     0.0,
+     0.819672131147541,
+     0.42916666666666664
     ],
     "figure_v": 2
    },
@@ -2812,9 +2724,9 @@
    "n": 6,
    "src": null,
    "srcs": [],
-   "under": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
+   "under": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/006-09b9d3c82b7b66f0.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/006-d8b27d5e9d649e76.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2822,29 +2734,29 @@
    "beat": 2,
    "kind": "pic",
    "caption": "Broadcaster, 1971: the CBC intercom and the Ampex commission",
-   "move": "settle_in",
+   "move": "figure",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.1
+     0.231,
+     0.528,
+     1.0
     ],
     [
-     0.5,
-     0.48,
-     0.475,
-     0.403
+     0.18,
+     0.231,
+     0.528,
+     1.0
     ],
     [
      1,
-     0.482,
-     0.477,
-     0.419
+     0.5,
+     0.5,
+     0
     ]
    ],
-   "dur": 11.166666666666666,
-   "start": 55.267,
+   "dur": 12.0,
+   "start": 49.267,
    "id": "ADVERTISEMENTS/PRESS/1969 - AD - broadcaster 1971 - 002.jpg",
    "cue": 8,
    "auto": false,
@@ -2882,7 +2794,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/007-48577f52992d7b30.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/007-a8fe7b5b00d15513.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2892,9 +2804,9 @@
    "caption": "PRESS",
    "move": "triple",
    "keys": [],
-   "dur": 13.766666666666667,
-   "start": 66.433,
-   "id": "triple:ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg | ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg | ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
+   "dur": 12.933333333333334,
+   "start": 61.267,
+   "id": "triple:ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg | ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg",
    "auto": true,
    "frame": {
     "view": "ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg",
@@ -2968,30 +2880,6 @@
       0.42916666666666664
      ],
      "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-f667294033e7e5e5.jpg",
-     "pic": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "ink": [
-      0.35710451858108105,
-      0.0703416666666667,
-      0.3279679054054054,
-      0.8691083333333333
-     ],
-     "faces": [],
-     "figure": [
-      0.15846994535519127,
-      0.058333333333333334,
-      0.7704918032786885,
-      0.20833333333333334
-     ],
-     "figure_v": 2
     }
    ],
    "traceable": false,
@@ -3000,12 +2888,11 @@
    "src": "ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg",
    "srcs": [
     "ADVERTISEMENTS/PRESS/1971 - AD - Canadian Electronics 1972 - 002.jpg",
-    "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg",
-    "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg"
+    "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - 001.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/008-e617b47ede82881a.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/008-b49b858131504f3b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3031,11 +2918,11 @@
     ]
    ],
    "dur": 11.833333333333334,
-   "start": 80.2,
+   "start": 74.2,
    "id": "card:The crosspoint",
    "frame": {
-    "view": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-5921b96164e138d0.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a2349131dc232af8.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -3062,9 +2949,9 @@
    "n": 9,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
+   "under": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/009-d9e8102378877dc0.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/009-382ca12fd360f7a9.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3072,34 +2959,34 @@
    "beat": 3,
    "kind": "pic",
    "caption": "M712 crosspoint board",
-   "move": "settle_out",
+   "move": "settle_top",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
+     0.5,
+     0.2,
+     1.4
     ],
     [
+     0.45,
      0.5,
-     0.596,
-     0.404,
-     1.61
+     0.216,
+     1.44
     ],
     [
      1,
-     0.58,
-     0.42,
-     1.294
+     0.5,
+     0.477,
+     1.242
     ]
    ],
    "dur": 11.8,
-   "start": 92.033,
-   "id": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
+   "start": 86.033,
+   "id": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
    "auto": false,
    "frame": {
-    "view": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-5921b96164e138d0.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a2349131dc232af8.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -3124,11 +3011,11 @@
    "traceable": false,
    "named": [],
    "n": 10,
-   "src": "Modules/COMMUNICATION/M712/1972 - M712 - Crosspoint Mb.jpg",
+   "src": "Github.WardBeckSystems/MODULES.COMMUNICATION.M712-Intercom-Matrix-Switching-Board/PHOTOS/1972 - M712 - Crosspoint Mb.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/010-0a48e1f7e3e8146b.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/010-564254e8ed040073.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3154,22 +3041,22 @@
     ]
    ],
    "dur": 7.0,
-   "start": 103.833,
+   "start": 97.833,
    "id": "card:Inside the M712 crosspoint",
    "frame": {
-    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-2482bd9b14217ac0.png",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-b230594002a3fca4.jpg",
+    "view": "Modules/COMMUNICATION/M712/PHOTOS/1972 - M712 - 7000 series - M712 Crosspoint Mb.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-3aacce859f2611a1.jpg",
     "pic": [
-     0.12607234589041091,
-     0.029999999999999978,
-     0.7478553082191781,
-     0.9400000000000001
+     0.030000000000000013,
+     0.1212058915142616,
+     0.94,
+     0.7575882169714768
     ],
     "ink": [
-     0.22048907855308214,
-     0.19763333333333333,
-     0.653438575556507,
-     0.7614000000000001
+     0.04096666666666668,
+     0.17739368427297947,
+     0.9180666666666666,
+     0.60575491182011
     ],
     "faces": [],
     "figure": null,
@@ -3180,65 +3067,95 @@
    "n": 11,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M712/1980 - 712-01-002 - INTERCOM MATRIX AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+   "under": "Modules/COMMUNICATION/M712/PHOTOS/1972 - M712 - 7000 series - M712 Crosspoint Mb.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/011-a2323df5e1e4a9a0.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/011-d111c62a6ddb574c.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 4,
-   "kind": "pic",
-   "caption": "Intercom matrix amplifier functional diagram",
-   "move": "sweep",
-   "keys": [
-    [
-     0,
-     0.12,
-     0.12,
-     1.15
-    ],
-    [
-     1,
-     0.596,
-     0.596,
-     1.15
-    ]
-   ],
+   "kind": "xfade",
+   "caption": "M712: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
    "dur": 11.866666666666667,
-   "start": 110.833,
-   "id": "Modules/COMMUNICATION/M712/1980 - 712-01-002 - INTERCOM MATRIX AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+   "start": 104.833,
+   "id": "xfade:Modules/COMMUNICATION/M712/SCHEMATICS/1972 - 712-02-003 - PART FULL MUTE CROSS POINT SCHEMATIC - DRN TY - ISS 2.jpg | Modules/COMMUNICATION/M712/PHOTOS/1972 - M712 - 7000 series - M712 Crosspoint Mb.jpg",
    "cue": 1,
-   "auto": false,
+   "auto": true,
    "frame": {
-    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-2482bd9b14217ac0.png",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-b230594002a3fca4.jpg",
+    "view": "Modules/COMMUNICATION/M712/SCHEMATICS/1972 - 712-02-003 - PART FULL MUTE CROSS POINT SCHEMATIC - DRN TY - ISS 2.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-6c6e484658edf214.jpg",
     "pic": [
-     0.12607234589041091,
-     0.029999999999999978,
-     0.7478553082191781,
-     0.9400000000000001
+     0.030000000000000013,
+     0.2449478207489257,
+     0.94,
+     0.5101043585021485
     ],
     "ink": [
-     0.22048907855308214,
-     0.19763333333333333,
-     0.653438575556507,
-     0.7614000000000001
+     0.49138333333333334,
+     0.3199756701452834,
+     0.47861666666666663,
+     0.4350765091057909
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
+   "frames": [
+    {
+     "view": "Modules/COMMUNICATION/M712/SCHEMATICS/1972 - 712-02-003 - PART FULL MUTE CROSS POINT SCHEMATIC - DRN TY - ISS 2.jpg",
+     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-6c6e484658edf214.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.2449478207489257,
+      0.94,
+      0.5101043585021485
+     ],
+     "ink": [
+      0.49138333333333334,
+      0.3199756701452834,
+      0.47861666666666663,
+      0.4350765091057909
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/COMMUNICATION/M712/PHOTOS/1972 - M712 - 7000 series - M712 Crosspoint Mb.jpg",
+     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-3aacce859f2611a1.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.1212058915142616,
+      0.94,
+      0.7575882169714768
+     ],
+     "ink": [
+      0.04096666666666668,
+      0.17739368427297947,
+      0.9180666666666666,
+      0.60575491182011
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
    "traceable": false,
    "named": [
     1
    ],
    "n": 12,
-   "src": "Modules/COMMUNICATION/M712/1980 - 712-01-002 - INTERCOM MATRIX AMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
-   "srcs": [],
+   "src": "Modules/COMMUNICATION/M712/SCHEMATICS/1972 - 712-02-003 - PART FULL MUTE CROSS POINT SCHEMATIC - DRN TY - ISS 2.jpg",
+   "srcs": [
+    "Modules/COMMUNICATION/M712/SCHEMATICS/1972 - 712-02-003 - PART FULL MUTE CROSS POINT SCHEMATIC - DRN TY - ISS 2.jpg",
+    "Modules/COMMUNICATION/M712/PHOTOS/1972 - M712 - 7000 series - M712 Crosspoint Mb.jpg"
+   ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/012-e8070ab3c57d672b.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/012-6a3d717afd1f9b69.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3264,11 +3181,11 @@
     ]
    ],
    "dur": 13.566666666666666,
-   "start": 122.7,
+   "start": 116.7,
    "id": "card:The 7000 series",
    "frame": {
-    "view": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-89fd0a82b03883ae.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-534207933144c308.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -3290,9 +3207,9 @@
    "n": 13,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg",
+   "under": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/013-eed9db196a883204.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/013-160f392696fc1c1a.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3300,34 +3217,28 @@
    "beat": 5,
    "kind": "pic",
    "caption": "7000 Series Intercom Systems",
-   "move": "settle_top",
+   "move": "push",
    "keys": [
     [
      0,
      0.5,
-     0.2,
-     1.4
-    ],
-    [
      0.45,
-     0.5,
-     0.218,
-     1.444
+     0
     ],
     [
      1,
      0.5,
-     0.507,
-     1.225
+     0.45,
+     0.35
     ]
    ],
    "dur": 13.533333333333333,
-   "start": 136.267,
-   "id": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg",
+   "start": 130.267,
+   "id": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg",
    "auto": false,
    "frame": {
-    "view": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-89fd0a82b03883ae.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-534207933144c308.jpg",
     "pic": [
      0.29755067567567567,
      0.03000000000000003,
@@ -3347,11 +3258,11 @@
    "traceable": false,
    "named": [],
    "n": 14,
-   "src": "Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg",
+   "src": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/014-a6cb07c461653144.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/014-31ac334436d31883.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3377,11 +3288,11 @@
     ]
    ],
    "dur": 7.0,
-   "start": 149.8,
+   "start": 143.8,
    "id": "card:In and out: the 701, 702 and 703",
    "frame": {
-    "view": "Modules/COMMUNICATION/M703/1977 - M703 - 001.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a2c78952926d5a56.jpg",
+    "view": "Modules/COMMUNICATION/M703/PHOTOS/1977 - M703 - 001.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-0d7a27aad6a0d7df.jpg",
     "pic": [
      0.030000000000000072,
      0.1296022657308214,
@@ -3403,9 +3314,9 @@
    "n": 15,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M703/1977 - M703 - 001.jpg",
+   "under": "Modules/COMMUNICATION/M703/PHOTOS/1977 - M703 - 001.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/015-f931377d551b4474.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/015-49a65b3df8f20d35.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3413,46 +3324,46 @@
    "beat": 6,
    "kind": "pic",
    "caption": "M701 intercom preamp functional, P. Mahoney",
-   "move": "settle",
+   "move": "dive",
    "keys": [
     [
      0,
-     0.3,
-     0.32,
-     1.5
+     0.5,
+     0.5,
+     0.0
     ],
     [
-     0.45,
-     0.319,
-     0.339,
-     1.532
+     0.35,
+     0.5,
+     0.5,
+     0.032
     ],
     [
      1,
-     0.517,
-     0.499,
-     1.468
+     0.526,
+     0.478,
+     0.344
     ]
    ],
    "dur": 8.0,
-   "start": 156.8,
-   "id": "Modules/UNSORTED/M701/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+   "start": 150.8,
+   "id": "Github.WardBeckSystems/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
    "cue": 9,
    "auto": false,
    "frame": {
-    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-a9286b5159bd7713.png",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-9951cc4c5c0a0cf9.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-be086e4add7d831b.jpg",
     "pic": [
-     0.12607234589041091,
-     0.029999999999999978,
-     0.7478553082191781,
-     0.9400000000000001
+     0.3130811138014528,
+     0.03000000000000003,
+     0.3738377723970944,
+     0.94
     ],
     "ink": [
-     0.17374812178938354,
-     0.07034166666666666,
-     0.6992447131849316,
-     0.8996583333333333
+     0.3130811138014528,
+     0.08992500000000003,
+     0.3577939013317192,
+     0.8789
     ],
     "faces": [],
     "figure": null,
@@ -3460,15 +3371,14 @@
    },
    "traceable": false,
    "named": [
-    9,
-    19
+    9
    ],
    "n": 16,
-   "src": "Modules/UNSORTED/M701/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
+   "src": "Github.WardBeckSystems/MODULES.COMMUNICATION.M701-Intercom-Input-Amplifier/SCHEMATICS/1979 - 701-01-011 - INTERCOM PREAMPLIFIER FUNCTIONAL DIAGRAM - DRN P. Mahoney - ISS 2.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/016-d2ad72bd83f18428.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/016-294804abd9e023c4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3479,24 +3389,24 @@
    "move": "xfade",
    "keys": [],
    "dur": 13.533333333333333,
-   "start": 164.8,
-   "id": "xfade:Modules/COMMUNICATION/M703/19xx - 703-02-001 - M703B T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 001.jpg",
+   "start": 158.8,
+   "id": "xfade:Modules/COMMUNICATION/M703/SCHEMATICS/1977 - M703 - LB 703-06-001 - M703 - I-C PRE & OUTPUT AMPLIFIER - LAYOUT.jpg | Modules/COMMUNICATION/M703/PHOTOS/1977 - M703 - 001.jpg",
    "cue": 19,
    "auto": true,
    "frame": {
-    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-f037ac44caa0f2b9.png",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-11464aff42fd3e6f.jpg",
+    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-08f088a3fff61b53.png",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-ef3c2f4f690c8c98.jpg",
     "pic": [
      0.030000000000000013,
-     0.15874912648497558,
+     0.2256384742951907,
      0.94,
-     0.6825017470300488
+     0.5487230514096186
     ],
     "ink": [
-     0.07034166666666669,
-     0.30179011763335667,
-     0.8788999999999999,
-     0.5394607558816679
+     0.030000000000000013,
+     0.323494085129906,
+     0.94,
+     0.45018153676064127
     ],
     "faces": [],
     "figure": null,
@@ -3504,27 +3414,27 @@
    },
    "frames": [
     {
-     "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-f037ac44caa0f2b9.png",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-11464aff42fd3e6f.jpg",
+     "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-08f088a3fff61b53.png",
+     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-ef3c2f4f690c8c98.jpg",
      "pic": [
       0.030000000000000013,
-      0.15874912648497558,
+      0.2256384742951907,
       0.94,
-      0.6825017470300488
+      0.5487230514096186
      ],
      "ink": [
-      0.07034166666666669,
-      0.30179011763335667,
-      0.8788999999999999,
-      0.5394607558816679
+      0.030000000000000013,
+      0.323494085129906,
+      0.94,
+      0.45018153676064127
      ],
      "faces": [],
      "figure": null,
      "figure_v": 2
     },
     {
-     "view": "Modules/COMMUNICATION/M703/1977 - M703 - 001.jpg",
-     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a2c78952926d5a56.jpg",
+     "view": "Modules/COMMUNICATION/M703/PHOTOS/1977 - M703 - 001.jpg",
+     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-0d7a27aad6a0d7df.jpg",
      "pic": [
       0.030000000000000072,
       0.1296022657308214,
@@ -3547,14 +3457,14 @@
     19
    ],
    "n": 17,
-   "src": "Modules/COMMUNICATION/M703/19xx - 703-02-001 - M703B T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg",
+   "src": "Modules/COMMUNICATION/M703/SCHEMATICS/1977 - M703 - LB 703-06-001 - M703 - I-C PRE & OUTPUT AMPLIFIER - LAYOUT.jpg",
    "srcs": [
-    "Modules/COMMUNICATION/M703/19xx - 703-02-001 - M703B T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg",
-    "Modules/COMMUNICATION/M703/1977 - M703 - 001.jpg"
+    "Modules/COMMUNICATION/M703/SCHEMATICS/1977 - M703 - LB 703-06-001 - M703 - I-C PRE & OUTPUT AMPLIFIER - LAYOUT.jpg",
+    "Modules/COMMUNICATION/M703/PHOTOS/1977 - M703 - 001.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/017-b5d4a718b0b475e9.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/017-baf8177fa4e856f9.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3579,23 +3489,23 @@
      0.25
     ]
    ],
-   "dur": 7.0,
-   "start": 178.333,
+   "dur": 10.666666666666666,
+   "start": 172.333,
    "id": "card:Inside the M701",
    "frame": {
-    "view": "Modules/COMMUNICATION/M703/1977 - M703 - M703A p7.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-c065f2967ad50fe9.jpg",
+    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-b478c16a8de7de3c.png",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-128a175c49cf5fa9.jpg",
     "pic": [
-     0.31299201369081575,
-     0.029999999999999978,
-     0.37401597261836855,
-     0.9400000000000001
+     0.030000000000000013,
+     0.15874912648497558,
+     0.94,
+     0.6825017470300488
     ],
     "ink": [
-     0.34073153166001136,
-     0.08013333333333332,
-     0.3185369366799772,
-     0.7418166666666667
+     0.07034166666666669,
+     0.30179011763335667,
+     0.8788999999999999,
+     0.5394607558816679
     ],
     "faces": [],
     "figure": null,
@@ -3606,73 +3516,51 @@
    "n": 18,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M703/1977 - M703 - M703A p7.jpg",
+   "under": "Modules/COMMUNICATION/M703/SCHEMATICS/19xx - 703-02-001 - M703B T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/018-7939fb6d9c5e0e74.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/018-649bcb1c3f86e864.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 7,
    "kind": "pic",
-   "caption": "M701 circuit description, M703 manual, 1977",
-   "move": "settle_top",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.2,
-     1.4
-    ],
-    [
-     0.45,
-     0.5,
-     0.218,
-     1.446
-    ],
-    [
-     1,
-     0.5,
-     0.521,
-     1.216
-    ]
-   ],
-   "dur": 14.366666666666667,
-   "start": 185.333,
-   "id": "Modules/COMMUNICATION/M703/1977 - M703 - M703A p7.jpg",
-   "cue": 1,
-   "auto": false,
+   "caption": "703-02-001 \u00b7 M703B T Test Fixture Schematic \u00b7 drawn by HM \u00b7 engineered by HM \u00b7 Iss 1",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 183.0,
+   "id": "Modules/COMMUNICATION/M703/SCHEMATICS/19xx - 703-02-001 - M703B T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg",
+   "auto": true,
    "frame": {
-    "view": "Modules/COMMUNICATION/M703/1977 - M703 - M703A p7.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-c065f2967ad50fe9.jpg",
+    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-b478c16a8de7de3c.png",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-128a175c49cf5fa9.jpg",
     "pic": [
-     0.31299201369081575,
-     0.029999999999999978,
-     0.37401597261836855,
-     0.9400000000000001
+     0.030000000000000013,
+     0.15874912648497558,
+     0.94,
+     0.6825017470300488
     ],
     "ink": [
-     0.34073153166001136,
-     0.08013333333333332,
-     0.3185369366799772,
-     0.7418166666666667
+     0.07034166666666669,
+     0.30179011763335667,
+     0.8788999999999999,
+     0.5394607558816679
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
-   "traceable": false,
-   "named": [
-    1
-   ],
+   "traceable": true,
+   "named": [],
    "n": 19,
-   "src": "Modules/COMMUNICATION/M703/1977 - M703 - M703A p7.jpg",
+   "src": "Modules/COMMUNICATION/M703/SCHEMATICS/19xx - 703-02-001 - M703B T TEST FIXTURE SCHEMATIC - DRN HM - ENG HM - ISS 1.jpg",
    "srcs": [],
    "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/019-479421dece6052d8.mp4",
+   "trace": "_traces/e23162644cc77e4f.svg",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/019-498a9f75345e8aeb.mp4",
    "rendered": false,
-   "lift": false
+   "lift": true
   },
   {
    "beat": 8,
@@ -3696,22 +3584,22 @@
     ]
    ],
    "dur": 9.233333333333333,
-   "start": 199.7,
+   "start": 195.0,
    "id": "card:Talkback in the console",
    "frame": {
-    "view": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-1cd078868759ce6c.jpg",
+    "view": "Modules/COMMUNICATION/M529/PHOTOS/FORUM/2011 - forum 754 - M529 - talkback module 000.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-9701ad9581ee6e88.jpg",
     "pic": [
-     0.29736526946107783,
-     0.03000000000000003,
-     0.4052694610778443,
-     0.94
+     0.14604338842975212,
+     0.030000000000000086,
+     0.7079132231404958,
+     0.9399999999999998
     ],
     "ink": [
-     0.3020934131736527,
-     0.16825833333333334,
-     0.3789269461077844,
-     0.58515
+     0.14604338842975212,
+     0.030000000000000086,
+     0.655409659090909,
+     0.7331999999999999
     ],
     "faces": [],
     "figure": null,
@@ -3722,9 +3610,9 @@
    "n": 20,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
+   "under": "Modules/COMMUNICATION/M529/PHOTOS/FORUM/2011 - forum 754 - M529 - talkback module 000.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/020-97222ffed586093b.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/020-2e6974dbc9bf31b4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3732,15 +3620,34 @@
    "beat": 8,
    "kind": "pic",
    "caption": "M494 remote line talkback",
-   "move": "lift",
-   "keys": [],
-   "dur": 12.0,
-   "start": 208.933,
-   "id": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
+   "move": "settle_up",
+   "keys": [
+    [
+     0,
+     0.36,
+     0.72,
+     1.5
+    ],
+    [
+     0.45,
+     0.371,
+     0.703,
+     1.528
+    ],
+    [
+     1,
+     0.506,
+     0.484,
+     1.472
+    ]
+   ],
+   "dur": 9.266666666666667,
+   "start": 204.233,
+   "id": "Github.WardBeckSystems/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
    "auto": false,
    "frame": {
-    "view": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-1cd078868759ce6c.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-239336d1c168bf77.jpg",
     "pic": [
      0.29736526946107783,
      0.03000000000000003,
@@ -3757,73 +3664,97 @@
     "figure": null,
     "figure_v": 2
    },
-   "traceable": true,
+   "traceable": false,
    "named": [],
    "n": 21,
-   "src": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
+   "src": "Github.WardBeckSystems/MODULES.COMMUNICATION.M494-Remote-Line-Talkback-Cue-Module/SCHEMATICS/19xx - M494 - 494-01-001 - AIR CONTROL ASSIGN INPUTS LINE TALK.jpg",
    "srcs": [],
    "under": null,
-   "trace": "_traces/722794b2470ab29f.svg",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/021-367833dc4e6960a1.mp4",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/021-5f4e2a67a9340991.mp4",
    "rendered": false,
-   "lift": true
+   "lift": false
   },
   {
    "beat": 8,
-   "kind": "pic",
-   "caption": "M529 communications module",
-   "move": "settle_in",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.1
-    ],
-    [
-     0.5,
-     0.484,
-     0.48,
-     0.34
-    ],
-    [
-     1,
-     0.486,
-     0.482,
-     0.352
-    ]
-   ],
-   "dur": 8.0,
-   "start": 220.933,
-   "id": "Modules/COMMUNICATION/M529/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg",
-   "auto": false,
+   "kind": "xfade",
+   "caption": "M529: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.0,
+   "start": 213.5,
+   "id": "xfade:Modules/COMMUNICATION/M529/SCHEMATICS/1985 - M529 - B 529-01-001 - COMMUNICATIONS MODULE - FUNCTIONAL.jpg | Modules/COMMUNICATION/M529/PHOTOS/FORUM/2011 - forum 754 - M529 - talkback module 000.jpg",
+   "auto": true,
    "frame": {
-    "view": "Modules/COMMUNICATION/M529/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-d5829b90553b1e94.jpg",
+    "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-9c23d0d93f49fb1f.png",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-e096ca3bac6f5611.jpg",
     "pic": [
-     0.3565838656767956,
-     0.03000000000000003,
-     0.2868322686464088,
-     0.94
+     0.12607234589041091,
+     0.029999999999999978,
+     0.7478553082191781,
+     0.9400000000000001
     ],
     "ink": [
-     0.37188158667127075,
-     0.09971666666666669,
-     0.24727331826225826,
-     0.8702833333333332
+     0.12607234589041091,
+     0.050758333333333315,
+     0.7313401701626713,
+     0.9082750000000002
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
+   "frames": [
+    {
+     "view": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/up-9c23d0d93f49fb1f.png",
+     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-e096ca3bac6f5611.jpg",
+     "pic": [
+      0.12607234589041091,
+      0.029999999999999978,
+      0.7478553082191781,
+      0.9400000000000001
+     ],
+     "ink": [
+      0.12607234589041091,
+      0.050758333333333315,
+      0.7313401701626713,
+      0.9082750000000002
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/COMMUNICATION/M529/PHOTOS/FORUM/2011 - forum 754 - M529 - talkback module 000.jpg",
+     "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-9701ad9581ee6e88.jpg",
+     "pic": [
+      0.14604338842975212,
+      0.030000000000000086,
+      0.7079132231404958,
+      0.9399999999999998
+     ],
+     "ink": [
+      0.14604338842975212,
+      0.030000000000000086,
+      0.655409659090909,
+      0.7331999999999999
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
    "traceable": false,
    "named": [],
    "n": 22,
-   "src": "Modules/COMMUNICATION/M529/19xx - M529 - DOC - 529-04-001 - COMMUNICA TIONS MODULE.jpg",
-   "srcs": [],
+   "src": "Modules/COMMUNICATION/M529/SCHEMATICS/1985 - M529 - B 529-01-001 - COMMUNICATIONS MODULE - FUNCTIONAL.jpg",
+   "srcs": [
+    "Modules/COMMUNICATION/M529/SCHEMATICS/1985 - M529 - B 529-01-001 - COMMUNICATIONS MODULE - FUNCTIONAL.jpg",
+    "Modules/COMMUNICATION/M529/PHOTOS/FORUM/2011 - forum 754 - M529 - talkback module 000.jpg"
+   ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/022-cbeb9d230689aa81.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/022-42a4a183095bb988.mp4",
    "rendered": false,
    "lift": false
   },
@@ -3848,23 +3779,23 @@
      0.25
     ]
    ],
-   "dur": 7.0,
-   "start": 228.933,
+   "dur": 9.933333333333334,
+   "start": 224.5,
    "id": "card:Inside the M494",
    "frame": {
-    "view": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-6d2c7561b8b48e7d.jpg",
+    "view": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2053-2013-04-08.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-7c73eacd2be243bd.jpg",
     "pic": [
-     0.29736526946107783,
-     0.03000000000000003,
-     0.4052694610778443,
-     0.94
+     0.3025347222222222,
+     0.029999999999999978,
+     0.39493055555555556,
+     0.9400000000000001
     ],
     "ink": [
-     0.3020934131736527,
-     0.03000000000000003,
-     0.40054131736526943,
-     0.9388249999999999
+     0.34416698495370374,
+     0.25638333333333335,
+     0.2952105902777778,
+     0.5655666666666667
     ],
     "faces": [],
     "figure": null,
@@ -3875,54 +3806,70 @@
    "n": 23,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg",
+   "under": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2053-2013-04-08.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/023-59250463bc0bf21b.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/023-84151eb3d184fb97.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 9,
    "kind": "pic",
-   "caption": "M494 remote line talkback/cue functional diagram",
-   "move": "lift",
-   "keys": [],
-   "dur": 12.866666666666667,
-   "start": 235.933,
-   "id": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg",
-   "cue": 1,
-   "auto": false,
+   "caption": "microCOM II \u00b7 Img_2053-2013-04-08",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.596,
+     0.404,
+     1.609
+    ],
+    [
+     1,
+     0.582,
+     0.418,
+     1.33
+    ]
+   ],
+   "dur": 9.933333333333334,
+   "start": 234.433,
+   "id": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2053-2013-04-08.jpg",
+   "auto": true,
    "frame": {
-    "view": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-6d2c7561b8b48e7d.jpg",
+    "view": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2053-2013-04-08.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-7c73eacd2be243bd.jpg",
     "pic": [
-     0.29736526946107783,
-     0.03000000000000003,
-     0.4052694610778443,
-     0.94
+     0.3025347222222222,
+     0.029999999999999978,
+     0.39493055555555556,
+     0.9400000000000001
     ],
     "ink": [
-     0.3020934131736527,
-     0.03000000000000003,
-     0.40054131736526943,
-     0.9388249999999999
+     0.34416698495370374,
+     0.25638333333333335,
+     0.2952105902777778,
+     0.5655666666666667
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
-   "traceable": true,
-   "named": [
-    1
-   ],
+   "traceable": false,
+   "named": [],
    "n": 24,
-   "src": "Modules/COMMUNICATION/M494/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg",
+   "src": "Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2053-2013-04-08.jpg",
    "srcs": [],
    "under": null,
-   "trace": "_traces/0103510b566b2753.svg",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/024-acd0640662ab16aa.mp4",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/024-e53a855050bb3eb6.mp4",
    "rendered": false,
-   "lift": true
+   "lift": false
   },
   {
    "beat": 10,
@@ -3946,7 +3893,7 @@
     ]
    ],
    "dur": 8.7,
-   "start": 248.8,
+   "start": 244.367,
    "id": "card:MicroCOM: the matrix gets a brain",
    "frame": {
     "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - microcom.jpg",
@@ -3998,7 +3945,7 @@
     ]
    ],
    "dur": 8.733333333333333,
-   "start": 257.5,
+   "start": 253.067,
    "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - microcom.jpg",
    "auto": false,
    "frame": {
@@ -4027,7 +3974,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/026-0668fb5107ef4dfd.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/026-d0da9d980af516ea.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4051,7 +3998,7 @@
     ]
    ],
    "dur": 8.7,
-   "start": 266.233,
+   "start": 261.8,
    "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_014 - crop.jpg",
    "auto": false,
    "frame": {
@@ -4080,7 +4027,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/027-56a1cab071e177f4.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/027-28c737ad278149b1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4106,7 +4053,7 @@
     ]
    ],
    "dur": 9.5,
-   "start": 274.933,
+   "start": 270.5,
    "id": "card:Inside microCOM",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM/1981 - microCOM - System.jpg",
@@ -4164,7 +4111,7 @@
     ]
    ],
    "dur": 9.466666666666667,
-   "start": 284.433,
+   "start": 280.0,
    "id": "Products/MICRO SERIES/microCOM/1981 - microCOM - System.jpg",
    "auto": false,
    "frame": {
@@ -4193,7 +4140,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/029-0d7c9460721d9c4a.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/029-38aa543f3c18b9e8.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4228,7 +4175,7 @@
     ]
    ],
    "dur": 9.433333333333334,
-   "start": 293.9,
+   "start": 289.467,
    "id": "card:MicroCOM II: configured from a PC",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
@@ -4286,7 +4233,7 @@
     ]
    ],
    "dur": 9.4,
-   "start": 303.333,
+   "start": 298.9,
    "id": "Products/MICRO SERIES/microCOM II/1993 - microCOM II - Assignment Software v3.20 - help screens (rendered).png",
    "auto": false,
    "frame": {
@@ -4315,7 +4262,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/031-861213ca596511a3.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/031-f092517a7a536f71.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4326,7 +4273,7 @@
    "move": "xfade",
    "keys": [],
    "dur": 11.0,
-   "start": 312.733,
+   "start": 308.3,
    "id": "xfade:Products/MICRO SERIES/microCOM II/19xx - microCOM II - DOC - IMG_2048-2013-04-08.jpg | Products/MICRO SERIES/microCOM II/1988 - microCOM II - 002.jpg",
    "auto": true,
    "frame": {
@@ -4424,7 +4371,7 @@
     ]
    ],
    "dur": 10.933333333333334,
-   "start": 323.733,
+   "start": 319.3,
    "id": "card:Inside microCOM II",
    "frame": {
     "view": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
@@ -4481,7 +4428,7 @@
     ]
    ],
    "dur": 10.966666666666667,
-   "start": 334.667,
+   "start": 330.233,
    "id": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - 004 - Picture.jpg",
    "auto": false,
    "frame": {
@@ -4515,7 +4462,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/034-43edf71bd4455377.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/034-f39602fd0b31aea0.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4541,7 +4488,7 @@
     ]
    ],
    "dur": 9.633333333333333,
-   "start": 345.633,
+   "start": 341.2,
    "id": "card:IFB and the turrets",
    "frame": {
     "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
@@ -4580,7 +4527,7 @@
    "move": "lift",
    "keys": [],
    "dur": 12.0,
-   "start": 355.267,
+   "start": 350.833,
    "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
    "auto": false,
    "frame": {
@@ -4609,7 +4556,7 @@
    "srcs": [],
    "under": null,
    "trace": "_traces/eef9899b9c9bdfba.svg",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/036-7501e13db22470dd.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/036-89293e0b9e259b21.mp4",
    "rendered": false,
    "lift": true
   },
@@ -4639,7 +4586,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 367.267,
+   "start": 362.833,
    "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
    "auto": true,
    "frame": {
@@ -4668,7 +4615,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/037-4af88138c4d15f46.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/037-39f8c76153259b38.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4694,11 +4641,11 @@
     ]
    ],
    "dur": 7.0,
-   "start": 375.267,
+   "start": 370.833,
    "id": "card:TV intercom: M7840 and M7880",
    "frame": {
-    "view": "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a8c500402aa91ad8.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-9db018a31c7ce155.jpg",
     "pic": [
      0.030000000000000013,
      0.12492839506172844,
@@ -4720,9 +4667,9 @@
    "n": 38,
    "src": null,
    "srcs": [],
-   "under": "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+   "under": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/038-028c26e0366b5bd6.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/038-470a608cb8860170.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4752,13 +4699,13 @@
     ]
    ],
    "dur": 21.233333333333334,
-   "start": 382.267,
-   "id": "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+   "start": 377.833,
+   "id": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg",
    "cue": 8,
    "auto": false,
    "frame": {
-    "view": "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
-    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-a8c500402aa91ad8.jpg",
+    "view": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+    "thumb": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/cache/thumb-9db018a31c7ce155.jpg",
     "pic": [
      0.030000000000000013,
      0.12492839506172844,
@@ -4780,11 +4727,11 @@
     8
    ],
    "n": 39,
-   "src": "Modules/COMMUNICATION/M7840/19xx - M7840 - 11819_wbs_m7840_02.jpg",
+   "src": "Github.WardBeckSystems/MODULES.COMMUNICATION.M7840-Intercom-Keypad/PHOTOS/19xx - M7840 - 11819_wbs_m7840_02.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/039-0d03f2d0ffabcbe4.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/039-c568db84602e35df.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4810,7 +4757,7 @@
     ]
    ],
    "dur": 7.0,
-   "start": 403.5,
+   "start": 399.067,
    "id": "card:Minicom: the mainframe on the desk",
    "frame": {
     "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png",
@@ -4862,7 +4809,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 410.5,
+   "start": 406.067,
    "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png",
    "cue": 8,
    "auto": false,
@@ -4894,7 +4841,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/041-7f89b8b786ae1078.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/041-5abb9c954103af0f.mp4",
    "rendered": false,
    "lift": false
   },
@@ -4920,7 +4867,7 @@
     ]
    ],
    "dur": 7.933333333333334,
-   "start": 418.5,
+   "start": 414.067,
    "id": "card:Anthony Peter Kuzub",
    "frame": {
     "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Minicom.png",
@@ -4955,241 +4902,227 @@
  ],
  "broll": [
   {
-   "id": "broll:Modules/COMMUNICATION/M703/1977 - M703 - 002.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 003.jpg",
+   "id": "broll:Modules/COMMUNICATION/M7880/MANUALS/19xx - M7880 - AD - WBSPS - AD - Microcom II 0012.jpg | Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - Screen Shot 2013-03-10 at 10.52.51 PM.png | Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.14 PM.png",
    "beat": 1,
    "start": 0.0,
-   "dur": 52.267,
+   "dur": 46.267,
    "srcs": [
-    "Modules/COMMUNICATION/M703/1977 - M703 - 002.jpg",
-    "Modules/COMMUNICATION/M703/1977 - M703 - 003.jpg"
+    "Modules/COMMUNICATION/M7880/MANUALS/19xx - M7880 - AD - WBSPS - AD - Microcom II 0012.jpg",
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - Screen Shot 2013-03-10 at 10.52.51 PM.png",
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.14 PM.png"
    ],
    "layout": null,
-   "caption": "M703",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-0cf743724d907933.mp4",
+   "caption": "MANUALS \u00b7 PHOTOS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-f799917486cbbce1.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M703/1977 - M703 - 004.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 005.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 006.jpg | Modules/COMMUNICATION/M703/1977 - M703 - 007.jpg",
+   "id": "broll:Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.20 PM.png | Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 001.jpg | Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 002.jpg | Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 003.jpg",
    "beat": 2,
-   "start": 48.267,
+   "start": 42.267,
    "dur": 35.933,
    "srcs": [
-    "Modules/COMMUNICATION/M703/1977 - M703 - 004.jpg",
-    "Modules/COMMUNICATION/M703/1977 - M703 - 005.jpg",
-    "Modules/COMMUNICATION/M703/1977 - M703 - 006.jpg",
-    "Modules/COMMUNICATION/M703/1977 - M703 - 007.jpg"
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.20 PM.png",
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 001.jpg",
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 002.jpg",
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 003.jpg"
    ],
    "layout": null,
-   "caption": "M703",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-9777ebcdeb953ae1.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-e774131e61adde9c.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M7880/1994 - M7880 - Screen Shot 2013-03-10 at 10.52.51 PM.png | Modules/COMMUNICATION/M7880/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.14 PM.png | Modules/COMMUNICATION/M7880/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.20 PM.png",
+   "id": "broll:Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 004.jpg | Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 005.jpg",
    "beat": 3,
-   "start": 80.2,
+   "start": 74.2,
    "dur": 27.633,
    "srcs": [
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - Screen Shot 2013-03-10 at 10.52.51 PM.png",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.14 PM.png",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - Screen Shot 2013-03-10 at 10.53.20 PM.png"
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 004.jpg",
+    "Modules/COMMUNICATION/M7880/PHOTOS/1994 - M7880 - TV-BROADCAST-INTERCOM 005.jpg"
    ],
    "layout": null,
-   "caption": "M7880",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-c40360ddb8d7b624.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-893f793454d33dcf.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 001.jpg | Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 002.jpg",
-   "beat": 4,
-   "start": 103.833,
-   "dur": 22.867,
-   "srcs": [
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 001.jpg",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 002.jpg"
-   ],
-   "layout": null,
-   "caption": "M7880",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-dc9a41f1096216fa.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png | PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg | PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg",
+   "id": "broll:Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg | Modules/COMMUNICATION/M7800/PHOTOS/19xx - M7800 - Intercom (2).jpg",
    "beat": 5,
-   "start": 122.7,
+   "start": 116.7,
    "dur": 31.1,
    "srcs": [
-    "PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png",
-    "PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg",
-    "PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg"
+    "Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg",
+    "Modules/COMMUNICATION/M7800/PHOTOS/19xx - M7800 - Intercom (2).jpg"
    ],
    "layout": null,
-   "caption": "Photos",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-8b0b000cf70ee334.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-0008dddcf4a161b5.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 003.jpg | Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 004.jpg | Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 005.jpg | Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 006.jpg",
+   "id": "broll:Modules/COMMUNICATION/M702/MECHANICAL/1988 - 702-03-002 - M702C HEATSINK - DRN BD -88 - ENG WS - ISS 1.jpg | Modules/COMMUNICATION/M702/MECHANICAL/19xx - 702-03-003 - M702D HEATSINK - DRN WS - ISS 1.jpg",
    "beat": 6,
-   "start": 149.8,
+   "start": 143.8,
    "dur": 32.533,
    "srcs": [
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 003.jpg",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 004.jpg",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 005.jpg",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 006.jpg"
+    "Modules/COMMUNICATION/M702/MECHANICAL/1988 - 702-03-002 - M702C HEATSINK - DRN BD -88 - ENG WS - ISS 1.jpg",
+    "Modules/COMMUNICATION/M702/MECHANICAL/19xx - 702-03-003 - M702D HEATSINK - DRN WS - ISS 1.jpg"
    ],
    "layout": null,
-   "caption": "M7880",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-a9c69f23e5816e89.mp4",
+   "caption": "MECHANICAL",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-133eeefef31dc3a9.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/POWER/M628/19xx - M628 - Lamp Power Supply.jpg | Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 007.jpg",
+   "id": "broll:Modules/COMMUNICATION/M701/SCHEMATICS/1978 - 701-02-101 - M701B INTERCOM PRE-AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 12.jpg | Modules/COMMUNICATION/M701/SCHEMATICS/1978 - 701-02-101 - M701B INTERCOM PRE-AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 2.png | Modules/COMMUNICATION/M701/MANUALS/19xx - M701 - DOC - 7000 series - promo - 003.jpg",
    "beat": 7,
-   "start": 178.333,
-   "dur": 25.367,
+   "start": 172.333,
+   "dur": 26.667,
    "srcs": [
-    "Modules/POWER/M628/19xx - M628 - Lamp Power Supply.jpg",
-    "Modules/COMMUNICATION/M7880/1994 - M7880 - TV-BROADCAST-INTERCOM 007.jpg"
+    "Modules/COMMUNICATION/M701/SCHEMATICS/1978 - 701-02-101 - M701B INTERCOM PRE-AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 12.jpg",
+    "Modules/COMMUNICATION/M701/SCHEMATICS/1978 - 701-02-101 - M701B INTERCOM PRE-AMPLIFIER SCHEMATIC - DRN MRW - ENG MRW - ISS 2.png",
+    "Modules/COMMUNICATION/M701/MANUALS/19xx - M701 - DOC - 7000 series - promo - 003.jpg"
    ],
    "layout": null,
-   "caption": "M628 \u00b7 M7880",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-edc4f2c327dbab16.mp4",
+   "caption": "MANUALS \u00b7 SCHEMATICS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-776a60889f5469a5.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M494/19xx - 494-06-001.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-02-001 - IOK AIR RZO.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-04-002 - RSLKY CONNECTOR REAR VIEW ALE.jpg | Modules/COMMUNICATION/M494/19xx - M494 - 494-04-003 - CONNECTED ACROSS BRCHEEM REMOTE INE AND THE GREEN.jpg",
+   "id": "broll:Modules/COMMUNICATION/M494/SCHEMATICS/1978 - 494-02-001 - REMOTE LINE TB CUE MODULE SCHEMATIC - DRN MRW - ENG MRW - ISS 2 (2).jpg | Modules/COMMUNICATION/M494/SCHEMATICS/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg | Modules/COMMUNICATION/M494/MECHANICAL/19xx - M494 - 494-04-003 - CONNECTED ACROSS BRCHEEM REMOTE INE AND THE GREEN.jpg | Modules/COMMUNICATION/M494/PINOUTS/19xx - M494 - 494-04-002 - RSLKY CONNECTOR REAR VIEW ALE.jpg",
    "beat": 8,
-   "start": 199.7,
-   "dur": 33.233,
+   "start": 195.0,
+   "dur": 33.5,
    "srcs": [
-    "Modules/COMMUNICATION/M494/19xx - 494-06-001.jpg",
-    "Modules/COMMUNICATION/M494/19xx - M494 - 494-02-001 - IOK AIR RZO.jpg",
-    "Modules/COMMUNICATION/M494/19xx - M494 - 494-04-002 - RSLKY CONNECTOR REAR VIEW ALE.jpg",
-    "Modules/COMMUNICATION/M494/19xx - M494 - 494-04-003 - CONNECTED ACROSS BRCHEEM REMOTE INE AND THE GREEN.jpg"
+    "Modules/COMMUNICATION/M494/SCHEMATICS/1978 - 494-02-001 - REMOTE LINE TB CUE MODULE SCHEMATIC - DRN MRW - ENG MRW - ISS 2 (2).jpg",
+    "Modules/COMMUNICATION/M494/SCHEMATICS/19xx - M494 - 494-01-001 - ELL- REMOTE LINE TB-CUE MODULE FUNCTIONAL.jpg",
+    "Modules/COMMUNICATION/M494/MECHANICAL/19xx - M494 - 494-04-003 - CONNECTED ACROSS BRCHEEM REMOTE INE AND THE GREEN.jpg",
+    "Modules/COMMUNICATION/M494/PINOUTS/19xx - M494 - 494-04-002 - RSLKY CONNECTOR REAR VIEW ALE.jpg"
    ],
    "layout": null,
-   "caption": "M494",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-c549085dcc2c8c67.mp4",
+   "caption": "MECHANICAL \u00b7 PINOUTS \u00b7 SCHEMATICS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-2f437da93d80e32c.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M494/19xx - M494 - DOC - 494-02-001 - REMOTE LINE TB-CUE MODULE.jpg | Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 007.jpg | Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 016.jpg",
+   "id": "broll:Modules/COMMUNICATION/M494/SCHEMATICS/19xx - 494-06-001.jpg | Modules/COMMUNICATION/M494/SCHEMATICS/19xx - M494 - 494-02-001 - AND ALL CAPACITORS.jpg",
    "beat": 9,
-   "start": 228.933,
+   "start": 224.5,
    "dur": 23.867,
    "srcs": [
-    "Modules/COMMUNICATION/M494/19xx - M494 - DOC - 494-02-001 - REMOTE LINE TB-CUE MODULE.jpg",
-    "Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 007.jpg",
-    "Modules/COMMUNICATION/M494/19xx - M494 - DOC - R1400-R2400 - 016.jpg"
+    "Modules/COMMUNICATION/M494/SCHEMATICS/19xx - 494-06-001.jpg",
+    "Modules/COMMUNICATION/M494/SCHEMATICS/19xx - M494 - 494-02-001 - AND ALL CAPACITORS.jpg"
    ],
    "layout": null,
-   "caption": "M494",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-9d7d74f04e78b1b2.mp4",
+   "caption": "SCHEMATICS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-b3650ac56840d885.mp4",
    "rendered": false
   },
   {
-   "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg | ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg",
+   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 777-04-002 - STATUS MONITOR MODULE FRONT PANEL LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 013-06-001 - INTERCOM TURRET CONTROLLER COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 033-02-001 - CONTROLLER DAUGHTER BOARD ASEY SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 034-02-002 - STATUS SELECTOR ASSEMBLY SCHEMATIC.jpg",
    "beat": 10,
-   "start": 248.8,
+   "start": 244.367,
    "dur": 30.133,
-   "srcs": [
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
-    "ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg"
-   ],
-   "layout": null,
-   "caption": "ADVERTISEMENTS",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-b8be5017a3f70b2e.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 777-04-002 - STATUS MONITOR MODULE FRONT PANEL LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 013-06-001 - INTERCOM TURRET CONTROLLER COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 033-02-001 - CONTROLLER DAUGHTER BOARD ASEY SCHEMATIC.jpg",
-   "beat": 11,
-   "start": 274.933,
-   "dur": 22.967,
    "srcs": [
     "Products/MICRO SERIES/microCOM/1981 - microCOM - 777-04-002 - STATUS MONITOR MODULE FRONT PANEL LAYOUT.jpg",
     "Products/MICRO SERIES/microCOM/1981 - microCOM - 013-06-001 - INTERCOM TURRET CONTROLLER COMPONENT LAYOUT.jpg",
-    "Products/MICRO SERIES/microCOM/1981 - microCOM - 033-02-001 - CONTROLLER DAUGHTER BOARD ASEY SCHEMATIC.jpg"
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 033-02-001 - CONTROLLER DAUGHTER BOARD ASEY SCHEMATIC.jpg",
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 034-02-002 - STATUS SELECTOR ASSEMBLY SCHEMATIC.jpg"
    ],
    "layout": null,
    "caption": "microCOM",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-46fe98f59d87fd06.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-a1c7ea1c26e15363.mp4",
    "rendered": false
   },
   {
-   "id": "broll:ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
+   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 035-02-001 - STATUS INDICATOR ASSEMBLY SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 10-02-001 - INTERCOM STUDIO TERMINAL SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 14-012-06-001 - INTERCOM TURRET AUDIO AMPLIFIER COMPONENT LAYOUT.jpg",
+   "beat": 11,
+   "start": 270.5,
+   "dur": 22.967,
+   "srcs": [
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 035-02-001 - STATUS INDICATOR ASSEMBLY SCHEMATIC.jpg",
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 10-02-001 - INTERCOM STUDIO TERMINAL SCHEMATIC.jpg",
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 14-012-06-001 - INTERCOM TURRET AUDIO AMPLIFIER COMPONENT LAYOUT.jpg"
+   ],
+   "layout": null,
+   "caption": "microCOM",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-1384a3ba4a126ee5.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 14-018-02-001 - LEVER KEY ASSEMBLY SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 771-02-001 - BUS SELECT STROBE MATRIX LATCH CARD SCHEMATIC.jpg",
    "beat": 12,
-   "start": 293.9,
+   "start": 289.467,
    "dur": 33.833,
    "srcs": [
-    "ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg",
-    "ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg",
-    "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg"
-   ],
-   "layout": null,
-   "caption": "ADVERTISEMENTS",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-780905248dbe60da.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 034-02-002 - STATUS SELECTOR ASSEMBLY SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 035-02-001 - STATUS INDICATOR ASSEMBLY SCHEMATIC.jpg",
-   "beat": 13,
-   "start": 323.733,
-   "dur": 25.9,
-   "srcs": [
-    "Products/MICRO SERIES/microCOM/1981 - microCOM - 034-02-002 - STATUS SELECTOR ASSEMBLY SCHEMATIC.jpg",
-    "Products/MICRO SERIES/microCOM/1981 - microCOM - 035-02-001 - STATUS INDICATOR ASSEMBLY SCHEMATIC.jpg"
-   ],
-   "layout": null,
-   "caption": "microCOM",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-0e74a603eecab1c0.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 10-02-001 - INTERCOM STUDIO TERMINAL SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 14-012-06-001 - INTERCOM TURRET AUDIO AMPLIFIER COMPONENT LAYOUT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 14-018-02-001 - LEVER KEY ASSEMBLY SCHEMATIC.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 771-02-001 - BUS SELECT STROBE MATRIX LATCH CARD SCHEMATIC.jpg",
-   "beat": 14,
-   "start": 345.633,
-   "dur": 33.633,
-   "srcs": [
-    "Products/MICRO SERIES/microCOM/1981 - microCOM - 10-02-001 - INTERCOM STUDIO TERMINAL SCHEMATIC.jpg",
-    "Products/MICRO SERIES/microCOM/1981 - microCOM - 14-012-06-001 - INTERCOM TURRET AUDIO AMPLIFIER COMPONENT LAYOUT.jpg",
     "Products/MICRO SERIES/microCOM/1981 - microCOM - 14-018-02-001 - LEVER KEY ASSEMBLY SCHEMATIC.jpg",
     "Products/MICRO SERIES/microCOM/1981 - microCOM - 771-02-001 - BUS SELECT STROBE MATRIX LATCH CARD SCHEMATIC.jpg"
    ],
    "layout": null,
    "caption": "microCOM",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-947d802342e0c1f7.mp4",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-7bf4940a50cbfeb8.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/COMMUNICATION/M7840/1989 - M7840 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg | Modules/COMMUNICATION/M7840/1994 - M7840 - DOC - 940145-01-001 - PROGRAM SOUND PROGRAM SOUND PROGRAM SOUND.jpg | Modules/COMMUNICATION/M7840/19xx - M7840 - DOC - SECTIONS CROSSPOINT CROSSPOINT NORVALLY OFF SWITCHED.jpg",
+   "id": "broll:Products/MICRO SERIES/microCOM/1981 - microCOM - 7710-04-002 - MONITOR TERMINAL FRONT.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 772-01-001 - DATA TRANSMIT-RECENE MODULE FUNCTIONAL.jpg | Products/MICRO SERIES/microCOM/1981 - microCOM - 772-02-001 - DATA TRANSMITIRECEIVE MODULE SCHEMATIC.jpg",
+   "beat": 13,
+   "start": 319.3,
+   "dur": 25.9,
+   "srcs": [
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 7710-04-002 - MONITOR TERMINAL FRONT.jpg",
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-01-001 - DATA TRANSMIT-RECENE MODULE FUNCTIONAL.jpg",
+    "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-02-001 - DATA TRANSMITIRECEIVE MODULE SCHEMATIC.jpg"
+   ],
+   "layout": null,
+   "caption": "microCOM",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-069da2f80b11148b.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/COMMUNICATION/M703/SCHEMATICS/1978 - 703-02-001 - INTERCOM AMPLIFIERS CONNECTOR STRAPPINGS - DRN P. MAHONEY - ISS 5.png | Modules/COMMUNICATION/M703/MANUALS/19xx - M703 - DOC - 7000 series - promo - 002.jpg | Modules/COMMUNICATION/M703/MANUALS/19xx - M703 - DOC - 7000 series - promo - 004.jpg | Modules/COMMUNICATION/M703/MANUALS/19xx - M703 - DOC - promo - 7000 series - 003.jpg",
+   "beat": 14,
+   "start": 341.2,
+   "dur": 33.633,
+   "srcs": [
+    "Modules/COMMUNICATION/M703/SCHEMATICS/1978 - 703-02-001 - INTERCOM AMPLIFIERS CONNECTOR STRAPPINGS - DRN P. MAHONEY - ISS 5.png",
+    "Modules/COMMUNICATION/M703/MANUALS/19xx - M703 - DOC - 7000 series - promo - 002.jpg",
+    "Modules/COMMUNICATION/M703/MANUALS/19xx - M703 - DOC - 7000 series - promo - 004.jpg",
+    "Modules/COMMUNICATION/M703/MANUALS/19xx - M703 - DOC - promo - 7000 series - 003.jpg"
+   ],
+   "layout": null,
+   "caption": "MANUALS \u00b7 SCHEMATICS",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-980e9d376488d3cb.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/COMMUNICATION/M7840/MANUALS/19xx - M7840 - DOC - SECTIONS CROSSPOINT CROSSPOINT NORVALLY OFF SWITCHED.jpg | Modules/COMMUNICATION/M7840/MECHANICAL/1989 - M7840 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg",
    "beat": 15,
-   "start": 375.267,
+   "start": 370.833,
    "dur": 32.233,
    "srcs": [
-    "Modules/COMMUNICATION/M7840/1989 - M7840 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg",
-    "Modules/COMMUNICATION/M7840/1994 - M7840 - DOC - 940145-01-001 - PROGRAM SOUND PROGRAM SOUND PROGRAM SOUND.jpg",
-    "Modules/COMMUNICATION/M7840/19xx - M7840 - DOC - SECTIONS CROSSPOINT CROSSPOINT NORVALLY OFF SWITCHED.jpg"
+    "Modules/COMMUNICATION/M7840/MANUALS/19xx - M7840 - DOC - SECTIONS CROSSPOINT CROSSPOINT NORVALLY OFF SWITCHED.jpg",
+    "Modules/COMMUNICATION/M7840/MECHANICAL/1989 - M7840 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg"
    ],
    "layout": null,
-   "caption": "M7840",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-25b62b15f81149f8.mp4",
+   "caption": "MANUALS \u00b7 MECHANICAL",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-11cd30ddfe0724fc.mp4",
    "rendered": false
   },
   {
-   "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg",
+   "id": "broll:ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 001.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 002.jpg",
    "beat": 16,
-   "start": 403.5,
+   "start": 399.067,
    "dur": 26.933,
    "srcs": [
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg"
+    "ADVERTISEMENTS/NAB photos/1971 - AD - 71050 - 20170522_122029_021 - PHOTO.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
+    "ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 001.jpg",
+    "ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 002.jpg"
    ],
    "layout": null,
-   "caption": "ADVERTISEMENTS",
-   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-79dba2c2b77fba8c.mp4",
+   "caption": "NAB photos \u00b7 wbsps - promo - brochure 001",
+   "shot": "YOU_TUBE/Episode 3 - Talkback- The Intercom Story/video/shots/broll-8581906c43607e1f.mp4",
    "rendered": false
   }
  ],

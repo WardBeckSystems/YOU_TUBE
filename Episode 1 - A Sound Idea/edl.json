@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 1086.033,
+ "duration": 1083.033,
  "voice": "YOU_TUBE/Episode 1 - A Sound Idea/video/voice.wav",
  "dissolve": 4.0,
  "fade": 3.0,
@@ -5983,7 +5983,7 @@
    "title": "On the move",
    "text": "By 1972, Ward-Beck was featured on the cover of Canadian Electronics, announcing their expansion into a modern manufacturing facility at 2000 Ellesmere Road in Scarborough, Ontario. The bulletin declared: 'State of the art product additions forthcoming.' And that is the way it was.",
    "start": 1037.033,
-   "dur": 49.0,
+   "dur": 46.0,
    "voice": 26.785,
    "lead": 1.5,
    "words": [
@@ -6190,8 +6190,8 @@
    "start": 0.0,
    "id": "card:A Sound Idea",
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-4b3085f177e59683.jpg",
+    "view": "Consoles/1960-1969/1967-1969/Ash and Wood console/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c6a682b2c0b017e8.jpg",
     "pic": [
      0.2847206913827655,
      0.03000000000000003,
@@ -6213,9 +6213,9 @@
    "n": 1,
    "src": null,
    "srcs": [],
-   "under": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
+   "under": "Consoles/1960-1969/1967-1969/Ash and Wood console/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/001-31cc337f2551c90e.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/001-65cbf5f90a3d0f68.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6244,8 +6244,8 @@
    "start": 9.467,
    "id": "card:CCBE, 1960",
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-23a7b2140554927a.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3290.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2c976922c4cd661b.jpg",
     "pic": [
      0.10343750000000002,
      0.029999999999999978,
@@ -6267,9 +6267,9 @@
    "n": 2,
    "src": null,
    "srcs": [],
-   "under": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
+   "under": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3290.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/002-448343d1ad73a88b.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/002-effc60c2bdd2ab60.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6277,34 +6277,28 @@
    "beat": 1,
    "kind": "pic",
    "caption": "M612 \u00b7 Img_3290 \u00b7 1977|10",
-   "move": "yours",
+   "move": "pull",
    "keys": [
     [
      0,
-     0.3,
-     0.32,
-     1.5
-    ],
-    [
-     0.45,
-     0.319,
-     0.339,
-     1.532
+     0.5,
+     0.5,
+     0.35
     ],
     [
      1,
-     0.433,
-     0.641,
-     1.468
+     0.5,
+     0.5,
+     0
     ]
    ],
    "dur": 9.466666666666667,
    "start": 18.9,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3290.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-23a7b2140554927a.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3290.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2c976922c4cd661b.jpg",
     "pic": [
      0.10343750000000002,
      0.029999999999999978,
@@ -6324,11 +6318,11 @@
    "traceable": false,
    "named": [],
    "n": 3,
-   "src": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3290.jpg",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3290.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/003-3fe797f4a7c8a829.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/003-dd25fa37d36440a0.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6336,34 +6330,34 @@
    "beat": 1,
    "kind": "pic",
    "caption": "M612 \u00b7 Img_3291 \u00b7 1977|10",
-   "move": "yours",
+   "move": "settle_b",
    "keys": [
     [
      0,
-     0.4,
-     0.35,
-     1.7
+     0.7,
+     0.66,
+     1.5
     ],
     [
-     0.3,
-     0.411,
-     0.361,
-     1.667
+     0.45,
+     0.678,
+     0.638,
+     1.536
     ],
     [
      1,
-     0.288,
-     0.503,
-     1.331
+     0.456,
+     0.474,
+     1.464
     ]
    ],
    "dur": 9.466666666666667,
    "start": 28.367,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3291.jpg",
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3291.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3291.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-64755c5758cc40ff.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3291.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-fc7d550531095a8e.jpg",
     "pic": [
      0.10343750000000002,
      0.029999999999999978,
@@ -6383,11 +6377,11 @@
    "traceable": false,
    "named": [],
    "n": 4,
-   "src": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3291.jpg",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3291.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/004-55168009280c6fa5.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/004-375e1acdc4660c3c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6442,7 +6436,7 @@
    "under": "ADVERTISEMENTS/19xx - AD - wbsps - Rodger Beck_s bench lab.jpg",
    "trace": null,
    "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/005-4c3c6eea6f0523be.mp4",
-   "rendered": false,
+   "rendered": true,
    "lift": false
   },
   {
@@ -6540,7 +6534,7 @@
    "under": null,
    "trace": null,
    "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/006-49f6d17788289c41.mp4",
-   "rendered": false,
+   "rendered": true,
    "lift": false
   },
   {
@@ -6602,7 +6596,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/007-5474075b30a5a751.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/007-3d4c33706e323c24.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6675,7 +6669,7 @@
    "under": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 002.jpg",
    "trace": null,
    "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/008-2e22500f24c5083e.mp4",
-   "rendered": false,
+   "rendered": true,
    "lift": false
   },
   {
@@ -6751,7 +6745,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/009-86ba6392c1832f8f.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/009-2393502b069d59dd.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6815,7 +6809,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/010-2bc4fe102a54ec46.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/010-bb24518185da2208.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6874,7 +6868,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/011-76c7219455aafc94.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/011-acb456e36a263cb5.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6933,7 +6927,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/012-d813e71c275415f4.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/012-738efd582d9982a0.mp4",
    "rendered": false,
    "lift": false
   },
@@ -6993,7 +6987,7 @@
    "under": "ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg",
    "trace": null,
    "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/013-ed4f9c773be711eb.mp4",
-   "rendered": false,
+   "rendered": true,
    "lift": false
   },
   {
@@ -7060,7 +7054,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/014-cf8cd97e4f1038f4.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/014-8c36bd0d265f7c3b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7128,7 +7122,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/015-2c1e2234525c8163.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/015-722026798584af24.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7191,7 +7185,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/016-ef6cdc45176a52dc.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/016-ed327d6e459498e1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7255,151 +7249,19 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/017-25d349161728cc60.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/017-02c4233be7af3262.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 4,
    "kind": "triple",
-   "caption": "ADVERTISEMENTS",
+   "caption": "NAB photos \u00b7 PRESS",
    "move": "triple",
    "keys": [],
    "dur": 18.433333333333334,
    "start": 179.6,
-   "id": "triple:ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg | ADVERTISEMENTS/19xx - AD - Renaissance.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg",
-   "auto": true,
-   "frame": {
-    "view": "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-886d5a7e735ba819.jpg",
-    "pic": [
-     0.29755067567567567,
-     0.03000000000000003,
-     0.40489864864864866,
-     0.94
-    ],
-    "ink": [
-     0.34445143581081084,
-     0.03117500000000003,
-     0.31531482263513516,
-     0.8593166666666666
-    ],
-    "faces": [],
-    "figure": [
-     0.08743169398907104,
-     0.20416666666666666,
-     0.8360655737704918,
-     0.6208333333333333
-    ],
-    "figure_v": 2
-   },
-   "frames": [
-    {
-     "view": "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-886d5a7e735ba819.jpg",
-     "pic": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "ink": [
-      0.34445143581081084,
-      0.03117500000000003,
-      0.31531482263513516,
-      0.8593166666666666
-     ],
-     "faces": [],
-     "figure": [
-      0.08743169398907104,
-      0.20416666666666666,
-      0.8360655737704918,
-      0.6208333333333333
-     ],
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-60b6902643f62a19.jpg",
-     "pic": [
-      0.40244374420043305,
-      0.03000000000000003,
-      0.19511251159913393,
-      0.94
-     ],
-     "ink": [
-      0.4087849008274049,
-      0.12909166666666672,
-      0.1621059783869471,
-      0.8103583333333333
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-90d2900cb0f772ff.jpg",
-     "pic": [
-      0.2963143549364022,
-      0.03000000000000003,
-      0.4073712901271956,
-      0.94
-     ],
-     "ink": [
-      0.2963143549364022,
-      0.03000000000000003,
-      0.4073712901271956,
-      0.94
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    }
-   ],
-   "traceable": false,
-   "named": [],
-   "n": 18,
-   "src": "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
-   "srcs": [
-    "ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
-    "ADVERTISEMENTS/19xx - AD - Renaissance.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 001.jpg"
-   ],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/018-fe98612e6a3fa0a4.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 4,
-   "kind": "pic",
-   "caption": "Canadian Electronics 1972 \u00b7 Ad \u00b7 1972|5",
-   "move": "yours",
-   "keys": [
-    [
-     0,
-     0.49,
-     0.129,
-     0.942
-    ],
-    [
-     0.18,
-     0.494,
-     0.17,
-     1
-    ],
-    [
-     1,
-     0.591,
-     0.209,
-     1
-    ]
-   ],
-   "dur": 18.433333333333334,
-   "start": 198.033,
-   "id": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
+   "id": "triple:ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
    "auto": true,
    "frame": {
     "view": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
@@ -7425,133 +7287,45 @@
     ],
     "figure_v": 2
    },
-   "traceable": false,
-   "named": [],
-   "n": 19,
-   "src": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/019-2545e1bdeac962fc.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 4,
-   "kind": "triple",
-   "caption": "ADVERTISEMENTS",
-   "move": "triple",
-   "keys": [],
-   "dur": 18.433333333333334,
-   "start": 216.467,
-   "id": "triple:ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
-   "auto": true,
-   "frame": {
-    "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-0bca1dd0de9e3912.jpg",
-    "pic": [
-     0.10303644569174762,
-     0.03000000000000003,
-     0.7939271086165047,
-     0.94
-    ],
-    "ink": [
-     0.12056900267369543,
-     0.10950833333333335,
-     0.700971476315989,
-     0.8299416666666667
-    ],
-    "faces": [],
-    "figure": [
-     0.05,
-     0.3710691823899371,
-     0.42916666666666664,
-     0.2641509433962264
-    ],
-    "figure_v": 2
-   },
    "frames": [
     {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-0bca1dd0de9e3912.jpg",
+     "view": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-f667294033e7e5e5.jpg",
      "pic": [
-      0.10303644569174762,
+      0.29755067567567567,
       0.03000000000000003,
-      0.7939271086165047,
+      0.40489864864864866,
       0.94
      ],
      "ink": [
-      0.12056900267369543,
-      0.10950833333333335,
-      0.700971476315989,
-      0.8299416666666667
+      0.35710451858108105,
+      0.0703416666666667,
+      0.3279679054054054,
+      0.8691083333333333
      ],
      "faces": [],
      "figure": [
-      0.05,
-      0.3710691823899371,
-      0.42916666666666664,
-      0.2641509433962264
+      0.15846994535519127,
+      0.058333333333333334,
+      0.7704918032786885,
+      0.20833333333333334
      ],
      "figure_v": 2
     },
     {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-0c8e0541bc427373.jpg",
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-af351b338230f759.jpg",
      "pic": [
-      0.10150775547445262,
-      0.03000000000000003,
-      0.7969844890510948,
-      0.94
+      0.0914204545454546,
+      0.030000000000000086,
+      0.8171590909090908,
+      0.9399999999999998
      ],
      "ink": [
-      0.1274097513686132,
-      0.10950833333333335,
-      0.7451804972627737,
-      0.7614
-     ],
-     "faces": [],
-     "figure": [
-      0.32083333333333336,
-      0.32075471698113206,
-      0.14583333333333334,
-      0.2389937106918239
-     ],
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-3076a16003e3b9e6.jpg",
-     "pic": [
-      0.10053582317073169,
-      0.029999999999999978,
-      0.7989283536585366,
-      0.9400000000000001
-     ],
-     "ink": [
-      0.10053582317073169,
-      0.07034166666666666,
-      0.33188815358231705,
-      0.849525
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-57b5d5d9e8215381.jpg",
-     "pic": [
-      0.2957065956482321,
-      0.03000000000000003,
-      0.4085868087035358,
-      0.94
-     ],
-     "ink": [
-      0.35580290542837717,
-      0.3640916666666667,
-      0.31818697727787854,
-      0.6059083333333332
+      0.5520938920454544,
+      0.04096666666666675,
+      0.3299279829545455,
+      0.7320249999999998
      ],
      "faces": [],
      "figure": null,
@@ -7560,17 +7334,127 @@
    ],
    "traceable": false,
    "named": [],
-   "n": 20,
-   "src": "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
+   "n": 18,
+   "src": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
    "srcs": [
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 0012.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 003.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - Microcom II 004.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - for the engineer who has everything.jpg"
+    "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Ad.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/020-7c831c4bc3470f66.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/018-7e9639286fca7c98.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3292 \u00b7 1977|10",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 18.433333333333334,
+   "start": 198.033,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3292.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3292.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2cf3978d6106bf6b.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.10343750000000002,
+     0.031174999999999977,
+     0.793125,
+     0.6439
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 19,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3292.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/019-bdbab18fede5e1c0.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3293 \u00b7 1977|10",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.453,
+     0.556,
+     0.5
+    ]
+   ],
+   "dur": 18.433333333333334,
+   "start": 216.467,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3293.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3293.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2ecb4caa7082d5fd.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.33575703125000006,
+     0.16825833333333332,
+     0.36153281249999997,
+     0.5753583333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 20,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3293.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/020-6d7c9926f446956b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7601,8 +7485,8 @@
    "start": 234.9,
    "id": "card:The first desks",
    "frame": {
-    "view": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/up-2dabc2993040eb94.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2dabc2993040eb94.jpg",
+    "view": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/up-d1ce90bb48a3be96.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-d1ce90bb48a3be96.jpg",
     "pic": [
      0.2847206913827655,
      0.03000000000000003,
@@ -7625,9 +7509,9 @@
    "n": 21,
    "src": null,
    "srcs": [],
-   "under": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
+   "under": "Consoles/1960-1969/1967-1969/Ash and Wood console/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/021-e1577c2baa0beeed.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/021-74f4a8e48ba252f1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7654,11 +7538,11 @@
    ],
    "dur": 8.7,
    "start": 243.567,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
+   "id": "Consoles/1960-1969/1967-1969/Ash and Wood console/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
    "auto": false,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-4b3085f177e59683.jpg",
+    "view": "Consoles/1960-1969/1967-1969/Ash and Wood console/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c6a682b2c0b017e8.jpg",
     "pic": [
      0.2847206913827655,
      0.03000000000000003,
@@ -7678,27 +7562,27 @@
    "traceable": false,
    "named": [],
    "n": 22,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
+   "src": "Consoles/1960-1969/1967-1969/Ash and Wood console/1967 - 1967-1969 - Ward Beck Systems Ash and Wood.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/022-8857b74217ddb7cc.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/022-ac56e1dd64b3cad4.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 5,
    "kind": "triple",
-   "caption": "1967-1969",
+   "caption": "2010-06-28 - Canon XSi - cards and control surface",
    "move": "triple",
    "keys": [],
    "dur": 11.0,
    "start": 252.267,
-   "id": "triple:Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4394.jpg",
+   "id": "triple:Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4455.jpg | Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4456.jpg | Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4458.jpg | Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4459.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b0e8881a2c2c94f7.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4455.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-44155b23309f67fd.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -7717,8 +7601,8 @@
    },
    "frames": [
     {
-     "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b0e8881a2c2c94f7.jpg",
+     "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4455.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-44155b23309f67fd.jpg",
      "pic": [
       0.1029231517509728,
       0.03000000000000003,
@@ -7736,8 +7620,8 @@
      "figure_v": 2
     },
     {
-     "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4394.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-eed35c80ab59808f.jpg",
+     "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4456.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-55a8c9ccae17bfa2.jpg",
      "pic": [
       0.1029231517509728,
       0.03000000000000003,
@@ -7745,10 +7629,48 @@
       0.94
      ],
      "ink": [
+      0.12046071254863817,
+      0.11930000000000002,
+      0.7094439688715952,
+      0.8507
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4458.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-7b0c733bbb4bdc84.jpg",
+     "pic": [
       0.1029231517509728,
       0.03000000000000003,
       0.7941536964980543,
       0.94
+     ],
+     "ink": [
+      0.18664018725680936,
+      0.04096666666666669,
+      0.6019023224708172,
+      0.9290333333333333
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4459.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-537bd4779cd70dcb.jpg",
+     "pic": [
+      0.1029231517509728,
+      0.03000000000000003,
+      0.7941536964980543,
+      0.94
+     ],
+     "ink": [
+      0.10391584387159537,
+      0.03000000000000003,
+      0.783895877918288,
+      0.9388249999999999
      ],
      "faces": [],
      "figure": null,
@@ -7758,14 +7680,16 @@
    "traceable": false,
    "named": [],
    "n": 23,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg",
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4455.jpg",
    "srcs": [
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4393.jpg",
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4394.jpg"
+    "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4455.jpg",
+    "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4456.jpg",
+    "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4458.jpg",
+    "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4459.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/023-8a1a68c0d8deec2c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/023-77d67ad0636319b7.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7818,7 +7742,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/024-2f0c8b0b1b6b7697.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/024-5b7e20f2eff4d695.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7873,7 +7797,7 @@
    "under": "ADVERTISEMENTS/19xx - MF6.jpg",
    "trace": null,
    "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/025-5fa039a181669036.mp4",
-   "rendered": false,
+   "rendered": true,
    "lift": false
   },
   {
@@ -7928,7 +7852,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/026-457bbcdd45df1b04.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/026-fbd7d5c0df03822c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -7940,11 +7864,11 @@
    "keys": [],
    "dur": 17.233333333333334,
    "start": 296.2,
-   "id": "xfade:Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg",
+   "id": "xfade:Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg | Modules/AMPLIFIERS/M124/PHOTOS/1968 - M124 - IMG_0174.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-51b7567a743ac532.jpg",
+    "view": "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-69a20883412ddd32.jpg",
     "pic": [
      0.15810539984319874,
      0.029999999999999978,
@@ -7963,8 +7887,8 @@
    },
    "frames": [
     {
-     "view": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-51b7567a743ac532.jpg",
+     "view": "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-69a20883412ddd32.jpg",
      "pic": [
       0.15810539984319874,
       0.029999999999999978,
@@ -7982,8 +7906,8 @@
      "figure_v": 2
     },
     {
-     "view": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-70316da3c24573e4.jpg",
+     "view": "Modules/AMPLIFIERS/M124/PHOTOS/1968 - M124 - IMG_0174.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-e80b016fbfc208da.jpg",
      "pic": [
       0.1029231517509728,
       0.03000000000000003,
@@ -8004,14 +7928,14 @@
    "traceable": false,
    "named": [],
    "n": 27,
-   "src": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+   "src": "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
    "srcs": [
-    "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
-    "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg"
+    "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+    "Modules/AMPLIFIERS/M124/PHOTOS/1968 - M124 - IMG_0174.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/027-ae821f50ad7a727b.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/027-8fa283f16306ff7f.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8040,8 +7964,8 @@
    "start": 313.433,
    "id": "card:The 400 series begins: processing",
    "frame": {
-    "view": "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ec30cdd62d676c01.jpg",
+    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9ba949d7306c12d7.jpg",
     "pic": [
      0.2811924146147736,
      0.030000000000000086,
@@ -8063,9 +7987,9 @@
    "n": 28,
    "src": null,
    "srcs": [],
-   "under": "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "under": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/028-efbd6f137e073db1.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/028-9f461334a3d482cc.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8096,12 +8020,12 @@
    ],
    "dur": 8.0,
    "start": 322.633,
-   "id": "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
    "cue": 13,
    "auto": false,
    "frame": {
-    "view": "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ec30cdd62d676c01.jpg",
+    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9ba949d7306c12d7.jpg",
     "pic": [
      0.2811924146147736,
      0.030000000000000086,
@@ -8123,11 +8047,11 @@
     13
    ],
    "n": 29,
-   "src": "Modules/FILTERS/M402A/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
+   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/PHOTOS/1968 - M402A - Archived - wbsps - promo - m402a eq - 005.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/029-9ec31087cf37a53b.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/029-18df6575af9383cc.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8139,23 +8063,23 @@
    "keys": [],
    "dur": 26.066666666666666,
    "start": 330.633,
-   "id": "xfade:Modules/FILTERS/M402A/1968 - M402A - 144-06-002 - MIN BEND RAD UNESS SPECIFIED.jpg | Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg",
+   "id": "xfade:Modules/FILTERS/M402A/MANUALS/1968 - M402A - Spec Sheet (2).pdf | Modules/FILTERS/M402A/MANUALS/19xx - M402A - M402A.jpg",
    "cue": 13,
    "auto": true,
    "frame": {
-    "view": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/up-77b7eeb30ca94e05.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-6425bbbc755900ef.jpg",
+    "view": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/pdf-4bcdebb72b8a5319.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-4bcdebb72b8a5319.jpg",
     "pic": [
-     0.12594714285714287,
+     0.2985302534750614,
      0.03000000000000003,
-     0.7481057142857143,
+     0.4029394930498773,
      0.94
     ],
     "ink": [
-     0.29832316785714286,
-     0.03000000000000003,
-     0.5757296892857142,
-     0.8702833333333333
+     0.32421764615699106,
+     0.08013333333333336,
+     0.3389728485282093,
+     0.8103583333333333
     ],
     "faces": [],
     "figure": null,
@@ -8163,38 +8087,38 @@
    },
    "frames": [
     {
-     "view": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/up-77b7eeb30ca94e05.png",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-6425bbbc755900ef.jpg",
+     "view": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/pdf-4bcdebb72b8a5319.png",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-4bcdebb72b8a5319.jpg",
      "pic": [
-      0.12594714285714287,
+      0.2985302534750614,
       0.03000000000000003,
-      0.7481057142857143,
+      0.4029394930498773,
       0.94
      ],
      "ink": [
-      0.29832316785714286,
-      0.03000000000000003,
-      0.5757296892857142,
-      0.8702833333333333
+      0.32421764615699106,
+      0.08013333333333336,
+      0.3389728485282093,
+      0.8103583333333333
      ],
      "faces": [],
      "figure": null,
      "figure_v": 2
     },
     {
-     "view": "Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-cd97d62d580eb5c7.jpg",
+     "view": "Modules/FILTERS/M402A/MANUALS/19xx - M402A - M402A.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-d34d37ab3f901e11.jpg",
      "pic": [
-      0.29555000000000003,
+      0.29755067567567567,
       0.03000000000000003,
-      0.4089,
+      0.40489864864864866,
       0.94
      ],
      "ink": [
-      0.30883925,
-      0.266175,
-      0.37806212499999997,
-      0.6928583333333334
+      0.3149275760135135,
+      0.2759666666666667,
+      0.3279679054054054,
+      0.6536916666666667
      ],
      "faces": [],
      "figure": null,
@@ -8206,14 +8130,14 @@
     13
    ],
    "n": 30,
-   "src": "Modules/FILTERS/M402A/1968 - M402A - 144-06-002 - MIN BEND RAD UNESS SPECIFIED.jpg",
+   "src": "Modules/FILTERS/M402A/MANUALS/1968 - M402A - Spec Sheet (2).pdf",
    "srcs": [
-    "Modules/FILTERS/M402A/1968 - M402A - 144-06-002 - MIN BEND RAD UNESS SPECIFIED.jpg",
-    "Modules/FILTERS/M402A/Ward Beck Systems M402A 4.jpg"
+    "Modules/FILTERS/M402A/MANUALS/1968 - M402A - Spec Sheet (2).pdf",
+    "Modules/FILTERS/M402A/MANUALS/19xx - M402A - M402A.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/030-5c20443b208457c9.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/030-5798c24fa031918a.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8242,19 +8166,19 @@
    "start": 356.7,
    "id": "card:Inside the M402A",
    "frame": {
-    "view": "Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a equalizer 001.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-f9282632a930d215.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3294.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-12e90b921b784ef7.jpg",
     "pic": [
-     0.4282888788426763,
-     0.03000000000000003,
-     0.14342224231464737,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.5121311313291139,
-     0.10950833333333335,
-     0.04744885849909584,
-     0.7711916666666666
+     0.10343750000000002,
+     0.040966666666666644,
+     0.793125,
+     0.7222333333333334
     ],
     "faces": [],
     "figure": null,
@@ -8265,9 +8189,9 @@
    "n": 31,
    "src": null,
    "srcs": [],
-   "under": "Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a equalizer 001.jpg",
+   "under": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3294.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/031-4006b523bc97be9a.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/031-3e7b7d64eac44fa4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8275,16 +8199,29 @@
    "beat": 8,
    "kind": "pic",
    "caption": "M402A equalizer schematic, drawing 402-02-010, 1968",
-   "move": "lift",
-   "keys": [],
-   "dur": 12.0,
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.512,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 8.933333333333334,
    "start": 363.7,
-   "id": "Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+   "id": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
    "cue": 6,
    "auto": false,
    "frame": {
-    "view": "Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-cfa4f85350388520.jpg",
+    "view": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-dc91f8ee2a338109.jpg",
     "pic": [
      0.030000000000000013,
      0.29575308641975306,
@@ -8301,180 +8238,162 @@
     "figure": null,
     "figure_v": 2
    },
-   "traceable": true,
-   "named": [
-    6
-   ],
-   "n": 32,
-   "src": "Modules/FILTERS/M402A/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": "_traces/e23d8d98894e42f5.svg",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/032-69c462ae89b97e4d.mp4",
-   "rendered": false,
-   "lift": true
-  },
-  {
-   "beat": 8,
-   "kind": "pic",
-   "caption": "Circuit description page from the M402A manual",
-   "move": "yours",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.1
-    ],
-    [
-     0.5,
-     0.484,
-     0.48,
-     0.34
-    ],
-    [
-     1,
-     0.578,
-     0.877,
-     0.352
-    ]
-   ],
-   "dur": 8.0,
-   "start": 375.7,
-   "id": "Modules/FILTERS/M402A/1968 - M402A - P6.jpg",
-   "cue": 6,
-   "auto": false,
-   "frame": {
-    "view": "Modules/FILTERS/M402A/1968 - M402A - P6.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-586c02eb2a59a940.jpg",
-    "pic": [
-     0.31299201369081575,
-     0.029999999999999978,
-     0.37401597261836855,
-     0.9400000000000001
-    ],
-    "ink": [
-     0.3718995293782088,
-     0.06054999999999998,
-     0.2873689389617799,
-     0.6634833333333334
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
    "traceable": false,
    "named": [
     6
    ],
-   "n": 33,
-   "src": "Modules/FILTERS/M402A/1968 - M402A - P6.jpg",
+   "n": 32,
+   "src": "Github.WardBeckSystems/MODULES.FILTERS.M402A-Equalizer/SCHEMATICS/1968 - M402A - B 402-02-010 - M402A EFFECTS - EQUALIZER SCHEMATIC.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/033-33e20d2df36fbb81.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/032-fad537091e66f5da.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 8,
    "kind": "pic",
-   "caption": "The M402A equalizer module",
-   "move": "yours",
+   "caption": "M612 \u00b7 Img_3294 \u00b7 1977|10",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.59,
+     0.59,
+     1.15
+    ]
+   ],
+   "dur": 11.666666666666666,
+   "start": 372.633,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3294.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3294.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-12e90b921b784ef7.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.10343750000000002,
+     0.040966666666666644,
+     0.793125,
+     0.7222333333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 33,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3294.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/033-6a17077a3f573e6e.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3296 \u00b7 1977|10",
+   "move": "pan_l",
+   "keys": [
+    [
+     0,
+     0.9,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.429,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 11.7,
+   "start": 384.3,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3296.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3296.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-70e13c8a92fc5028.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.10343750000000002,
+     0.040966666666666644,
+     0.519496875,
+     0.908275
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 34,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3296.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/034-47c148a69adff69f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3297 \u00b7 1977|10",
+   "move": "scroll",
    "keys": [
     [
      0,
      0.5,
      0.12,
-     1
+     1.0
     ],
     [
      1,
-     -0.11,
-     0.862,
-     1
-    ]
-   ],
-   "dur": 8.0,
-   "start": 383.7,
-   "id": "Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a equalizer 001.jpg",
-   "cue": 6,
-   "auto": false,
-   "frame": {
-    "view": "Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a equalizer 001.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-f9282632a930d215.jpg",
-    "pic": [
-     0.4282888788426763,
-     0.03000000000000003,
-     0.14342224231464737,
-     0.94
-    ],
-    "ink": [
-     0.5121311313291139,
-     0.10950833333333335,
-     0.04744885849909584,
-     0.7711916666666666
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    6
-   ],
-   "n": 34,
-   "src": "Modules/FILTERS/M402A/1968 - M402A - wbsps - module - m402a equalizer 001.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/034-ddcb8827ef93b406.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 8,
-   "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4395 \u00b7 1967|0",
-   "move": "settle_out",
-   "keys": [
-    [
-     0,
-     0.6,
-     0.4,
-     1.6
-    ],
-    [
      0.5,
-     0.597,
-     0.403,
-     1.608
-    ],
-    [
-     1,
-     0.585,
-     0.415,
-     1.368
+     0.59,
+     1.0
     ]
    ],
-   "dur": 8.0,
-   "start": 391.7,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4395.jpg",
+   "dur": 11.666666666666666,
+   "start": 396.0,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3297.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4395.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-44b9c711a1676a5f.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3297.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-965dae7113d08ad1.jpg",
     "pic": [
-     0.1029231517509728,
+     0.32375000000000004,
      0.03000000000000003,
-     0.7941536964980543,
+     0.3525,
      0.94
     ],
     "ink": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
+     0.32375000000000004,
+     0.266175,
+     0.3525,
+     0.555775
     ],
     "faces": [],
     "figure": null,
@@ -8483,18 +8402,18 @@
    "traceable": false,
    "named": [],
    "n": 35,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4395.jpg",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3297.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/035-a0473bfcc55d327c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/035-a411b36176c88d0b.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 8,
    "kind": "pic",
-   "caption": "M612 \u00b7 Img_3292 \u00b7 1977|10",
+   "caption": "M612 \u00b7 Img_3298 \u00b7 1977|10",
    "move": "dive",
    "keys": [
     [
@@ -8507,22 +8426,22 @@
      0.35,
      0.5,
      0.5,
-     0.038
+     0.042
     ],
     [
      1,
-     0.531,
-     0.474,
-     0.41
+     0.534,
+     0.472,
+     0.449
     ]
    ],
-   "dur": 10.3,
-   "start": 399.7,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3292.jpg",
+   "dur": 11.666666666666666,
+   "start": 407.667,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3298.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3292.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2a7ffb8bcd8ed95e.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3298.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b3824b0f109cebda.jpg",
     "pic": [
      0.10343750000000002,
      0.029999999999999978,
@@ -8531,9 +8450,9 @@
     ],
     "ink": [
      0.10343750000000002,
-     0.031174999999999977,
+     0.26617499999999994,
      0.793125,
-     0.6439
+     0.703825
     ],
     "faces": [],
     "figure": null,
@@ -8542,116 +8461,97 @@
    "traceable": false,
    "named": [],
    "n": 36,
-   "src": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3292.jpg",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3298.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/036-0a86e144884d0493.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/036-f33eaba5138de3b6.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 8,
    "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4396 \u00b7 1967|0",
-   "move": "settle_out",
-   "keys": [
-    [
-     0,
-     0.6,
-     0.4,
-     1.6
-    ],
-    [
-     0.5,
-     0.595,
-     0.405,
-     1.613
-    ],
-    [
-     1,
-     0.574,
-     0.426,
-     1.206
-    ]
-   ],
-   "dur": 16.333333333333332,
-   "start": 410.0,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4396.jpg",
+   "caption": "612-02-001 \u00b7 Distribution Amplifier Schematic \u00b7 drawn by P. Mahoney \u00b7 Iss 18 (2) \u00b7 1981|14",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 419.333,
+   "id": "Modules/AMPLIFIERS/M612/SCHEMATICS/1981 - 612-02-001 - DISTRIBUTION AMPLIFIER SCHEMATIC - DRN P. Mahoney - ISS 18 (2).jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4396.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c688b95e5b0381f9.jpg",
+    "view": "Modules/AMPLIFIERS/M612/SCHEMATICS/1981 - 612-02-001 - DISTRIBUTION AMPLIFIER SCHEMATIC - DRN P. Mahoney - ISS 18 (2).jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-e2e06c686e498ece.jpg",
     "pic": [
-     0.1029231517509728,
+     0.2941193311956024,
      0.03000000000000003,
-     0.7941536964980543,
+     0.4117613376087952,
      0.94
     ],
     "ink": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
+     0.2941193311956024,
+     0.03117500000000003,
+     0.3812223717361429,
+     0.93765
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
-   "traceable": false,
+   "traceable": true,
    "named": [],
    "n": 37,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4396.jpg",
+   "src": "Modules/AMPLIFIERS/M612/SCHEMATICS/1981 - 612-02-001 - DISTRIBUTION AMPLIFIER SCHEMATIC - DRN P. Mahoney - ISS 18 (2).jpg",
    "srcs": [],
    "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/037-e2b5f9650f30b470.mp4",
+   "trace": "_traces/d6358d98b098eeec.svg",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/037-ada703938b9df01b.mp4",
    "rendered": false,
-   "lift": false
+   "lift": true
   },
   {
    "beat": 8,
    "kind": "pic",
-   "caption": "M612 \u00b7 Img_3293 \u00b7 1977|10",
-   "move": "yours",
+   "caption": "1967-1969 \u00b7 Img_4461 \u00b7 1967|0",
+   "move": "settle",
    "keys": [
     [
      0,
-     0.7,
-     0.66,
+     0.3,
+     0.32,
      1.5
     ],
     [
      0.45,
-     0.378,
-     0.341,
-     1.532
+     0.324,
+     0.344,
+     1.541
     ],
     [
      1,
-     0.512,
-     0.185,
-     1.468
+     0.577,
+     0.549,
+     1.459
     ]
    ],
-   "dur": 16.333333333333332,
-   "start": 426.333,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg",
+   "dur": 11.333333333333334,
+   "start": 431.333,
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4461.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c3e1762f66b6b7cf.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4461.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-211a807c56d954a7.jpg",
     "pic": [
-     0.10343750000000002,
-     0.029999999999999978,
-     0.793125,
-     0.9400000000000001
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
     ],
     "ink": [
-     0.33575703125000006,
-     0.16825833333333332,
-     0.36153281249999997,
-     0.5753583333333334
+     0.137005581225681,
+     0.03117500000000003,
+     0.7508061405642023,
+     0.93765
     ],
     "faces": [],
     "figure": null,
@@ -8660,11 +8560,11 @@
    "traceable": false,
    "named": [],
    "n": 38,
-   "src": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3293.jpg",
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4461.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/038-77da98252639f265.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/038-8e1644420f00aa00.mp4",
    "rendered": false,
    "lift": false
   },
@@ -8693,321 +8593,8 @@
    "start": 442.667,
    "id": "card:Inside the M406B",
    "frame": {
-    "view": "Modules/DYNAMICS/M406B/1969 - M406B - wbsps - promo - m406b comp - 003.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-83e94510a039bb8a.jpg",
-    "pic": [
-     0.2747121242891958,
-     0.03000000000000003,
-     0.45057575142160844,
-     0.94
-    ],
-    "ink": [
-     0.3503713025487408,
-     0.12909166666666672,
-     0.3180313845450853,
-     0.8299416666666668
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 39,
-   "src": null,
-   "srcs": [],
-   "under": "Modules/DYNAMICS/M406B/1969 - M406B - wbsps - promo - m406b comp - 003.jpg",
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/039-1a4734919e81ec1d.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 9,
-   "kind": "pic",
-   "caption": "M406B compressor schematic, 1969",
-   "move": "yours",
-   "keys": [
-    [
-     0,
-     0.448,
-     0.387,
-     1.5
-    ],
-    [
-     0.45,
-     0.507,
-     0.561,
-     1.525
-    ],
-    [
-     1,
-     0.235,
-     0.263,
-     5.903
-    ]
-   ],
-   "dur": 8.0,
-   "start": 449.667,
-   "id": "Modules/DYNAMICS/M406B/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
-   "cue": 6,
-   "auto": false,
-   "frame": {
-    "view": "Modules/DYNAMICS/M406B/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-d48bc2791fe26ff6.jpg",
-    "pic": [
-     0.12607234589041091,
-     0.029999999999999978,
-     0.7478553082191781,
-     0.9400000000000001
-    ],
-    "ink": [
-     0.1270071650256849,
-     0.029999999999999978,
-     0.7469204890839042,
-     0.9400000000000001
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    6
-   ],
-   "n": 40,
-   "src": "Modules/DYNAMICS/M406B/1969 - M406B - SCHEMATIC CEILING CONTROL MODIFIED.png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/040-b1967153e01a5500.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 9,
-   "kind": "xfade",
-   "caption": "M406B: from the drawing to the module",
-   "move": "xfade",
-   "keys": [],
-   "dur": 11.0,
-   "start": 457.667,
-   "id": "xfade:Modules/DYNAMICS/M406B/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png | Modules/DYNAMICS/M406B/1969 - M406B - wbsps - promo - m406b comp - 003.jpg",
-   "cue": 6,
-   "auto": true,
-   "frame": {
-    "view": "Modules/DYNAMICS/M406B/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-fecdb5d62fe2dd19.jpg",
-    "pic": [
-     0.1260386931311329,
-     0.029999999999999978,
-     0.7479226137377342,
-     0.9400000000000001
-    ],
-    "ink": [
-     0.1260386931311329,
-     0.029999999999999978,
-     0.7479226137377342,
-     0.9400000000000001
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "frames": [
-    {
-     "view": "Modules/DYNAMICS/M406B/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-fecdb5d62fe2dd19.jpg",
-     "pic": [
-      0.1260386931311329,
-      0.029999999999999978,
-      0.7479226137377342,
-      0.9400000000000001
-     ],
-     "ink": [
-      0.1260386931311329,
-      0.029999999999999978,
-      0.7479226137377342,
-      0.9400000000000001
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "Modules/DYNAMICS/M406B/1969 - M406B - wbsps - promo - m406b comp - 003.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-83e94510a039bb8a.jpg",
-     "pic": [
-      0.2747121242891958,
-      0.03000000000000003,
-      0.45057575142160844,
-      0.94
-     ],
-     "ink": [
-      0.3503713025487408,
-      0.12909166666666672,
-      0.3180313845450853,
-      0.8299416666666668
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    }
-   ],
-   "traceable": false,
-   "named": [
-    6
-   ],
-   "n": 41,
-   "src": "Modules/DYNAMICS/M406B/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
-   "srcs": [
-    "Modules/DYNAMICS/M406B/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
-    "Modules/DYNAMICS/M406B/1969 - M406B - wbsps - promo - m406b comp - 003.jpg"
-   ],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/041-f3313619c517e0e9.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 9,
-   "kind": "pic",
-   "caption": "M406B circuit description, page one",
-   "move": "yours",
-   "keys": [
-    [
-     0,
-     0.406,
-     0.851,
-     1.6
-    ],
-    [
-     0.5,
-     0.441,
-     0.549,
-     1.608
-    ],
-    [
-     1,
-     0.391,
-     0.207,
-     1.368
-    ]
-   ],
-   "dur": 8.0,
-   "start": 468.667,
-   "id": "Modules/DYNAMICS/M406B/1969 - M406B - P6.jpg",
-   "cue": 6,
-   "auto": false,
-   "frame": {
-    "view": "Modules/DYNAMICS/M406B/1969 - M406B - P6.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-d05eb7cee25061f1.jpg",
-    "pic": [
-     0.31299201369081575,
-     0.029999999999999978,
-     0.37401597261836855,
-     0.9400000000000001
-    ],
-    "ink": [
-     0.3835875285225328,
-     0.11929999999999999,
-     0.27178494010268117,
-     0.6732750000000001
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    6
-   ],
-   "n": 42,
-   "src": "Modules/DYNAMICS/M406B/1969 - M406B - P6.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/042-8042e896a9825615.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 9,
-   "kind": "pic",
-   "caption": "M406B circuit description, page two: the 750 kilohertz pulse-width gain control",
-   "move": "yours",
-   "keys": [
-    [
-     0,
-     0.789,
-     0.464,
-     0.1
-    ],
-    [
-     0.5,
-     0.484,
-     0.341,
-     0.34
-    ],
-    [
-     1,
-     0.549,
-     0.749,
-     0.352
-    ]
-   ],
-   "dur": 8.0,
-   "start": 476.667,
-   "id": "Modules/DYNAMICS/M406B/1969 - M406B - P7.jpg",
-   "cue": 6,
-   "auto": false,
-   "frame": {
-    "view": "Modules/DYNAMICS/M406B/1969 - M406B - P7.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-8ec19b8d1cff799c.jpg",
-    "pic": [
-     0.31299201369081575,
-     0.029999999999999978,
-     0.37401597261836855,
-     0.9400000000000001
-    ],
-    "ink": [
-     0.3680035296634341,
-     0.08992499999999999,
-     0.2912649386765545,
-     0.7711916666666667
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    6
-   ],
-   "n": 43,
-   "src": "Modules/DYNAMICS/M406B/1969 - M406B - P7.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/043-8414fd83dbae300a.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 9,
-   "kind": "triple",
-   "caption": "M406B",
-   "move": "triple",
-   "keys": [],
-   "dur": 30.766666666666666,
-   "start": 484.667,
-   "id": "triple:Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg | Modules/DYNAMICS/M406B/Ward Beck Systems M406B 2.jpg",
-   "cue": 6,
-   "auto": true,
-   "frame": {
-    "view": "Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-081ec76056fba452.jpg",
+    "view": "Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-1b4ff1ec8f209390.jpg",
     "pic": [
      0.2915138584403383,
      0.030000000000000086,
@@ -9024,10 +8611,70 @@
     "figure": null,
     "figure_v": 2
    },
+   "traceable": false,
+   "named": [],
+   "n": 39,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/039-4fffce4a4528ad75.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "xfade",
+   "caption": "M406B: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.1,
+   "start": 449.667,
+   "id": "xfade:Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png | Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "cue": 6,
+   "auto": true,
+   "frame": {
+    "view": "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b405143f1e73d4c9.jpg",
+    "pic": [
+     0.1260386931311329,
+     0.029999999999999978,
+     0.7479226137377342,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.1260386931311329,
+     0.029999999999999978,
+     0.7479226137377342,
+     0.9400000000000001
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
    "frames": [
     {
-     "view": "Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-081ec76056fba452.jpg",
+     "view": "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b405143f1e73d4c9.jpg",
+     "pic": [
+      0.1260386931311329,
+      0.029999999999999978,
+      0.7479226137377342,
+      0.9400000000000001
+     ],
+     "ink": [
+      0.1260386931311329,
+      0.029999999999999978,
+      0.7479226137377342,
+      0.9400000000000001
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-1b4ff1ec8f209390.jpg",
      "pic": [
       0.2915138584403383,
       0.030000000000000086,
@@ -9043,40 +8690,238 @@
      "faces": [],
      "figure": null,
      "figure_v": 2
-    },
-    {
-     "view": "Modules/DYNAMICS/M406B/Ward Beck Systems M406B 2.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-23c8febc071a5c11.jpg",
-     "pic": [
-      0.29555000000000003,
-      0.03000000000000003,
-      0.4089,
-      0.94
-     ],
-     "ink": [
-      0.304579875,
-      0.14867500000000003,
-      0.37806212499999997,
-      0.8201499999999999
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
     }
    ],
    "traceable": false,
    "named": [
     6
    ],
-   "n": 44,
-   "src": "Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg",
+   "n": 40,
+   "src": "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
    "srcs": [
-    "Modules/DYNAMICS/M406B/Archived - wbsps - promo - m406b comp - 002.jpg",
-    "Modules/DYNAMICS/M406B/Ward Beck Systems M406B 2.jpg"
+    "Modules/DYNAMICS/M406B/SCHEMATICS/1968 - B 406-02--13 - COMPRESSOR SCHEMATIC CEILING CONTROL MODIFIED - ISS 2.png",
+    "Modules/DYNAMICS/M406B/MANUALS/Archived - wbsps - promo - m406b comp - 002.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/044-e7a2236bb2f1e497.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/040-471cee2e0b19921b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3300 \u00b7 1977|10",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.453,
+     0.556,
+     0.5
+    ]
+   ],
+   "dur": 13.666666666666666,
+   "start": 460.767,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3300.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3300.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b3c51c14ed13b0e7.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.10343750000000002,
+     0.050758333333333315,
+     0.793125,
+     0.7320250000000001
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 41,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3300.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/041-2810b808c05aba3e.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "612-02-002 \u00b7 Audio Distribution Amplifier Schematic \u00b7 Iss 1",
+   "move": "lift",
+   "keys": [],
+   "dur": 13.666666666666666,
+   "start": 474.433,
+   "id": "Modules/AMPLIFIERS/M612/SCHEMATICS/19xx - 612-02-002 - AUDIO DISTRIBUTION AMPLIFIER SCHEMATIC - ISS 1.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/SCHEMATICS/19xx - 612-02-002 - AUDIO DISTRIBUTION AMPLIFIER SCHEMATIC - ISS 1.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-592a93e24342784a.jpg",
+    "pic": [
+     0.29269488007380073,
+     0.03000000000000003,
+     0.4146102398523985,
+     0.94
+    ],
+    "ink": [
+     0.29269488007380073,
+     0.19763333333333338,
+     0.414091977052583,
+     0.7723666666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [],
+   "n": 42,
+   "src": "Modules/AMPLIFIERS/M612/SCHEMATICS/19xx - 612-02-002 - AUDIO DISTRIBUTION AMPLIFIER SCHEMATIC - ISS 1.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": "_traces/17d9823021380b92.svg",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/042-a6b4816660800a70.mp4",
+   "rendered": false,
+   "lift": true
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "1967-1969 \u00b7 Img_4462 \u00b7 1967|0",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.328,
+     0.348,
+     1.547
+    ],
+    [
+     1,
+     0.62,
+     0.583,
+     1.453
+    ]
+   ],
+   "dur": 13.666666666666666,
+   "start": 488.1,
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4462.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4462.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b1c35f544b6ae584.jpg",
+    "pic": [
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
+    ],
+    "ink": [
+     0.2445472276264592,
+     0.4522166666666667,
+     0.49436067607003886,
+     0.5177833333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 43,
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4462.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/043-8068ef4b7337aeef.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3301 \u00b7 1977|10",
+   "move": "settle_b",
+   "keys": [
+    [
+     0,
+     0.7,
+     0.66,
+     1.5
+    ],
+    [
+     0.45,
+     0.672,
+     0.632,
+     1.547
+    ],
+    [
+     1,
+     0.38,
+     0.416,
+     1.453
+    ]
+   ],
+   "dur": 13.666666666666666,
+   "start": 501.767,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3301.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3301.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-e80c6816cbb3f6e4.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.5753468749999999,
+     0.10950833333333332,
+     0.1302046875,
+     0.7614000000000001
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 44,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3301.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/044-1c9538e20e572c52.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9132,7 +8977,7 @@
    "under": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 600 series.jpg",
    "trace": null,
    "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/045-c0aa6de91dbfee3c.mp4",
-   "rendered": false,
+   "rendered": true,
    "lift": false
   },
   {
@@ -9193,7 +9038,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/046-c84f0b7ffd39a18a.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/046-4d808f0ed39844b4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9205,12 +9050,12 @@
    "keys": [],
    "dur": 11.0,
    "start": 550.467,
-   "id": "xfade:Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+   "id": "xfade:Modules/AMPLIFIERS/M600/MECHANICAL/1970 - M600 - 600-04-010 - AUDIO AMPLIFIER PERSPECTIVE LAYOUT.jpg | Modules/AMPLIFIERS/M600/PHOTOS/1970 - M600 - wbsps - promo - m600 - 003.jpg",
    "cue": 38,
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-28db2d4896cc9f7a.jpg",
+    "view": "Modules/AMPLIFIERS/M600/MECHANICAL/1970 - M600 - 600-04-010 - AUDIO AMPLIFIER PERSPECTIVE LAYOUT.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a68b304738c18f57.jpg",
     "pic": [
      0.29269488007380073,
      0.03000000000000003,
@@ -9219,9 +9064,9 @@
     ],
     "ink": [
      0.29269488007380073,
-     0.23680000000000004,
-     0.4097731203874539,
-     0.732025
+     0.5109666666666665,
+     0.4011354070571956,
+     0.45903333333333335
     ],
     "faces": [],
     "figure": null,
@@ -9229,8 +9074,8 @@
    },
    "frames": [
     {
-     "view": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-28db2d4896cc9f7a.jpg",
+     "view": "Modules/AMPLIFIERS/M600/MECHANICAL/1970 - M600 - 600-04-010 - AUDIO AMPLIFIER PERSPECTIVE LAYOUT.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a68b304738c18f57.jpg",
      "pic": [
       0.29269488007380073,
       0.03000000000000003,
@@ -9239,17 +9084,17 @@
      ],
      "ink": [
       0.29269488007380073,
-      0.23680000000000004,
-      0.4097731203874539,
-      0.732025
+      0.5109666666666665,
+      0.4011354070571956,
+      0.45903333333333335
      ],
      "faces": [],
      "figure": null,
      "figure_v": 2
     },
     {
-     "view": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-8278f4a99ff61903.jpg",
+     "view": "Modules/AMPLIFIERS/M600/PHOTOS/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c0e2fd2ee723f8bf.jpg",
      "pic": [
       0.14230325996677742,
       0.029999999999999978,
@@ -9272,42 +9117,42 @@
     38
    ],
    "n": 47,
-   "src": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
+   "src": "Modules/AMPLIFIERS/M600/MECHANICAL/1970 - M600 - 600-04-010 - AUDIO AMPLIFIER PERSPECTIVE LAYOUT.jpg",
    "srcs": [
-    "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
-    "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg"
+    "Modules/AMPLIFIERS/M600/MECHANICAL/1970 - M600 - 600-04-010 - AUDIO AMPLIFIER PERSPECTIVE LAYOUT.jpg",
+    "Modules/AMPLIFIERS/M600/PHOTOS/1970 - M600 - wbsps - promo - m600 - 003.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/047-16c2d87d32637041.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/047-de9a1119de909ffd.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 10,
    "kind": "triple",
-   "caption": "M666",
+   "caption": "PHOTOS",
    "move": "triple",
    "keys": [],
    "dur": 11.0,
    "start": 561.467,
-   "id": "triple:Modules/AMPLIFIERS/M666/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg | Modules/AMPLIFIERS/M666/19xx - M666 - 001.jpg | Modules/AMPLIFIERS/M666/19xx - M666 - file.jpg",
-   "cue": 58,
+   "id": "triple:Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg | Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - 002.jpg",
+   "cue": 46,
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M666/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-35a4449ebbee9b42.jpg",
+    "view": "Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a7069154749f027e.jpg",
     "pic": [
-     0.13795371867421183,
+     0.1223832923832924,
      0.03000000000000003,
-     0.7240925626515763,
+     0.7552334152334151,
      0.94
     ],
     "ink": [
-     0.19919988126515767,
-     0.15846666666666667,
-     0.6317707609135004,
-     0.8115333333333332
+     0.18626345208845213,
+     0.13888333333333336,
+     0.6668081695331695,
+     0.8201499999999999
     ],
     "faces": [],
     "figure": null,
@@ -9315,57 +9160,38 @@
    },
    "frames": [
     {
-     "view": "Modules/AMPLIFIERS/M666/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-35a4449ebbee9b42.jpg",
+     "view": "Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a7069154749f027e.jpg",
      "pic": [
-      0.13795371867421183,
+      0.1223832923832924,
       0.03000000000000003,
-      0.7240925626515763,
+      0.7552334152334151,
       0.94
      ],
      "ink": [
-      0.19919988126515767,
-      0.15846666666666667,
-      0.6317707609135004,
-      0.8115333333333332
+      0.18626345208845213,
+      0.13888333333333336,
+      0.6668081695331695,
+      0.8201499999999999
      ],
      "faces": [],
      "figure": null,
      "figure_v": 2
     },
     {
-     "view": "Modules/AMPLIFIERS/M666/19xx - M666 - 001.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-e449be07e35227cc.jpg",
+     "view": "Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - 002.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-144af56b29283de2.jpg",
      "pic": [
-      0.14152542372881355,
-      0.03000000000000003,
-      0.7169491525423729,
-      0.94
+      0.22425032594524125,
+      0.030000000000000086,
+      0.5514993481095175,
+      0.9399999999999998
      ],
      "ink": [
-      0.16482627118644066,
-      0.12909166666666672,
-      0.5583241525423729,
-      0.8409083333333333
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "Modules/AMPLIFIERS/M666/19xx - M666 - file.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-fa07a862e938bc9f.jpg",
-     "pic": [
-      0.10018903591682425,
-      0.03000000000000003,
-      0.7996219281663515,
-      0.94
-     ],
-     "ink": [
-      0.20114130434782615,
-      0.37388333333333335,
-      0.6476937618147448,
-      0.5961166666666666
+      0.3226010430247719,
+      0.07034166666666675,
+      0.41224576271186436,
+      0.8201499999999998
      ],
      "faces": [],
      "figure": null,
@@ -9374,18 +9200,17 @@
    ],
    "traceable": false,
    "named": [
-    58
+    46
    ],
    "n": 48,
-   "src": "Modules/AMPLIFIERS/M666/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg",
+   "src": "Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg",
    "srcs": [
-    "Modules/AMPLIFIERS/M666/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg",
-    "Modules/AMPLIFIERS/M666/19xx - M666 - 001.jpg",
-    "Modules/AMPLIFIERS/M666/19xx - M666 - file.jpg"
+    "Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg",
+    "Modules/AMPLIFIERS/M610/PHOTOS/19xx - M610 - 002.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/048-21190d60b00e644c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/048-77ebedf0a972fa14.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9410,23 +9235,23 @@
      3.057
     ]
    ],
-   "dur": 7.0,
+   "dur": 10.766666666666667,
    "start": 572.467,
    "id": "card:Inside the M600",
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a5269a79acb6364b.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3302.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-638f61387899ade3.jpg",
     "pic": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
+     0.58360859375,
+     0.06054999999999998,
+     0.09715781250000004,
+     0.7809833333333335
     ],
     "faces": [],
     "figure": null,
@@ -9437,211 +9262,215 @@
    "n": 49,
    "src": null,
    "srcs": [],
-   "under": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
+   "under": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3302.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/049-cd12805a648e8873.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/049-37e56e032d3872a1.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 11,
    "kind": "pic",
-   "caption": "M600 audio amplifier schematic, drawing 600-02-010",
-   "move": "lift",
-   "keys": [],
-   "dur": 12.0,
-   "start": 579.467,
-   "id": "Modules/AMPLIFIERS/M600/19xx - 600-02-010 - AUDIO AMPLIFIER SCHEMATIC - ISS 1.jpg",
-   "cue": 7,
-   "auto": false,
-   "frame": {
-    "view": "Modules/AMPLIFIERS/M600/19xx - 600-02-010 - AUDIO AMPLIFIER SCHEMATIC - ISS 1.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c6fc35eaa8d9c2b1.jpg",
-    "pic": [
-     0.29269488007380073,
-     0.03000000000000003,
-     0.4146102398523985,
-     0.94
-    ],
-    "ink": [
-     0.29269488007380073,
-     0.2172166666666667,
-     0.4011354070571956,
-     0.7527833333333332
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": true,
-   "named": [
-    7
-   ],
-   "n": 50,
-   "src": "Modules/AMPLIFIERS/M600/19xx - 600-02-010 - AUDIO AMPLIFIER SCHEMATIC - ISS 1.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": "_traces/51866c6c2a5f1a50.svg",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/050-943275527feb4563.mp4",
-   "rendered": false,
-   "lift": true
-  },
-  {
-   "beat": 11,
-   "kind": "pic",
-   "caption": "M600 circuit description page, 1970",
-   "move": "yours",
+   "caption": "M612 \u00b7 Img_3302 \u00b7 1977|10",
+   "move": "pull",
    "keys": [
     [
      0,
      0.5,
      0.5,
-     0.636
-    ],
-    [
-     0.5,
-     0.484,
-     0.48,
-     0.34
+     0.35
     ],
     [
      1,
-     0.486,
-     0.736,
-     0.352
+     0.5,
+     0.5,
+     0
     ]
    ],
-   "dur": 8.0,
-   "start": 591.467,
-   "id": "Modules/AMPLIFIERS/M600/1970 - M600 - P005 - 3-1.jpg",
-   "cue": 7,
-   "auto": false,
+   "dur": 10.766666666666667,
+   "start": 583.233,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3302.jpg",
+   "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M600/1970 - M600 - P005 - 3-1.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-976b4fa5a90e7a2d.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3302.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-638f61387899ade3.jpg",
     "pic": [
-     0.29269488007380073,
-     0.03000000000000003,
-     0.4146102398523985,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.34072056619003693,
-     0.03117500000000003,
-     0.31424001095479703,
-     0.849525
+     0.58360859375,
+     0.06054999999999998,
+     0.09715781250000004,
+     0.7809833333333335
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
    "traceable": false,
-   "named": [
-    7
-   ],
-   "n": 51,
-   "src": "Modules/AMPLIFIERS/M600/1970 - M600 - P005 - 3-1.jpg",
+   "named": [],
+   "n": 50,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3302.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/051-606c4c82bdb6e516.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/050-ce2911d1863c9738.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 11,
    "kind": "pic",
-   "caption": "The M600 universal amplifier",
-   "move": "settle_top",
+   "caption": "612-06-002 \u00b7 Distribution Amplifier Component Layout \u00b7 drawn by P. Mahoney \u00b7 Iss 2 \u00b7 1978|11",
+   "move": "dive",
    "keys": [
     [
      0,
      0.5,
-     0.2,
-     1.4
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.04
+    ],
+    [
+     1,
+     0.532,
+     0.474,
+     0.423
+    ]
+   ],
+   "dur": 10.733333333333333,
+   "start": 594.0,
+   "id": "Modules/AMPLIFIERS/M612/SCHEMATICS/1978 - 612-06-002 - DISTRIBUTION AMPLIFIER COMPONENT LAYOUT - DRN P. Mahoney - ISS 2.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/SCHEMATICS/1978 - 612-06-002 - DISTRIBUTION AMPLIFIER COMPONENT LAYOUT - DRN P. Mahoney - ISS 2.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-826cb9345917bb2f.jpg",
+    "pic": [
+     0.2941193311956024,
+     0.03000000000000003,
+     0.4117613376087952,
+     0.94
+    ],
+    "ink": [
+     0.31179075526797984,
+     0.19763333333333338,
+     0.38499685066422346,
+     0.7614
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 51,
+   "src": "Modules/AMPLIFIERS/M612/SCHEMATICS/1978 - 612-06-002 - DISTRIBUTION AMPLIFIER COMPONENT LAYOUT - DRN P. Mahoney - ISS 2.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/051-edeee3692d75e519.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3303 \u00b7 1977|10",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.596,
+     0.404,
+     1.61
+    ],
+    [
+     1,
+     0.581,
+     0.419,
+     1.314
+    ]
+   ],
+   "dur": 10.766666666666667,
+   "start": 604.733,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3303.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3303.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-86613bbc49243fdb.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.10343750000000002,
+     0.050758333333333315,
+     0.77561015625,
+     0.8299416666666668
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 52,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3303.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/052-ac8792b137b32778.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "1967-1969 \u00b7 Img_4465 \u00b7 1967|0",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
     ],
     [
      0.45,
-     0.5,
-     0.212,
-     1.43
+     0.324,
+     0.344,
+     1.539
     ],
     [
      1,
-     0.5,
-     0.41,
-     1.28
+     0.567,
+     0.54,
+     1.461
     ]
    ],
-   "dur": 8.0,
-   "start": 599.467,
-   "id": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - module - m600 - front.jpg",
-   "cue": 7,
-   "auto": false,
-   "frame": {
-    "view": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - module - m600 - front.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ceeed16be15a1f89.jpg",
-    "pic": [
-     0.3022475,
-     0.03000000000000003,
-     0.39550499999999994,
-     0.94
-    ],
-    "ink": [
-     0.37277922500000005,
-     0.0703416666666667,
-     0.25032170625,
-     0.4284833333333333
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [
-    7
-   ],
-   "n": 52,
-   "src": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - module - m600 - front.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/052-35dc68fc23d55304.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 11,
-   "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4397 \u00b7 1967|0",
-   "move": "settle_in",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.5,
-     0.1
-    ],
-    [
-     0.5,
-     0.47,
-     0.462,
-     0.556
-    ],
-    [
-     1,
-     0.473,
-     0.466,
-     0.579
-    ]
-   ],
-   "dur": 18.8,
-   "start": 607.467,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
+   "dur": 10.766666666666667,
+   "start": 615.5,
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4465.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a5269a79acb6364b.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4465.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b895a685d509a2c0.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -9649,10 +9478,10 @@
      0.94
     ],
     "ink": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
+     0.2445472276264592,
+     0.40325833333333333,
+     0.47781580739299606,
+     0.5068166666666666
     ],
     "faces": [],
     "figure": null,
@@ -9661,11 +9490,11 @@
    "traceable": false,
    "named": [],
    "n": 53,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4397.jpg",
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4465.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/053-c5f58740e0914f62.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/053-a4d5a96ba6766c04.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9694,8 +9523,8 @@
    "start": 626.267,
    "id": "card:Power supplies",
    "frame": {
-    "view": "Modules/POWER/M648/1970 - M648 - IMG_0899.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2412b2eee406ca99.jpg",
+    "view": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-08e4ac0ed671979d.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -9717,9 +9546,9 @@
    "n": 54,
    "src": null,
    "srcs": [],
-   "under": "Modules/POWER/M648/1970 - M648 - IMG_0899.jpg",
+   "under": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/054-9228f2ce67a898c3.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/054-2b22ba194fd4da3d.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9750,12 +9579,12 @@
    ],
    "dur": 8.0,
    "start": 643.0,
-   "id": "Modules/POWER/M648/1970 - M648 - IMG_0899.jpg",
+   "id": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
    "cue": 21,
    "auto": false,
    "frame": {
-    "view": "Modules/POWER/M648/1970 - M648 - IMG_0899.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2412b2eee406ca99.jpg",
+    "view": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-08e4ac0ed671979d.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -9777,11 +9606,11 @@
     21
    ],
    "n": 55,
-   "src": "Modules/POWER/M648/1970 - M648 - IMG_0899.jpg",
+   "src": "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0899.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/055-028cc04a7da8f455.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/055-19b5127f4c5be577.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9793,23 +9622,23 @@
    "keys": [],
    "dur": 22.633333333333333,
    "start": 651.0,
-   "id": "xfade:Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg | Modules/POWER/M648/1970 - M648 - IMG_0900.jpg",
+   "id": "xfade:Modules/POWER/M648/SCHEMATICS/1970 - 648-02-002 - M648A POWER SUPPLY SCHMATIC - DRN DJG - ISS 4.png | Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0900.jpg",
    "cue": 21,
    "auto": true,
    "frame": {
-    "view": "Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-d597d44f8e44f2d3.jpg",
+    "view": "Modules/POWER/M648/SCHEMATICS/1970 - 648-02-002 - M648A POWER SUPPLY SCHMATIC - DRN DJG - ISS 4.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-375d7cee1f4722ee.jpg",
     "pic": [
-     0.11827301878149339,
-     0.03000000000000003,
-     0.7634539624370132,
-     0.94
+     0.12607234589041091,
+     0.029999999999999978,
+     0.7478553082191781,
+     0.9400000000000001
     ],
     "ink": [
-     0.19875379065506185,
-     0.14867500000000003,
-     0.6343030004580851,
-     0.790775
+     0.13479732448630133,
+     0.029999999999999978,
+     0.7391303296232877,
+     0.9400000000000001
     ],
     "faces": [],
     "figure": null,
@@ -9817,27 +9646,27 @@
    },
    "frames": [
     {
-     "view": "Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-d597d44f8e44f2d3.jpg",
+     "view": "Modules/POWER/M648/SCHEMATICS/1970 - 648-02-002 - M648A POWER SUPPLY SCHMATIC - DRN DJG - ISS 4.png",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-375d7cee1f4722ee.jpg",
      "pic": [
-      0.11827301878149339,
-      0.03000000000000003,
-      0.7634539624370132,
-      0.94
+      0.12607234589041091,
+      0.029999999999999978,
+      0.7478553082191781,
+      0.9400000000000001
      ],
      "ink": [
-      0.19875379065506185,
-      0.14867500000000003,
-      0.6343030004580851,
-      0.790775
+      0.13479732448630133,
+      0.029999999999999978,
+      0.7391303296232877,
+      0.9400000000000001
      ],
      "faces": [],
      "figure": null,
      "figure_v": 2
     },
     {
-     "view": "Modules/POWER/M648/1970 - M648 - IMG_0900.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-be6b77462aeee5d8.jpg",
+     "view": "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0900.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-6f64cfd391a3db31.jpg",
      "pic": [
       0.1029231517509728,
       0.03000000000000003,
@@ -9860,14 +9689,14 @@
     21
    ],
    "n": 56,
-   "src": "Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg",
+   "src": "Modules/POWER/M648/SCHEMATICS/1970 - 648-02-002 - M648A POWER SUPPLY SCHMATIC - DRN DJG - ISS 4.png",
    "srcs": [
-    "Modules/POWER/M648/1970 - M648 - 648-02-002 - POWER SUPPLY SCHEMATIC.jpg",
-    "Modules/POWER/M648/1970 - M648 - IMG_0900.jpg"
+    "Modules/POWER/M648/SCHEMATICS/1970 - 648-02-002 - M648A POWER SUPPLY SCHMATIC - DRN DJG - ISS 4.png",
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0900.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/056-333a831a5c66dff3.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/056-37387ce11be06fc4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9896,19 +9725,19 @@
    "start": 673.633,
    "id": "card:The technology: their own iron, and solid-state switching",
    "frame": {
-    "view": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-797820f49e8cf507.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3305.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-db9770c09c7e2be4.jpg",
     "pic": [
-     0.0619690020161291,
-     0.03000000000000003,
-     0.8760619959677418,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.09956666267641136,
-     0.04096666666666669,
-     0.8282436120211691,
-     0.9290333333333333
+     0.10343750000000002,
+     0.050758333333333315,
+     0.77561015625,
+     0.7809833333333334
     ],
     "faces": [],
     "figure": null,
@@ -9919,9 +9748,9 @@
    "n": 57,
    "src": null,
    "srcs": [],
-   "under": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+   "under": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3305.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/057-463b6d91f7cf8436.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/057-ec7e87e46a792740.mp4",
    "rendered": false,
    "lift": false
   },
@@ -9946,11 +9775,11 @@
    ],
    "dur": 11.366666666666667,
    "start": 685.0,
-   "id": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
    "auto": false,
    "frame": {
-    "view": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-797820f49e8cf507.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-cf3fb25d24a7e4d6.jpg",
     "pic": [
      0.0619690020161291,
      0.03000000000000003,
@@ -9970,51 +9799,57 @@
    "traceable": false,
    "named": [],
    "n": 58,
-   "src": "PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
+   "src": "Github.WardBeckSystems/PHOTOS/Drawings/1967 - 60-1 - INPUT TRANSFORMER TYPE 60-1 - DRN R BECK.png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/058-0b020de16b469fa5.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/058-19ad19ab684d7a1b.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 13,
    "kind": "pic",
-   "caption": "80-2 \u00b7 Power Transformer Type 80-2 \u00b7 Drn R Beck \u00b7 Iss 1 \u00b7 1967|0",
-   "move": "yours",
+   "caption": "M612 \u00b7 Img_3306 \u00b7 1977|10",
+   "move": "settle_b",
    "keys": [
     [
      0,
-     0.402,
-     0.406,
-     1
+     0.7,
+     0.66,
+     1.5
+    ],
+    [
+     0.45,
+     0.675,
+     0.635,
+     1.541
     ],
     [
      1,
-     0.523,
-     0.537,
-     1
+     0.422,
+     0.447,
+     1.459
     ]
    ],
    "dur": 11.366666666666667,
    "start": 696.367,
-   "id": "PHOTOS/Drawings/1967 - 80-2 - POWER TRANSFORMER TYPE 80-2 - DRN R BECK - ISS 1.png",
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3306.jpg",
    "auto": true,
    "frame": {
-    "view": "PHOTOS/Drawings/1967 - 80-2 - POWER TRANSFORMER TYPE 80-2 - DRN R BECK - ISS 1.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-754b8c4325ae3fb6.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3306.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-afbd4f1fb43b6fba.jpg",
     "pic": [
-     0.06026335685483879,
-     0.03000000000000003,
-     0.8794732862903224,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.14381331905241942,
-     0.08013333333333336,
-     0.7673404422883063,
-     0.8898666666666666
+     0.1292140625,
+     0.029999999999999978,
+     0.5763375,
+     0.9400000000000001
     ],
     "faces": [],
     "figure": null,
@@ -10023,11 +9858,11 @@
    "traceable": false,
    "named": [],
    "n": 59,
-   "src": "PHOTOS/Drawings/1967 - 80-2 - POWER TRANSFORMER TYPE 80-2 - DRN R BECK - ISS 1.png",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3306.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/059-76a32d62ae275e9d.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/059-babe0f9aa1e10b65.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10058,12 +9893,12 @@
    ],
    "dur": 13.066666666666666,
    "start": 707.733,
-   "id": "PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png",
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png",
    "cue": 46,
    "auto": false,
    "frame": {
-    "view": "PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-85d64e22d9fff473.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-15c69df862d4d7d8.jpg",
     "pic": [
      0.06857837701612907,
      0.03000000000000003,
@@ -10071,9 +9906,9 @@
      0.94
     ],
     "ink": [
-     0.08763283203125004,
+     0.07864488155241939,
      0.050758333333333364,
-     0.8157463854586694,
+     0.8247343359374999,
      0.9192416666666666
     ],
     "faces": [],
@@ -10085,51 +9920,57 @@
     46
    ],
    "n": 60,
-   "src": "PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png",
+   "src": "Github.WardBeckSystems/PHOTOS/Drawings/1966 - 80-1 - POWER TRANSFORMER TYPE 80-1 - CKD R. Beck.png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/060-6390cc9c82250e7a.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/060-6de8285e9414e809.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 13,
    "kind": "pic",
-   "caption": "70-2 \u00b7 Output Transformer Type 70-2 \u00b7 Drn R Beck \u00b7 Iss 2 \u00b7 1967|0",
-   "move": "yours",
+   "caption": "M612 \u00b7 Img_3305 \u00b7 1977|10",
+   "move": "settle_out",
    "keys": [
     [
      0,
-     0.266,
-     0.601,
-     1.15
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.596,
+     0.404,
+     1.611
     ],
     [
      1,
-     0.569,
-     0.42,
-     1.15
+     0.578,
+     0.422,
+     1.27
     ]
    ],
    "dur": 13.066666666666666,
    "start": 720.8,
-   "id": "PHOTOS/Drawings/1967 - 70-2 - OUTPUT TRANSFORMER TYPE 70-2 - DRN R BECK - ISS 2.png",
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3305.jpg",
    "auto": true,
    "frame": {
-    "view": "PHOTOS/Drawings/1967 - 70-2 - OUTPUT TRANSFORMER TYPE 70-2 - DRN R BECK - ISS 2.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-78f81fd049808ccf.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3305.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-db9770c09c7e2be4.jpg",
     "pic": [
-     0.06068976814516134,
-     0.03000000000000003,
-     0.8786204637096773,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.21737708417338714,
-     0.08013333333333336,
-     0.6750733896169354,
-     0.8898666666666666
+     0.10343750000000002,
+     0.050758333333333315,
+     0.77561015625,
+     0.7809833333333334
     ],
     "faces": [],
     "figure": null,
@@ -10138,51 +9979,57 @@
    "traceable": false,
    "named": [],
    "n": 61,
-   "src": "PHOTOS/Drawings/1967 - 70-2 - OUTPUT TRANSFORMER TYPE 70-2 - DRN R BECK - ISS 2.png",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3305.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/061-ac12431cdd9c55fd.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/061-d997d58ac1b63b20.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 13,
    "kind": "pic",
-   "caption": "70-3 \u00b7 Output Transformer Type 70-3 \u00b7 Drn R Beck \u00b7 Iss 5 \u00b7 1967|0",
-   "move": "sweep_up",
+   "caption": "1967-1969 \u00b7 Img_4467 \u00b7 1967|0",
+   "move": "settle",
    "keys": [
     [
      0,
-     0.12,
-     0.88,
-     1.15
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.327,
+     0.347,
+     1.545
     ],
     [
      1,
-     0.62,
-     0.38,
-     1.15
+     0.609,
+     0.574,
+     1.455
     ]
    ],
    "dur": 13.066666666666666,
    "start": 733.867,
-   "id": "PHOTOS/Drawings/1967 - 70-3 - OUTPUT TRANSFORMER TYPE 70-3 - DRN R BECK - ISS 5.png",
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4467.jpg",
    "auto": true,
    "frame": {
-    "view": "PHOTOS/Drawings/1967 - 70-3 - OUTPUT TRANSFORMER TYPE 70-3 - DRN R BECK - ISS 5.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-920bf238696d616a.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4467.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-1d314bc8a5b7072a.jpg",
     "pic": [
-     0.06132938508064522,
+     0.1029231517509728,
      0.03000000000000003,
-     0.8773412298387095,
+     0.7941536964980543,
      0.94
     ],
     "ink": [
-     0.23606651335685486,
-     0.0703416666666667,
-     0.6832294827368951,
-     0.8996583333333332
+     0.11218827821011676,
+     0.11930000000000002,
+     0.6928991001945524,
+     0.6928583333333334
     ],
     "faces": [],
     "figure": null,
@@ -10191,72 +10038,53 @@
    "traceable": false,
    "named": [],
    "n": 62,
-   "src": "PHOTOS/Drawings/1967 - 70-3 - OUTPUT TRANSFORMER TYPE 70-3 - DRN R BECK - ISS 5.png",
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4467.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/062-79dc4feeca15a348.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/062-7bb3ac7adebe81b2.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 13,
    "kind": "pic",
-   "caption": "80-5 \u00b7 Power Transformer Type 80-5 \u00b7 Drn R Beck \u00b7 Iss 2 \u00b7 1967|0",
-   "move": "reveal_b",
-   "keys": [
-    [
-     0,
-     0.7,
-     0.7,
-     1.7
-    ],
-    [
-     0.3,
-     0.685,
-     0.685,
-     1.656
-    ],
-    [
-     1,
-     0.641,
-     0.641,
-     1.2
-    ]
-   ],
+   "caption": "M612 \u00b7 612-02-001 \u00b7 Revision Therwise Stated All \u00b7 1977|10",
+   "move": "lift",
+   "keys": [],
    "dur": 13.066666666666666,
    "start": 746.933,
-   "id": "PHOTOS/Drawings/1967 - 80-5 - POWER TRANSFORMER TYPE 80-5 - DRN R BECK - ISS 2.png",
+   "id": "Modules/AMPLIFIERS/M612/SCHEMATICS/1977 - M612 - 612-02-001 - REVISION THERWISE STATED ALL.jpg",
    "auto": true,
    "frame": {
-    "view": "PHOTOS/Drawings/1967 - 80-5 - POWER TRANSFORMER TYPE 80-5 - DRN R BECK - ISS 2.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-6688ddee7d64b205.jpg",
+    "view": "Modules/AMPLIFIERS/M612/SCHEMATICS/1977 - M612 - 612-02-001 - REVISION THERWISE STATED ALL.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ea83e1bae51d1e70.jpg",
     "pic": [
-     0.06111617943548395,
+     0.2941193311956024,
      0.03000000000000003,
-     0.8777676411290322,
+     0.4117613376087952,
      0.94
     ],
     "ink": [
-     0.144504105342742,
-     0.08992500000000003,
-     0.7658522668850806,
-     0.8800749999999999
+     0.2941193311956024,
+     0.04096666666666669,
+     0.39837909413650935,
+     0.9278583333333332
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
-   "traceable": false,
+   "traceable": true,
    "named": [],
    "n": 63,
-   "src": "PHOTOS/Drawings/1967 - 80-5 - POWER TRANSFORMER TYPE 80-5 - DRN R BECK - ISS 2.png",
+   "src": "Modules/AMPLIFIERS/M612/SCHEMATICS/1977 - M612 - 612-02-001 - REVISION THERWISE STATED ALL.jpg",
    "srcs": [],
    "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/063-7c86ad4a89485635.mp4",
+   "trace": "_traces/d8631571bf980b7c.svg",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/063-c099d521db1afa4b.mp4",
    "rendered": false,
-   "lift": false
+   "lift": true
   },
   {
    "beat": 13,
@@ -10321,7 +10149,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/064-98152c953079ff6c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/064-d49aa30dc8aa82bc.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10350,6 +10178,46 @@
    "start": 776.333,
    "id": "card:The clients",
    "frame": {
+    "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-99a6526e72637596.jpg",
+    "pic": [
+     0.0914204545454546,
+     0.030000000000000086,
+     0.8171590909090908,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.20309886363636367,
+     0.06055000000000008,
+     0.6618988636363636,
+     0.5753583333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 65,
+   "src": null,
+   "srcs": [],
+   "under": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/065-07bb8227eb2e1636.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 14,
+   "kind": "triple",
+   "caption": "NAB photos",
+   "move": "triple",
+   "keys": [],
+   "dur": 11.0,
+   "start": 783.867,
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+   "auto": true,
+   "frame": {
     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-cc62c5c73e7d9c40.jpg",
     "pic": [
@@ -10368,66 +10236,7 @@
     "figure": null,
     "figure_v": 2
    },
-   "traceable": false,
-   "named": [],
-   "n": 65,
-   "src": null,
-   "srcs": [],
-   "under": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/065-706eab0dd76620d5.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 14,
-   "kind": "triple",
-   "caption": "NAB photos",
-   "move": "triple",
-   "keys": [],
-   "dur": 11.0,
-   "start": 783.867,
-   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
-   "auto": true,
-   "frame": {
-    "view": "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-af351b338230f759.jpg",
-    "pic": [
-     0.0914204545454546,
-     0.030000000000000086,
-     0.8171590909090908,
-     0.9399999999999998
-    ],
-    "ink": [
-     0.5520938920454544,
-     0.04096666666666675,
-     0.3299279829545455,
-     0.7320249999999998
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
    "frames": [
-    {
-     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-af351b338230f759.jpg",
-     "pic": [
-      0.0914204545454546,
-      0.030000000000000086,
-      0.8171590909090908,
-      0.9399999999999998
-     ],
-     "ink": [
-      0.5520938920454544,
-      0.04096666666666675,
-      0.3299279829545455,
-      0.7320249999999998
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
     {
      "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
      "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-cc62c5c73e7d9c40.jpg",
@@ -10446,19 +10255,78 @@
      "faces": [],
      "figure": null,
      "figure_v": 2
+    },
+    {
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-1ab4f56dd9b53800.jpg",
+     "pic": [
+      0.0914204545454546,
+      0.030000000000000086,
+      0.8171590909090908,
+      0.9399999999999998
+     ],
+     "ink": [
+      0.39036448863636364,
+      0.030000000000000086,
+      0.5182150568181817,
+      0.7429916666666665
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-30b0f162a7754c98.jpg",
+     "pic": [
+      0.1263487756165335,
+      0.03000000000000003,
+      0.747302448766933,
+      0.94
+     ],
+     "ink": [
+      0.13506730418548105,
+      0.09971666666666669,
+      0.729865391629038,
+      0.7613999999999999
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-99a6526e72637596.jpg",
+     "pic": [
+      0.0914204545454546,
+      0.030000000000000086,
+      0.8171590909090908,
+      0.9399999999999998
+     ],
+     "ink": [
+      0.20309886363636367,
+      0.06055000000000008,
+      0.6618988636363636,
+      0.5753583333333333
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
     }
    ],
    "traceable": false,
    "named": [],
    "n": 66,
-   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
    "srcs": [
-    "ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg",
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg"
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/066-35a88ed1e4c42f23.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/066-3a43a3962bd284d4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10517,7 +10385,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/067-4c8f98c27329d10f.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/067-49d3f343107c02ad.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10580,7 +10448,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/068-0a1b81307218a43c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/068-a4763edcd95b68cf.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10642,7 +10510,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/069-79b283e387132245.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/069-6ad28c4f465ec806.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10654,11 +10522,11 @@
    "keys": [],
    "dur": 14.166666666666666,
    "start": 834.867,
-   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
+   "id": "triple:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg",
    "auto": true,
    "frame": {
-    "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-1ab4f56dd9b53800.jpg",
+    "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c430a9e094b7ea5f.jpg",
     "pic": [
      0.0914204545454546,
      0.030000000000000086,
@@ -10666,10 +10534,10 @@
      0.9399999999999998
     ],
     "ink": [
-     0.39036448863636364,
+     0.25417130681818184,
      0.030000000000000086,
-     0.5182150568181817,
-     0.7429916666666665
+     0.602314346590909,
+     0.6940333333333333
     ],
     "faces": [],
     "figure": null,
@@ -10677,8 +10545,8 @@
    },
    "frames": [
     {
-     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-1ab4f56dd9b53800.jpg",
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c430a9e094b7ea5f.jpg",
      "pic": [
       0.0914204545454546,
       0.030000000000000086,
@@ -10686,48 +10554,48 @@
       0.9399999999999998
      ],
      "ink": [
-      0.39036448863636364,
+      0.25417130681818184,
       0.030000000000000086,
-      0.5182150568181817,
-      0.7429916666666665
+      0.602314346590909,
+      0.6940333333333333
      ],
      "faces": [],
      "figure": null,
      "figure_v": 2
     },
     {
-     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-30b0f162a7754c98.jpg",
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-68ad5dd50d6f7170.jpg",
      "pic": [
-      0.1263487756165335,
+      0.0914204545454546,
+      0.030000000000000086,
+      0.8171590909090908,
+      0.9399999999999998
+     ],
+     "ink": [
+      0.16053849431818185,
+      0.03117500000000008,
+      0.7385075284090908,
+      0.6928583333333332
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg",
+     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-b0d5fa689e89923c.jpg",
+     "pic": [
+      0.11142762460233299,
       0.03000000000000003,
-      0.747302448766933,
+      0.777144750795334,
       0.94
      ],
      "ink": [
-      0.13506730418548105,
-      0.09971666666666669,
-      0.729865391629038,
-      0.7613999999999999
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-99a6526e72637596.jpg",
-     "pic": [
-      0.0914204545454546,
-      0.030000000000000086,
-      0.8171590909090908,
-      0.9399999999999998
-     ],
-     "ink": [
-      0.20309886363636367,
-      0.06055000000000008,
-      0.6618988636363636,
-      0.5753583333333333
+      0.13668482900318135,
+      0.050758333333333364,
+      0.7428208576352069,
+      0.6047333333333333
      ],
      "faces": [],
      "figure": null,
@@ -10737,15 +10605,15 @@
    "traceable": false,
    "named": [],
    "n": 70,
-   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg",
    "srcs": [
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg"
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg"
    ],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/070-c4a48fb84fc14e45.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/070-95af4eb503862bc1.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10774,19 +10642,19 @@
    "start": 849.033,
    "id": "card:The proposal: CHCH-TV, 9 November 1972",
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-46323efc7dcbd410.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4469.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a04b239ad94fd26b.jpg",
     "pic": [
-     0.10343750000000002,
-     0.029999999999999978,
-     0.793125,
-     0.9400000000000001
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
     ],
     "ink": [
-     0.10343750000000002,
-     0.040966666666666644,
-     0.793125,
-     0.7222333333333334
+     0.10391584387159537,
+     0.17805,
+     0.6846266658560312,
+     0.6732750000000001
     ],
     "faces": [],
     "figure": null,
@@ -10797,70 +10665,51 @@
    "n": 71,
    "src": null,
    "srcs": [],
-   "under": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
+   "under": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4469.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/071-1673ba2ef75f6243.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/071-c8abc3ef05cb7a18.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 15,
    "kind": "pic",
-   "caption": "M612 \u00b7 Img_3297 \u00b7 1977|10",
-   "move": "settle_out",
-   "keys": [
-    [
-     0,
-     0.6,
-     0.4,
-     1.6
-    ],
-    [
-     0.5,
-     0.596,
-     0.404,
-     1.61
-    ],
-    [
-     1,
-     0.581,
-     0.419,
-     1.314
-    ]
-   ],
-   "dur": 10.8,
+   "caption": "M612 \u00b7 612-09-001 \u00b7 For Minimum Dissipation Maximum Headroom \u00b7 1977|10",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
    "start": 859.867,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3297.jpg",
+   "id": "Modules/AMPLIFIERS/M612/SCHEMATICS/1977 - M612 - 612-09-001 - FOR MINIMUM DISSIPATION MAXIMUM HEADROOM.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3297.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-75efbd972d8592bf.jpg",
+    "view": "Modules/AMPLIFIERS/M612/SCHEMATICS/1977 - M612 - 612-09-001 - FOR MINIMUM DISSIPATION MAXIMUM HEADROOM.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-8f77bd40bb04b2a5.jpg",
     "pic": [
-     0.32375000000000004,
+     0.2941193311956024,
      0.03000000000000003,
-     0.3525,
+     0.4117613376087952,
      0.94
     ],
     "ink": [
-     0.32375000000000004,
-     0.266175,
-     0.3525,
-     0.555775
+     0.2941193311956024,
+     0.03000000000000003,
+     0.4112466359367842,
+     0.9388249999999999
     ],
     "faces": [],
     "figure": null,
     "figure_v": 2
    },
-   "traceable": false,
+   "traceable": true,
    "named": [],
    "n": 72,
-   "src": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3297.jpg",
+   "src": "Modules/AMPLIFIERS/M612/SCHEMATICS/1977 - M612 - 612-09-001 - FOR MINIMUM DISSIPATION MAXIMUM HEADROOM.jpg",
    "srcs": [],
    "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/072-2e220bc4d5019e50.mp4",
+   "trace": "_traces/5b50e86f29aa15da.svg",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/072-abca0c9621e67166.mp4",
    "rendered": false,
-   "lift": false
+   "lift": true
   },
   {
    "beat": 15,
@@ -10888,7 +10737,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 870.667,
+   "start": 871.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-01.png",
    "cue": 33,
    "auto": false,
@@ -10920,7 +10769,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/073-2d08ed4e30e2da9a.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/073-cf2b2ab5819d7688.mp4",
    "rendered": false,
    "lift": false
   },
@@ -10950,7 +10799,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 878.667,
+   "start": 879.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-03.png",
    "cue": 33,
    "auto": false,
@@ -10986,7 +10835,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/074-29e822a5d48970c2.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/074-42cb34c20fa08c9b.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11010,7 +10859,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 886.667,
+   "start": 887.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-04.png",
    "cue": 33,
    "auto": false,
@@ -11042,7 +10891,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/075-c10309312bd8c652.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/075-75cd078ec15c1ad6.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11072,7 +10921,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 894.667,
+   "start": 895.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-06.png",
    "cue": 33,
    "auto": false,
@@ -11108,7 +10957,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/076-377b76162cdbcadd.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/076-5cb2f5ae70e4ab15.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11138,7 +10987,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 902.667,
+   "start": 903.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-07.png",
    "cue": 33,
    "auto": false,
@@ -11173,7 +11022,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/077-72a86210be8ce942.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/077-9203b56434f14882.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11197,7 +11046,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 910.667,
+   "start": 911.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-08.png",
    "cue": 33,
    "auto": false,
@@ -11229,7 +11078,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/078-a9d7d04d68805340.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/078-95b61d25f96aa4f7.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11253,7 +11102,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 918.667,
+   "start": 919.867,
    "id": "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-09.png",
    "cue": 33,
    "auto": false,
@@ -11285,7 +11134,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/079-e0fce002d7c40dc9.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/079-58dd1503feaae2c7.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11296,7 +11145,7 @@
    "move": "lift",
    "keys": [],
    "dur": 12.0,
-   "start": 926.667,
+   "start": 927.867,
    "id": "Consoles/1970-1979/72032 - Typical Input System Audio Schematic.jpg/1973 - 72032-02-001 - TYPICAL INPUT SYSTEM AUDIO SCHEMATIC - DRN GEB - ISS 1.jpg",
    "cue": 58,
    "auto": false,
@@ -11329,14 +11178,14 @@
    "srcs": [],
    "under": null,
    "trace": "_traces/0da869a141b3b9d5.svg",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/080-f9be7834271e3990.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/080-aa3de73236380773.mp4",
    "rendered": false,
    "lift": true
   },
   {
    "beat": 15,
    "kind": "pic",
-   "caption": "M612 \u00b7 Img_3294 \u00b7 1977|10",
+   "caption": "1967-1969 \u00b7 Img_4469 \u00b7 1967|0",
    "move": "settle_in",
    "keys": [
     [
@@ -11359,23 +11208,23 @@
     ]
    ],
    "dur": 8.0,
-   "start": 938.667,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3294.jpg",
+   "start": 939.867,
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4469.jpg",
    "auto": true,
    "frame": {
-    "view": "Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-cfc9c78c1a47526f.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4469.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a04b239ad94fd26b.jpg",
     "pic": [
-     0.2972082575068244,
+     0.1029231517509728,
      0.03000000000000003,
-     0.4055834849863512,
+     0.7941536964980543,
      0.94
     ],
     "ink": [
-     0.2972082575068244,
-     0.04096666666666669,
-     0.3290296021951774,
-     0.7907749999999999
+     0.10391584387159537,
+     0.17805,
+     0.6846266658560312,
+     0.6732750000000001
     ],
     "faces": [],
     "figure": null,
@@ -11384,57 +11233,57 @@
    "traceable": false,
    "named": [],
    "n": 81,
-   "src": "Modules/FILTERS/M472/19xx - M472 - DOC - L2042 - P07.jpg",
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4469.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/081-fb4280500950977d.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/081-c5fe6f3fb5018a12.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 15,
    "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4398 \u00b7 1967|0",
-   "move": "settle_out",
+   "caption": "M612 \u00b7 Img_3308 \u00b7 1977|10",
+   "move": "settle",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
+     0.3,
+     0.32,
+     1.5
     ],
     [
-     0.5,
-     0.597,
-     0.403,
-     1.608
+     0.45,
+     0.319,
+     0.339,
+     1.532
     ],
     [
      1,
-     0.585,
-     0.415,
-     1.368
+     0.517,
+     0.499,
+     1.468
     ]
    ],
    "dur": 8.0,
-   "start": 946.667,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4398.jpg",
+   "start": 947.867,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3308.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4398.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-66f727168cc23e4a.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3308.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9602fe8bfcf8a7f9.jpg",
     "pic": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
     ],
     "ink": [
-     0.12046071254863817,
-     0.11930000000000002,
-     0.6928991001945525,
-     0.8507
+     0.1292140625,
+     0.11929999999999999,
+     0.7673484375,
+     0.8103583333333334
     ],
     "faces": [],
     "figure": null,
@@ -11443,99 +11292,46 @@
    "traceable": false,
    "named": [],
    "n": 82,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4398.jpg",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3308.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/082-a648ba9337895660.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/082-d2b2f84973adf234.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 15,
    "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4399 \u00b7 1967|0",
-   "move": "settle_in",
+   "caption": "M612 \u00b7 Img_3309 \u00b7 1977|10",
+   "move": "dive_b",
    "keys": [
     [
      0,
      0.5,
      0.5,
-     0.1
+     0.0
     ],
     [
+     0.35,
      0.5,
-     0.484,
-     0.48,
-     0.34
+     0.5,
+     0.032
     ],
     [
      1,
-     0.486,
-     0.482,
-     0.352
+     0.468,
+     0.539,
+     0.344
     ]
    ],
    "dur": 8.0,
-   "start": 954.667,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4399.jpg",
+   "start": 955.867,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3309.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4399.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-3226fa740e591b0c.jpg",
-    "pic": [
-     0.1029231517509728,
-     0.03000000000000003,
-     0.7941536964980543,
-     0.94
-    ],
-    "ink": [
-     0.1029231517509728,
-     0.17805,
-     0.6608020549610896,
-     0.7919499999999999
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 83,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4399.jpg",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/083-6192614923f48a7b.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 15,
-   "kind": "pic",
-   "caption": "M612 \u00b7 Img_3296 \u00b7 1977|10",
-   "move": "yours",
-   "keys": [
-    [
-     0,
-     0.778,
-     0.531,
-     1
-    ],
-    [
-     1,
-     0.707,
-     0.392,
-     1
-    ]
-   ],
-   "dur": 17.466666666666665,
-   "start": 962.667,
-   "id": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3296.jpg",
-   "auto": true,
-   "frame": {
-    "view": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3296.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-3ade543ddcd69c64.jpg",
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3309.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c1d715c1ddc46b3c.jpg",
     "pic": [
      0.10343750000000002,
      0.029999999999999978,
@@ -11544,9 +11340,9 @@
     ],
     "ink": [
      0.10343750000000002,
-     0.040966666666666644,
-     0.519496875,
-     0.908275
+     0.16825833333333332,
+     0.74256328125,
+     0.8017416666666667
     ],
     "faces": [],
     "figure": null,
@@ -11554,19 +11350,19 @@
    },
    "traceable": false,
    "named": [],
-   "n": 84,
-   "src": "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3296.jpg",
+   "n": 83,
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3309.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/084-2350a53c4a2d5819.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/083-b811b329d4c6287e.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 15,
    "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4400 \u00b7 1967|0",
+   "caption": "1967-1969 \u00b7 Img_4471 \u00b7 1967|0",
    "move": "console_in",
    "keys": [
     [
@@ -11582,13 +11378,13 @@
      0.5
     ]
    ],
-   "dur": 18.966666666666665,
-   "start": 980.133,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4400.jpg",
+   "dur": 16.266666666666666,
+   "start": 963.867,
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4471.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4400.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-98a68bfa91eddbda.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4471.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-fe081cac44d9c6a1.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -11596,10 +11392,69 @@
      0.94
     ],
     "ink": [
-     0.11218827821011676,
+     0.1029231517509728,
      0.15846666666666667,
-     0.7848885700389104,
-     0.8115333333333332
+     0.7517988326848248,
+     0.6439
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 84,
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4471.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/084-a2e0dcb10e139395.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 15,
+   "kind": "pic",
+   "caption": "M612 \u00b7 Img_3311 \u00b7 1977|10",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.415,
+     0.365,
+     1.656
+    ],
+    [
+     1,
+     0.429,
+     0.394,
+     1.2
+    ]
+   ],
+   "dur": 18.966666666666665,
+   "start": 980.133,
+   "id": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3311.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3311.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-80bc18da17b0b46b.jpg",
+    "pic": [
+     0.10343750000000002,
+     0.029999999999999978,
+     0.793125,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.21183125,
+     0.22700833333333334,
+     0.68473125,
+     0.6047333333333333
     ],
     "faces": [],
     "figure": null,
@@ -11608,46 +11463,46 @@
    "traceable": false,
    "named": [],
    "n": 85,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4400.jpg",
+   "src": "Modules/AMPLIFIERS/M612/PHOTOS/1977 - M612 - IMG_3311.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/085-ec0cc537fbd81286.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/085-110023b29abdf601.mp4",
    "rendered": false,
    "lift": false
   },
   {
    "beat": 15,
    "kind": "pic",
-   "caption": "1967-1969 \u00b7 Img_4401 \u00b7 1967|0",
-   "move": "settle_out",
+   "caption": "1967-1969 \u00b7 Img_4472 \u00b7 1967|0",
+   "move": "settle_in",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
+     0.5,
+     0.5,
+     0.1
     ],
     [
      0.5,
-     0.594,
-     0.406,
-     1.615
+     0.469,
+     0.462,
+     0.559
     ],
     [
      1,
-     0.57,
-     0.43,
-     1.155
+     0.473,
+     0.466,
+     0.582
     ]
    ],
    "dur": 18.966666666666665,
    "start": 999.1,
-   "id": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4401.jpg",
+   "id": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4472.jpg",
    "auto": true,
    "frame": {
-    "view": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4401.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-bc2f1ebb6abddb37.jpg",
+    "view": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4472.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-2d212053e7fa47ef.jpg",
     "pic": [
      0.1029231517509728,
      0.03000000000000003,
@@ -11657,8 +11512,8 @@
     "ink": [
      0.1029231517509728,
      0.08992500000000003,
-     0.7941536964980543,
-     0.8691083333333334
+     0.776616135700389,
+     0.5655666666666667
     ],
     "faces": [],
     "figure": null,
@@ -11667,11 +11522,11 @@
    "traceable": false,
    "named": [],
    "n": 86,
-   "src": "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4401.jpg",
+   "src": "Consoles/1960-1969/1967-1969/1968 - Little Green Giant (LGG, baby Beck)/2010-06-28 - Canon XSi - cards and control surface/1967 - 1967-1969 - IMG_4472.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/086-ca3ca442e3cd350d.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/086-8ae2ec68fc2753a4.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11735,7 +11590,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/087-7c93d8175bd1e7b3.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/087-5ed5cfea4cc82a73.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11764,19 +11619,19 @@
    "start": 1037.033,
    "id": "card:On the move",
    "frame": {
-    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ce273a11ab5df7d0.jpg",
+    "view": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Cover.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-4f30ab50cbce1fa8.jpg",
     "pic": [
-     0.30202054794520544,
+     0.29755067567567567,
      0.03000000000000003,
-     0.39595890410958906,
+     0.40489864864864866,
      0.94
     ],
     "ink": [
-     0.30202054794520544,
-     0.22700833333333337,
-     0.3335953767123288,
-     0.6928583333333332
+     0.2980567989864865,
+     0.3640916666666667,
+     0.38279793074324325,
+     0.5459833333333333
     ],
     "faces": [],
     "figure": null,
@@ -11787,9 +11642,9 @@
    "n": 88,
    "src": null,
    "srcs": [],
-   "under": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
+   "under": "ADVERTISEMENTS/PRESS/1972 - AD - Canadian Electronics 1972 - Cover.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/088-f68aed1d97e90cac.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/088-497558bd20914433.mp4",
    "rendered": false,
    "lift": false
   },
@@ -11851,163 +11706,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/089-7eee2cb21795e7c4.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 16,
-   "kind": "triple",
-   "caption": "ADVERTISEMENTS",
-   "move": "triple",
-   "keys": [],
-   "dur": 11.0,
-   "start": 1052.033,
-   "id": "triple:ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg | ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
-   "auto": true,
-   "frame": {
-    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a93729201c198c01.jpg",
-    "pic": [
-     0.29755067567567567,
-     0.03000000000000003,
-     0.40489864864864866,
-     0.94
-    ],
-    "ink": [
-     0.3064921875,
-     0.10950833333333335,
-     0.3617094594594594,
-     0.8604916666666665
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "frames": [
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-a93729201c198c01.jpg",
-     "pic": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "ink": [
-      0.3064921875,
-      0.10950833333333335,
-      0.3617094594594594,
-      0.8604916666666665
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-3ba7b3740cb8e80a.jpg",
-     "pic": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "ink": [
-      0.29755067567567567,
-      0.03000000000000003,
-      0.40489864864864866,
-      0.94
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    },
-    {
-     "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
-     "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ce273a11ab5df7d0.jpg",
-     "pic": [
-      0.30202054794520544,
-      0.03000000000000003,
-      0.39595890410958906,
-      0.94
-     ],
-     "ink": [
-      0.30202054794520544,
-      0.22700833333333337,
-      0.3335953767123288,
-      0.6928583333333332
-     ],
-     "faces": [],
-     "figure": null,
-     "figure_v": 2
-    }
-   ],
-   "traceable": false,
-   "named": [],
-   "n": 90,
-   "src": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg",
-   "srcs": [
-    "ADVERTISEMENTS/19xx - AD - wbsps - ad - 002.jpg",
-    "ADVERTISEMENTS/19xx - AD - wbsps - ad - 003.jpg",
-    "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg"
-   ],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/090-5d127fb23c7c803c.mp4",
-   "rendered": false,
-   "lift": false
-  },
-  {
-   "beat": 16,
-   "kind": "pic",
-   "caption": "Ward-Beck ad: \"Portables are going places\", M1002 and M1203",
-   "move": "push",
-   "keys": [
-    [
-     0,
-     0.5,
-     0.45,
-     0
-    ],
-    [
-     1,
-     0.5,
-     0.45,
-     0.35
-    ]
-   ],
-   "dur": 8.0,
-   "start": 1063.033,
-   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
-   "auto": false,
-   "frame": {
-    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9f3dd1342697b11f.jpg",
-    "pic": [
-     0.3143719144267691,
-     0.03000000000000003,
-     0.37125617114646187,
-     0.94
-    ],
-    "ink": [
-     0.3264377399890291,
-     0.03000000000000003,
-     0.3591903455842019,
-     0.94
-    ],
-    "faces": [],
-    "figure": null,
-    "figure_v": 2
-   },
-   "traceable": false,
-   "named": [],
-   "n": 91,
-   "src": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
-   "srcs": [],
-   "under": null,
-   "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/091-547aa90cc1b6fef0.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/089-dc00d723f0a2b61c.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12037,7 +11736,7 @@
     ]
    ],
    "dur": 8.0,
-   "start": 1071.033,
+   "start": 1052.033,
    "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
    "auto": false,
    "frame": {
@@ -12061,12 +11760,129 @@
    },
    "traceable": false,
    "named": [],
-   "n": 92,
+   "n": 90,
    "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/092-32c77eaa1ff60832.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/090-080985cb240203aa.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 16,
+   "kind": "pic",
+   "caption": "'On the move!' 2000 Ellesmere Road",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.48,
+     0.48,
+     1.15
+    ]
+   ],
+   "dur": 8.0,
+   "start": 1060.033,
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+   "cue": 21,
+   "auto": false,
+   "frame": {
+    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c9c442edd8fe4296.jpg",
+    "pic": [
+     0.029999999999999954,
+     0.07467901234567899,
+     0.9400000000000001,
+     0.850641975308642
+    ],
+    "ink": [
+     0.10950833333333329,
+     0.1997942695473251,
+     0.6341083333333334,
+     0.6358548765432099
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    20,
+    21,
+    22
+   ],
+   "n": 91,
+   "src": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/091-a23f992f6fd62daa.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 16,
+   "kind": "pic",
+   "caption": "Ward-Beck ad: \"Portables are going places\", M1002 and M1203",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.212,
+     1.43
+    ],
+    [
+     1,
+     0.5,
+     0.41,
+     1.28
+    ]
+   ],
+   "dur": 8.0,
+   "start": 1068.033,
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
+   "auto": false,
+   "frame": {
+    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-9f3dd1342697b11f.jpg",
+    "pic": [
+     0.3143719144267691,
+     0.03000000000000003,
+     0.37125617114646187,
+     0.94
+    ],
+    "ink": [
+     0.3264377399890291,
+     0.03000000000000003,
+     0.3591903455842019,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 92,
+   "src": "ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/092-a53188f08e65bff8.mp4",
    "rendered": false,
    "lift": false
   },
@@ -12092,22 +11908,22 @@
     ]
    ],
    "dur": 7.0,
-   "start": 1079.033,
+   "start": 1076.033,
    "id": "card:Anthony Peter Kuzub",
    "frame": {
-    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
-    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-ce273a11ab5df7d0.jpg",
+    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
+    "thumb": "YOU_TUBE/Episode 1 - A Sound Idea/video/cache/thumb-c9c442edd8fe4296.jpg",
     "pic": [
-     0.30202054794520544,
-     0.03000000000000003,
-     0.39595890410958906,
-     0.94
+     0.029999999999999954,
+     0.07467901234567899,
+     0.9400000000000001,
+     0.850641975308642
     ],
     "ink": [
-     0.30202054794520544,
-     0.22700833333333337,
-     0.3335953767123288,
-     0.6928583333333332
+     0.10950833333333329,
+     0.1997942695473251,
+     0.6341083333333334,
+     0.6358548765432099
     ],
     "faces": [],
     "figure": null,
@@ -12118,286 +11934,253 @@
    "n": 93,
    "src": null,
    "srcs": [],
-   "under": "ADVERTISEMENTS/19xx - AD - wbsps - ad - 100 huntley street.jpg",
+   "under": "ADVERTISEMENTS/19xx - AD - wbsps - ad - weve moved.jpg",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/093-16449a05cdecc041.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/093-c0194f8c82850b63.mp4",
    "rendered": false,
    "lift": false
   }
  ],
  "broll": [
   {
-   "id": "broll:Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4402.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4404.jpg",
+   "id": "broll:Modules/POWER/M128/PHOTOS/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply 001.jpg | Modules/POWER/M128/PHOTOS/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply.jpg",
    "beat": 1,
    "start": 0.0,
    "dur": 41.833,
    "srcs": [
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4402.jpg",
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4404.jpg"
+    "Modules/POWER/M128/PHOTOS/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply 001.jpg",
+    "Modules/POWER/M128/PHOTOS/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply.jpg"
    ],
    "layout": null,
-   "caption": "1967-1969",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-538cd4046a3b87eb.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-67265e5efa459793.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4405.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4406.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4407.jpg | Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4408.jpg",
+   "id": "broll:Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0261.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0262.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0263.jpg",
    "beat": 2,
    "start": 37.833,
    "dur": 42.567,
    "srcs": [
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4405.jpg",
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4406.jpg",
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4407.jpg",
-    "Consoles/1960-1969/1967-1969/1967 - 1967-1969 - IMG_4408.jpg"
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0261.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0262.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0263.jpg"
    ],
    "layout": null,
-   "caption": "1967-1969",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-500369501ef99292.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-03635aa116632ea0.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3298.jpg | Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3300.jpg | Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3301.jpg",
+   "id": "broll:Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0265.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0266.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0267.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0268.jpg",
    "beat": 3,
    "start": 76.4,
    "dur": 63.433,
    "srcs": [
-    "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3298.jpg",
-    "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3300.jpg",
-    "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3301.jpg"
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0265.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0266.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0267.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0268.jpg"
    ],
    "layout": null,
-   "caption": "M612",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-70a9a756251ed726.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-25f7337956555415.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3302.jpg | Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3303.jpg",
+   "id": "broll:Modules/FILTERS/M404A/MANUALS/Archived - wbsps - promo - m404a hplp filter - back.jpg | Modules/FILTERS/M404A/PHOTOS/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg",
    "beat": 4,
    "start": 135.833,
    "dur": 47.767,
    "srcs": [
-    "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3302.jpg",
-    "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3303.jpg"
+    "Modules/FILTERS/M404A/MANUALS/Archived - wbsps - promo - m404a hplp filter - back.jpg",
+    "Modules/FILTERS/M404A/PHOTOS/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg"
    ],
    "layout": null,
-   "caption": "M612",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-2f74fc67aabe34c5.mp4",
+   "caption": "MANUALS \u00b7 PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-d18fef8d2344c611.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/POWER/M648/1970 - M648 - IMG_0901.jpg | Modules/POWER/M648/1970 - M648 - IMG_0903.jpg | Modules/POWER/M648/1970 - M648 - IMG_0905.jpg",
+   "id": "broll:Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0269.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0271.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0272.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0273.jpg",
    "beat": 4,
    "start": 179.6,
    "dur": 59.3,
    "srcs": [
-    "Modules/POWER/M648/1970 - M648 - IMG_0901.jpg",
-    "Modules/POWER/M648/1970 - M648 - IMG_0903.jpg",
-    "Modules/POWER/M648/1970 - M648 - IMG_0905.jpg"
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0269.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0271.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0272.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - IMG_0273.jpg"
    ],
    "layout": null,
-   "caption": "M648",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-8194cb480c998612.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-252db74cefa6a6fb.mp4",
    "rendered": false
   },
   {
-   "id": "broll:PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png | PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg | PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg | PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "id": "broll:Modules/AMPLIFIERS/M666/PHOTOS/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg | Modules/AMPLIFIERS/M666/PHOTOS/19xx - M666 - 001.jpg | Modules/AMPLIFIERS/M666/PHOTOS/19xx - M666 - file.jpg",
    "beat": 5,
    "start": 234.9,
    "dur": 40.367,
    "srcs": [
-    "PHOTOS/Photos/19xx - PHOTO - Mixing session at a Ward-Beck console.png",
-    "PHOTOS/Photos/19xx - WBS console in front of the WBS banner.jpg",
-    "PHOTOS/Photos/2022 - PHOTO - Archive tote on a Ward-Beck shipping box - PXL_20220918_194010807.jpg",
-    "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg"
+    "Modules/AMPLIFIERS/M666/PHOTOS/19xx - M666 - wbsps - promo - m666 100w power amp - 003.jpg",
+    "Modules/AMPLIFIERS/M666/PHOTOS/19xx - M666 - 001.jpg",
+    "Modules/AMPLIFIERS/M666/PHOTOS/19xx - M666 - file.jpg"
    ],
    "layout": null,
-   "caption": "Photos",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-122a47b948a8962b.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-c127aa2e9d256b23.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0181.jpg",
+   "id": "broll:Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0176.jpg | Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0181.jpg",
    "beat": 6,
    "start": 271.267,
    "dur": 46.167,
    "srcs": [
-    "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg",
-    "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0181.jpg"
+    "Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0176.jpg",
+    "Github.WardBeckSystems/MODULES.AMPLIFIERS.M124-Line-Amplifier/PHOTOS/1968 - M124 - IMG_0181.jpg"
    ],
    "layout": null,
-   "caption": "M124",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-2980cba1d85aa33b.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-80b981437b780459.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0261.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0262.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0263.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0265.jpg",
+   "id": "broll:Modules/AMPLIFIERS/M621/PHOTOS/1970 - M621 - wbsps - module - m621 power amplifier (2).jpg | Modules/AMPLIFIERS/M621/PHOTOS/1970 - M621 - wbsps - promo - m621 monitor amp - 003.jpg",
    "beat": 7,
    "start": 313.433,
    "dur": 47.267,
    "srcs": [
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0261.jpg",
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0262.jpg",
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0263.jpg",
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0265.jpg"
+    "Modules/AMPLIFIERS/M621/PHOTOS/1970 - M621 - wbsps - module - m621 power amplifier (2).jpg",
+    "Modules/AMPLIFIERS/M621/PHOTOS/1970 - M621 - wbsps - promo - m621 monitor amp - 003.jpg"
    ],
    "layout": null,
-   "caption": "M413",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-c0d6c357d9010909.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-a4c52020c7a5e9c7.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/POWER/M648/1970 - M648 - IMG_0906.jpg | Modules/POWER/M648/1970 - M648 - IMG_0908.jpg | Modules/POWER/M648/1970 - M648 - IMG_0911.jpg",
+   "id": "broll:Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0901.jpg | Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0903.jpg | Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0905.jpg | Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0906.jpg",
    "beat": 8,
    "start": 356.7,
-   "dur": 47.0,
+   "dur": 54.967,
    "srcs": [
-    "Modules/POWER/M648/1970 - M648 - IMG_0906.jpg",
-    "Modules/POWER/M648/1970 - M648 - IMG_0908.jpg",
-    "Modules/POWER/M648/1970 - M648 - IMG_0911.jpg"
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0901.jpg",
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0903.jpg",
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0905.jpg",
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0906.jpg"
    ],
    "layout": null,
-   "caption": "M648",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-a960b9f8b6bb1e05.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-baff01e795adbc0a.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/POWER/M648/1970 - M648 - IMG_0912.jpg | Modules/POWER/M648/1970 - M648 - IMG_0924.jpg",
+   "id": "broll:Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0908.jpg | Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0911.jpg",
    "beat": 8,
-   "start": 399.7,
-   "dur": 46.967,
+   "start": 407.667,
+   "dur": 39.0,
    "srcs": [
-    "Modules/POWER/M648/1970 - M648 - IMG_0912.jpg",
-    "Modules/POWER/M648/1970 - M648 - IMG_0924.jpg"
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0908.jpg",
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0911.jpg"
    ],
    "layout": null,
-   "caption": "M648",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-cb7015ed5ea99490.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-f4e986b842c6c6ec.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/FILTERS/M404A/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg | Modules/FILTERS/M404A/Archived - wbsps - promo - m404a hplp filter - back.jpg | Modules/FILTERS/M404A/Ward Beck Systems M404A 2(1).jpg",
+   "id": "broll:Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0912.jpg | Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0924.jpg",
    "beat": 9,
    "start": 442.667,
-   "dur": 46.0,
+   "dur": 63.1,
    "srcs": [
-    "Modules/FILTERS/M404A/1968 - M404A - wbsps - promo - m404a hplp filter - full.jpg",
-    "Modules/FILTERS/M404A/Archived - wbsps - promo - m404a hplp filter - back.jpg",
-    "Modules/FILTERS/M404A/Ward Beck Systems M404A 2(1).jpg"
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0912.jpg",
+    "Modules/POWER/M648/PHOTOS/1970 - M648 - IMG_0924.jpg"
    ],
    "layout": null,
-   "caption": "M404A",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-cbe06ae372a23657.mp4",
-   "rendered": true
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-391ae6c2045fd4d3.mp4",
+   "rendered": false
   },
   {
-   "id": "broll:Modules/AMPLIFIERS/M610/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg | Modules/AMPLIFIERS/M610/wbsps - promo - m610 10w amp - 002.jpg",
+   "id": "broll:Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 003.jpg | Modules/DYNAMICS/M406/PHOTOS/FORUM/2010 - forum 319 - IMG_8190.jpg | Modules/MONITORING/M413/PHOTOS/1969 - M413 - wbsps - module - m413 - talk back module.jpg",
+   "beat": 9,
+   "start": 501.767,
+   "dur": 17.667,
+   "srcs": [
+    "Modules/DYNAMICS/M406B/PHOTOS/1969 - M406B - wbsps - promo - m406b comp - 003.jpg",
+    "Modules/DYNAMICS/M406/PHOTOS/FORUM/2010 - forum 319 - IMG_8190.jpg",
+    "Modules/MONITORING/M413/PHOTOS/1969 - M413 - wbsps - module - m413 - talk back module.jpg"
+   ],
+   "layout": null,
+   "caption": "FORUM \u00b7 PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-b91b950a2590b31c.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/AMPLIFIERS/M606/PHOTOS/19xx - M606 - wbsps - promo - m606 monitor amp - 003.jpg | Modules/AMPLIFIERS/M666/PHOTOS/FORUM/2011 - forum 784 - Wilma Build.png",
    "beat": 10,
    "start": 515.433,
    "dur": 61.033,
    "srcs": [
-    "Modules/AMPLIFIERS/M610/19xx - M610 - wbsps - promo - m610 10w amp - 003.jpg",
-    "Modules/AMPLIFIERS/M610/wbsps - promo - m610 10w amp - 002.jpg"
+    "Modules/AMPLIFIERS/M606/PHOTOS/19xx - M606 - wbsps - promo - m606 monitor amp - 003.jpg",
+    "Modules/AMPLIFIERS/M666/PHOTOS/FORUM/2011 - forum 784 - Wilma Build.png"
    ],
    "layout": null,
-   "caption": "M610",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-701d44d4fc5c430f.mp4",
+   "caption": "FORUM \u00b7 PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-67f6d5e445ee5dc6.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/MONITORING/M413/1969 - M413 - IMG_0271.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0272.jpg | Modules/MONITORING/M413/1969 - M413 - IMG_0273.jpg | Modules/MONITORING/M413/1969 - M413 - wbsps - module - m413 - talk back module.jpg",
+   "id": "broll:Modules/AMPLIFIERS/M600/MANUALS/1970 - M600 - Ward Beck Systems M600 b.jpg | Modules/AMPLIFIERS/M600/MANUALS/1970 - M600 - wbsps - module - m600 - front.jpg | Modules/AMPLIFIERS/M600/PHOTOS/1970 - M600 - wbsps - promo - m600 - 004.jpg",
    "beat": 11,
    "start": 572.467,
    "dur": 57.8,
    "srcs": [
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0271.jpg",
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0272.jpg",
-    "Modules/MONITORING/M413/1969 - M413 - IMG_0273.jpg",
-    "Modules/MONITORING/M413/1969 - M413 - wbsps - module - m413 - talk back module.jpg"
+    "Modules/AMPLIFIERS/M600/MANUALS/1970 - M600 - Ward Beck Systems M600 b.jpg",
+    "Modules/AMPLIFIERS/M600/MANUALS/1970 - M600 - wbsps - module - m600 - front.jpg",
+    "Modules/AMPLIFIERS/M600/PHOTOS/1970 - M600 - wbsps - promo - m600 - 004.jpg"
    ],
    "layout": null,
-   "caption": "M413",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-f6905839ee05e423.mp4",
+   "caption": "MANUALS \u00b7 PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-a50a6205201eebef.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply 001.jpg | Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply.jpg",
+   "id": "broll:Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg | Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0928.jpg",
    "beat": 12,
    "start": 626.267,
    "dur": 51.367,
    "srcs": [
-    "Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply 001.jpg",
-    "Modules/POWER/M128/19xx - M128 - WBSPS - Ward Beck Module - M128 Power Supply.jpg"
+    "Modules/POWER/M628/PHOTOS/19xx - M628 - Lamp Power Supply.jpg",
+    "Github.WardBeckSystems/MODULES.POWER.M648-Power-Supply/PHOTOS/1970 - M648 - IMG_0928.jpg"
    ],
    "layout": null,
-   "caption": "M128",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-c26169442fbc964c.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:Modules/AMPLIFIERS/M621/1970 - M621 - wbsps - module - m621 power amplifier (2).jpg | Modules/AMPLIFIERS/M621/1970 - M621 - wbsps - promo - m621 monitor amp - 003.jpg",
-   "beat": 13,
-   "start": 673.633,
-   "dur": 64.233,
-   "srcs": [
-    "Modules/AMPLIFIERS/M621/1970 - M621 - wbsps - module - m621 power amplifier (2).jpg",
-    "Modules/AMPLIFIERS/M621/1970 - M621 - wbsps - promo - m621 monitor amp - 003.jpg"
-   ],
-   "layout": null,
-   "caption": "M621",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-e319f02d9b042b33.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3305.jpg | Modules/AMPLIFIERS/M606/19xx - M606 - wbsps - promo - m606 monitor amp - 003.jpg | Modules/AMPLIFIERS/M610/19xx - M610 - 002.jpg",
-   "beat": 13,
-   "start": 733.867,
-   "dur": 46.467,
-   "srcs": [
-    "Modules/AMPLIFIERS/M612/1977 - M612 - IMG_3305.jpg",
-    "Modules/AMPLIFIERS/M606/19xx - M606 - wbsps - promo - m606 monitor amp - 003.jpg",
-    "Modules/AMPLIFIERS/M610/19xx - M610 - 002.jpg"
-   ],
-   "layout": null,
-   "caption": "M606 \u00b7 M610 \u00b7 M612",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-25d2d8c557f17f30.mp4",
-   "rendered": false
-  },
-  {
-   "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg",
-   "beat": 14,
-   "start": 776.333,
-   "dur": 62.533,
-   "srcs": [
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg",
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg",
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_007 copy.jpg",
-    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg"
-   ],
-   "layout": null,
-   "caption": "NAB photos",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-7355fffa60c4b562.mp4",
+   "caption": "PHOTOS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-dbda0480397ab758.mp4",
    "rendered": false
   },
   {
    "id": "broll:ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 001.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 002.jpg",
-   "beat": 15,
-   "start": 849.033,
-   "dur": 49.633,
+   "beat": 13,
+   "start": 673.633,
+   "dur": 64.233,
    "srcs": [
     "ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 001.jpg",
     "ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 002.jpg"
    ],
    "layout": null,
    "caption": "wbsps - promo - brochure 001",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-02205aaff6f04e48.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-8abc2403aa9026f6.mp4",
    "rendered": false
   },
   {
    "id": "broll:ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 003.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 004.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 005.jpg | ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 006.jpg",
-   "beat": 15,
-   "start": 894.667,
-   "dur": 48.0,
+   "beat": 13,
+   "start": 733.867,
+   "dur": 46.467,
    "srcs": [
     "ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 003.jpg",
     "ADVERTISEMENTS/wbsps - promo - brochure 001/19xx - AD - wbsps - promo - brochure 001 - 004.jpg",
@@ -12406,51 +12189,97 @@
    ],
    "layout": null,
    "caption": "wbsps - promo - brochure 001",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-fc69cf8123629fe4.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-d274b3e8d52c9cf3.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL - ISS 1.jpg | Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - 124-06-001 - COMPONENT LAYOUT AMPLIFIER.jpg",
-   "beat": 15,
-   "start": 938.667,
-   "dur": 64.433,
+   "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_009 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - R console.jpg",
+   "beat": 14,
+   "start": 776.333,
+   "dur": 62.533,
    "srcs": [
-    "Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL - ISS 1.jpg",
-    "Modules/AMPLIFIERS/M124/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL.jpg",
-    "Modules/AMPLIFIERS/M124/1968 - M124 - 124-06-001 - COMPONENT LAYOUT AMPLIFIER.jpg"
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_008.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_009 copy.jpg",
+    "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_010 - R console.jpg"
    ],
    "layout": null,
-   "caption": "M124",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-00404baea92fccc4.mp4",
+   "caption": "NAB photos",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-8074b018bdf663af.mp4",
    "rendered": false
   },
   {
    "id": "broll:YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-02.png | YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-05.png",
    "beat": 15,
-   "start": 999.1,
-   "dur": 41.933,
+   "start": 849.033,
+   "dur": 50.833,
    "srcs": [
     "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-02.png",
     "YOU_TUBE/sources/1972 - 72032 - CHCH-TV proposal - page-05.png"
    ],
    "layout": null,
    "caption": "sources",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-00ec8b186c872b4c.mp4",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-8f92b1dc39153aeb.mp4",
    "rendered": false
   },
   {
-   "id": "broll:ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg | ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 003.jpg",
-   "beat": 16,
-   "start": 1037.033,
-   "dur": 46.0,
+   "id": "broll:Modules/UNSORTED/M101/MECHANICAL/1972 - 101-03-014 - TRAY & COVER MTG BRACKET MF6 & MF6A - DRN GP - ISS 6.jpg | Modules/UNSORTED/M101/MECHANICAL/1975 - 101-03-017 - M157 MTG. BRACKET FOR MF6 FRAME - DRN REB - ISS 1.jpg | Modules/UNSORTED/M101/MECHANICAL/1979 - 101-03-003 - MODULAR FRAME GUIDE - DRN VINCE - ISS 4.png",
+   "beat": 15,
+   "start": 895.867,
+   "dur": 48.0,
    "srcs": [
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 001.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 002.jpg",
-    "ADVERTISEMENTS/19xx - AD - WBSPS - AD - LS series 003.jpg"
+    "Modules/UNSORTED/M101/MECHANICAL/1972 - 101-03-014 - TRAY & COVER MTG BRACKET MF6 & MF6A - DRN GP - ISS 6.jpg",
+    "Modules/UNSORTED/M101/MECHANICAL/1975 - 101-03-017 - M157 MTG. BRACKET FOR MF6 FRAME - DRN REB - ISS 1.jpg",
+    "Modules/UNSORTED/M101/MECHANICAL/1979 - 101-03-003 - MODULAR FRAME GUIDE - DRN VINCE - ISS 4.png"
    ],
    "layout": null,
-   "caption": "ADVERTISEMENTS",
-   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-e53257f121c89304.mp4",
+   "caption": "MECHANICAL",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-410e872534f5af65.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 a copy.jpg | Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 b.jpg | Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - wbsps - module - m124 audio amp - front.jpg | Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - wbsps - promo - m124 audio amp.jpg",
+   "beat": 15,
+   "start": 939.867,
+   "dur": 63.233,
+   "srcs": [
+    "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 a copy.jpg",
+    "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - Ward Beck Systems 124 b.jpg",
+    "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - wbsps - module - m124 audio amp - front.jpg",
+    "Modules/AMPLIFIERS/M124/MANUALS/1968 - M124 - wbsps - promo - m124 audio amp.jpg"
+   ],
+   "layout": null,
+   "caption": "MANUALS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-42364b56d01ba82b.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/POWER/M128/SCHEMATICS/1968 - M128-06-003 - COMPONENT LAYOUT OF M128 FOR M402A EQUALIZER (AMPLIFIER SECTION) - DRN DJG - ISS 1 (2).jpg | Modules/POWER/M128/SCHEMATICS/1969 - M128-06-001 - COMPONENT LAYOUT M128 FOR M404 EQUALIZER - DRN DJG - ISS 7.jpg",
+   "beat": 15,
+   "start": 999.1,
+   "dur": 41.933,
+   "srcs": [
+    "Modules/POWER/M128/SCHEMATICS/1968 - M128-06-003 - COMPONENT LAYOUT OF M128 FOR M402A EQUALIZER (AMPLIFIER SECTION) - DRN DJG - ISS 1 (2).jpg",
+    "Modules/POWER/M128/SCHEMATICS/1969 - M128-06-001 - COMPONENT LAYOUT M128 FOR M404 EQUALIZER - DRN DJG - ISS 7.jpg"
+   ],
+   "layout": null,
+   "caption": "SCHEMATICS",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-ebda15abb911af5e.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 005.jpg | ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 006.jpg | ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 007.jpg | ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 008.jpg",
+   "beat": 16,
+   "start": 1037.033,
+   "dur": 43.0,
+   "srcs": [
+    "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 005.jpg",
+    "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 006.jpg",
+    "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 007.jpg",
+    "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 008.jpg"
+   ],
+   "layout": null,
+   "caption": "wbsps - promo - brochure 002 - 460 Series",
+   "shot": "YOU_TUBE/Episode 1 - A Sound Idea/video/shots/broll-c0c12730b03ffe28.mp4",
    "rendered": false
   }
  ],

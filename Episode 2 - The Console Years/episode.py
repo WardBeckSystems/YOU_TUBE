@@ -11,12 +11,12 @@ EPISODE = {
         (
             1971,
             'M441 channel amplifier: the 440 series, the first console input cards.',
-            'Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg',
+            'Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg',
         ),
         (
             1972,
             'M463 submaster: the start of the summing family.',
-            'Modules/SUMMING/M463A/1972 - M463A - wbsps - module - m463a submaster module 001.jpg',
+            'Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - wbsps - module - m463a submaster module 001.jpg',
         ),
         (
             1973,
@@ -35,7 +35,7 @@ EPISODE = {
             1975,
             ('450 summing and service family: M450 program summing amp, M456/M457 mixdown and pre-mixer. M461 '
              'input. M405 portable VU meter.'),
-            'Modules/ROUTING/M457/1975 - M457 - IMG_3190.jpg',
+            'Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg',
         ),
         (
             1976,
@@ -53,7 +53,7 @@ EPISODE = {
             1978,
             ('Ampex signs a letter of intent to acquire Ward-Beck at NAB. M490 stereo inputs, M497 dual '
              'master, M479 dual aux. L3242A, L2042A.'),
-            'Modules/INPUT-PRE-AMPS/M490E/1978 - M490E - wbsps - module - M490e 001.jpg',
+            'Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg',
         ),
         (
             1979,
@@ -79,12 +79,12 @@ EPISODE = {
         (
             1985,
             'The 500 series fills out: M5200, M521–M530, M562C stereo EQ. MicroCOM II.',
-            'Modules/FILTERS/M562C/1985 - M562C - IMG_2967.jpg',
+            'Github.WardBeckSystems/MODULES.FILTERS.M562C-Stereo-Equalizer-Module/PHOTOS/1985 - M562C - IMG_2967.jpg',
         ),
         (
             1986,
             'M524A console programming computer, M5201 machine control.',
-            'Modules/COMPUTERS/M524A/1986 - M524A - IMG_3138.jpg',
+            'Github.WardBeckSystems/MODULES.COMPUTERS.M524A-24V-Dual-Lamp-Relay-Power-Supply/PHOTOS/1986 - M524A - IMG_3138.jpg',
         ),
         (
             1988,
@@ -106,7 +106,7 @@ EPISODE = {
             "Let's start where the action begins: the input. In the early 70s, the M440 channel amplifier was the dream module you wanted on every single fader. High gain, silky smooth headroom, and discrete circuitry that treated every whisper with total devotion. When you plugged a microphone into a 440, honey, it didn't just sound good\u2014it purred.",
             [
                 (
-                    'Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg',
+                    'Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/MANUALS/1973 - M441M - Archived - wbsps - promo - m441m pre-amp - 001.jpg',
                     'M441M channel amplifier sheet',
                 ),
                 (
@@ -120,9 +120,9 @@ EPISODE = {
             'The 450s: summing and the service cards',
             "Ooh, but what happens when all those luscious channels come together? That's where the 450 summing family steps in. Cards like the M450 summing amp, the M451, and the M456B buffer took every single track and blended them into one tight, breathtaking master mix. Pure, unadulterated summing without a hint of crosstalk. Talk about knowing how to handle a crowd.",
             [
-                ('Modules/ROUTING/M457/1975 - M457 - IMG_3190.jpg', 'M457 pre-mixer modules'),
+                ('Github.WardBeckSystems/MODULES.ROUTING.M457-Pre-Mixer-Module/PHOTOS/1975 - M457 - IMG_3190.jpg', 'M457 pre-mixer modules'),
                 (
-                    'Modules/SUMMING/M463A/1972 - M463A - wbsps - module - m463a submaster module 001.jpg',
+                    'Github.WardBeckSystems/MODULES.SUMMING.M463A-Submaster-Module/PHOTOS/1972 - M463A - wbsps - module - m463a submaster module 001.jpg',
                     'M463A submaster',
                 ),
             ],
@@ -136,14 +136,14 @@ EPISODE = {
                      '002 - 001.jpg'),
                     '460 Series brochure',
                 ),
-                ('Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg', 'M460A input module'),
+                ('Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg', 'M460A input module'),
                 (
-                    'Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 003.jpg',
+                    'Github.WardBeckSystems/MODULES.FILTERS.M462B-Equalizer-Module/PHOTOS/1974 - M462B - wbsps - module - m462b equalizer 003.jpg',
                     'M462B equalizer',
                 ),
-                ('Modules/DYNAMICS/M466/1976 - M466 - IMG_4628.jpg', 'M466 compressor-limiters'),
+                ('Github.WardBeckSystems/MODULES.DYNAMICS.M466-Limiter-Compressor-Module/PHOTOS/1976 - M466 - IMG_4628.jpg', 'M466 compressor-limiters'),
                 (
-                    'Modules/DYNAMICS/M467/1976 - M467 - wbsps - module - m467 noise gate and meter module 002.jpg',
+                    'Github.WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module/PHOTOS/1976 - M467 - wbsps - module - m467 noise gate and meter module 002.jpg',
                     'M467 noise gate and meter',
                 ),
             ],
@@ -163,7 +163,7 @@ EPISODE = {
             'The M461 transportables',
             "Who says you have to stay in the studio to have fun? The M461 transportable consoles brought all that high-end passion on the road. Packed into heavy-duty flight cases, these beauties traveled to Olympic stadiums, live rock concerts, and mobile broadcast trucks. Rain or shine, darling, the M461 never lost its cool.",
             [
-                ('Modules/INPUT-PRE-AMPS/M461/1975 - M461 - IMG_3540.jpg', 'M461 input module'),
+                ('Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M461-Input-Module/PHOTOS/1975 - M461 - IMG_3540.jpg', 'M461 input module'),
                 ('Consoles/Models/M1002/1977 - M1002 - 003 - Picture.jpg', 'M1002 transportable audio console'),
                 (
                     'ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Beck Portables are going places.png',
@@ -174,7 +174,7 @@ EPISODE = {
                     "'Ward-Beck at the XXI Olympiad'",
                 ),
                 (
-                    'Modules/METER/M405/1975 - M405 - wbsps - module - m405 test meter.jpg',
+                    'Github.WardBeckSystems/MODULES.METER.M405-Extended-Range-VU-Meter/PHOTOS/1975 - M405 - wbsps - module - m405 test meter.jpg',
                     'M405 portable extended-range VU meter',
                 ),
             ],
@@ -185,11 +185,11 @@ EPISODE = {
             [
                 ('ADVERTISEMENTS/19xx - AD - wbsps - ad - l3242.jpg', 'L3242 ad'),
                 (
-                    'Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 003.jpg',
+                    'Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M470A-Input-Module/PHOTOS/1977 - M470A - wbsps - module - m470a input module 003.jpg',
                     'M470A input module',
                 ),
                 (
-                    'Modules/COMMUNICATION/M7000/1977 - M7000 - promo - 7000 series - 001.jpg',
+                    'Github.WardBeckSystems/MODULES.COMMUNICATION.M7000-7000-Series-Intercom/MANUALS/1977 - M7000 - promo - 7000 series - 001.jpg',
                     '7000-series intercom',
                 ),
             ],
@@ -199,7 +199,7 @@ EPISODE = {
             "In 1978, even the mighty Ampex Corporation couldn't resist. When they needed audio switching and routing systems that met the highest network standards, they came straight to Scarborough. Ward-Beck engineered custom audio matrices that paired perfectly with Ampex video gear\u2014a match made in broadcast heaven.",
             [
                 (
-                    'Modules/INPUT-PRE-AMPS/M490E/1978 - M490E - wbsps - module - M490e 001.jpg',
+                    'Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M490E-Stereo-Input-Module/PHOTOS/1978 - M490E - wbsps - module - M490e 001.jpg',
                     'M490E stereo input',
                 ),
             ],
@@ -219,8 +219,8 @@ EPISODE = {
                     'ADVERTISEMENTS/19xx - AD - wbsps - ad - Ward Becks Ubiquitous ST.png',
                     "'Ward-Beck's Ubiquitous ST!'",
                 ),
-                ('Modules/FILTERS/M562C/1985 - M562C - IMG_2967.jpg', 'M562C stereo EQ'),
-                ('Modules/COMPUTERS/M524A/1986 - M524A - IMG_3138.jpg', 'M524A console programming module'),
+                ('Github.WardBeckSystems/MODULES.FILTERS.M562C-Stereo-Equalizer-Module/PHOTOS/1985 - M562C - IMG_2967.jpg', 'M562C stereo EQ'),
+                ('Github.WardBeckSystems/MODULES.COMPUTERS.M524A-24V-Dual-Lamp-Relay-Power-Supply/PHOTOS/1986 - M524A - IMG_3138.jpg', 'M524A console programming module'),
                 (
                     'ADVERTISEMENTS/19xx - AD - wbsps - ad - LS series 000 Console.jpg',
                     'LS series microprocessor-controlled stereo TV console',
@@ -236,8 +236,7 @@ EPISODE = {
                     "LS series: 'fourth generation console system'",
                 ),
                 (
-                    ('Modules/COMPUTERS/M524/1986 - 524-03-103 - M524A Front Panel Display Screens - DRN MRW - ENG MRW '
-                     '- ISS 1.jpg'),
+                    ('Github.WardBeckSystems/MODULES.COMPUTERS.M524-24V-Dual-Lamp-Relay-Power-Supply/MECHANICAL/1986 - 524-03-103 - M524A Front Panel Display Screens - DRN MRW - ENG MRW - ISS 1.jpg'),
                     'M524A front-panel display screens, 1986',
                 ),
                 (
@@ -421,7 +420,7 @@ CIRCUITS = [
                 'Input module schematic, revision 12',
             ],
             ['Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - P005 - 2-1.jpg', 'Circuit description, page 2-1'],
-            ['Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg', 'The M460A input module'],
+            ['Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg', 'The M460A input module'],
         ],
     },
     {
@@ -444,7 +443,7 @@ CIRCUITS = [
                 'Modules/FILTERS/M462/1974 - M462 - 462-02-001 - ISOP HIGH FREQENCY MID FREQUENCY.jpg',
                 'M462 equalizer schematic',
             ],
-            ['Modules/FILTERS/M462/1974 - M462 - 562 - P004 - 2-1.jpg', 'Circuit description, page 2-1'],
+            ['Github.WardBeckSystems/MODULES.FILTERS.M462-Equalizer-Module/MANUALS/1974 - M462 - 562 - P004 - 2-1.jpg', 'Circuit description, page 2-1'],
             [
                 'Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg',
                 'The M462 equalizer',

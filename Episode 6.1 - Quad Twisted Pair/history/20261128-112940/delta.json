@@ -1,0 +1,149 @@
+{
+ "duration": [
+  199.833,
+  191.833
+ ],
+ "added": [
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "n": 5,
+   "beat": 2,
+   "kind": "pic",
+   "label": "QTP patchbay wiring",
+   "start": 40.267
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "n": 9,
+   "beat": 4,
+   "kind": "pic",
+   "label": "QTP-BAC encoder PCB, rev 17.1 · 2016|49",
+   "start": 79.1
+  }
+ ],
+ "removed": [
+  {
+   "id": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "n": 5,
+   "beat": 2,
+   "kind": "pic",
+   "label": "QTP patchbay wiring"
+  },
+  {
+   "id": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "A bobCAT box and QTP parts · 2022|55"
+  },
+  {
+   "id": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "n": 10,
+   "beat": 4,
+   "kind": "pic",
+   "label": "QTP-BAC encoder PCB, rev 17.1 · 2016|49"
+  },
+  {
+   "id": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "n": 11,
+   "beat": 4,
+   "kind": "pic",
+   "label": "QTP-BAC boards, bare · 2022|55"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:The QTP series",
+   "n": 4,
+   "label": "The QTP series",
+   "fields": {
+    "dur": [
+     7.0,
+     8.17
+    ]
+   }
+  },
+  {
+   "id": "card:From the XLR",
+   "n": 8,
+   "label": "From the XLR",
+   "fields": {
+    "dur": [
+     7.3,
+     10.97
+    ]
+   }
+  },
+  {
+   "id": "Products/METERING/MLC8A/2018 - MLC8A - Rear.jpg",
+   "n": 12,
+   "label": "MLC8A rear: the DB25",
+   "fields": {
+    "move": [
+     "sweep",
+     "pan_l"
+    ],
+    "keys": [
+     2,
+     2
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | Github.WardBeckSystems/PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
+    "beat": 2,
+    "start": 32.1,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+    "beat": 3,
+    "start": 48.467,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+    "beat": 4,
+    "start": 68.133,
+    "label": "Drawings"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "beat": 1,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
+    "beat": 2,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+    "beat": 3,
+    "label": "Drawings"
+   },
+   {
+    "id": "broll:PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+    "beat": 4,
+    "label": "Drawings"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "3:19.8 → 3:11.8; 2 added, 4 removed, 3 changed, 0 moved, 0 chapters rewritten, V2 8 changes",
+ "at": "2026-11-28 11:29:40",
+ "stamp": "20261128-112940"
+}

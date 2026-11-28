@@ -1,0 +1,5423 @@
+{
+ "fps": 30,
+ "duration": 446.7,
+ "voice": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/voice.wav",
+ "dissolve": 4.0,
+ "fade": 3.0,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: one card",
+   "text": "They say true beauty never fades, darling. Look at this single green circuit board from 1968. It might look innocent, but for the next twenty years, this little darling was the beating heart behind hundreds of massive television and recording consoles.",
+   "start": 0.0,
+   "dur": 33.0,
+   "voice": 22.71,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "They",
+     "t": 1.5
+    },
+    {
+     "w": "say",
+     "t": 1.951
+    },
+    {
+     "w": "true",
+     "t": 2.311
+    },
+    {
+     "w": "beauty",
+     "t": 2.762
+    },
+    {
+     "w": "never",
+     "t": 3.393
+    },
+    {
+     "w": "fades",
+     "t": 3.933
+    },
+    {
+     "w": "darling",
+     "t": 4.564
+    },
+    {
+     "w": "Look",
+     "t": 5.375
+    },
+    {
+     "w": "at",
+     "t": 5.826
+    },
+    {
+     "w": "this",
+     "t": 6.096
+    },
+    {
+     "w": "single",
+     "t": 6.547
+    },
+    {
+     "w": "green",
+     "t": 7.178
+    },
+    {
+     "w": "circuit",
+     "t": 7.718
+    },
+    {
+     "w": "board",
+     "t": 8.439
+    },
+    {
+     "w": "from",
+     "t": 8.98
+    },
+    {
+     "w": "1968",
+     "t": 9.43
+    },
+    {
+     "w": "It",
+     "t": 9.971
+    },
+    {
+     "w": "might",
+     "t": 10.242
+    },
+    {
+     "w": "look",
+     "t": 10.782
+    },
+    {
+     "w": "innocent",
+     "t": 11.233
+    },
+    {
+     "w": "but",
+     "t": 12.134
+    },
+    {
+     "w": "for",
+     "t": 12.495
+    },
+    {
+     "w": "the",
+     "t": 12.855
+    },
+    {
+     "w": "next",
+     "t": 13.215
+    },
+    {
+     "w": "twenty",
+     "t": 13.666
+    },
+    {
+     "w": "years",
+     "t": 14.297
+    },
+    {
+     "w": "this",
+     "t": 14.928
+    },
+    {
+     "w": "little",
+     "t": 15.378
+    },
+    {
+     "w": "darling",
+     "t": 16.009
+    },
+    {
+     "w": "was",
+     "t": 16.73
+    },
+    {
+     "w": "the",
+     "t": 17.091
+    },
+    {
+     "w": "beating",
+     "t": 17.451
+    },
+    {
+     "w": "heart",
+     "t": 18.172
+    },
+    {
+     "w": "behind",
+     "t": 18.713
+    },
+    {
+     "w": "hundreds",
+     "t": 19.344
+    },
+    {
+     "w": "of",
+     "t": 20.155
+    },
+    {
+     "w": "massive",
+     "t": 20.425
+    },
+    {
+     "w": "television",
+     "t": 21.146
+    },
+    {
+     "w": "and",
+     "t": 22.137
+    },
+    {
+     "w": "recording",
+     "t": 22.498
+    },
+    {
+     "w": "consoles",
+     "t": 23.399
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The M124: one card, any job",
+   "text": "Meet the M124\u2014the original do-it-all amplifier card. Whether you needed to gently coax a whisper from a ribbon microphone or pump up a line-level feed, the M124 gave you clean, effortless gain that felt oh-so-good.",
+   "start": 33.0,
+   "dur": 24.0,
+   "voice": 19.002,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Meet",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 1.944
+    },
+    {
+     "w": "M124",
+     "t": 2.299
+    },
+    {
+     "w": "the",
+     "t": 2.743
+    },
+    {
+     "w": "original",
+     "t": 3.098
+    },
+    {
+     "w": "do-it-all",
+     "t": 3.897
+    },
+    {
+     "w": "amplifier",
+     "t": 4.785
+    },
+    {
+     "w": "card",
+     "t": 5.673
+    },
+    {
+     "w": "Whether",
+     "t": 6.206
+    },
+    {
+     "w": "you",
+     "t": 6.917
+    },
+    {
+     "w": "needed",
+     "t": 7.272
+    },
+    {
+     "w": "to",
+     "t": 7.893
+    },
+    {
+     "w": "gently",
+     "t": 8.16
+    },
+    {
+     "w": "coax",
+     "t": 8.781
+    },
+    {
+     "w": "a",
+     "t": 9.225
+    },
+    {
+     "w": "whisper",
+     "t": 9.403
+    },
+    {
+     "w": "from",
+     "t": 10.113
+    },
+    {
+     "w": "a",
+     "t": 10.557
+    },
+    {
+     "w": "ribbon",
+     "t": 10.735
+    },
+    {
+     "w": "microphone",
+     "t": 11.356
+    },
+    {
+     "w": "or",
+     "t": 12.333
+    },
+    {
+     "w": "pump",
+     "t": 12.599
+    },
+    {
+     "w": "up",
+     "t": 13.043
+    },
+    {
+     "w": "a",
+     "t": 13.31
+    },
+    {
+     "w": "line-level",
+     "t": 13.487
+    },
+    {
+     "w": "feed",
+     "t": 14.464
+    },
+    {
+     "w": "the",
+     "t": 14.997
+    },
+    {
+     "w": "M124",
+     "t": 15.352
+    },
+    {
+     "w": "gave",
+     "t": 15.796
+    },
+    {
+     "w": "you",
+     "t": 16.24
+    },
+    {
+     "w": "clean",
+     "t": 16.595
+    },
+    {
+     "w": "effortless",
+     "t": 17.217
+    },
+    {
+     "w": "gain",
+     "t": 18.194
+    },
+    {
+     "w": "that",
+     "t": 18.638
+    },
+    {
+     "w": "felt",
+     "t": 19.082
+    },
+    {
+     "w": "oh-so-good",
+     "t": 19.526
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The transistors that stayed",
+   "text": "In the 70s and 80s, some things just felt right. While other companies chased cheap plastic integrated circuits, Ward-Beck stayed loyal to discrete, hand-matched silicon transistors. That's why the bottom end is so tight, the midrange so warm, and the top end so silky smooth.",
+   "start": 57.0,
+   "dur": 32.266666666666666,
+   "voice": 26.913,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "In",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 1.793
+    },
+    {
+     "w": "70s",
+     "t": 2.183
+    },
+    {
+     "w": "and",
+     "t": 2.573
+    },
+    {
+     "w": "80s",
+     "t": 2.963
+    },
+    {
+     "w": "some",
+     "t": 3.45
+    },
+    {
+     "w": "things",
+     "t": 3.938
+    },
+    {
+     "w": "just",
+     "t": 4.62
+    },
+    {
+     "w": "felt",
+     "t": 5.108
+    },
+    {
+     "w": "right",
+     "t": 5.595
+    },
+    {
+     "w": "While",
+     "t": 6.278
+    },
+    {
+     "w": "other",
+     "t": 6.863
+    },
+    {
+     "w": "companies",
+     "t": 7.448
+    },
+    {
+     "w": "chased",
+     "t": 8.423
+    },
+    {
+     "w": "cheap",
+     "t": 9.106
+    },
+    {
+     "w": "plastic",
+     "t": 9.691
+    },
+    {
+     "w": "integrated",
+     "t": 10.471
+    },
+    {
+     "w": "circuits",
+     "t": 11.544
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 12.519
+    },
+    {
+     "w": "stayed",
+     "t": 13.494
+    },
+    {
+     "w": "loyal",
+     "t": 14.176
+    },
+    {
+     "w": "to",
+     "t": 14.761
+    },
+    {
+     "w": "discrete",
+     "t": 15.054
+    },
+    {
+     "w": "hand-matched",
+     "t": 16.029
+    },
+    {
+     "w": "silicon",
+     "t": 17.297
+    },
+    {
+     "w": "transistors",
+     "t": 18.077
+    },
+    {
+     "w": "That",
+     "t": 19.344
+    },
+    {
+     "w": "why",
+     "t": 20.027
+    },
+    {
+     "w": "the",
+     "t": 20.417
+    },
+    {
+     "w": "bottom",
+     "t": 20.807
+    },
+    {
+     "w": "end",
+     "t": 21.49
+    },
+    {
+     "w": "is",
+     "t": 21.88
+    },
+    {
+     "w": "so",
+     "t": 22.172
+    },
+    {
+     "w": "tight",
+     "t": 22.465
+    },
+    {
+     "w": "the",
+     "t": 23.147
+    },
+    {
+     "w": "midrange",
+     "t": 23.537
+    },
+    {
+     "w": "so",
+     "t": 24.415
+    },
+    {
+     "w": "warm",
+     "t": 24.707
+    },
+    {
+     "w": "and",
+     "t": 25.293
+    },
+    {
+     "w": "the",
+     "t": 25.683
+    },
+    {
+     "w": "top",
+     "t": 26.073
+    },
+    {
+     "w": "end",
+     "t": 26.463
+    },
+    {
+     "w": "so",
+     "t": 26.853
+    },
+    {
+     "w": "silky",
+     "t": 27.145
+    },
+    {
+     "w": "smooth",
+     "t": 27.73
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The M441: a whole channel on a card",
+   "text": "In 1971, Ward-Beck turned up the pleasure by packing an entire channel strip onto the M441 card. Preamp, gain trim, balanced outputs\u2014all tucked neatly into one sleek module. Slip it into the frame, honey, and watch the whole studio light up.",
+   "start": 89.267,
+   "dur": 32.96666666666667,
+   "voice": 24.556,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "In",
+     "t": 1.5
+    },
+    {
+     "w": "1971",
+     "t": 1.806
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 2.417
+    },
+    {
+     "w": "turned",
+     "t": 3.436
+    },
+    {
+     "w": "up",
+     "t": 4.149
+    },
+    {
+     "w": "the",
+     "t": 4.455
+    },
+    {
+     "w": "pleasure",
+     "t": 4.862
+    },
+    {
+     "w": "by",
+     "t": 5.779
+    },
+    {
+     "w": "packing",
+     "t": 6.085
+    },
+    {
+     "w": "an",
+     "t": 6.9
+    },
+    {
+     "w": "entire",
+     "t": 7.206
+    },
+    {
+     "w": "channel",
+     "t": 7.919
+    },
+    {
+     "w": "strip",
+     "t": 8.734
+    },
+    {
+     "w": "onto",
+     "t": 9.346
+    },
+    {
+     "w": "the",
+     "t": 9.855
+    },
+    {
+     "w": "M441",
+     "t": 10.263
+    },
+    {
+     "w": "card",
+     "t": 10.772
+    },
+    {
+     "w": "Preamp",
+     "t": 11.384
+    },
+    {
+     "w": "gain",
+     "t": 12.199
+    },
+    {
+     "w": "trim",
+     "t": 12.708
+    },
+    {
+     "w": "balanced",
+     "t": 13.319
+    },
+    {
+     "w": "outputs",
+     "t": 14.237
+    },
+    {
+     "w": "all",
+     "t": 15.052
+    },
+    {
+     "w": "tucked",
+     "t": 15.459
+    },
+    {
+     "w": "neatly",
+     "t": 16.172
+    },
+    {
+     "w": "into",
+     "t": 16.886
+    },
+    {
+     "w": "one",
+     "t": 17.395
+    },
+    {
+     "w": "sleek",
+     "t": 17.803
+    },
+    {
+     "w": "module",
+     "t": 18.414
+    },
+    {
+     "w": "Slip",
+     "t": 19.229
+    },
+    {
+     "w": "it",
+     "t": 19.739
+    },
+    {
+     "w": "into",
+     "t": 20.044
+    },
+    {
+     "w": "the",
+     "t": 20.554
+    },
+    {
+     "w": "frame",
+     "t": 20.961
+    },
+    {
+     "w": "honey",
+     "t": 21.675
+    },
+    {
+     "w": "and",
+     "t": 22.388
+    },
+    {
+     "w": "watch",
+     "t": 22.795
+    },
+    {
+     "w": "the",
+     "t": 23.407
+    },
+    {
+     "w": "whole",
+     "t": 23.814
+    },
+    {
+     "w": "studio",
+     "t": 24.426
+    },
+    {
+     "w": "light",
+     "t": 25.139
+    },
+    {
+     "w": "up",
+     "t": 25.75
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Job 73050: old and new in one desk",
+   "text": "Take a peek at job 73050. It\u2019s where vintage charm meets cutting-edge desire, blending classic 100-series iron with the hot new 400-series modules in one breathtaking custom desk.",
+   "start": 122.233,
+   "dur": 22.966666666666665,
+   "voice": 17.957,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Take",
+     "t": 1.5
+    },
+    {
+     "w": "a",
+     "t": 2.002
+    },
+    {
+     "w": "peek",
+     "t": 2.202
+    },
+    {
+     "w": "at",
+     "t": 2.704
+    },
+    {
+     "w": "job",
+     "t": 3.005
+    },
+    {
+     "w": "73050",
+     "t": 3.406
+    },
+    {
+     "w": "It",
+     "t": 4.108
+    },
+    {
+     "w": "where",
+     "t": 4.61
+    },
+    {
+     "w": "vintage",
+     "t": 5.212
+    },
+    {
+     "w": "charm",
+     "t": 6.014
+    },
+    {
+     "w": "meets",
+     "t": 6.616
+    },
+    {
+     "w": "cutting-edge",
+     "t": 7.218
+    },
+    {
+     "w": "desire",
+     "t": 8.522
+    },
+    {
+     "w": "blending",
+     "t": 9.325
+    },
+    {
+     "w": "classic",
+     "t": 10.228
+    },
+    {
+     "w": "100-series",
+     "t": 11.03
+    },
+    {
+     "w": "iron",
+     "t": 12.134
+    },
+    {
+     "w": "with",
+     "t": 12.636
+    },
+    {
+     "w": "the",
+     "t": 13.137
+    },
+    {
+     "w": "hot",
+     "t": 13.538
+    },
+    {
+     "w": "new",
+     "t": 13.94
+    },
+    {
+     "w": "400-series",
+     "t": 14.341
+    },
+    {
+     "w": "modules",
+     "t": 15.445
+    },
+    {
+     "w": "in",
+     "t": 16.247
+    },
+    {
+     "w": "one",
+     "t": 16.548
+    },
+    {
+     "w": "breathtaking",
+     "t": 16.949
+    },
+    {
+     "w": "custom",
+     "t": 18.254
+    },
+    {
+     "w": "desk",
+     "t": 18.956
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The 460: three boards and a motherboard",
+   "text": "Oh baby, the 460 is where modular design gets seriously flirtatious. Instead of one crowded board, you get three specialized daughterboards plugged into a motherboard. Easy to touch, easy to swap, and endlessly satisfying.",
+   "start": 145.2,
+   "dur": 43.0,
+   "voice": 22.838,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Oh",
+     "t": 1.5
+    },
+    {
+     "w": "baby",
+     "t": 1.809
+    },
+    {
+     "w": "the",
+     "t": 2.426
+    },
+    {
+     "w": "460",
+     "t": 2.837
+    },
+    {
+     "w": "is",
+     "t": 3.249
+    },
+    {
+     "w": "where",
+     "t": 3.557
+    },
+    {
+     "w": "modular",
+     "t": 4.175
+    },
+    {
+     "w": "design",
+     "t": 4.998
+    },
+    {
+     "w": "gets",
+     "t": 5.718
+    },
+    {
+     "w": "seriously",
+     "t": 6.232
+    },
+    {
+     "w": "flirtatious",
+     "t": 7.261
+    },
+    {
+     "w": "Instead",
+     "t": 8.598
+    },
+    {
+     "w": "of",
+     "t": 9.421
+    },
+    {
+     "w": "one",
+     "t": 9.73
+    },
+    {
+     "w": "crowded",
+     "t": 10.141
+    },
+    {
+     "w": "board",
+     "t": 10.964
+    },
+    {
+     "w": "you",
+     "t": 11.684
+    },
+    {
+     "w": "get",
+     "t": 12.096
+    },
+    {
+     "w": "three",
+     "t": 12.507
+    },
+    {
+     "w": "specialized",
+     "t": 13.125
+    },
+    {
+     "w": "daughterboards",
+     "t": 14.359
+    },
+    {
+     "w": "plugged",
+     "t": 15.902
+    },
+    {
+     "w": "into",
+     "t": 16.725
+    },
+    {
+     "w": "a",
+     "t": 17.24
+    },
+    {
+     "w": "motherboard",
+     "t": 17.445
+    },
+    {
+     "w": "Easy",
+     "t": 18.783
+    },
+    {
+     "w": "to",
+     "t": 19.297
+    },
+    {
+     "w": "touch",
+     "t": 19.606
+    },
+    {
+     "w": "easy",
+     "t": 20.326
+    },
+    {
+     "w": "to",
+     "t": 20.84
+    },
+    {
+     "w": "swap",
+     "t": 21.149
+    },
+    {
+     "w": "and",
+     "t": 21.766
+    },
+    {
+     "w": "endlessly",
+     "t": 22.177
+    },
+    {
+     "w": "satisfying",
+     "t": 23.206
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The 8-109: one amplifier everywhere",
+   "text": "Consistency is so attractive, isn't it? The 8-109 amplifier subassembly was Ward-Beck's secret weapon\u2014plugging into channel amps, summing buses, and monitor modules. When a circuit is this good, darling, you want it everywhere.",
+   "start": 188.2,
+   "dur": 29.033333333333335,
+   "voice": 24.034,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Consistency",
+     "t": 1.5
+    },
+    {
+     "w": "is",
+     "t": 2.77
+    },
+    {
+     "w": "so",
+     "t": 3.088
+    },
+    {
+     "w": "attractive",
+     "t": 3.406
+    },
+    {
+     "w": "isn't",
+     "t": 4.676
+    },
+    {
+     "w": "it",
+     "t": 5.311
+    },
+    {
+     "w": "The",
+     "t": 5.735
+    },
+    {
+     "w": "8-109",
+     "t": 6.158
+    },
+    {
+     "w": "amplifier",
+     "t": 6.794
+    },
+    {
+     "w": "subassembly",
+     "t": 7.852
+    },
+    {
+     "w": "was",
+     "t": 9.123
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 9.546
+    },
+    {
+     "w": "secret",
+     "t": 10.817
+    },
+    {
+     "w": "weapon",
+     "t": 11.558
+    },
+    {
+     "w": "plugging",
+     "t": 12.299
+    },
+    {
+     "w": "into",
+     "t": 13.252
+    },
+    {
+     "w": "channel",
+     "t": 13.781
+    },
+    {
+     "w": "amps",
+     "t": 14.628
+    },
+    {
+     "w": "summing",
+     "t": 15.264
+    },
+    {
+     "w": "buses",
+     "t": 16.111
+    },
+    {
+     "w": "and",
+     "t": 16.852
+    },
+    {
+     "w": "monitor",
+     "t": 17.275
+    },
+    {
+     "w": "modules",
+     "t": 18.122
+    },
+    {
+     "w": "When",
+     "t": 19.075
+    },
+    {
+     "w": "a",
+     "t": 19.605
+    },
+    {
+     "w": "circuit",
+     "t": 19.816
+    },
+    {
+     "w": "is",
+     "t": 20.663
+    },
+    {
+     "w": "this",
+     "t": 20.981
+    },
+    {
+     "w": "good",
+     "t": 21.51
+    },
+    {
+     "w": "darling",
+     "t": 22.146
+    },
+    {
+     "w": "you",
+     "t": 23.098
+    },
+    {
+     "w": "want",
+     "t": 23.522
+    },
+    {
+     "w": "it",
+     "t": 24.051
+    },
+    {
+     "w": "everywhere",
+     "t": 24.369
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Same filters: the M460 and the M462",
+   "text": "Why keep the good stuff to yourself? The channel strip on the M460 shared the exact same state-variable filter board as the outboard M462 equalizer. Whether on the channel or the patchbay, you get that same irresistible touch.",
+   "start": 217.233,
+   "dur": 27.266666666666666,
+   "voice": 22.257,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Why",
+     "t": 1.5
+    },
+    {
+     "w": "keep",
+     "t": 1.894
+    },
+    {
+     "w": "the",
+     "t": 2.386
+    },
+    {
+     "w": "good",
+     "t": 2.78
+    },
+    {
+     "w": "stuff",
+     "t": 3.273
+    },
+    {
+     "w": "to",
+     "t": 3.864
+    },
+    {
+     "w": "yourself",
+     "t": 4.159
+    },
+    {
+     "w": "The",
+     "t": 5.144
+    },
+    {
+     "w": "channel",
+     "t": 5.538
+    },
+    {
+     "w": "strip",
+     "t": 6.326
+    },
+    {
+     "w": "on",
+     "t": 6.917
+    },
+    {
+     "w": "the",
+     "t": 7.212
+    },
+    {
+     "w": "M460",
+     "t": 7.606
+    },
+    {
+     "w": "shared",
+     "t": 8.098
+    },
+    {
+     "w": "the",
+     "t": 8.788
+    },
+    {
+     "w": "exact",
+     "t": 9.182
+    },
+    {
+     "w": "same",
+     "t": 9.773
+    },
+    {
+     "w": "state-variable",
+     "t": 10.265
+    },
+    {
+     "w": "filter",
+     "t": 11.742
+    },
+    {
+     "w": "board",
+     "t": 12.432
+    },
+    {
+     "w": "as",
+     "t": 13.023
+    },
+    {
+     "w": "the",
+     "t": 13.318
+    },
+    {
+     "w": "outboard",
+     "t": 13.712
+    },
+    {
+     "w": "M462",
+     "t": 14.598
+    },
+    {
+     "w": "equalizer",
+     "t": 15.091
+    },
+    {
+     "w": "Whether",
+     "t": 16.174
+    },
+    {
+     "w": "on",
+     "t": 16.962
+    },
+    {
+     "w": "the",
+     "t": 17.257
+    },
+    {
+     "w": "channel",
+     "t": 17.651
+    },
+    {
+     "w": "or",
+     "t": 18.439
+    },
+    {
+     "w": "the",
+     "t": 18.735
+    },
+    {
+     "w": "patchbay",
+     "t": 19.129
+    },
+    {
+     "w": "you",
+     "t": 20.113
+    },
+    {
+     "w": "get",
+     "t": 20.507
+    },
+    {
+     "w": "that",
+     "t": 20.901
+    },
+    {
+     "w": "same",
+     "t": 21.394
+    },
+    {
+     "w": "irresistible",
+     "t": 21.886
+    },
+    {
+     "w": "touch",
+     "t": 23.166
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "One filter board, many modules",
+   "text": "That 4-126 filter board got around, sweetheart. It showed up in input modules, submasters, and standalone equalizers across the entire 1970s and 80s product line.",
+   "start": 244.5,
+   "dur": 24.466666666666665,
+   "voice": 19.455,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "That",
+     "t": 1.5
+    },
+    {
+     "w": "4-126",
+     "t": 2.1
+    },
+    {
+     "w": "filter",
+     "t": 2.821
+    },
+    {
+     "w": "board",
+     "t": 3.662
+    },
+    {
+     "w": "got",
+     "t": 4.382
+    },
+    {
+     "w": "around",
+     "t": 4.863
+    },
+    {
+     "w": "sweetheart",
+     "t": 5.823
+    },
+    {
+     "w": "It",
+     "t": 7.264
+    },
+    {
+     "w": "showed",
+     "t": 7.625
+    },
+    {
+     "w": "up",
+     "t": 8.465
+    },
+    {
+     "w": "in",
+     "t": 8.826
+    },
+    {
+     "w": "input",
+     "t": 9.186
+    },
+    {
+     "w": "modules",
+     "t": 9.907
+    },
+    {
+     "w": "submasters",
+     "t": 10.987
+    },
+    {
+     "w": "and",
+     "t": 12.428
+    },
+    {
+     "w": "standalone",
+     "t": 12.909
+    },
+    {
+     "w": "equalizers",
+     "t": 14.23
+    },
+    {
+     "w": "across",
+     "t": 15.551
+    },
+    {
+     "w": "the",
+     "t": 16.392
+    },
+    {
+     "w": "entire",
+     "t": 16.872
+    },
+    {
+     "w": "1970s",
+     "t": 17.713
+    },
+    {
+     "w": "and",
+     "t": 18.433
+    },
+    {
+     "w": "80s",
+     "t": 18.913
+    },
+    {
+     "w": "product",
+     "t": 19.394
+    },
+    {
+     "w": "line",
+     "t": 20.355
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The 470: the same recipe on one board",
+   "text": "By 1977, the L-series demanded maximum density. The M470 took all that modular magic and laid it out on a single, elegant PCB. It\u2019s lean, it\u2019s gorgeous, and it\u2019s ready to mix.",
+   "start": 268.967,
+   "dur": 26.2,
+   "voice": 21.201,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "By",
+     "t": 1.5
+    },
+    {
+     "w": "1977",
+     "t": 1.863
+    },
+    {
+     "w": "the",
+     "t": 2.59
+    },
+    {
+     "w": "L-series",
+     "t": 3.075
+    },
+    {
+     "w": "demanded",
+     "t": 4.165
+    },
+    {
+     "w": "maximum",
+     "t": 5.256
+    },
+    {
+     "w": "density",
+     "t": 6.225
+    },
+    {
+     "w": "The",
+     "t": 7.315
+    },
+    {
+     "w": "M470",
+     "t": 7.8
+    },
+    {
+     "w": "took",
+     "t": 8.405
+    },
+    {
+     "w": "all",
+     "t": 9.011
+    },
+    {
+     "w": "that",
+     "t": 9.496
+    },
+    {
+     "w": "modular",
+     "t": 10.101
+    },
+    {
+     "w": "magic",
+     "t": 11.071
+    },
+    {
+     "w": "and",
+     "t": 11.797
+    },
+    {
+     "w": "laid",
+     "t": 12.282
+    },
+    {
+     "w": "it",
+     "t": 12.888
+    },
+    {
+     "w": "out",
+     "t": 13.251
+    },
+    {
+     "w": "on",
+     "t": 13.736
+    },
+    {
+     "w": "a",
+     "t": 14.099
+    },
+    {
+     "w": "single",
+     "t": 14.342
+    },
+    {
+     "w": "elegant",
+     "t": 15.311
+    },
+    {
+     "w": "PCB",
+     "t": 16.28
+    },
+    {
+     "w": "It",
+     "t": 16.886
+    },
+    {
+     "w": "lean",
+     "t": 17.491
+    },
+    {
+     "w": "it",
+     "t": 18.218
+    },
+    {
+     "w": "gorgeous",
+     "t": 18.824
+    },
+    {
+     "w": "and",
+     "t": 20.035
+    },
+    {
+     "w": "it",
+     "t": 20.52
+    },
+    {
+     "w": "ready",
+     "t": 21.126
+    },
+    {
+     "w": "to",
+     "t": 21.853
+    },
+    {
+     "w": "mix",
+     "t": 22.216
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Inside the M470A",
+   "text": "Inside the M470A channel strip, high-grade tantalum caps and discrete operational amplifiers deliver tight, responsive dynamics and ultra-low noise that keeps your audio sounding gorgeous all night long.",
+   "start": 295.167,
+   "dur": 22.633333333333333,
+   "voice": 17.628,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Inside",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 2.108
+    },
+    {
+     "w": "M470A",
+     "t": 2.455
+    },
+    {
+     "w": "channel",
+     "t": 2.976
+    },
+    {
+     "w": "strip",
+     "t": 3.671
+    },
+    {
+     "w": "high-grade",
+     "t": 4.279
+    },
+    {
+     "w": "tantalum",
+     "t": 5.234
+    },
+    {
+     "w": "caps",
+     "t": 6.016
+    },
+    {
+     "w": "and",
+     "t": 6.45
+    },
+    {
+     "w": "discrete",
+     "t": 6.797
+    },
+    {
+     "w": "operational",
+     "t": 7.579
+    },
+    {
+     "w": "amplifiers",
+     "t": 8.621
+    },
+    {
+     "w": "deliver",
+     "t": 9.576
+    },
+    {
+     "w": "tight",
+     "t": 10.271
+    },
+    {
+     "w": "responsive",
+     "t": 10.879
+    },
+    {
+     "w": "dynamics",
+     "t": 11.834
+    },
+    {
+     "w": "and",
+     "t": 12.615
+    },
+    {
+     "w": "ultra-low",
+     "t": 12.963
+    },
+    {
+     "w": "noise",
+     "t": 13.831
+    },
+    {
+     "w": "that",
+     "t": 14.352
+    },
+    {
+     "w": "keeps",
+     "t": 14.786
+    },
+    {
+     "w": "your",
+     "t": 15.307
+    },
+    {
+     "w": "audio",
+     "t": 15.741
+    },
+    {
+     "w": "sounding",
+     "t": 16.262
+    },
+    {
+     "w": "gorgeous",
+     "t": 17.044
+    },
+    {
+     "w": "all",
+     "t": 17.826
+    },
+    {
+     "w": "night",
+     "t": 18.173
+    },
+    {
+     "w": "long",
+     "t": 18.694
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "The 490: the fader moves onto the card",
+   "text": "In the 1980s, things got even closer. On the M490 stereo module, the conductive plastic fader is mounted directly on the circuit board. No loose wires, no stray capacitance\u2014just pure, intimate contact between your fingertips and the audio signal.",
+   "start": 317.8,
+   "dur": 30.0,
+   "voice": 24.835,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "In",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 1.803
+    },
+    {
+     "w": "1980s",
+     "t": 2.207
+    },
+    {
+     "w": "things",
+     "t": 2.913
+    },
+    {
+     "w": "got",
+     "t": 3.62
+    },
+    {
+     "w": "even",
+     "t": 4.024
+    },
+    {
+     "w": "closer",
+     "t": 4.529
+    },
+    {
+     "w": "On",
+     "t": 5.336
+    },
+    {
+     "w": "the",
+     "t": 5.639
+    },
+    {
+     "w": "M490",
+     "t": 6.043
+    },
+    {
+     "w": "stereo",
+     "t": 6.548
+    },
+    {
+     "w": "module",
+     "t": 7.254
+    },
+    {
+     "w": "the",
+     "t": 8.062
+    },
+    {
+     "w": "conductive",
+     "t": 8.466
+    },
+    {
+     "w": "plastic",
+     "t": 9.576
+    },
+    {
+     "w": "fader",
+     "t": 10.384
+    },
+    {
+     "w": "is",
+     "t": 10.99
+    },
+    {
+     "w": "mounted",
+     "t": 11.293
+    },
+    {
+     "w": "directly",
+     "t": 12.1
+    },
+    {
+     "w": "on",
+     "t": 13.009
+    },
+    {
+     "w": "the",
+     "t": 13.312
+    },
+    {
+     "w": "circuit",
+     "t": 13.715
+    },
+    {
+     "w": "board",
+     "t": 14.523
+    },
+    {
+     "w": "No",
+     "t": 15.23
+    },
+    {
+     "w": "loose",
+     "t": 15.533
+    },
+    {
+     "w": "wires",
+     "t": 16.138
+    },
+    {
+     "w": "no",
+     "t": 16.845
+    },
+    {
+     "w": "stray",
+     "t": 17.148
+    },
+    {
+     "w": "capacitance",
+     "t": 17.754
+    },
+    {
+     "w": "just",
+     "t": 18.965
+    },
+    {
+     "w": "pure",
+     "t": 19.47
+    },
+    {
+     "w": "intimate",
+     "t": 20.076
+    },
+    {
+     "w": "contact",
+     "t": 20.984
+    },
+    {
+     "w": "between",
+     "t": 21.792
+    },
+    {
+     "w": "your",
+     "t": 22.599
+    },
+    {
+     "w": "fingertips",
+     "t": 23.104
+    },
+    {
+     "w": "and",
+     "t": 24.215
+    },
+    {
+     "w": "the",
+     "t": 24.618
+    },
+    {
+     "w": "audio",
+     "t": 25.022
+    },
+    {
+     "w": "signal",
+     "t": 25.628
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "The iron: the 60 family",
+   "text": "Let's talk about Ward-Beck's famous iron, baby. The 60-series input transformers were wound to perfection, shielding against hum and delivering that thick, creamy analog presence you just can't fake.",
+   "start": 347.8,
+   "dur": 22.9,
+   "voice": 17.888,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Let",
+     "t": 1.5
+    },
+    {
+     "w": "talk",
+     "t": 2.039
+    },
+    {
+     "w": "about",
+     "t": 2.489
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 3.028
+    },
+    {
+     "w": "famous",
+     "t": 4.107
+    },
+    {
+     "w": "iron",
+     "t": 4.736
+    },
+    {
+     "w": "baby",
+     "t": 5.275
+    },
+    {
+     "w": "The",
+     "t": 5.815
+    },
+    {
+     "w": "60-series",
+     "t": 6.174
+    },
+    {
+     "w": "input",
+     "t": 7.073
+    },
+    {
+     "w": "transformers",
+     "t": 7.612
+    },
+    {
+     "w": "were",
+     "t": 8.781
+    },
+    {
+     "w": "wound",
+     "t": 9.23
+    },
+    {
+     "w": "to",
+     "t": 9.77
+    },
+    {
+     "w": "perfection",
+     "t": 10.039
+    },
+    {
+     "w": "shielding",
+     "t": 11.118
+    },
+    {
+     "w": "against",
+     "t": 12.017
+    },
+    {
+     "w": "hum",
+     "t": 12.736
+    },
+    {
+     "w": "and",
+     "t": 13.096
+    },
+    {
+     "w": "delivering",
+     "t": 13.455
+    },
+    {
+     "w": "that",
+     "t": 14.444
+    },
+    {
+     "w": "thick",
+     "t": 14.893
+    },
+    {
+     "w": "creamy",
+     "t": 15.523
+    },
+    {
+     "w": "analog",
+     "t": 16.152
+    },
+    {
+     "w": "presence",
+     "t": 16.781
+    },
+    {
+     "w": "you",
+     "t": 17.59
+    },
+    {
+     "w": "just",
+     "t": 17.95
+    },
+    {
+     "w": "can't",
+     "t": 18.399
+    },
+    {
+     "w": "fake",
+     "t": 18.938
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "The 500s: subassemblies come back",
+   "text": "In the mid-80s, the 500-series made a flirtatious comeback to modular subassemblies with the M520. Sleek, high-density, and totally modern.",
+   "start": 370.7,
+   "dur": 27.0,
+   "voice": 15.148,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "In",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 1.827
+    },
+    {
+     "w": "mid-80s",
+     "t": 2.263
+    },
+    {
+     "w": "the",
+     "t": 3.244
+    },
+    {
+     "w": "500-series",
+     "t": 3.68
+    },
+    {
+     "w": "made",
+     "t": 4.878
+    },
+    {
+     "w": "a",
+     "t": 5.423
+    },
+    {
+     "w": "flirtatious",
+     "t": 5.641
+    },
+    {
+     "w": "comeback",
+     "t": 6.949
+    },
+    {
+     "w": "to",
+     "t": 7.93
+    },
+    {
+     "w": "modular",
+     "t": 8.257
+    },
+    {
+     "w": "subassemblies",
+     "t": 9.128
+    },
+    {
+     "w": "with",
+     "t": 10.654
+    },
+    {
+     "w": "the",
+     "t": 11.199
+    },
+    {
+     "w": "M520",
+     "t": 11.635
+    },
+    {
+     "w": "Sleek",
+     "t": 12.289
+    },
+    {
+     "w": "high-density",
+     "t": 13.052
+    },
+    {
+     "w": "and",
+     "t": 14.577
+    },
+    {
+     "w": "totally",
+     "t": 15.013
+    },
+    {
+     "w": "modern",
+     "t": 15.885
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "An hour on the bench: M462A to M522",
+   "text": "Spend an hour with me at the bench, darling. With a few simple modifications, you can upgrade a classic M462A into a punchy M522 channel equalizer. Who says you can't teach a classic beauty some hot new tricks?",
+   "start": 397.7,
+   "dur": 25.6,
+   "voice": 20.597,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Spend",
+     "t": 1.5
+    },
+    {
+     "w": "an",
+     "t": 2.088
+    },
+    {
+     "w": "hour",
+     "t": 2.383
+    },
+    {
+     "w": "with",
+     "t": 2.873
+    },
+    {
+     "w": "me",
+     "t": 3.364
+    },
+    {
+     "w": "at",
+     "t": 3.658
+    },
+    {
+     "w": "the",
+     "t": 3.952
+    },
+    {
+     "w": "bench",
+     "t": 4.344
+    },
+    {
+     "w": "darling",
+     "t": 5.031
+    },
+    {
+     "w": "With",
+     "t": 5.914
+    },
+    {
+     "w": "a",
+     "t": 6.404
+    },
+    {
+     "w": "few",
+     "t": 6.6
+    },
+    {
+     "w": "simple",
+     "t": 6.993
+    },
+    {
+     "w": "modifications",
+     "t": 7.679
+    },
+    {
+     "w": "you",
+     "t": 9.15
+    },
+    {
+     "w": "can",
+     "t": 9.543
+    },
+    {
+     "w": "upgrade",
+     "t": 9.935
+    },
+    {
+     "w": "a",
+     "t": 10.72
+    },
+    {
+     "w": "classic",
+     "t": 10.916
+    },
+    {
+     "w": "M462A",
+     "t": 11.7
+    },
+    {
+     "w": "into",
+     "t": 12.289
+    },
+    {
+     "w": "a",
+     "t": 12.779
+    },
+    {
+     "w": "punchy",
+     "t": 12.975
+    },
+    {
+     "w": "M522",
+     "t": 13.662
+    },
+    {
+     "w": "channel",
+     "t": 14.152
+    },
+    {
+     "w": "equalizer",
+     "t": 14.937
+    },
+    {
+     "w": "Who",
+     "t": 16.016
+    },
+    {
+     "w": "says",
+     "t": 16.408
+    },
+    {
+     "w": "you",
+     "t": 16.899
+    },
+    {
+     "w": "can't",
+     "t": 17.291
+    },
+    {
+     "w": "teach",
+     "t": 17.88
+    },
+    {
+     "w": "a",
+     "t": 18.468
+    },
+    {
+     "w": "classic",
+     "t": 18.664
+    },
+    {
+     "w": "beauty",
+     "t": 19.449
+    },
+    {
+     "w": "some",
+     "t": 20.135
+    },
+    {
+     "w": "hot",
+     "t": 20.626
+    },
+    {
+     "w": "new",
+     "t": 21.018
+    },
+    {
+     "w": "tricks",
+     "t": 21.41
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Close: the recipe",
+   "text": "From 1968 all the way through the 80s, the recipe never failed: great iron, discrete transistors, and passionate Canadian craftsmanship. That\u2019s why these channels still make audio lovers melt today.",
+   "start": 423.3,
+   "dur": 23.4,
+   "voice": 18.41,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "From",
+     "t": 1.5
+    },
+    {
+     "w": "1968",
+     "t": 1.965
+    },
+    {
+     "w": "all",
+     "t": 2.43
+    },
+    {
+     "w": "the",
+     "t": 2.802
+    },
+    {
+     "w": "way",
+     "t": 3.174
+    },
+    {
+     "w": "through",
+     "t": 3.546
+    },
+    {
+     "w": "the",
+     "t": 4.289
+    },
+    {
+     "w": "80s",
+     "t": 4.661
+    },
+    {
+     "w": "the",
+     "t": 5.126
+    },
+    {
+     "w": "recipe",
+     "t": 5.498
+    },
+    {
+     "w": "never",
+     "t": 6.149
+    },
+    {
+     "w": "failed",
+     "t": 6.707
+    },
+    {
+     "w": "great",
+     "t": 7.451
+    },
+    {
+     "w": "iron",
+     "t": 8.009
+    },
+    {
+     "w": "discrete",
+     "t": 8.567
+    },
+    {
+     "w": "transistors",
+     "t": 9.403
+    },
+    {
+     "w": "and",
+     "t": 10.612
+    },
+    {
+     "w": "passionate",
+     "t": 10.984
+    },
+    {
+     "w": "Canadian",
+     "t": 12.007
+    },
+    {
+     "w": "craftsmanship",
+     "t": 12.844
+    },
+    {
+     "w": "That",
+     "t": 14.238
+    },
+    {
+     "w": "why",
+     "t": 14.889
+    },
+    {
+     "w": "these",
+     "t": 15.261
+    },
+    {
+     "w": "channels",
+     "t": 15.819
+    },
+    {
+     "w": "still",
+     "t": 16.656
+    },
+    {
+     "w": "make",
+     "t": 17.214
+    },
+    {
+     "w": "audio",
+     "t": 17.679
+    },
+    {
+     "w": "lovers",
+     "t": 18.237
+    },
+    {
+     "w": "melt",
+     "t": 18.887
+    },
+    {
+     "w": "today",
+     "t": 19.352
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "The Preamp: Building Blocks",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 2.2",
+   "sub": "1968|1 \u2013 1988|21",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 0.0,
+   "id": "card:The Preamp: Building Blocks",
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-0d113e9d56bc9231.jpg",
+    "pic": [
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
+    ],
+    "ink": [
+     0.17009531857976656,
+     0.03117500000000003,
+     0.7269815296692606,
+     0.8691083333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/001-8ffb038367e8158a.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "One card",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 7.0,
+   "id": "card:One card",
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-0d113e9d56bc9231.jpg",
+    "pic": [
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
+    ],
+    "ink": [
+     0.17009531857976656,
+     0.03117500000000003,
+     0.7269815296692606,
+     0.8691083333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/002-7950cdf0dbd4f463.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "M124 spec sheet, 45 Munham Gate, 1968|1: 'An entire console system ... may be designed around the M124 plug-in card'",
+   "move": "pull",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.35
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 8.0,
+   "start": 14.0,
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-51b7567a743ac532.jpg",
+    "pic": [
+     0.15810539984319874,
+     0.029999999999999978,
+     0.6837892003136026,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.17320574468345745,
+     0.050758333333333315,
+     0.5396236439141513,
+     0.7614000000000001
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 3,
+   "src": "Modules/AMPLIFIERS/M124/1968 - M124 - Ward Beck Systems 124 spec sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/003-0771054c96a02cf0.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "xfade",
+   "caption": "M124: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.0,
+   "start": 22.0,
+   "id": "xfade:Modules/AMPLIFIERS/M124/1968 - M124 - 124-09-001 - MIN BEND RAD UNLESS SPECIEIED.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+   "auto": true,
+   "frame": {
+    "view": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/up-767f90619efee7cc.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f3c935c3923a120e.jpg",
+    "pic": [
+     0.12350304171494789,
+     0.03000000000000003,
+     0.7529939165701042,
+     0.94
+    ],
+    "ink": [
+     0.4460354359791425,
+     0.7753416666666666,
+     0.4304615223059096,
+     0.19465833333333338
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/up-767f90619efee7cc.png",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f3c935c3923a120e.jpg",
+     "pic": [
+      0.12350304171494789,
+      0.03000000000000003,
+      0.7529939165701042,
+      0.94
+     ],
+     "ink": [
+      0.4460354359791425,
+      0.7753416666666666,
+      0.4304615223059096,
+      0.19465833333333338
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-0d113e9d56bc9231.jpg",
+     "pic": [
+      0.1029231517509728,
+      0.03000000000000003,
+      0.7941536964980543,
+      0.94
+     ],
+     "ink": [
+      0.17009531857976656,
+      0.03117500000000003,
+      0.7269815296692606,
+      0.8691083333333334
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": "Modules/AMPLIFIERS/M124/1968 - M124 - 124-09-001 - MIN BEND RAD UNLESS SPECIEIED.jpg",
+   "srcs": [
+    "Modules/AMPLIFIERS/M124/1968 - M124 - 124-09-001 - MIN BEND RAD UNLESS SPECIEIED.jpg",
+    "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0172.jpg"
+   ],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/004-ea1a579710ef4331.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "The M124: one card, any job",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 33.0,
+   "id": "card:The M124: one card, any job",
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - used as mic input.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f5865947948ff4eb.jpg",
+    "pic": [
+     0.20830240174672496,
+     0.030000000000000086,
+     0.5833951965065501,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.2211857123362446,
+     0.1095083333333334,
+     0.5393974754366812,
+     0.7809833333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 5,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/AMPLIFIERS/M124/1968 - M124 - used as mic input.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/005-19ce0192ed26e7a0.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "M124 strapped as a microphone input, +48 V",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 17.0,
+   "start": 40.0,
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - used as mic input.png",
+   "cue": 2,
+   "auto": false,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - used as mic input.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f5865947948ff4eb.jpg",
+    "pic": [
+     0.20830240174672496,
+     0.030000000000000086,
+     0.5833951965065501,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.2211857123362446,
+     0.1095083333333334,
+     0.5393974754366812,
+     0.7809833333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    2,
+    27
+   ],
+   "n": 6,
+   "src": "Modules/AMPLIFIERS/M124/1968 - M124 - used as mic input.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/006-d9f43b77c7474bd2.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "The transistors that stayed",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.633333333333333,
+   "start": 57.0,
+   "id": "card:The transistors that stayed",
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-8278f4a99ff61903.jpg",
+    "pic": [
+     0.14230325996677742,
+     0.029999999999999978,
+     0.7153934800664452,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.18790959432101328,
+     0.12909166666666666,
+     0.6092767805232558,
+     0.8397333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 7,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/007-7793677a7126edf1.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "M124 parts list: 2N4401, 2N3569, 2N3645, 2N2102, 2N4037",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.215,
+     1.437
+    ],
+    [
+     1,
+     0.5,
+     0.456,
+     1.254
+    ]
+   ],
+   "dur": 10.633333333333333,
+   "start": 67.633,
+   "id": "Modules/AMPLIFIERS/M124/1968 - M124 - WARD-BECK M124 parts 1.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M124/1968 - M124 - WARD-BECK M124 parts 1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-bea180de7fbe6956.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.0703416666666667,
+     0.33520546874999996,
+     0.7711916666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 8,
+   "src": "Modules/AMPLIFIERS/M124/1968 - M124 - WARD-BECK M124 parts 1.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/008-e3a72a30156ea037.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "xfade",
+   "caption": "M600: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.0,
+   "start": 78.267,
+   "id": "xfade:Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg | Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-28db2d4896cc9f7a.jpg",
+    "pic": [
+     0.29269488007380073,
+     0.03000000000000003,
+     0.4146102398523985,
+     0.94
+    ],
+    "ink": [
+     0.29269488007380073,
+     0.23680000000000004,
+     0.4097731203874539,
+     0.732025
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-28db2d4896cc9f7a.jpg",
+     "pic": [
+      0.29269488007380073,
+      0.03000000000000003,
+      0.4146102398523985,
+      0.94
+     ],
+     "ink": [
+      0.29269488007380073,
+      0.23680000000000004,
+      0.4097731203874539,
+      0.732025
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-8278f4a99ff61903.jpg",
+     "pic": [
+      0.14230325996677742,
+      0.029999999999999978,
+      0.7153934800664452,
+      0.9400000000000001
+     ],
+     "ink": [
+      0.18790959432101328,
+      0.12909166666666666,
+      0.6092767805232558,
+      0.8397333333333333
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "traceable": false,
+   "named": [],
+   "n": 9,
+   "src": "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
+   "srcs": [
+    "Modules/AMPLIFIERS/M600/1970 - M600 - 00-02-012 - AUDIO AMPLIFIER TYPICAL SYSTEM WIRING SCHEMATIC.jpg",
+    "Modules/AMPLIFIERS/M600/1970 - M600 - wbsps - promo - m600 - 003.jpg"
+   ],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/009-16c2d87d32637041.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "The M441: a whole channel on a card",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.966666666666667,
+   "start": 89.267,
+   "id": "card:The M441: a whole channel on a card",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-088c2e60c5d59e36.jpg",
+    "pic": [
+     0.1029231517509728,
+     0.03000000000000003,
+     0.7941536964980543,
+     0.94
+    ],
+    "ink": [
+     0.14527801556420236,
+     0.03117500000000003,
+     0.7259888375486381,
+     0.93765
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 10,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/010-c65be5e605cf0526.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "M441A input module schematic, drawn DJG, November 1970|3",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 99.233,
+   "id": "Modules/INPUT-PRE-AMPS/M441/1970 - 441-02-002 - M441A INPUT MODULE SCHEMATIC - DRN DJG.jpg",
+   "cue": 15,
+   "auto": false,
+   "frame": {
+    "view": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/up-db55d77e8a856d39.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f8d81dd999ab7357.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.24773359515627558,
+     0.94,
+     0.5045328096874488
+    ],
+    "ink": [
+     0.04096666666666668,
+     0.4007752140948017,
+     0.9290333333333333,
+     0.3514911907489227
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [
+    15
+   ],
+   "n": 11,
+   "src": "Modules/INPUT-PRE-AMPS/M441/1970 - 441-02-002 - M441A INPUT MODULE SCHEMATIC - DRN DJG.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": "_traces/485a20c65ac4ef65.svg",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/011-33b60941062632c8.mp4",
+   "rendered": false,
+   "lift": true
+  },
+  {
+   "beat": 4,
+   "kind": "xfade",
+   "caption": "M441: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.0,
+   "start": 111.233,
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M441/1971 - 441-02-004 - M441C INPUT MODULE SCHEMATIC - DRN MRW - ISS 2.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg",
+   "cue": 15,
+   "auto": true,
+   "frame": {
+    "view": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/up-77b982ee7b3f916c.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-7352c9d8a37c3e8d.jpg",
+    "pic": [
+     0.029999999999999954,
+     0.2913627844712182,
+     0.9400000000000001,
+     0.4172744310575636
+    ],
+    "ink": [
+     0.24659166666666665,
+     0.3179640294511379,
+     0.7234083333333333,
+     0.39067318607764395
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/up-77b982ee7b3f916c.png",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-7352c9d8a37c3e8d.jpg",
+     "pic": [
+      0.029999999999999954,
+      0.2913627844712182,
+      0.9400000000000001,
+      0.4172744310575636
+     ],
+     "ink": [
+      0.24659166666666665,
+      0.3179640294511379,
+      0.7234083333333333,
+      0.39067318607764395
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-088c2e60c5d59e36.jpg",
+     "pic": [
+      0.1029231517509728,
+      0.03000000000000003,
+      0.7941536964980543,
+      0.94
+     ],
+     "ink": [
+      0.14527801556420236,
+      0.03117500000000003,
+      0.7259888375486381,
+      0.93765
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "traceable": false,
+   "named": [
+    15
+   ],
+   "n": 12,
+   "src": "Modules/INPUT-PRE-AMPS/M441/1971 - 441-02-004 - M441C INPUT MODULE SCHEMATIC - DRN MRW - ISS 2.jpg",
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M441/1971 - 441-02-004 - M441C INPUT MODULE SCHEMATIC - DRN MRW - ISS 2.jpg",
+    "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0276.jpg"
+   ],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/012-05c3601ff244922b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "Job 73050: old and new in one desk",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 11.466666666666667,
+   "start": 122.233,
+   "id": "card:Job 73050: old and new in one desk",
+   "frame": {
+    "view": "Consoles/1970-1979/73050 - T1202/1973 - 73050-02-001 - AUDIO CONSOLE INPUT & OUTPUT SCHEMATIC - DRN PC - ISS 1.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f8b0eaef3f684994.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.21456767630759885,
+     0.94,
+     0.5708646473848022
+    ],
+    "ink": [
+     0.148675,
+     0.23906728409119662,
+     0.8103583333333334,
+     0.5463650396012045
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 13,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/1970-1979/73050 - T1202/1973 - 73050-02-001 - AUDIO CONSOLE INPUT & OUTPUT SCHEMATIC - DRN PC - ISS 1.jpeg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/013-18e5caa00e398297.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "Job 73050, T1202 input and output schematic: M441M in, M124 out, 1973|6",
+   "move": "sweep_up",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.88,
+     1.15
+    ],
+    [
+     1,
+     0.585,
+     0.415,
+     1.15
+    ]
+   ],
+   "dur": 11.5,
+   "start": 133.7,
+   "id": "Consoles/1970-1979/73050 - T1202/1973 - 73050-02-001 - AUDIO CONSOLE INPUT & OUTPUT SCHEMATIC - DRN PC - ISS 1.jpeg",
+   "auto": false,
+   "frame": {
+    "view": "Consoles/1970-1979/73050 - T1202/1973 - 73050-02-001 - AUDIO CONSOLE INPUT & OUTPUT SCHEMATIC - DRN PC - ISS 1.jpeg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f8b0eaef3f684994.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.21456767630759885,
+     0.94,
+     0.5708646473848022
+    ],
+    "ink": [
+     0.148675,
+     0.23906728409119662,
+     0.8103583333333334,
+     0.5463650396012045
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [],
+   "n": 14,
+   "src": "Consoles/1970-1979/73050 - T1202/1973 - 73050-02-001 - AUDIO CONSOLE INPUT & OUTPUT SCHEMATIC - DRN PC - ISS 1.jpeg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/014-f6d346ad38c2fba1.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "The 460: three boards and a motherboard",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 145.2,
+   "id": "card:The 460: three boards and a motherboard",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-3a8ae82866f8261e.jpg",
+    "pic": [
+     0.10343750000000007,
+     0.03000000000000003,
+     0.7931249999999999,
+     0.94
+    ],
+    "ink": [
+     0.14573750000000008,
+     0.19763333333333338,
+     0.71678671875,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 15,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/015-52d28b2a59587c55.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "M460M input module functional diagram, 1974|7",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 152.2,
+   "id": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-3a8ae82866f8261e.jpg",
+    "pic": [
+     0.10343750000000007,
+     0.03000000000000003,
+     0.7931249999999999,
+     0.94
+    ],
+    "ink": [
+     0.14573750000000008,
+     0.19763333333333338,
+     0.71678671875,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [],
+   "n": 16,
+   "src": "Modules/INPUT-PRE-AMPS/M460M/1974 - M460M - 460-01-028 - INPUT MODULE FUNCTIONAL DIAGRAM.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": "_traces/b08668aa8ff8428b.svg",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/016-402e85071bbdd7f0.mp4",
+   "rendered": false,
+   "lift": true
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "Brochure: WBS 74071 multitrack recording console",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.411,
+     0.361,
+     1.667
+    ],
+    [
+     1,
+     0.422,
+     0.383,
+     1.331
+    ]
+   ],
+   "dur": 8.0,
+   "start": 164.2,
+   "id": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 017.jpg",
+   "auto": false,
+   "frame": {
+    "view": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 017.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-0768fd385f7ee999.jpg",
+    "pic": [
+     0.15475735294117646,
+     0.03000000000000003,
+     0.690485294117647,
+     0.94
+    ],
+    "ink": [
+     0.26350878676470585,
+     0.08992500000000003,
+     0.5161377573529412,
+     0.7516083333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 17,
+   "src": "ADVERTISEMENTS/wbsps - promo - brochure 002 - 460 Series/19xx - AD - wbsps - promo - brochure 002 - 017.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/017-ca324f641df80a75.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "M460A front panel, drawing 460-04-025",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.319,
+     0.339,
+     1.532
+    ],
+    [
+     1,
+     0.517,
+     0.499,
+     1.468
+    ]
+   ],
+   "dur": 8.0,
+   "start": 172.2,
+   "id": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-914f1a34fd2b53f7.jpg",
+    "pic": [
+     0.3512890625,
+     0.03000000000000003,
+     0.297421875,
+     0.94
+    ],
+    "ink": [
+     0.44460517578125003,
+     0.03000000000000003,
+     0.19443955078125,
+     0.7136166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 18,
+   "src": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/018-899383654c3f001d.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "M460A front panel, drawing 460-04-025",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.032
+    ],
+    [
+     1,
+     0.526,
+     0.478,
+     0.344
+    ]
+   ],
+   "dur": 8.0,
+   "start": 180.2,
+   "id": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-e817e45d600848b4.jpg",
+    "pic": [
+     0.3512890625,
+     0.03000000000000003,
+     0.297421875,
+     0.94
+    ],
+    "ink": [
+     0.43840888671875,
+     0.08992500000000003,
+     0.19134140624999996,
+     0.7614
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 19,
+   "src": "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/019-df3bf61c6042ca19.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "The 8-109: one amplifier everywhere",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 14.533333333333333,
+   "start": 188.2,
+   "id": "card:The 8-109: one amplifier everywhere",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 8-109-06-001 - BOOSTER AMPLIFIER.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-9cf75f167a17a4b2.jpg",
+    "pic": [
+     0.12895712782745924,
+     0.03000000000000003,
+     0.7420857443450815,
+     0.94
+    ],
+    "ink": [
+     0.14534485468174646,
+     0.13888333333333336,
+     0.717040350473435,
+     0.8311166666666665
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 20,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 8-109-06-001 - BOOSTER AMPLIFIER.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/020-73d17f2720c7f4a1.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "8-109 booster amplifier, drawn GEB, engineer MRW",
+   "move": "reveal_b",
+   "keys": [
+    [
+     0,
+     0.7,
+     0.7,
+     1.7
+    ],
+    [
+     0.3,
+     0.685,
+     0.685,
+     1.656
+    ],
+    [
+     1,
+     0.641,
+     0.641,
+     1.2
+    ]
+   ],
+   "dur": 14.5,
+   "start": 202.733,
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 8-109-06-001 - BOOSTER AMPLIFIER.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 8-109-06-001 - BOOSTER AMPLIFIER.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-9cf75f167a17a4b2.jpg",
+    "pic": [
+     0.12895712782745924,
+     0.03000000000000003,
+     0.7420857443450815,
+     0.94
+    ],
+    "ink": [
+     0.14534485468174646,
+     0.13888333333333336,
+     0.717040350473435,
+     0.8311166666666665
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 21,
+   "src": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - 8-109-06-001 - BOOSTER AMPLIFIER.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/021-ee0f6600d9b85397.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "Same filters: the M460 and the M462",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 14.3,
+   "start": 217.233,
+   "id": "card:Same filters: the M460 and the M462",
+   "frame": {
+    "view": "Modules/FILTERS/M462/19xx - M462 - DOC - what a module looks like.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-95ba5d50ec05291c.jpg",
+    "pic": [
+     0.43145833333333333,
+     0.03000000000000003,
+     0.13708333333333333,
+     0.94
+    ],
+    "ink": [
+     0.43734149305555553,
+     0.08013333333333336,
+     0.12960086805555554,
+     0.8005666666666666
+    ],
+    "faces": [],
+    "figure": [
+     0.04838709677419355,
+     0.6041666666666666,
+     0.43548387096774194,
+     0.1
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 22,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/FILTERS/M462/19xx - M462 - DOC - what a module looks like.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/022-0d39bdc79980e258.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "M462 front panel",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.236,
+     0.705,
+     1.0
+    ],
+    [
+     0.18,
+     0.236,
+     0.705,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 12.966666666666667,
+   "start": 231.533,
+   "id": "Modules/FILTERS/M462/19xx - M462 - DOC - what a module looks like.jpg",
+   "cue": 23,
+   "auto": false,
+   "frame": {
+    "view": "Modules/FILTERS/M462/19xx - M462 - DOC - what a module looks like.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-95ba5d50ec05291c.jpg",
+    "pic": [
+     0.43145833333333333,
+     0.03000000000000003,
+     0.13708333333333333,
+     0.94
+    ],
+    "ink": [
+     0.43734149305555553,
+     0.08013333333333336,
+     0.12960086805555554,
+     0.8005666666666666
+    ],
+    "faces": [],
+    "figure": [
+     0.04838709677419355,
+     0.6041666666666666,
+     0.43548387096774194,
+     0.1
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    23
+   ],
+   "n": 23,
+   "src": "Modules/FILTERS/M462/19xx - M462 - DOC - what a module looks like.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/023-f839f73fd849a37e.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "One filter board, many modules",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 12.233333333333333,
+   "start": 244.5,
+   "id": "card:One filter board, many modules",
+   "frame": {
+    "view": "Modules/FILTERS/M462B/M462B - P34 - Component Layout.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-bae0ae798ac3b310.jpg",
+    "pic": [
+     0.1941677377892031,
+     0.03000000000000003,
+     0.6116645244215938,
+     0.94
+    ],
+    "ink": [
+     0.25864737307197944,
+     0.08013333333333336,
+     0.5081912757069408,
+     0.8898666666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 24,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/FILTERS/M462B/M462B - P34 - Component Layout.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/024-6030d9fc1b7c1079.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "M462B equalizer component layout, 4-111 (OCR once read the model as 'M4626')",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.415,
+     0.365,
+     1.656
+    ],
+    [
+     1,
+     0.429,
+     0.394,
+     1.201
+    ]
+   ],
+   "dur": 12.233333333333333,
+   "start": 256.733,
+   "id": "Modules/FILTERS/M462B/M462B - P34 - Component Layout.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Modules/FILTERS/M462B/M462B - P34 - Component Layout.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-bae0ae798ac3b310.jpg",
+    "pic": [
+     0.1941677377892031,
+     0.03000000000000003,
+     0.6116645244215938,
+     0.94
+    ],
+    "ink": [
+     0.25864737307197944,
+     0.08013333333333336,
+     0.5081912757069408,
+     0.8898666666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 25,
+   "src": "Modules/FILTERS/M462B/M462B - P34 - Component Layout.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/025-5c8c02be975ec58a.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "card",
+   "title": "The 470: the same recipe on one board",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.5,
+   "start": 268.967,
+   "id": "card:The 470: the same recipe on one board",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-1c1954cb96a09592.jpg",
+    "pic": [
+     0.2994396551724138,
+     0.03000000000000003,
+     0.40112068965517245,
+     0.94
+    ],
+    "ink": [
+     0.2994396551724138,
+     0.04096666666666669,
+     0.35047920258620696,
+     0.8788999999999999
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 26,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/026-1736a3ffcad23885.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "M470A circuit description, May 1977|10",
+   "move": "scroll",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.12,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.521,
+     1.0
+    ]
+   ],
+   "dur": 9.366666666666667,
+   "start": 276.467,
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg",
+   "cue": 8,
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-1c1954cb96a09592.jpg",
+    "pic": [
+     0.2994396551724138,
+     0.03000000000000003,
+     0.40112068965517245,
+     0.94
+    ],
+    "ink": [
+     0.2994396551724138,
+     0.04096666666666669,
+     0.35047920258620696,
+     0.8788999999999999
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    8
+   ],
+   "n": 27,
+   "src": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - P06 - 2-1.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/027-d67834d7161a29ca.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "Ward-Beck ad: \"Architects of Audio!\", KPIX San Francisco",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 9.333333333333334,
+   "start": 285.833,
+   "id": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_001.jpg",
+   "auto": false,
+   "frame": {
+    "view": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_001.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-0877ca9ed10c9fea.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.030000000000000086,
+     0.4085795454545454,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.2957102272727273,
+     0.030000000000000086,
+     0.4085795454545454,
+     0.9399999999999998
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 28,
+   "src": "ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_122029_001.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/028-23656e1b7e00c285.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "card",
+   "title": "Inside the M470A",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 295.167,
+   "id": "card:Inside the M470A",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Front.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-dcdc618c0630721c.jpg",
+    "pic": [
+     0.33840078125,
+     0.03000000000000003,
+     0.3231984375,
+     0.94
+    ],
+    "ink": [
+     0.379204583984375,
+     0.08013333333333336,
+     0.27525733593749996,
+     0.8691083333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 29,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Front.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/029-1a12107de4240c40.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "The M470A module",
+   "move": "settle_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.474,
+     0.467,
+     0.493
+    ],
+    [
+     1,
+     0.477,
+     0.471,
+     0.512
+    ]
+   ],
+   "dur": 15.633333333333333,
+   "start": 302.167,
+   "id": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Front.jpg",
+   "cue": 2,
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Front.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-dcdc618c0630721c.jpg",
+    "pic": [
+     0.33840078125,
+     0.03000000000000003,
+     0.3231984375,
+     0.94
+    ],
+    "ink": [
+     0.379204583984375,
+     0.08013333333333336,
+     0.27525733593749996,
+     0.8691083333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    2
+   ],
+   "n": 30,
+   "src": "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - Input Module Front.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/030-6118d84076b15e7b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "card",
+   "title": "The 490: the fader moves onto the card",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 317.8,
+   "id": "card:The 490: the fader moves onto the card",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 002.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-710c803d6ea8e65b.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.05214222222222223,
+     0.94,
+     0.8957155555555555
+    ],
+    "ink": [
+     0.08013333333333333,
+     0.11857445925925929,
+     0.8691083333333333,
+     0.7441903407407408
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 31,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 002.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/031-9727e4046b4b9437.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "M490A mic input functional diagram, drawn and engineered GEB, 1978|11",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 324.8,
+   "id": "Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-001 - M490A MIC INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg",
+   "cue": 9,
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-001 - M490A MIC INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-0282fefaada7a018.jpg",
+    "pic": [
+     0.09294775529560546,
+     0.03000000000000003,
+     0.8141044894087891,
+     0.94
+    ],
+    "ink": [
+     0.09396538590736644,
+     0.18784166666666668,
+     0.8130868587970281,
+     0.7821583333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [
+    9
+   ],
+   "n": 32,
+   "src": "Modules/INPUT-PRE-AMPS/M490/1978 - 490-01-001 - M490A MIC INPUT MODULE FUNCTIONAL DIAGRAM - DRN GEB - ENG GEB - ISS 3.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": "_traces/4b26558548c78aaf.svg",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/032-aa56a8cfa0910d68.mp4",
+   "rendered": false,
+   "lift": true
+  },
+  {
+   "beat": 12,
+   "kind": "xfade",
+   "caption": "M490A: from the drawing to the module",
+   "move": "xfade",
+   "keys": [],
+   "dur": 11.0,
+   "start": 336.8,
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M490A/WBS M490A - Schematic(1).jpg | Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 002.jpg",
+   "cue": 9,
+   "auto": true,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M490A/WBS M490A - Schematic(1).jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-3d5e7db0ae78e360.jpg",
+    "pic": [
+     0.12908582089552242,
+     0.030000000000000086,
+     0.7418283582089552,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.12908582089552242,
+     0.06055000000000008,
+     0.6018082555970149,
+     0.9094499999999999
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "frames": [
+    {
+     "view": "Modules/INPUT-PRE-AMPS/M490A/WBS M490A - Schematic(1).jpg",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-3d5e7db0ae78e360.jpg",
+     "pic": [
+      0.12908582089552242,
+      0.030000000000000086,
+      0.7418283582089552,
+      0.9399999999999998
+     ],
+     "ink": [
+      0.12908582089552242,
+      0.06055000000000008,
+      0.6018082555970149,
+      0.9094499999999999
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    },
+    {
+     "view": "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 002.jpg",
+     "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-710c803d6ea8e65b.jpg",
+     "pic": [
+      0.030000000000000013,
+      0.05214222222222223,
+      0.94,
+      0.8957155555555555
+     ],
+     "ink": [
+      0.08013333333333333,
+      0.11857445925925929,
+      0.8691083333333333,
+      0.7441903407407408
+     ],
+     "faces": [],
+     "figure": null,
+     "figure_v": 2
+    }
+   ],
+   "traceable": false,
+   "named": [
+    9
+   ],
+   "n": 33,
+   "src": "Modules/INPUT-PRE-AMPS/M490A/WBS M490A - Schematic(1).jpg",
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M490A/WBS M490A - Schematic(1).jpg",
+    "Modules/INPUT-PRE-AMPS/M490A/1978 - M490A - wbsps - module - M490A 002.jpg"
+   ],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/033-fd40c1084844d0af.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "The iron: the 60 family",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 11.433333333333334,
+   "start": 347.8,
+   "id": "card:The iron: the 60 family",
+   "frame": {
+    "view": "PHOTOS/Drawings/1968 - 60-9 - 60-9 INPUT TRANSFORMER - ISS 2.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-9234d811f3c1375c.jpg",
+    "pic": [
+     0.05983694556451618,
+     0.03000000000000003,
+     0.8803261088709676,
+     0.94
+    ],
+    "ink": [
+     0.20765837134576615,
+     0.04096666666666669,
+     0.7222342118195565,
+     0.9290333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 34,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/1968 - 60-9 - 60-9 INPUT TRANSFORMER - ISS 2.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/034-5801d3515decc9a6.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "pic",
+   "caption": "60-9 input transformer (M441M)",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.596,
+     0.404,
+     1.61
+    ],
+    [
+     1,
+     0.58,
+     0.42,
+     1.301
+    ]
+   ],
+   "dur": 11.466666666666667,
+   "start": 359.233,
+   "id": "PHOTOS/Drawings/1968 - 60-9 - 60-9 INPUT TRANSFORMER - ISS 2.png",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Drawings/1968 - 60-9 - 60-9 INPUT TRANSFORMER - ISS 2.png",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-9234d811f3c1375c.jpg",
+    "pic": [
+     0.05983694556451618,
+     0.03000000000000003,
+     0.8803261088709676,
+     0.94
+    ],
+    "ink": [
+     0.20765837134576615,
+     0.04096666666666669,
+     0.7222342118195565,
+     0.9290333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 35,
+   "src": "PHOTOS/Drawings/1968 - 60-9 - 60-9 INPUT TRANSFORMER - ISS 2.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/035-b4352f18a9abed0c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 14,
+   "kind": "card",
+   "title": "The 500s: subassemblies come back",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 370.7,
+   "id": "card:The 500s: subassemblies come back",
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-c5eb16e0de2a51e1.jpg",
+    "pic": [
+     0.12594714285714287,
+     0.03000000000000003,
+     0.7481057142857143,
+     0.94
+    ],
+    "ink": [
+     0.12594714285714287,
+     0.03000000000000003,
+     0.7315850464285715,
+     0.9192416666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 36,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/036-59b031ccb4244ac1.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 14,
+   "kind": "pic",
+   "caption": "Ward-Beck ad: \"Significant Audio!\", KGO-TV San Francisco",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.212,
+     1.43
+    ],
+    [
+     1,
+     0.5,
+     0.41,
+     1.28
+    ]
+   ],
+   "dur": 8.0,
+   "start": 377.7,
+   "id": "ADVERTISEMENTS/19xx - AD - wbsps - ad - significant audio.jpg",
+   "auto": false,
+   "frame": {
+    "view": "ADVERTISEMENTS/19xx - AD - wbsps - ad - significant audio.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-79d09aea4df4f5bd.jpg",
+    "pic": [
+     0.30202054794520544,
+     0.03000000000000003,
+     0.39595890410958906,
+     0.94
+    ],
+    "ink": [
+     0.3148892123287671,
+     0.17805,
+     0.3830902397260274,
+     0.5655666666666667
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 37,
+   "src": "ADVERTISEMENTS/19xx - AD - wbsps - ad - significant audio.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/037-7afda2451b62a87b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 14,
+   "kind": "pic",
+   "caption": "SA14-081 preamplifier assembly, M520",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 385.7,
+   "id": "Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg",
+   "cue": 14,
+   "auto": false,
+   "frame": {
+    "view": "Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-c5eb16e0de2a51e1.jpg",
+    "pic": [
+     0.12594714285714287,
+     0.03000000000000003,
+     0.7481057142857143,
+     0.94
+    ],
+    "ink": [
+     0.12594714285714287,
+     0.03000000000000003,
+     0.7315850464285715,
+     0.9192416666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [
+    14
+   ],
+   "n": 38,
+   "src": "Modules/INPUT-PRE-AMPS/M520/1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": "_traces/ccad8b71d6b7f0f1.svg",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/038-035b3763e23f584b.mp4",
+   "rendered": false,
+   "lift": true
+  },
+  {
+   "beat": 15,
+   "kind": "card",
+   "title": "An hour on the bench: M462A to M522",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 11.4,
+   "start": 397.7,
+   "id": "card:An hour on the bench: M462A to M522",
+   "frame": {
+    "view": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-64650220b20c8d50.jpg",
+    "pic": [
+     0.31299201369081575,
+     0.029999999999999978,
+     0.37401597261836855,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.3680035296634341,
+     0.029999999999999978,
+     0.2912649386765545,
+     0.8115333333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 39,
+   "src": null,
+   "srcs": [],
+   "under": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/039-b2cb383f3ea24b2d.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 15,
+   "kind": "pic",
+   "caption": "'Converting an M462A equalizer to an M522'",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.218,
+     1.446
+    ],
+    [
+     1,
+     0.5,
+     0.518,
+     1.218
+    ]
+   ],
+   "dur": 14.2,
+   "start": 409.1,
+   "id": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+   "cue": 19,
+   "auto": false,
+   "frame": {
+    "view": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-64650220b20c8d50.jpg",
+    "pic": [
+     0.31299201369081575,
+     0.029999999999999978,
+     0.37401597261836855,
+     0.9400000000000001
+    ],
+    "ink": [
+     0.3680035296634341,
+     0.029999999999999978,
+     0.2912649386765545,
+     0.8115333333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    19,
+    23
+   ],
+   "n": 40,
+   "src": "Modules/FILTERS/M462/1974 - M462 - convert M522.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/040-217a259ebd829d36.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 16,
+   "kind": "card",
+   "title": "Close: the recipe",
+   "top": "Episode 2.2 \u00b7 The Preamp: Building Blocks",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.8,
+   "start": 423.3,
+   "id": "card:Close: the recipe",
+   "frame": {
+    "view": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f81489df3c32ee68.jpg",
+    "pic": [
+     0.14693364395886893,
+     0.03000000000000003,
+     0.7061327120822621,
+     0.94
+    ],
+    "ink": [
+     0.155171858933162,
+     0.08013333333333336,
+     0.6602340857969151,
+     0.849525
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 41,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/041-77982f2b6304b7cf.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 16,
+   "kind": "pic",
+   "caption": "Mobile audio console, WBS model 76042, 1976|9",
+   "move": "settle",
+   "keys": [
+    [
+     0,
+     0.3,
+     0.32,
+     1.5
+    ],
+    [
+     0.45,
+     0.319,
+     0.339,
+     1.532
+    ],
+    [
+     1,
+     0.517,
+     0.499,
+     1.468
+    ]
+   ],
+   "dur": 8.0,
+   "start": 431.1,
+   "id": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f81489df3c32ee68.jpg",
+    "pic": [
+     0.14693364395886893,
+     0.03000000000000003,
+     0.7061327120822621,
+     0.94
+    ],
+    "ink": [
+     0.155171858933162,
+     0.08013333333333336,
+     0.6602340857969151,
+     0.849525
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 42,
+   "src": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/042-7894d7c50ddd7920.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 16,
+   "kind": "card",
+   "title": "Anthony Peter Kuzub",
+   "top": "Unmistakably Ward-Beck",
+   "sub": "WBSps.ca \u00b7 WBSps.Kuzub.com \u00b7 from the Ward-Beck Systems archive",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.6,
+   "start": 439.1,
+   "id": "card:Anthony Peter Kuzub",
+   "frame": {
+    "view": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+    "thumb": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/cache/thumb-f81489df3c32ee68.jpg",
+    "pic": [
+     0.14693364395886893,
+     0.03000000000000003,
+     0.7061327120822621,
+     0.94
+    ],
+    "ink": [
+     0.155171858933162,
+     0.08013333333333336,
+     0.6602340857969151,
+     0.849525
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 43,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/1970-1979/76042 - Mobile Audio Console/1976 - 76042 - Mobile Audio Console.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/043-cb82061f9ac74daa.mp4",
+   "rendered": false,
+   "lift": false
+  }
+ ],
+ "broll": [
+  {
+   "id": "broll:Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg | Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg",
+   "beat": 1,
+   "start": 0.0,
+   "dur": 37.0,
+   "srcs": [
+    "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0174.jpg",
+    "Modules/AMPLIFIERS/M124/1968 - M124 - IMG_0176.jpg"
+   ],
+   "layout": null,
+   "caption": "M124",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-652eb5a78f1b20c6.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/AMPLIFIERS/M411/1969 - M411 - Ward Beck Systems M411 inside.jpg | Modules/AMPLIFIERS/M411/1969 - M411 - Ward Beck Systems M411 outside.jpg | Modules/AMPLIFIERS/M411/1969 - M411 - wbsps - promo - m411 - 003.jpg",
+   "beat": 2,
+   "start": 33.0,
+   "dur": 28.0,
+   "srcs": [
+    "Modules/AMPLIFIERS/M411/1969 - M411 - Ward Beck Systems M411 inside.jpg",
+    "Modules/AMPLIFIERS/M411/1969 - M411 - Ward Beck Systems M411 outside.jpg",
+    "Modules/AMPLIFIERS/M411/1969 - M411 - wbsps - promo - m411 - 003.jpg"
+   ],
+   "layout": null,
+   "caption": "M411",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-18b4990bdf490624.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg",
+   "beat": 3,
+   "start": 57.0,
+   "dur": 36.267,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-8c9f31d5b17245be.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0279.jpg | Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0282.jpg",
+   "beat": 4,
+   "start": 89.267,
+   "dur": 36.967,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0279.jpg",
+    "Modules/INPUT-PRE-AMPS/M441/1971 - M441 - IMG_0282.jpg"
+   ],
+   "layout": null,
+   "caption": "M441",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-4ce8d81e2c50e156.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 001.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 002.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 003.jpg | Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 004.jpg",
+   "beat": 5,
+   "start": 122.233,
+   "dur": 26.967,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 001.jpg",
+    "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 002.jpg",
+    "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 003.jpg",
+    "Modules/INPUT-PRE-AMPS/M441M/1973 - M441M - wbsps - module - m441m PreAmp 004.jpg"
+   ],
+   "layout": null,
+   "caption": "M441M",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-e1d59318e029f3f5.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg",
+   "beat": 6,
+   "start": 145.2,
+   "dur": 47.0,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-9957799eb67eceda.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg",
+   "beat": 7,
+   "start": 188.2,
+   "dur": 33.033,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-88a3957a13091ec0.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg",
+   "beat": 8,
+   "start": 217.233,
+   "dur": 31.267,
+   "srcs": [
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 002.jpg",
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 003.jpg",
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 004.jpg"
+   ],
+   "layout": null,
+   "caption": "M462",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-f13db5a60f732d3b.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 003.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg | Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 007.jpg",
+   "beat": 9,
+   "start": 244.5,
+   "dur": 28.467,
+   "srcs": [
+    "Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 003.jpg",
+    "Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 005.jpg",
+    "Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 006.jpg",
+    "Modules/FILTERS/M462B/1974 - M462B - wbsps - module - m462b equalizer 007.jpg"
+   ],
+   "layout": null,
+   "caption": "M462B",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-322cc56e8c872ff4.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 009.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 010.jpg",
+   "beat": 10,
+   "start": 268.967,
+   "dur": 30.2,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 009.jpg",
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 010.jpg"
+   ],
+   "layout": null,
+   "caption": "M470A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-6cb6bc10aef14816.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 011.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 012.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 013.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 014.jpg",
+   "beat": 11,
+   "start": 295.167,
+   "dur": 26.633,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 011.jpg",
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 012.jpg",
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 013.jpg",
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 014.jpg"
+   ],
+   "layout": null,
+   "caption": "M470A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-ec33ff69cf419995.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg",
+   "beat": 12,
+   "start": 317.8,
+   "dur": 34.0,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg",
+    "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg"
+   ],
+   "layout": null,
+   "caption": "M460A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-03f80f92276aac1e.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 015.jpg | Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 016.jpg",
+   "beat": 13,
+   "start": 347.8,
+   "dur": 26.9,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 015.jpg",
+    "Modules/INPUT-PRE-AMPS/M470A/1977 - M470A - wbsps - module - m470a input module 016.jpg"
+   ],
+   "layout": null,
+   "caption": "M470A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-dac165317d81fc54.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3420 (2).jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3421 (2).jpg | Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3422 (2).jpg",
+   "beat": 14,
+   "start": 370.7,
+   "dur": 31.0,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3420 (2).jpg",
+    "Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3421 (2).jpg",
+    "Modules/INPUT-PRE-AMPS/M520A/1988 - M520A - IMG_3422 (2).jpg"
+   ],
+   "layout": null,
+   "caption": "M520A",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-a1e7c077de419d79.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 006.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 007.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 008.jpg | Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 009.jpg",
+   "beat": 15,
+   "start": 397.7,
+   "dur": 29.6,
+   "srcs": [
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 006.jpg",
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 007.jpg",
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 008.jpg",
+    "Modules/FILTERS/M462/1974 - M462 - wbsps - module - m462 equalizer 009.jpg"
+   ],
+   "layout": null,
+   "caption": "M462",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-3828299bea31155b.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 2.jpg | Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 3.jpg",
+   "beat": 16,
+   "start": 423.3,
+   "dur": 27.4,
+   "srcs": [
+    "Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 2.jpg",
+    "Modules/INPUT-PRE-AMPS/M460/1976 - M460 - Racked - 3.jpg"
+   ],
+   "layout": null,
+   "caption": "M460",
+   "shot": "YOU_TUBE/Episode 2.2 - The Preamp- Building Blocks/video/shots/broll-37086b59e197876b.mp4",
+   "rendered": false
+  }
+ ],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "settle": [
+   [
+    0,
+    0.3,
+    0.32,
+    1.5
+   ],
+   [
+    0.45,
+    0.33,
+    0.35,
+    1.55
+   ],
+   [
+    1,
+    0.64,
+    0.6,
+    1.45
+   ]
+  ],
+  "settle_b": [
+   [
+    0,
+    0.7,
+    0.66,
+    1.5
+   ],
+   [
+    0.45,
+    0.67,
+    0.63,
+    1.55
+   ],
+   [
+    1,
+    0.36,
+    0.4,
+    1.45
+   ]
+  ],
+  "settle_up": [
+   [
+    0,
+    0.36,
+    0.72,
+    1.5
+   ],
+   [
+    0.45,
+    0.38,
+    0.69,
+    1.55
+   ],
+   [
+    1,
+    0.62,
+    0.3,
+    1.45
+   ]
+  ],
+  "settle_out": [
+   [
+    0,
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.58,
+    0.42,
+    1.65
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.1
+   ]
+  ],
+  "settle_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.1
+   ],
+   [
+    0.5,
+    0.42,
+    0.4,
+    1.3
+   ],
+   [
+    1,
+    0.43,
+    0.41,
+    1.36
+   ]
+  ],
+  "settle_top": [
+   [
+    0,
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.45,
+    0.5,
+    0.22,
+    1.45
+   ],
+   [
+    1,
+    0.5,
+    0.55,
+    1.2
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

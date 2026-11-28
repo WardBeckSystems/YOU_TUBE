@@ -37,7 +37,7 @@ EPISODE = {
             'Cold open: the box comes first',
             "Before you can change an industry, you have to create the platform. In 2006, proprietary broadcast terminal gear was an absolute mess. Every vendor had their own overpriced, closed frame. We said: this is completely insane. Let's create an open platform.",
             [
-                ('DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg',
+                ('Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg',
                  'MF6 equipment mounting frame'),
                 (OG + 'D6201B/2015 - D6201B - +RM.jpg', 'D6201B card and rear module'),
             ],

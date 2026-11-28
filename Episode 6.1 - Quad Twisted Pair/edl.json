@@ -1165,8 +1165,8 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/003-dab649061c239d6a.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/003-432c93c114678b72.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -1194,8 +1194,8 @@
    "start": 32.1,
    "id": "card:The QTP series",
    "frame": {
-    "view": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
-    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-24cf2ff2dae9ff70.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-a1631b644a8d2e95.jpg",
     "pic": [
      0.11735952768729643,
      0.03000000000000003,
@@ -1217,38 +1217,38 @@
    "n": 4,
    "src": null,
    "srcs": [],
-   "under": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "under": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/004-30b6637f982f2fd4.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/004-6a1a5b99dd994db3.mp4",
+   "rendered": false,
    "lift": false
   },
   {
    "beat": 2,
    "kind": "pic",
    "caption": "QTP patchbay wiring",
-   "move": "sweep_up",
+   "move": "sweep",
    "keys": [
     [
      0,
      0.12,
-     0.88,
+     0.12,
      1.15
     ],
     [
      1,
      0.48,
-     0.52,
+     0.48,
      1.15
     ]
    ],
    "dur": 8.0,
    "start": 39.1,
-   "id": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
    "auto": false,
    "frame": {
-    "view": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
-    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-24cf2ff2dae9ff70.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-a1631b644a8d2e95.jpg",
     "pic": [
      0.11735952768729643,
      0.03000000000000003,
@@ -1268,46 +1268,46 @@
    "traceable": false,
    "named": [],
    "n": 5,
-   "src": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "src": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/005-650004e2406965ee.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/005-a72d47dd158d7ed8.mp4",
+   "rendered": false,
    "lift": false
   },
   {
    "beat": 2,
    "kind": "pic",
    "caption": "A bobCAT box and QTP parts \u00b7 2022|55",
-   "move": "settle_in",
+   "move": "reveal",
    "keys": [
     [
      0,
-     0.5,
-     0.5,
-     0.1
+     0.4,
+     0.35,
+     1.7
     ],
     [
-     0.5,
-     0.484,
-     0.48,
-     0.34
+     0.3,
+     0.411,
+     0.361,
+     1.667
     ],
     [
      1,
-     0.486,
-     0.482,
-     0.352
+     0.422,
+     0.383,
+     1.331
     ]
    ],
    "dur": 8.0,
    "start": 47.1,
-   "id": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
    "auto": false,
    "frame": {
-    "view": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
-    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-fa3f43b0d2fb096d.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-5c7d3c89bbbca8b5.jpg",
     "pic": [
      0.030000000000000013,
      0.03000000000000003,
@@ -1327,12 +1327,12 @@
    "traceable": false,
    "named": [],
    "n": 6,
-   "src": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "src": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/006-ca6ab043b61802e4.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/006-2e067876b7bfe209.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -1442,8 +1442,8 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/008-404da8ad99afe18a.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/008-8424f9ca0b6f2152.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -1471,8 +1471,8 @@
    "start": 74.767,
    "id": "card:From the XLR",
    "frame": {
-    "view": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
-    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-eea0ca5a2a081b86.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-2d43eb950220fd7e.jpg",
     "pic": [
      0.07700000000000001,
      0.03000000000000003,
@@ -1494,44 +1494,38 @@
    "n": 9,
    "src": null,
    "srcs": [],
-   "under": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "under": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/009-0e640808650add54.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/009-a812ec3575bf3a46.mp4",
+   "rendered": false,
    "lift": false
   },
   {
    "beat": 4,
    "kind": "pic",
    "caption": "QTP-BAC encoder PCB, rev 17.1 \u00b7 2016|49",
-   "move": "settle_out",
+   "move": "sweep",
    "keys": [
     [
      0,
-     0.6,
-     0.4,
-     1.6
-    ],
-    [
-     0.5,
-     0.597,
-     0.403,
-     1.608
+     0.12,
+     0.12,
+     1.15
     ],
     [
      1,
-     0.585,
-     0.415,
-     1.368
+     0.48,
+     0.48,
+     1.15
     ]
    ],
    "dur": 8.0,
    "start": 82.067,
-   "id": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
    "auto": false,
    "frame": {
-    "view": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
-    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-eea0ca5a2a081b86.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-2d43eb950220fd7e.jpg",
     "pic": [
      0.07700000000000001,
      0.03000000000000003,
@@ -1551,40 +1545,40 @@
    "traceable": false,
    "named": [],
    "n": 10,
-   "src": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "src": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/010-5cc60c9c679bcd48.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/010-f973a75618223549.mp4",
+   "rendered": false,
    "lift": false
   },
   {
    "beat": 4,
    "kind": "pic",
    "caption": "QTP-BAC boards, bare \u00b7 2022|55",
-   "move": "push",
+   "move": "scroll",
    "keys": [
     [
      0,
      0.5,
-     0.45,
-     0
+     0.12,
+     1.0
     ],
     [
      1,
      0.5,
-     0.45,
-     0.35
+     0.48,
+     1.0
     ]
    ],
    "dur": 8.0,
    "start": 90.067,
-   "id": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
    "auto": false,
    "frame": {
-    "view": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
-    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-eb80243b315667bf.jpg",
+    "view": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-11bb40a8f89f3fbb.jpg",
     "pic": [
      0.3512890625,
      0.03000000000000003,
@@ -1604,12 +1598,12 @@
    "traceable": false,
    "named": [],
    "n": 11,
-   "src": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "src": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/011-b17dc6373d6b63b6.mp4",
-   "rendered": true,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/011-85671361a537df51.mp4",
+   "rendered": false,
    "lift": false
   },
   {
@@ -1964,63 +1958,63 @@
  ],
  "broll": [
   {
-   "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+   "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
    "beat": 1,
    "start": 0.0,
    "dur": 36.1,
    "srcs": [
-    "PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg",
-    "PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg"
+    "Github.WardBeckSystems/PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg",
+    "Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg"
    ],
    "layout": null,
    "caption": "Drawings",
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-effa1ef38b1cc843.mp4",
-   "rendered": true
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-fe80e925d8bf93b4.mp4",
+   "rendered": false
   },
   {
-   "id": "broll:PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
+   "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | Github.WardBeckSystems/PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
    "beat": 2,
    "start": 32.1,
    "dur": 27.0,
    "srcs": [
-    "PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
-    "PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png",
-    "PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg"
+    "Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "Github.WardBeckSystems/PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png",
+    "Github.WardBeckSystems/PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg"
    ],
    "layout": null,
    "caption": "Drawings",
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-d1907eba14564fe6.mp4",
-   "rendered": true
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-b345b4dadd1a442d.mp4",
+   "rendered": false
   },
   {
-   "id": "broll:PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+   "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
    "beat": 3,
    "start": 55.1,
    "dur": 23.667,
    "srcs": [
-    "PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg",
-    "PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg",
-    "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg",
-    "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg"
+    "Github.WardBeckSystems/PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg",
+    "Github.WardBeckSystems/PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg",
+    "Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg",
+    "Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg"
    ],
    "layout": null,
    "caption": "Drawings",
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-59f545fe5595e7a6.mp4",
-   "rendered": true
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-ed24a8bb5f6ba6ba.mp4",
+   "rendered": false
   },
   {
-   "id": "broll:PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+   "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
    "beat": 4,
    "start": 74.767,
    "dur": 27.3,
    "srcs": [
-    "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg",
-    "PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg"
+    "Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg",
+    "Github.WardBeckSystems/PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg"
    ],
    "layout": null,
    "caption": "Drawings",
-   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-9bee743e832be765.mp4",
-   "rendered": true
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-0ca5c6217bc33e1d.mp4",
+   "rendered": false
   }
  ],
  "moves": {

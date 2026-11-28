@@ -1309,28 +1309,28 @@
    "beat": 1,
    "kind": "pic",
    "caption": "MF6 equipment mounting frame",
-   "move": "push",
+   "move": "scroll",
    "keys": [
     [
      0,
      0.5,
-     0.45,
-     0
+     0.12,
+     1.0
     ],
     [
      1,
      0.5,
-     0.45,
-     0.35
+     0.485,
+     1.0
     ]
    ],
    "dur": 8.166666666666666,
    "start": 16.333,
-   "id": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "id": "Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
    "auto": false,
    "frame": {
-    "view": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
-    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-891c9ee683cc3dbd.jpg",
+    "view": "Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+    "thumb": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/cache/thumb-48983cf46213db89.jpg",
     "pic": [
      0.295568164595332,
      0.03000000000000003,
@@ -1350,11 +1350,11 @@
    "traceable": false,
    "named": [],
    "n": 3,
-   "src": "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
+   "src": "Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6.jpg",
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/003-a3d01e313318f520.mp4",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/003-32e24aaeaeba2a30.mp4",
    "rendered": false,
    "lift": false
   },
@@ -1633,7 +1633,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/008-354f6f4aee13cc2f.mp4",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/008-9da906a26bfc544f.mp4",
    "rendered": false,
    "lift": false
   },
@@ -1746,7 +1746,7 @@
    "srcs": [],
    "under": null,
    "trace": null,
-   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/010-66caf5817abb4807.mp4",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/010-1f02600e6f78cc2e.mp4",
    "rendered": false,
    "lift": false
   },
@@ -2523,33 +2523,33 @@
    "rendered": false
   },
   {
-   "id": "broll:Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
+   "id": "broll:Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg | Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg",
    "beat": 3,
    "start": 58.267,
    "dur": 30.1,
    "srcs": [
+    "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
     "Products/OPENGEAR/D6203A/2015 - D6203A - Information Sheet (openGear Series).jpg",
     "Products/OPENGEAR/D6204A/2015 - D6204A - Information Sheet (openGear Series).jpg",
-    "Products/OPENGEAR/AV6201A/2015 - AV6201A - Information Sheet (openGear Series).jpg",
     "Products/OPENGEAR/M6204A/2015 - M6204A - Information Sheet (openGear Series).jpg"
    ],
    "layout": null,
    "caption": "AV6201A \u00b7 D6203A \u00b7 D6204A \u00b7 M6204A",
-   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-f7aca1b31a56bbfe.mp4",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-95cdee24ec6be790.mp4",
    "rendered": false
   },
   {
-   "id": "broll:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg",
+   "id": "broll:Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg | Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg",
    "beat": 4,
    "start": 84.367,
    "dur": 29.7,
    "srcs": [
     "Products/OPENGEAR/M6205A-3G/2015 - M6205A-3G - Information Sheet (openGear Series).jpg",
-    "DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg"
+    "Github.WardBeckSystems/DOCUMENTS/BROADCAST-SOLUTIONS/MF6---EQUIPMENT-MOUNTING-FRAME/19xx - DOC - Ward Beck Systems MF6 b.jpg"
    ],
    "layout": null,
    "caption": "M6205A-3G \u00b7 MF6---EQUIPMENT-MOUNTING-FRAME",
-   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-286904cfe4a7988a.mp4",
+   "shot": "YOU_TUBE/Episode 5.5 - The openGear Partnership/video/shots/broll-d6be811a75a9f6e7.mp4",
    "rendered": false
   }
  ],

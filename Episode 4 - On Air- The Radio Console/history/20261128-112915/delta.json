@@ -1,0 +1,320 @@
+{
+ "duration": [
+  353.667,
+  356.067
+ ],
+ "added": [
+  {
+   "id": "Consoles/Models/R series (Renaissance)/Renaisance/1994 - Renaisance - 8905-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg",
+   "n": 10,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Control room monitor module",
+   "start": 85.3
+  },
+  {
+   "id": "xfade:Modules/MONITORING/M495/SCHEMATICS/1975 - 5-101-02-003 - 5-101B DUAL BOOSTER AMPLIFIER SCHEMATIC - DRN DM - ISS 2.jpg | Modules/MONITORING/M495/PHOTOS/FORUM/2011 - forum 738 - M495 stereo monitor modules.jpg",
+   "n": 11,
+   "beat": 4,
+   "kind": "xfade",
+   "label": "M495: from the drawing to the module",
+   "start": 93.867
+  },
+  {
+   "id": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438-02-001 - INPUT CHANNELS 1 TO 3 SCHEMATIC - DRN GEB - ENG GEB - ISS 1.jpg",
+   "n": 13,
+   "beat": 5,
+   "kind": "pic",
+   "label": "900438-02-001 · Input Channels 1 To 3 Schematic · drawn by Gerry E. Bell · engin",
+   "start": 115.433
+  },
+  {
+   "id": "xfade:Modules/LOGIC/M202/SCHEMATICS/1979 - M202 - 202-02-001 - FTTVLA LOGIC LATCH MODULE SCHEMATIC.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3518.jpg",
+   "n": 15,
+   "beat": 6,
+   "kind": "xfade",
+   "label": "M202: from the drawing to the module",
+   "start": 133.0
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "n": 22,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M8200 brochure, 1989",
+   "start": 204.7
+  },
+  {
+   "id": "xfade:Modules/AMPLIFIERS/M8200/SCHEMATICS/19xx - 8200-02-001 - MICROPHONE PREAMPLIFIER SCHEMATIC - ISS 2.jpg | Modules/AMPLIFIERS/M8200/MANUALS/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg",
+   "n": 24,
+   "beat": 10,
+   "kind": "xfade",
+   "label": "M8200: from the drawing to the module",
+   "start": 223.7
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.RENAISSANCE.M924-Power-Supply/MECHANICAL/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+   "n": 28,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M924B power supply front panel",
+   "start": 274.967
+  },
+  {
+   "id": "Consoles/Models/R series (Renaissance)/WBS renaisance console/1994 - WBS renaisance console - Picture 7.png",
+   "n": 32,
+   "beat": 14,
+   "kind": "pic",
+   "label": "Renaissance card",
+   "start": 318.967
+  }
+ ],
+ "removed": [
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 8905-02-001 - CONTROL ROOM MONITOR MODULE SCHEMATIC.jpg",
+   "n": 10,
+   "beat": 4,
+   "kind": "pic",
+   "label": "Control room monitor module"
+  },
+  {
+   "id": "Consoles/1990-1999/Renaisance/1994 - Renaisance - 940444-02-022 - STUDIO MONITOR MODULE.jpg",
+   "n": 11,
+   "beat": 4,
+   "kind": "pic",
+   "label": "WBZ studio monitor module"
+  },
+  {
+   "id": "Modules/MONITORING/M495/1975 - M495 - P003 - 2-1.jpg",
+   "n": 13,
+   "beat": 5,
+   "kind": "pic",
+   "label": "The manual's circuit description page"
+  },
+  {
+   "id": "Modules/LOGIC/M202/1979 - M202 - P002 - 1-1.jpg",
+   "n": 15,
+   "beat": 6,
+   "kind": "pic",
+   "label": "M202 circuit description, page one: interlocking push-button logic"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "n": 22,
+   "beat": 9,
+   "kind": "pic",
+   "label": "M8200 brochure, 1989"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1993 - M8200 - P005 - 3-1.jpg",
+   "n": 24,
+   "beat": 10,
+   "kind": "pic",
+   "label": "M8200 circuit description, page one"
+  },
+  {
+   "id": "Modules/UNSORTED/M924/19xx - M924 - M924B POWER SUPPLY FRONT PANEL.jpg",
+   "n": 28,
+   "beat": 12,
+   "kind": "pic",
+   "label": "M924B power supply front panel"
+  },
+  {
+   "id": "Consoles/1990-1999/WBS renaisance console/1994 - WBS renaisance console - Picture 7.png",
+   "n": 32,
+   "beat": 14,
+   "kind": "pic",
+   "label": "Renaissance card"
+  }
+ ],
+ "changed": [
+  {
+   "id": "card:Inside the M495",
+   "n": 12,
+   "label": "Inside the M495",
+   "fields": {
+    "dur": [
+     7.0,
+     10.57
+    ]
+   }
+  },
+  {
+   "id": "ADVERTISEMENTS/brochure - renaissence console/19xx - AD - Renaissance console 003.jpg",
+   "n": 26,
+   "label": "Renaissance MK I, MK II, MK III",
+   "fields": {
+    "move": [
+     "figure",
+     "settle_in"
+    ],
+    "keys": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - (PPM) Front.jpg | Products/METERING/MP2/19xx - MP2 - (VU) Front.jpg | Products/METERING/MP2/19xx - MP2 - 001.jpg",
+    "beat": 2,
+    "start": 24.8,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 002.jpg | Products/METERING/MP2/19xx - MP2 - 003.jpg | Products/METERING/MP2/19xx - MP2 - 004.jpg | Products/METERING/MP2/19xx - MP2 - 005.jpg",
+    "beat": 3,
+    "start": 54.233,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 006.jpg | Products/METERING/MP2/19xx - MP2 - 007.jpg",
+    "beat": 4,
+    "start": 76.7,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 008.jpg | Products/METERING/MP2/19xx - MP2 - 009.jpg | Products/METERING/MP2/19xx - MP2 - 010.jpg | Products/METERING/MP2/19xx - MP2 - Rear.jpg",
+    "beat": 5,
+    "start": 104.867,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8200/MANUALS/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.54.58 AM.png | Modules/AMPLIFIERS/M8200/MANUALS/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.55.00 AM.png",
+    "beat": 7,
+    "start": 145.033,
+    "label": "MANUALS"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - M1204B - 20170522_121429_013 - PHOTO.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_001.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_002.jpg",
+    "beat": 8,
+    "start": 168.233,
+    "label": "NAB photos"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/MANUALS/1995 - M8205 - Distribution Amp 001.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_20_34.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_20_37.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_20_45.jpg",
+    "beat": 9,
+    "start": 193.767,
+    "label": "MANUALS · PHOTOS"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_20_48.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_20_50.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_20_55.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_21_04.jpg",
+    "beat": 11,
+    "start": 236.733,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_21_09.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_21_11.jpg | Modules/AMPLIFIERS/M8205/PHOTOS/1995 - M8205 - 2013-03-14 11_21_19.jpg",
+    "beat": 12,
+    "start": 262.933,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Products/PODS/POD4/1995 - POD4 - Front.jpg | Products/PODS/POD4/1995 - POD4 - Rear.jpg",
+    "beat": 14,
+    "start": 307.2,
+    "label": "POD4"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_003 copy.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_004.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_005.jpg | ADVERTISEMENTS/NAB photos/19xx - AD - 20170522_121429_006.jpg",
+    "beat": 15,
+    "start": 330.733,
+    "label": "NAB photos"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3519.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3521.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3523.jpg",
+    "beat": 2,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3525.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3526.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3528.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3529.jpg",
+    "beat": 3,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3533.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3534.jpg",
+    "beat": 4,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - (PPM) Front.jpg | Products/METERING/MP2/19xx - MP2 - (VU) Front.jpg | Products/METERING/MP2/19xx - MP2 - 001.jpg | Products/METERING/MP2/19xx - MP2 - 002.jpg",
+    "beat": 5,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 003.jpg | Products/METERING/MP2/19xx - MP2 - 004.jpg | Products/METERING/MP2/19xx - MP2 - 005.jpg",
+    "beat": 6,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8200/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg | Modules/AMPLIFIERS/M8200/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.54.58 AM.png",
+    "beat": 7,
+    "label": "M8200"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 006.jpg | Products/METERING/MP2/19xx - MP2 - 007.jpg | Products/METERING/MP2/19xx - MP2 - 008.jpg",
+    "beat": 8,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_34.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_37.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_45.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_48.jpg",
+    "beat": 9,
+    "label": "M8205"
+   },
+   {
+    "id": "broll:Products/METERING/MP2/19xx - MP2 - 009.jpg | Products/METERING/MP2/19xx - MP2 - 010.jpg",
+    "beat": 10,
+    "label": "MP2"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_50.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_20_55.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_04.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_09.jpg",
+    "beat": 11,
+    "label": "M8205"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_11.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - 2013-03-14 11_21_19.jpg | Modules/AMPLIFIERS/M8205/1995 - M8205 - Distribution Amp 001.jpg",
+    "beat": 12,
+    "label": "M8205"
+   },
+   {
+    "id": "broll:ADVERTISEMENTS/1971 - AD - wbsps - ad - broadcaster 1971 - ad.jpg | ADVERTISEMENTS/1974 - AD - wbsps - ad - first choice in 1974.jpg",
+    "beat": 13,
+    "label": "ADVERTISEMENTS"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8204/1993 - M8204 - file.jpg | Modules/AMPLIFIERS/M8204/M8204 - PXL_20201216_211548517.jpg",
+    "beat": 14,
+    "label": "M8204"
+   }
+  ],
+  "changed": [
+   {
+    "id": "broll:Products/PODS/POD1/1995 - POD1 - Front.jpg | Products/PODS/POD1/1995 - POD1 - Rear.jpg",
+    "label": "POD1",
+    "fields": {
+     "beat": [
+      15,
+      13
+     ],
+     "start": [
+      328.333,
+      287.0
+     ],
+     "dur": [
+      29.333,
+      24.2
+     ]
+    }
+   }
+  ]
+ },
+ "summary": "5:53.7 → 5:56.1; 8 added, 8 removed, 2 changed, 0 moved, 0 chapters rewritten, V2 25 changes",
+ "at": "2026-11-28 11:29:15",
+ "stamp": "20261128-112915"
+}

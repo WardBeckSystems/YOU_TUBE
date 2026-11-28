@@ -1,0 +1,2382 @@
+{
+ "fps": 30,
+ "duration": 199.833,
+ "voice": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/voice.wav",
+ "dissolve": 4.0,
+ "fade": 3.0,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: four pairs in one jacket",
+   "text": "Look at standard Cat5 Ethernet cable. It contains four balanced twisted pairs. Why were we dragging four separate bulky XLR cables across a facility when one lightweight, inexpensive Cat5 cable could carry all four channels with zero interference? Simplicity is the ultimate sophistication.",
+   "start": 0.0,
+   "dur": 32.1,
+   "voice": 27.103,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Look",
+     "t": 1.5
+    },
+    {
+     "w": "at",
+     "t": 1.967
+    },
+    {
+     "w": "standard",
+     "t": 2.248
+    },
+    {
+     "w": "Cat5",
+     "t": 3.089
+    },
+    {
+     "w": "Ethernet",
+     "t": 3.556
+    },
+    {
+     "w": "cable",
+     "t": 4.397
+    },
+    {
+     "w": "It",
+     "t": 5.051
+    },
+    {
+     "w": "contains",
+     "t": 5.332
+    },
+    {
+     "w": "four",
+     "t": 6.173
+    },
+    {
+     "w": "balanced",
+     "t": 6.64
+    },
+    {
+     "w": "twisted",
+     "t": 7.481
+    },
+    {
+     "w": "pairs",
+     "t": 8.229
+    },
+    {
+     "w": "Why",
+     "t": 8.883
+    },
+    {
+     "w": "were",
+     "t": 9.257
+    },
+    {
+     "w": "we",
+     "t": 9.724
+    },
+    {
+     "w": "dragging",
+     "t": 10.005
+    },
+    {
+     "w": "four",
+     "t": 10.846
+    },
+    {
+     "w": "separate",
+     "t": 11.313
+    },
+    {
+     "w": "bulky",
+     "t": 12.154
+    },
+    {
+     "w": "XLR",
+     "t": 12.715
+    },
+    {
+     "w": "cables",
+     "t": 13.089
+    },
+    {
+     "w": "across",
+     "t": 13.743
+    },
+    {
+     "w": "a",
+     "t": 14.397
+    },
+    {
+     "w": "facility",
+     "t": 14.584
+    },
+    {
+     "w": "when",
+     "t": 15.425
+    },
+    {
+     "w": "one",
+     "t": 15.893
+    },
+    {
+     "w": "lightweight",
+     "t": 16.266
+    },
+    {
+     "w": "inexpensive",
+     "t": 17.481
+    },
+    {
+     "w": "Cat5",
+     "t": 18.603
+    },
+    {
+     "w": "cable",
+     "t": 19.07
+    },
+    {
+     "w": "could",
+     "t": 19.631
+    },
+    {
+     "w": "carry",
+     "t": 20.192
+    },
+    {
+     "w": "all",
+     "t": 20.752
+    },
+    {
+     "w": "four",
+     "t": 21.126
+    },
+    {
+     "w": "channels",
+     "t": 21.593
+    },
+    {
+     "w": "with",
+     "t": 22.435
+    },
+    {
+     "w": "zero",
+     "t": 22.902
+    },
+    {
+     "w": "interference",
+     "t": 23.369
+    },
+    {
+     "w": "Simplicity",
+     "t": 24.678
+    },
+    {
+     "w": "is",
+     "t": 25.706
+    },
+    {
+     "w": "the",
+     "t": 25.986
+    },
+    {
+     "w": "ultimate",
+     "t": 26.36
+    },
+    {
+     "w": "sophistication",
+     "t": 27.201
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The QTP series  [ARCHIVIST: first QTP product and year]",
+   "text": "Ward-Beck launched the Quad Twisted Pair series: a complete ecosystem turning everyday network cable into professional broadcast audio snakes. [ARCHIVIST: first QTP product and release year.]",
+   "start": 32.1,
+   "dur": 23.0,
+   "voice": 11.359,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 1.5
+    },
+    {
+     "w": "launched",
+     "t": 2.3
+    },
+    {
+     "w": "the",
+     "t": 3.02
+    },
+    {
+     "w": "Quad",
+     "t": 3.34
+    },
+    {
+     "w": "Twisted",
+     "t": 3.74
+    },
+    {
+     "w": "Pair",
+     "t": 4.38
+    },
+    {
+     "w": "series",
+     "t": 4.78
+    },
+    {
+     "w": "a",
+     "t": 5.42
+    },
+    {
+     "w": "complete",
+     "t": 5.58
+    },
+    {
+     "w": "ecosystem",
+     "t": 6.299
+    },
+    {
+     "w": "turning",
+     "t": 7.099
+    },
+    {
+     "w": "everyday",
+     "t": 7.739
+    },
+    {
+     "w": "network",
+     "t": 8.459
+    },
+    {
+     "w": "cable",
+     "t": 9.099
+    },
+    {
+     "w": "into",
+     "t": 9.579
+    },
+    {
+     "w": "professional",
+     "t": 9.979
+    },
+    {
+     "w": "broadcast",
+     "t": 11.019
+    },
+    {
+     "w": "audio",
+     "t": 11.819
+    },
+    {
+     "w": "snakes",
+     "t": 12.299
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The POD8A goes QTP",
+   "text": "The classic POD8A distribution unit received the QTP treatment: routing multiple stereo pairs in and out of standard RJ45 jacks with zero wiring mess.",
+   "start": 55.1,
+   "dur": 19.666666666666668,
+   "voice": 14.668,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "classic",
+     "t": 1.891
+    },
+    {
+     "w": "POD8A",
+     "t": 2.673
+    },
+    {
+     "w": "distribution",
+     "t": 3.26
+    },
+    {
+     "w": "unit",
+     "t": 4.531
+    },
+    {
+     "w": "received",
+     "t": 5.02
+    },
+    {
+     "w": "the",
+     "t": 5.9
+    },
+    {
+     "w": "QTP",
+     "t": 6.291
+    },
+    {
+     "w": "treatment",
+     "t": 6.683
+    },
+    {
+     "w": "routing",
+     "t": 7.758
+    },
+    {
+     "w": "multiple",
+     "t": 8.54
+    },
+    {
+     "w": "stereo",
+     "t": 9.42
+    },
+    {
+     "w": "pairs",
+     "t": 10.105
+    },
+    {
+     "w": "in",
+     "t": 10.692
+    },
+    {
+     "w": "and",
+     "t": 10.985
+    },
+    {
+     "w": "out",
+     "t": 11.376
+    },
+    {
+     "w": "of",
+     "t": 11.767
+    },
+    {
+     "w": "standard",
+     "t": 12.061
+    },
+    {
+     "w": "RJ45",
+     "t": 12.941
+    },
+    {
+     "w": "jacks",
+     "t": 13.43
+    },
+    {
+     "w": "with",
+     "t": 14.016
+    },
+    {
+     "w": "zero",
+     "t": 14.505
+    },
+    {
+     "w": "wiring",
+     "t": 14.994
+    },
+    {
+     "w": "mess",
+     "t": 15.679
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "From the XLR",
+   "text": "Breakout boxes that convert four XLRs to a single RJ45 jack in an ultra-rugged steel enclosure. Throw it on stage, plug in one Cat5, and your four-channel snake is done.",
+   "start": 74.767,
+   "dur": 23.3,
+   "voice": 16.924,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Breakout",
+     "t": 1.5
+    },
+    {
+     "w": "boxes",
+     "t": 2.401
+    },
+    {
+     "w": "that",
+     "t": 3.002
+    },
+    {
+     "w": "convert",
+     "t": 3.503
+    },
+    {
+     "w": "four",
+     "t": 4.304
+    },
+    {
+     "w": "XLRs",
+     "t": 4.805
+    },
+    {
+     "w": "to",
+     "t": 5.305
+    },
+    {
+     "w": "a",
+     "t": 5.606
+    },
+    {
+     "w": "single",
+     "t": 5.806
+    },
+    {
+     "w": "RJ45",
+     "t": 6.507
+    },
+    {
+     "w": "jack",
+     "t": 7.008
+    },
+    {
+     "w": "in",
+     "t": 7.509
+    },
+    {
+     "w": "an",
+     "t": 7.809
+    },
+    {
+     "w": "ultra-rugged",
+     "t": 8.109
+    },
+    {
+     "w": "steel",
+     "t": 9.411
+    },
+    {
+     "w": "enclosure",
+     "t": 10.012
+    },
+    {
+     "w": "Throw",
+     "t": 11.114
+    },
+    {
+     "w": "it",
+     "t": 11.715
+    },
+    {
+     "w": "on",
+     "t": 12.015
+    },
+    {
+     "w": "stage",
+     "t": 12.315
+    },
+    {
+     "w": "plug",
+     "t": 13.016
+    },
+    {
+     "w": "in",
+     "t": 13.517
+    },
+    {
+     "w": "one",
+     "t": 13.818
+    },
+    {
+     "w": "Cat5",
+     "t": 14.218
+    },
+    {
+     "w": "and",
+     "t": 14.819
+    },
+    {
+     "w": "your",
+     "t": 15.22
+    },
+    {
+     "w": "four-channel",
+     "t": 15.72
+    },
+    {
+     "w": "snake",
+     "t": 17.022
+    },
+    {
+     "w": "is",
+     "t": 17.623
+    },
+    {
+     "w": "done",
+     "t": 17.923
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Sun, sky, grass and earth  [ARCHIVIST: confirm the colour mapping]",
+   "text": "The color-coded pairs: Sun, sky, grass, and earth\u2014orange, blue, green, and brown. An intuitive, elegant wiring philosophy that made field setup foolproof.",
+   "start": 98.067,
+   "dur": 22.933333333333334,
+   "voice": 17.934,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "color-coded",
+     "t": 1.966
+    },
+    {
+     "w": "pairs",
+     "t": 3.363
+    },
+    {
+     "w": "Sun",
+     "t": 4.178
+    },
+    {
+     "w": "sky",
+     "t": 4.761
+    },
+    {
+     "w": "grass",
+     "t": 5.343
+    },
+    {
+     "w": "and",
+     "t": 6.158
+    },
+    {
+     "w": "earth",
+     "t": 6.624
+    },
+    {
+     "w": "orange",
+     "t": 7.323
+    },
+    {
+     "w": "blue",
+     "t": 8.254
+    },
+    {
+     "w": "green",
+     "t": 8.953
+    },
+    {
+     "w": "and",
+     "t": 9.768
+    },
+    {
+     "w": "brown",
+     "t": 10.234
+    },
+    {
+     "w": "An",
+     "t": 11.049
+    },
+    {
+     "w": "intuitive",
+     "t": 11.399
+    },
+    {
+     "w": "elegant",
+     "t": 12.68
+    },
+    {
+     "w": "wiring",
+     "t": 13.611
+    },
+    {
+     "w": "philosophy",
+     "t": 14.427
+    },
+    {
+     "w": "that",
+     "t": 15.708
+    },
+    {
+     "w": "made",
+     "t": 16.29
+    },
+    {
+     "w": "field",
+     "t": 16.872
+    },
+    {
+     "w": "setup",
+     "t": 17.571
+    },
+    {
+     "w": "foolproof",
+     "t": 18.27
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The meters join the series",
+   "text": "QTP connectivity integrated directly into Ward-Beck's audio monitors, letting engineers patch multi-channel metering with a single click of an RJ45.",
+   "start": 121.0,
+   "dur": 17.833333333333332,
+   "voice": 12.833,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "QTP",
+     "t": 1.5
+    },
+    {
+     "w": "connectivity",
+     "t": 1.847
+    },
+    {
+     "w": "integrated",
+     "t": 2.974
+    },
+    {
+     "w": "directly",
+     "t": 3.928
+    },
+    {
+     "w": "into",
+     "t": 4.708
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 5.142
+    },
+    {
+     "w": "audio",
+     "t": 6.182
+    },
+    {
+     "w": "monitors",
+     "t": 6.703
+    },
+    {
+     "w": "letting",
+     "t": 7.57
+    },
+    {
+     "w": "engineers",
+     "t": 8.263
+    },
+    {
+     "w": "patch",
+     "t": 9.131
+    },
+    {
+     "w": "multi-channel",
+     "t": 9.651
+    },
+    {
+     "w": "metering",
+     "t": 10.865
+    },
+    {
+     "w": "with",
+     "t": 11.645
+    },
+    {
+     "w": "a",
+     "t": 12.079
+    },
+    {
+     "w": "single",
+     "t": 12.252
+    },
+    {
+     "w": "click",
+     "t": 12.859
+    },
+    {
+     "w": "of",
+     "t": 13.379
+    },
+    {
+     "w": "an",
+     "t": 13.64
+    },
+    {
+     "w": "RJ45",
+     "t": 13.9
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "RTO-144: the classics on two jacks",
+   "text": "And one more thing: the RTO-144 breakout board! It allows you to take any classic vintage Ward-Beck console module and connect it instantly via two RJ45 jacks. Vintage analog royalty, brought seamlessly into the modern patchbay.",
+   "start": 138.833,
+   "dur": 28.233333333333334,
+   "voice": 23.232,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "And",
+     "t": 1.5
+    },
+    {
+     "w": "one",
+     "t": 1.908
+    },
+    {
+     "w": "more",
+     "t": 2.315
+    },
+    {
+     "w": "thing",
+     "t": 2.825
+    },
+    {
+     "w": "the",
+     "t": 3.538
+    },
+    {
+     "w": "RTO-144",
+     "t": 3.946
+    },
+    {
+     "w": "breakout",
+     "t": 4.761
+    },
+    {
+     "w": "board",
+     "t": 5.678
+    },
+    {
+     "w": "It",
+     "t": 6.391
+    },
+    {
+     "w": "allows",
+     "t": 6.697
+    },
+    {
+     "w": "you",
+     "t": 7.41
+    },
+    {
+     "w": "to",
+     "t": 7.818
+    },
+    {
+     "w": "take",
+     "t": 8.123
+    },
+    {
+     "w": "any",
+     "t": 8.633
+    },
+    {
+     "w": "classic",
+     "t": 9.04
+    },
+    {
+     "w": "vintage",
+     "t": 9.856
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 10.671
+    },
+    {
+     "w": "console",
+     "t": 11.69
+    },
+    {
+     "w": "module",
+     "t": 12.505
+    },
+    {
+     "w": "and",
+     "t": 13.218
+    },
+    {
+     "w": "connect",
+     "t": 13.626
+    },
+    {
+     "w": "it",
+     "t": 14.441
+    },
+    {
+     "w": "instantly",
+     "t": 14.747
+    },
+    {
+     "w": "via",
+     "t": 15.766
+    },
+    {
+     "w": "two",
+     "t": 16.173
+    },
+    {
+     "w": "RJ45",
+     "t": 16.581
+    },
+    {
+     "w": "jacks",
+     "t": 17.09
+    },
+    {
+     "w": "Vintage",
+     "t": 17.803
+    },
+    {
+     "w": "analog",
+     "t": 18.619
+    },
+    {
+     "w": "royalty",
+     "t": 19.332
+    },
+    {
+     "w": "brought",
+     "t": 20.249
+    },
+    {
+     "w": "seamlessly",
+     "t": 21.064
+    },
+    {
+     "w": "into",
+     "t": 22.185
+    },
+    {
+     "w": "the",
+     "t": 22.695
+    },
+    {
+     "w": "modern",
+     "t": 23.102
+    },
+    {
+     "w": "patchbay",
+     "t": 23.815
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Close: copper, one more time",
+   "text": "Before the world went fully IP, QTP proved that copper could still be radically simplified, dramatically cheaper, and delightfully elegant.",
+   "start": 167.067,
+   "dur": 18.766666666666666,
+   "voice": 13.75,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Before",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 2.192
+    },
+    {
+     "w": "world",
+     "t": 2.588
+    },
+    {
+     "w": "went",
+     "t": 3.182
+    },
+    {
+     "w": "fully",
+     "t": 3.676
+    },
+    {
+     "w": "IP",
+     "t": 4.27
+    },
+    {
+     "w": "QTP",
+     "t": 4.666
+    },
+    {
+     "w": "proved",
+     "t": 5.061
+    },
+    {
+     "w": "that",
+     "t": 5.754
+    },
+    {
+     "w": "copper",
+     "t": 6.248
+    },
+    {
+     "w": "could",
+     "t": 6.941
+    },
+    {
+     "w": "still",
+     "t": 7.534
+    },
+    {
+     "w": "be",
+     "t": 8.128
+    },
+    {
+     "w": "radically",
+     "t": 8.425
+    },
+    {
+     "w": "simplified",
+     "t": 9.414
+    },
+    {
+     "w": "dramatically",
+     "t": 10.601
+    },
+    {
+     "w": "cheaper",
+     "t": 11.887
+    },
+    {
+     "w": "and",
+     "t": 12.777
+    },
+    {
+     "w": "delightfully",
+     "t": 13.173
+    },
+    {
+     "w": "elegant",
+     "t": 14.459
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "End card",
+   "text": "Quad Twisted Pair: four channels, one cable, infinite possibilities.",
+   "start": 185.833,
+   "dur": 14.0,
+   "voice": 7.191,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Quad",
+     "t": 1.5
+    },
+    {
+     "w": "Twisted",
+     "t": 2.029
+    },
+    {
+     "w": "Pair",
+     "t": 2.875
+    },
+    {
+     "w": "four",
+     "t": 3.509
+    },
+    {
+     "w": "channels",
+     "t": 4.038
+    },
+    {
+     "w": "one",
+     "t": 5.095
+    },
+    {
+     "w": "cable",
+     "t": 5.518
+    },
+    {
+     "w": "infinite",
+     "t": 6.259
+    },
+    {
+     "w": "possibilities",
+     "t": 7.21
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Quad Twisted Pair",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 6.1",
+   "sub": "2015|48 \u2013 2020|53",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.7,
+   "start": 0.0,
+   "id": "card:Quad Twisted Pair",
+   "frame": {
+    "view": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-b73f96c595ec7fdd.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.22605986808726533,
+     0.94,
+     0.5478802638254693
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.22605986808726533,
+     0.94,
+     0.5478802638254693
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/001-44feb70a37dfc356.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Four pairs in one jacket",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.7,
+   "start": 10.7,
+   "id": "card:Four pairs in one jacket",
+   "frame": {
+    "view": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-0f5aa46a71126b2c.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.2996222998318458,
+     0.94,
+     0.4007554003363084
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.2996222998318458,
+     0.94,
+     0.4007554003363084
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/002-345322af0a387bb6.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "RTO-144 board: the QTP-A and QTP-B jacks",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.413,
+     0.363,
+     1.66
+    ],
+    [
+     1,
+     0.427,
+     0.39,
+     1.249
+    ]
+   ],
+   "dur": 10.7,
+   "start": 21.4,
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-0f5aa46a71126b2c.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.2996222998318458,
+     0.94,
+     0.4007554003363084
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.2996222998318458,
+     0.94,
+     0.4007554003363084
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 3,
+   "src": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/003-dab649061c239d6a.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "The QTP series",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 32.1,
+   "id": "card:The QTP series",
+   "frame": {
+    "view": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-24cf2ff2dae9ff70.jpg",
+    "pic": [
+     0.11735952768729643,
+     0.03000000000000003,
+     0.7652809446254072,
+     0.94
+    ],
+    "ink": [
+     0.1502028348941368,
+     0.30534166666666673,
+     0.7075660067182411,
+     0.6634833333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/004-30b6637f982f2fd4.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "QTP patchbay wiring",
+   "move": "sweep_up",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.88,
+     1.15
+    ],
+    [
+     1,
+     0.48,
+     0.52,
+     1.15
+    ]
+   ],
+   "dur": 8.0,
+   "start": 39.1,
+   "id": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-24cf2ff2dae9ff70.jpg",
+    "pic": [
+     0.11735952768729643,
+     0.03000000000000003,
+     0.7652809446254072,
+     0.94
+    ],
+    "ink": [
+     0.1502028348941368,
+     0.30534166666666673,
+     0.7075660067182411,
+     0.6634833333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 5,
+   "src": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/005-650004e2406965ee.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "A bobCAT box and QTP parts \u00b7 2022|55",
+   "move": "settle_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.484,
+     0.48,
+     0.34
+    ],
+    [
+     1,
+     0.486,
+     0.482,
+     0.352
+    ]
+   ],
+   "dur": 8.0,
+   "start": 47.1,
+   "id": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-fa3f43b0d2fb096d.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "ink": [
+     0.03117500000000001,
+     0.17805,
+     0.8984833333333334,
+     0.790775
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 6,
+   "src": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/006-ca6ab043b61802e4.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "The POD8A goes QTP",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 55.1,
+   "id": "card:The POD8A goes QTP",
+   "frame": {
+    "view": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-b73f96c595ec7fdd.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.22605986808726533,
+     0.94,
+     0.5478802638254693
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.22605986808726533,
+     0.94,
+     0.5478802638254693
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 7,
+   "src": null,
+   "srcs": [],
+   "under": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/007-bb081232eda6331f.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "POD8A, QTP version",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 12.666666666666666,
+   "start": 62.1,
+   "id": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+   "cue": 2,
+   "auto": false,
+   "frame": {
+    "view": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-b73f96c595ec7fdd.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.22605986808726533,
+     0.94,
+     0.5478802638254693
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.22605986808726533,
+     0.94,
+     0.5478802638254693
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    2,
+    7
+   ],
+   "n": 8,
+   "src": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/008-404da8ad99afe18a.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "From the XLR",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.3,
+   "start": 74.767,
+   "id": "card:From the XLR",
+   "frame": {
+    "view": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-eea0ca5a2a081b86.jpg",
+    "pic": [
+     0.07700000000000001,
+     0.03000000000000003,
+     0.846,
+     0.94
+    ],
+    "ink": [
+     0.20143250000000001,
+     0.17805,
+     0.6059475,
+     0.7222333333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 9,
+   "src": null,
+   "srcs": [],
+   "under": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/009-0e640808650add54.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "QTP-BAC encoder PCB, rev 17.1 \u00b7 2016|49",
+   "move": "settle_out",
+   "keys": [
+    [
+     0,
+     0.6,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.597,
+     0.403,
+     1.608
+    ],
+    [
+     1,
+     0.585,
+     0.415,
+     1.368
+    ]
+   ],
+   "dur": 8.0,
+   "start": 82.067,
+   "id": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-eea0ca5a2a081b86.jpg",
+    "pic": [
+     0.07700000000000001,
+     0.03000000000000003,
+     0.846,
+     0.94
+    ],
+    "ink": [
+     0.20143250000000001,
+     0.17805,
+     0.6059475,
+     0.7222333333333334
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 10,
+   "src": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/010-5cc60c9c679bcd48.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "QTP-BAC boards, bare \u00b7 2022|55",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 8.0,
+   "start": 90.067,
+   "id": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "auto": false,
+   "frame": {
+    "view": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-eb80243b315667bf.jpg",
+    "pic": [
+     0.3512890625,
+     0.03000000000000003,
+     0.297421875,
+     0.94
+    ],
+    "ink": [
+     0.354758984375,
+     0.19763333333333338,
+     0.293951953125,
+     0.379525
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 11,
+   "src": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/011-b17dc6373d6b63b6.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "Sun, sky, grass and earth",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 22.933333333333334,
+   "start": 98.067,
+   "id": "card:Sun, sky, grass and earth",
+   "traceable": false,
+   "named": [],
+   "n": 12,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/012-0880ac12c2662df1.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "The meters join the series",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 8.9,
+   "start": 121.0,
+   "id": "card:The meters join the series",
+   "frame": {
+    "view": "Products/METERING/MLC8A/2018 - MLC8A - Rear.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-8ed818c3f52ff34f.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.42102853976170684,
+     0.94,
+     0.1579429204765863
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.42102853976170684,
+     0.94,
+     0.1579429204765863
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 13,
+   "src": null,
+   "srcs": [],
+   "under": "Products/METERING/MLC8A/2018 - MLC8A - Rear.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/013-a0b8aa2d31426e55.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "MLC8A rear: the DB25",
+   "move": "sweep",
+   "keys": [
+    [
+     0,
+     0.12,
+     0.12,
+     1.15
+    ],
+    [
+     1,
+     0.508,
+     0.508,
+     1.15
+    ]
+   ],
+   "dur": 8.933333333333334,
+   "start": 129.9,
+   "id": "Products/METERING/MLC8A/2018 - MLC8A - Rear.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/METERING/MLC8A/2018 - MLC8A - Rear.jpg",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-8ed818c3f52ff34f.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.42102853976170684,
+     0.94,
+     0.1579429204765863
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.42102853976170684,
+     0.94,
+     0.1579429204765863
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 14,
+   "src": "Products/METERING/MLC8A/2018 - MLC8A - Rear.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/014-fce56fc75981e8c7.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "RTO-144: the classics on two jacks",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 138.833,
+   "id": "card:RTO-144: the classics on two jacks",
+   "traceable": false,
+   "named": [],
+   "n": 15,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/015-8c2b606b228a9939.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "RTO-144 schematic, rev 10",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.579,
+     0.497,
+     0.296
+    ],
+    [
+     0.18,
+     0.579,
+     0.497,
+     0.296
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 21.233333333333334,
+   "start": 145.833,
+   "id": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "cue": 5,
+   "auto": false,
+   "frame": {
+    "view": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/pdf-a560bbfdac7d9dad.png",
+    "thumb": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/cache/thumb-a560bbfdac7d9dad.jpg",
+    "pic": [
+     0.0914204545454546,
+     0.03000000000000003,
+     0.8171590909090908,
+     0.94
+    ],
+    "ink": [
+     0.16053849431818185,
+     0.32492499999999996,
+     0.7044592329545453,
+     0.3403583333333334
+    ],
+    "faces": [],
+    "figure": [
+     0.23333333333333334,
+     0.33548387096774196,
+     0.7,
+     0.3161290322580645
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    5
+   ],
+   "n": 16,
+   "src": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/016-7c8de7ecc5eab06e.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "Close: copper, one more time",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 18.766666666666666,
+   "start": 167.067,
+   "id": "card:Close: copper, one more time",
+   "traceable": false,
+   "named": [],
+   "n": 17,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/017-af42e024b0374dbb.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "End card",
+   "top": "Episode 6.1 \u00b7 Quad Twisted Pair",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 185.833,
+   "id": "card:End card",
+   "traceable": false,
+   "named": [],
+   "n": 18,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/018-8e7e4eaa6a3dd036.mp4",
+   "rendered": true,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "Anthony Peter Kuzub",
+   "top": "Unmistakably Ward-Beck",
+   "sub": "WBSps.ca \u00b7 WBSps.Kuzub.com \u00b7 from the Ward-Beck Systems archive",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 192.833,
+   "id": "card:Anthony Peter Kuzub",
+   "traceable": false,
+   "named": [],
+   "n": 19,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/019-7b0f915005b08ae3.mp4",
+   "rendered": true,
+   "lift": false
+  }
+ ],
+ "broll": [
+  {
+   "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+   "beat": 1,
+   "start": 0.0,
+   "dur": 36.1,
+   "srcs": [
+    "PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg",
+    "PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg"
+   ],
+   "layout": null,
+   "caption": "Drawings",
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-effa1ef38b1cc843.mp4",
+   "rendered": true
+  },
+  {
+   "id": "broll:PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
+   "beat": 2,
+   "start": 32.1,
+   "dur": 27.0,
+   "srcs": [
+    "PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png",
+    "PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg"
+   ],
+   "layout": null,
+   "caption": "Drawings",
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-d1907eba14564fe6.mp4",
+   "rendered": true
+  },
+  {
+   "id": "broll:PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+   "beat": 3,
+   "start": 55.1,
+   "dur": 23.667,
+   "srcs": [
+    "PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg",
+    "PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg",
+    "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg",
+    "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg"
+   ],
+   "layout": null,
+   "caption": "Drawings",
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-59f545fe5595e7a6.mp4",
+   "rendered": true
+  },
+  {
+   "id": "broll:PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+   "beat": 4,
+   "start": 74.767,
+   "dur": 27.3,
+   "srcs": [
+    "PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg",
+    "PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg"
+   ],
+   "layout": null,
+   "caption": "Drawings",
+   "shot": "YOU_TUBE/Episode 6.1 - Quad Twisted Pair/video/shots/broll-9bee743e832be765.mp4",
+   "rendered": true
+  }
+ ],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "settle": [
+   [
+    0,
+    0.3,
+    0.32,
+    1.5
+   ],
+   [
+    0.45,
+    0.33,
+    0.35,
+    1.55
+   ],
+   [
+    1,
+    0.64,
+    0.6,
+    1.45
+   ]
+  ],
+  "settle_b": [
+   [
+    0,
+    0.7,
+    0.66,
+    1.5
+   ],
+   [
+    0.45,
+    0.67,
+    0.63,
+    1.55
+   ],
+   [
+    1,
+    0.36,
+    0.4,
+    1.45
+   ]
+  ],
+  "settle_up": [
+   [
+    0,
+    0.36,
+    0.72,
+    1.5
+   ],
+   [
+    0.45,
+    0.38,
+    0.69,
+    1.55
+   ],
+   [
+    1,
+    0.62,
+    0.3,
+    1.45
+   ]
+  ],
+  "settle_out": [
+   [
+    0,
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.58,
+    0.42,
+    1.65
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.1
+   ]
+  ],
+  "settle_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.1
+   ],
+   [
+    0.5,
+    0.42,
+    0.4,
+    1.3
+   ],
+   [
+    1,
+    0.43,
+    0.41,
+    1.36
+   ]
+  ],
+  "settle_top": [
+   [
+    0,
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.45,
+    0.5,
+    0.22,
+    1.45
+   ],
+   [
+    1,
+    0.5,
+    0.55,
+    1.2
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

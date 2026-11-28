@@ -1,118 +1,50 @@
 {
  "duration": [
-  306.067,
+  191.833,
   199.833
  ],
- "added": [],
- "removed": [
+ "added": [
   {
-   "id": "PARTS/Footprints/Neutrik A - for QTP #footprint/QTP - Drawing+NC3FAH-0.pdf",
-   "n": 12,
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
+   "n": 6,
+   "beat": 2,
+   "kind": "pic",
+   "label": "A bobCAT box and QTP parts · 2022|55",
+   "start": 47.1
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
+   "n": 11,
    "beat": 4,
    "kind": "pic",
-   "label": "Neutrik NC3FAH, marked for QTP"
-  },
-  {
-   "id": "Products/METERING/AMS8-1/2014 - AMS8-1 - Information Sheet.jpg",
-   "n": 15,
-   "beat": 6,
-   "kind": "pic",
-   "label": "AMS8-1 information sheet"
-  },
-  {
-   "id": "Products/METERING/MLC8A/2018 - MLC8A - Front.jpg",
-   "n": 16,
-   "beat": 6,
-   "kind": "pic",
-   "label": "MLC8A · Front · 2018|51"
-  },
-  {
-   "id": "Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg",
-   "n": 20,
-   "beat": 7,
-   "kind": "pic",
-   "label": "RTO-144: dual M460A rack · 2020|53"
+   "label": "QTP-BAC boards, bare · 2022|55",
+   "start": 90.067
   }
  ],
+ "removed": [],
  "changed": [
   {
-   "id": "card:Quad Twisted Pair",
-   "n": 1,
-   "label": "Quad Twisted Pair",
+   "id": "card:The QTP series",
+   "n": 4,
+   "label": "The QTP series",
    "fields": {
     "dur": [
-     12.4,
-     10.7
+     8.17,
+     7.0
     ]
    }
   },
   {
-   "id": "card:Four pairs in one jacket",
-   "n": 2,
-   "label": "Four pairs in one jacket",
-   "fields": {
-    "dur": [
-     12.37,
-     10.7
-    ]
-   }
-  },
-  {
-   "id": "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
-   "n": 3,
-   "label": "RTO-144 board: the QTP-A and QTP-B jacks",
-   "fields": {
-    "dur": [
-     12.4,
-     10.7
-    ],
-    "keys": [
-     3,
-     3
-    ]
-   }
-  },
-  {
-   "id": "PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/19xx - QTP-PATCHBAY.png",
    "n": 5,
    "label": "QTP patchbay wiring",
    "fields": {
-    "cue": [
-     0,
-     null
-    ]
-   }
-  },
-  {
-   "id": "PHOTOS/Photos/2022 - PHOTO - bobCAT box and QTP parts - PXL_20220911_023932205.jpg",
-   "n": 6,
-   "label": "A bobCAT box and QTP parts · 2022|55",
-   "fields": {
     "dur": [
-     24.63,
+     8.2,
      8.0
     ],
     "keys": [
-     3,
-     3
-    ],
-    "cue": [
-     0,
-     null
-    ]
-   }
-  },
-  {
-   "id": "Products/PODS/POD8A/2015 - POD8A - 003B - POD8A QTP - Front Three Quarter.jpg",
-   "n": 8,
-   "label": "POD8A, QTP version",
-   "fields": {
-    "dur": [
-     20.23,
-     12.67
-    ],
-    "cue": [
-     1,
+     2,
      2
     ]
    }
@@ -123,52 +55,23 @@
    "label": "From the XLR",
    "fields": {
     "dur": [
-     7.93,
+     10.97,
      7.3
     ]
    }
   },
   {
-   "id": "PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/2016 - QTP-BAC - Encoder PCB - REV 17.1 - DRN MPK.png",
    "n": 10,
    "label": "QTP-BAC encoder PCB, rev 17.1 · 2016|49",
    "fields": {
-    "cue": [
-     12,
-     null
-    ]
-   }
-  },
-  {
-   "id": "PHOTOS/Photos/2022 - PHOTO - QTP-BAC bare boards - PXL_20220911_023924583.jpg",
-   "n": 11,
-   "label": "QTP-BAC boards, bare · 2022|55",
-   "fields": {
-    "cue": [
-     12,
-     null
-    ]
-   }
-  },
-  {
-   "id": "card:Sun, sky, grass and earth",
-   "n": 12,
-   "label": "Sun, sky, grass and earth",
-   "fields": {
     "dur": [
-     32.23,
-     22.93
-    ]
-   }
-  },
-  {
-   "id": "card:The meters join the series",
-   "n": 13,
-   "label": "The meters join the series",
-   "fields": {
-    "dur": [
-     7.77,
-     8.9
+     10.97,
+     8.0
+    ],
+    "keys": [
+     2,
+     2
     ]
    }
   },
@@ -177,196 +80,60 @@
    "n": 14,
    "label": "MLC8A rear: the DB25",
    "fields": {
-    "dur": [
-     8.0,
-     8.93
+    "move": [
+     "pan_l",
+     "sweep"
     ],
     "keys": [
      2,
      2
-    ],
-    "cue": [
-     27,
-     null
-    ]
-   }
-  },
-  {
-   "id": "card:RTO-144: the classics on two jacks",
-   "n": 15,
-   "label": "RTO-144: the classics on two jacks",
-   "fields": {
-    "dur": [
-     7.07,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "Products/RTO/RTO-144/19xx - RTO-144 - REV 10.pdf",
-   "n": 16,
-   "label": "RTO-144 schematic, rev 10",
-   "fields": {
-    "dur": [
-     12.0,
-     21.23
-    ],
-    "cue": [
-     10,
-     5
-    ]
-   }
-  },
-  {
-   "id": "card:Close: copper, one more time",
-   "n": 17,
-   "label": "Close: copper, one more time",
-   "fields": {
-    "dur": [
-     24.73,
-     18.77
-    ]
-   }
-  },
-  {
-   "id": "card:End card",
-   "n": 18,
-   "label": "End card",
-   "fields": {
-    "dur": [
-     12.5,
-     7.0
-    ]
-   }
-  },
-  {
-   "id": "card:Anthony Peter Kuzub",
-   "n": 19,
-   "label": "Anthony Peter Kuzub",
-   "fields": {
-    "dur": [
-     12.5,
-     7.0
     ]
    }
   }
  ],
  "moved": [],
- "beats": [
-  {
-   "n": 1,
-   "title": "Cold open: four pairs in one jacket",
-   "was": "Look inside a network cable and you find four twisted pairs. Ethernet uses them for data. But a twisted pair is also exactly what a balanced audio line has always been. Ward-Beck saw a cable that was cheap, everywhere and already in the walls, and four audio circuits in every run. It called the idea QTP: quad twisted pair.",
-   "now": "Look at standard Cat5 Ethernet cable. It contains four balanced twisted pairs. Why were we dragging four separate bulky XLR cables across a facility when one lightweight, inexpensive Cat5 cable could carry all four channels with zero interference? Simplicity is the ultimate sophistication."
-  },
-  {
-   "n": 2,
-   "title": "The QTP series  [ARCHIVIST: first QTP product and year]",
-   "was": "QTP was never one product. The manuals call it a series of cabling and connecting products: small boards and panels that move audio between the connectors a studio already has and the four pairs of an RJ45. The parts list has a whole group of them. The QTP-DB25 boards come in male, female and Y versions, and in July 2015 the inventory counted seventy in one bin.",
-   "now": "Ward-Beck launched the Quad Twisted Pair series: a complete ecosystem turning everyday network cable into professional broadcast audio snakes. [ARCHIVIST: first QTP product and release year.]"
-  },
-  {
-   "n": 3,
-   "title": "The POD8A goes QTP",
-   "was": "The POD8A, a distribution amplifier from 2015, came with a choice of rear panels: terminal blocks, XLRs, or QTP. Same amplifier inside, and the outputs leave on twisted-pair cable instead of a loom of individual lines.",
-   "now": "The classic POD8A distribution unit received the QTP treatment: routing multiple stereo pairs in and out of standard RJ45 jacks with zero wiring mess."
-  },
-  {
-   "n": 4,
-   "title": "From the XLR",
-   "was": "Most microphones and most patch points still end in an XLR. The QTP-BAC encoder board, revision 17.1, drawn in April 2016, is where an XLR meets the pairs. The connector drawings in the parts library are marked QTP too: a Neutrik female and male, chosen for the job.",
-   "now": "Breakout boxes that convert four XLRs to a single RJ45 jack in an ultra-rugged steel enclosure. Throw it on stage, plug in one Cat5, and your four-channel snake is done."
-  },
-  {
-   "n": 5,
-   "title": "Sun, sky, grass and earth  [ARCHIVIST: confirm the colour mapping]",
-   "was": "Four pairs need four names you can say across a room. On the QTP patchbay drawing they are sun, sky, grass and earth, each with a top and a bottom, a plus and a minus. Orange, blue, green and brown: the colours of the cable's own pairs, so an engineer can trace a signal without a pinout card.",
-   "now": "The color-coded pairs: Sun, sky, grass, and earth—orange, blue, green, and brown. An intuitive, elegant wiring philosophy that made field setup foolproof."
-  },
-  {
-   "n": 6,
-   "title": "The meters join the series",
-   "was": "By 2018 the rest of the catalogue was being redesigned around it. The AMS8-1 MKIII monitor and the MLC8A level controller moved their analog outputs to a DB25 with the Tascam pinout, and the manuals say why: it is now compatible with Ward-Beck's QTP series. One DB25, eight channels, two RJ45s away from the rest of the plant.",
-   "now": "QTP connectivity integrated directly into Ward-Beck's audio monitors, letting engineers patch multi-channel metering with a single click of an RJ45."
-  },
-  {
-   "n": 7,
-   "title": "RTO-144: the classics on two jacks",
-   "was": "The last QTP board in the archive looks back. The RTO-144 carries two RJ45 jacks, QTP-A and QTP-B, four balanced pairs on each, and a switch for 48 volt phantom power. A connection wizard maps the pins of a classic module, an M470A line in, mic in, insert and direct out, onto those eight pairs. In 2020 it is in a rack with two M460A input modules, Ward-Beck modules from 1974 on network cable.",
-   "now": "And one more thing: the RTO-144 breakout board! It allows you to take any classic vintage Ward-Beck console module and connect it instantly via two RJ45 jacks. Vintage analog royalty, brought seamlessly into the modern patchbay."
-  },
-  {
-   "n": 8,
-   "title": "Close: copper, one more time",
-   "was": "While the preMO put the microphone on the network, QTP kept the twisted pair. It used the same cable as the network, but the signal on it was still analog. Both ideas came from the same company in the same few years.",
-   "now": "Before the world went fully IP, QTP proved that copper could still be radically simplified, dramatically cheaper, and delightfully elegant."
-  },
-  {
-   "n": 9,
-   "title": "End card",
-   "was": "This series is built from the Ward-Beck Systems archive. Drawings, manuals, ads and photos: WBSps.ca. If you have a Ward-Beck console, module or document, get in touch so it can go in the archive.",
-   "now": "Quad Twisted Pair: four channels, one cable, infinite possibilities."
-  }
- ],
+ "beats": [],
  "broll": {
   "added": [],
   "removed": [],
   "changed": [
    {
-    "id": "broll:PHOTOS/Drawings/1976 - B 9904 - MF-7 FRONT PANEL EXTRUSION - ISS 1.jpg | PHOTOS/Drawings/1980 - B 9921 - MF-7D FRONT PANEL SUPPORT EXTRUSION (LOWER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg",
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | Github.WardBeckSystems/PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
     "label": "Drawings",
     "fields": {
      "dur": [
-      41.167,
-      36.1
-     ]
-    }
-   },
-   {
-    "id": "broll:PHOTOS/Drawings/1980 - B 9922 - MF-7D FRONT PANEL SUPPORT EXTRUSION (UPPER) - DRN P. Mahoney - ENG MRW - ISS 2.jpg | PHOTOS/Drawings/1988 - 8224-03-002 - FRONT PANEL SUBPLATE - DRN DS - ISS 4.png | PHOTOS/Drawings/1994 - 82-03-030 - MF82-4 DA FRONT PANEL - DRN DRG - ISS 1.jpg",
-    "label": "Drawings",
-    "fields": {
-     "start": [
-      37.167,
-      32.1
-     ],
-     "dur": [
-      43.633,
+      20.367,
       27.0
      ]
     }
    },
    {
-    "id": "broll:PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/1995 - SMART MIX MINUS CTL UNIT FRONT PANEL & COVER - DRN DRG.jpg | Github.WardBeckSystems/PHOTOS/Drawings/1998 - B AMS1FR.DWG - AMS1-FRONT PANEL - DRN TP - ISS 2.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 1.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - 2023 photo 2.jpg",
     "label": "Drawings",
     "fields": {
      "start": [
-      76.8,
+      48.467,
       55.1
-     ],
-     "dur": [
-      31.233,
-      23.667
      ]
     }
    },
    {
-    "id": "broll:PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
+    "id": "broll:Github.WardBeckSystems/PHOTOS/Drawings/19xx - 460-04-025 - M460A INPUT MODULE FRONT PANEL - title block - 2023 photo.jpg | Github.WardBeckSystems/PHOTOS/Drawings/19xx - 7710-04-002 - M7710A MONITOR TERMINAL FRONT & REAR LAYOUT - ISS 1.jpg",
     "label": "Drawings",
     "fields": {
      "start": [
-      104.033,
+      68.133,
       74.767
      ],
      "dur": [
-      37.033,
+      25.933,
       27.3
      ]
     }
    }
   ]
  },
- "summary": "5:06.1 → 3:19.8; 0 added, 4 removed, 17 changed, 0 moved, 9 chapters rewritten, V2 4 changes",
- "at": "2026-11-22 12:31:05",
- "stamp": "20261122-123105"
+ "summary": "3:11.8 → 3:19.8; 2 added, 0 removed, 5 changed, 0 moved, 0 chapters rewritten, V2 3 changes",
+ "at": "2026-11-28 11:33:03",
+ "stamp": "20261128-113303"
 }

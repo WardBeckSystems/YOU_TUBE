@@ -1,0 +1,3667 @@
+{
+ "fps": 30,
+ "duration": 320.6,
+ "voice": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/voice.wav",
+ "dissolve": 4.0,
+ "fade": 3.0,
+ "beats": [
+  {
+   "n": 1,
+   "title": "Cold open: mic in, multicast out",
+   "text": "Look at the way broadcast audio had been done for fifty years: miles of thick, heavy copper snake cables, point-to-point hum, ground loops. It was slow. It was heavy. It was completely outdated. We asked a simple question: what if the microphone plugged directly into the network? Mic in, multicast out. Boom.",
+   "start": 0.0,
+   "dur": 37.6,
+   "voice": 32.584,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Look",
+     "t": 1.5
+    },
+    {
+     "w": "at",
+     "t": 2.027
+    },
+    {
+     "w": "the",
+     "t": 2.344
+    },
+    {
+     "w": "way",
+     "t": 2.765
+    },
+    {
+     "w": "broadcast",
+     "t": 3.187
+    },
+    {
+     "w": "audio",
+     "t": 4.242
+    },
+    {
+     "w": "had",
+     "t": 4.874
+    },
+    {
+     "w": "been",
+     "t": 5.296
+    },
+    {
+     "w": "done",
+     "t": 5.823
+    },
+    {
+     "w": "for",
+     "t": 6.351
+    },
+    {
+     "w": "fifty",
+     "t": 6.772
+    },
+    {
+     "w": "years",
+     "t": 7.405
+    },
+    {
+     "w": "miles",
+     "t": 8.143
+    },
+    {
+     "w": "of",
+     "t": 8.776
+    },
+    {
+     "w": "thick",
+     "t": 9.092
+    },
+    {
+     "w": "heavy",
+     "t": 9.83
+    },
+    {
+     "w": "copper",
+     "t": 10.463
+    },
+    {
+     "w": "snake",
+     "t": 11.201
+    },
+    {
+     "w": "cables",
+     "t": 11.834
+    },
+    {
+     "w": "point-to-point",
+     "t": 12.678
+    },
+    {
+     "w": "hum",
+     "t": 14.259
+    },
+    {
+     "w": "ground",
+     "t": 14.787
+    },
+    {
+     "w": "loops",
+     "t": 15.525
+    },
+    {
+     "w": "It",
+     "t": 16.263
+    },
+    {
+     "w": "was",
+     "t": 16.579
+    },
+    {
+     "w": "slow",
+     "t": 17.001
+    },
+    {
+     "w": "It",
+     "t": 17.634
+    },
+    {
+     "w": "was",
+     "t": 17.95
+    },
+    {
+     "w": "heavy",
+     "t": 18.372
+    },
+    {
+     "w": "It",
+     "t": 19.11
+    },
+    {
+     "w": "was",
+     "t": 19.426
+    },
+    {
+     "w": "completely",
+     "t": 19.848
+    },
+    {
+     "w": "outdated",
+     "t": 21.008
+    },
+    {
+     "w": "We",
+     "t": 22.062
+    },
+    {
+     "w": "asked",
+     "t": 22.379
+    },
+    {
+     "w": "a",
+     "t": 23.011
+    },
+    {
+     "w": "simple",
+     "t": 23.222
+    },
+    {
+     "w": "question",
+     "t": 23.961
+    },
+    {
+     "w": "what",
+     "t": 25.015
+    },
+    {
+     "w": "if",
+     "t": 25.542
+    },
+    {
+     "w": "the",
+     "t": 25.859
+    },
+    {
+     "w": "microphone",
+     "t": 26.28
+    },
+    {
+     "w": "plugged",
+     "t": 27.44
+    },
+    {
+     "w": "directly",
+     "t": 28.284
+    },
+    {
+     "w": "into",
+     "t": 29.233
+    },
+    {
+     "w": "the",
+     "t": 29.76
+    },
+    {
+     "w": "network",
+     "t": 30.182
+    },
+    {
+     "w": "Mic",
+     "t": 31.131
+    },
+    {
+     "w": "in",
+     "t": 31.553
+    },
+    {
+     "w": "multicast",
+     "t": 31.975
+    },
+    {
+     "w": "out",
+     "t": 33.029
+    },
+    {
+     "w": "Boom",
+     "t": 33.556
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "On the network: RAVENNA and AES67",
+   "text": "In 2013, Audio over IP was just emerging. Ward-Beck didn't wait for proprietary walled gardens\u2014they jumped straight onto open standards: RAVENNA and AES67. Gigabit Ethernet routing with microsecond timing.",
+   "start": 37.6,
+   "dur": 26.433333333333334,
+   "voice": 21.433,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "In",
+     "t": 1.5
+    },
+    {
+     "w": "2013",
+     "t": 1.814
+    },
+    {
+     "w": "Audio",
+     "t": 2.441
+    },
+    {
+     "w": "over",
+     "t": 3.068
+    },
+    {
+     "w": "IP",
+     "t": 3.591
+    },
+    {
+     "w": "was",
+     "t": 3.905
+    },
+    {
+     "w": "just",
+     "t": 4.323
+    },
+    {
+     "w": "emerging",
+     "t": 4.846
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 5.891
+    },
+    {
+     "w": "didn't",
+     "t": 6.937
+    },
+    {
+     "w": "wait",
+     "t": 7.669
+    },
+    {
+     "w": "for",
+     "t": 8.191
+    },
+    {
+     "w": "proprietary",
+     "t": 8.609
+    },
+    {
+     "w": "walled",
+     "t": 9.864
+    },
+    {
+     "w": "gardens",
+     "t": 10.596
+    },
+    {
+     "w": "they",
+     "t": 11.432
+    },
+    {
+     "w": "jumped",
+     "t": 11.955
+    },
+    {
+     "w": "straight",
+     "t": 12.687
+    },
+    {
+     "w": "onto",
+     "t": 13.628
+    },
+    {
+     "w": "open",
+     "t": 14.151
+    },
+    {
+     "w": "standards",
+     "t": 14.673
+    },
+    {
+     "w": "RAVENNA",
+     "t": 15.823
+    },
+    {
+     "w": "and",
+     "t": 16.66
+    },
+    {
+     "w": "AES67",
+     "t": 17.078
+    },
+    {
+     "w": "Gigabit",
+     "t": 17.81
+    },
+    {
+     "w": "Ethernet",
+     "t": 18.646
+    },
+    {
+     "w": "routing",
+     "t": 19.587
+    },
+    {
+     "w": "with",
+     "t": 20.424
+    },
+    {
+     "w": "microsecond",
+     "t": 20.946
+    },
+    {
+     "w": "timing",
+     "t": 22.201
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The first network products",
+   "text": "The first products were network audio monitors and metering bridges. Connect an RJ45 Ethernet cable, and instantly monitor hundreds of uncompressed audio streams floating across the IP network.",
+   "start": 64.033,
+   "dur": 22.133333333333333,
+   "voice": 17.133,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "first",
+     "t": 1.855
+    },
+    {
+     "w": "products",
+     "t": 2.388
+    },
+    {
+     "w": "were",
+     "t": 3.187
+    },
+    {
+     "w": "network",
+     "t": 3.631
+    },
+    {
+     "w": "audio",
+     "t": 4.341
+    },
+    {
+     "w": "monitors",
+     "t": 4.873
+    },
+    {
+     "w": "and",
+     "t": 5.672
+    },
+    {
+     "w": "metering",
+     "t": 6.027
+    },
+    {
+     "w": "bridges",
+     "t": 6.826
+    },
+    {
+     "w": "Connect",
+     "t": 7.625
+    },
+    {
+     "w": "an",
+     "t": 8.335
+    },
+    {
+     "w": "RJ45",
+     "t": 8.602
+    },
+    {
+     "w": "Ethernet",
+     "t": 9.046
+    },
+    {
+     "w": "cable",
+     "t": 9.845
+    },
+    {
+     "w": "and",
+     "t": 10.466
+    },
+    {
+     "w": "instantly",
+     "t": 10.821
+    },
+    {
+     "w": "monitor",
+     "t": 11.709
+    },
+    {
+     "w": "hundreds",
+     "t": 12.419
+    },
+    {
+     "w": "of",
+     "t": 13.218
+    },
+    {
+     "w": "uncompressed",
+     "t": 13.484
+    },
+    {
+     "w": "audio",
+     "t": 14.638
+    },
+    {
+     "w": "streams",
+     "t": 15.171
+    },
+    {
+     "w": "floating",
+     "t": 15.881
+    },
+    {
+     "w": "across",
+     "t": 16.68
+    },
+    {
+     "w": "the",
+     "t": 17.301
+    },
+    {
+     "w": "IP",
+     "t": 17.657
+    },
+    {
+     "w": "network",
+     "t": 17.923
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "preMO-A1: the microphone on the network",
+   "text": "At NAB 2017, Ward-Beck dropped a bombshell: the preMO-A1. A broadcast-grade remote microphone preamplifier that converted analog mic signals right at the source and streamed AES67 multicast packets directly onto the plant network.",
+   "start": 86.167,
+   "dur": 28.933333333333334,
+   "voice": 21.823,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "At",
+     "t": 1.5
+    },
+    {
+     "w": "NAB",
+     "t": 1.785
+    },
+    {
+     "w": "2017",
+     "t": 2.164
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 2.734
+    },
+    {
+     "w": "dropped",
+     "t": 3.682
+    },
+    {
+     "w": "a",
+     "t": 4.441
+    },
+    {
+     "w": "bombshell",
+     "t": 4.631
+    },
+    {
+     "w": "the",
+     "t": 5.675
+    },
+    {
+     "w": "preMO-A1",
+     "t": 6.054
+    },
+    {
+     "w": "A",
+     "t": 7.003
+    },
+    {
+     "w": "broadcast-grade",
+     "t": 7.193
+    },
+    {
+     "w": "remote",
+     "t": 8.711
+    },
+    {
+     "w": "microphone",
+     "t": 9.375
+    },
+    {
+     "w": "preamplifier",
+     "t": 10.419
+    },
+    {
+     "w": "that",
+     "t": 11.653
+    },
+    {
+     "w": "converted",
+     "t": 12.127
+    },
+    {
+     "w": "analog",
+     "t": 13.076
+    },
+    {
+     "w": "mic",
+     "t": 13.74
+    },
+    {
+     "w": "signals",
+     "t": 14.12
+    },
+    {
+     "w": "right",
+     "t": 14.879
+    },
+    {
+     "w": "at",
+     "t": 15.448
+    },
+    {
+     "w": "the",
+     "t": 15.733
+    },
+    {
+     "w": "source",
+     "t": 16.112
+    },
+    {
+     "w": "and",
+     "t": 16.776
+    },
+    {
+     "w": "streamed",
+     "t": 17.156
+    },
+    {
+     "w": "AES67",
+     "t": 18.01
+    },
+    {
+     "w": "multicast",
+     "t": 18.579
+    },
+    {
+     "w": "packets",
+     "t": 19.528
+    },
+    {
+     "w": "directly",
+     "t": 20.287
+    },
+    {
+     "w": "onto",
+     "t": 21.141
+    },
+    {
+     "w": "the",
+     "t": 21.616
+    },
+    {
+     "w": "plant",
+     "t": 21.995
+    },
+    {
+     "w": "network",
+     "t": 22.564
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Inside the preMO-A1",
+   "text": "Inside the preMO-A1: pristine ultra-low-noise analog front-ends, high-end 24-bit converters, and dual redundant Gigabit Ethernet ports running Power over Ethernet. No wall warts. No noise. Pure digital perfection.",
+   "start": 115.1,
+   "dur": 28.466666666666665,
+   "voice": 23.48,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Inside",
+     "t": 1.5
+    },
+    {
+     "w": "the",
+     "t": 2.272
+    },
+    {
+     "w": "preMO-A1",
+     "t": 2.713
+    },
+    {
+     "w": "pristine",
+     "t": 3.815
+    },
+    {
+     "w": "ultra-low-noise",
+     "t": 4.807
+    },
+    {
+     "w": "analog",
+     "t": 6.571
+    },
+    {
+     "w": "front-ends",
+     "t": 7.343
+    },
+    {
+     "w": "high-end",
+     "t": 8.665
+    },
+    {
+     "w": "24-bit",
+     "t": 9.658
+    },
+    {
+     "w": "converters",
+     "t": 10.429
+    },
+    {
+     "w": "and",
+     "t": 11.752
+    },
+    {
+     "w": "dual",
+     "t": 12.193
+    },
+    {
+     "w": "redundant",
+     "t": 12.744
+    },
+    {
+     "w": "Gigabit",
+     "t": 13.847
+    },
+    {
+     "w": "Ethernet",
+     "t": 14.728
+    },
+    {
+     "w": "ports",
+     "t": 15.721
+    },
+    {
+     "w": "running",
+     "t": 16.382
+    },
+    {
+     "w": "Power",
+     "t": 17.264
+    },
+    {
+     "w": "over",
+     "t": 17.925
+    },
+    {
+     "w": "Ethernet",
+     "t": 18.476
+    },
+    {
+     "w": "No",
+     "t": 19.579
+    },
+    {
+     "w": "wall",
+     "t": 19.91
+    },
+    {
+     "w": "warts",
+     "t": 20.461
+    },
+    {
+     "w": "No",
+     "t": 21.232
+    },
+    {
+     "w": "noise",
+     "t": 21.563
+    },
+    {
+     "w": "Pure",
+     "t": 22.335
+    },
+    {
+     "w": "digital",
+     "t": 22.886
+    },
+    {
+     "w": "perfection",
+     "t": 23.768
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Why the preamp belongs at the microphone",
+   "text": "Why run 500 feet of fragile, low-level analog microphone cable across a stadium? Amplify and digitize the signal two inches from the capsule, and send digital packets over fiber or Cat5. The physics are undeniable. It's simply better.",
+   "start": 143.567,
+   "dur": 29.166666666666668,
+   "voice": 24.165,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Why",
+     "t": 1.5
+    },
+    {
+     "w": "run",
+     "t": 1.913
+    },
+    {
+     "w": "500",
+     "t": 2.326
+    },
+    {
+     "w": "feet",
+     "t": 2.739
+    },
+    {
+     "w": "of",
+     "t": 3.256
+    },
+    {
+     "w": "fragile",
+     "t": 3.565
+    },
+    {
+     "w": "low-level",
+     "t": 4.495
+    },
+    {
+     "w": "analog",
+     "t": 5.528
+    },
+    {
+     "w": "microphone",
+     "t": 6.25
+    },
+    {
+     "w": "cable",
+     "t": 7.386
+    },
+    {
+     "w": "across",
+     "t": 8.006
+    },
+    {
+     "w": "a",
+     "t": 8.729
+    },
+    {
+     "w": "stadium",
+     "t": 8.936
+    },
+    {
+     "w": "Amplify",
+     "t": 9.865
+    },
+    {
+     "w": "and",
+     "t": 10.691
+    },
+    {
+     "w": "digitize",
+     "t": 11.104
+    },
+    {
+     "w": "the",
+     "t": 12.034
+    },
+    {
+     "w": "signal",
+     "t": 12.447
+    },
+    {
+     "w": "two",
+     "t": 13.17
+    },
+    {
+     "w": "inches",
+     "t": 13.583
+    },
+    {
+     "w": "from",
+     "t": 14.306
+    },
+    {
+     "w": "the",
+     "t": 14.822
+    },
+    {
+     "w": "capsule",
+     "t": 15.235
+    },
+    {
+     "w": "and",
+     "t": 16.164
+    },
+    {
+     "w": "send",
+     "t": 16.578
+    },
+    {
+     "w": "digital",
+     "t": 17.094
+    },
+    {
+     "w": "packets",
+     "t": 17.92
+    },
+    {
+     "w": "over",
+     "t": 18.746
+    },
+    {
+     "w": "fiber",
+     "t": 19.263
+    },
+    {
+     "w": "or",
+     "t": 19.882
+    },
+    {
+     "w": "Cat5",
+     "t": 20.192
+    },
+    {
+     "w": "The",
+     "t": 20.812
+    },
+    {
+     "w": "physics",
+     "t": 21.225
+    },
+    {
+     "w": "are",
+     "t": 22.051
+    },
+    {
+     "w": "undeniable",
+     "t": 22.464
+    },
+    {
+     "w": "It",
+     "t": 23.703
+    },
+    {
+     "w": "simply",
+     "t": 24.22
+    },
+    {
+     "w": "better",
+     "t": 24.943
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "preMO-221 and preMO-222",
+   "text": "In 2021, the family expanded with the preMO-221 and preMO-222. Sleek tabletop announcer turrets and remote preamps with remote web control and GPIO integration.",
+   "start": 172.733,
+   "dur": 24.366666666666667,
+   "voice": 19.362,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "In",
+     "t": 1.5
+    },
+    {
+     "w": "2021",
+     "t": 1.863
+    },
+    {
+     "w": "the",
+     "t": 2.589
+    },
+    {
+     "w": "family",
+     "t": 3.073
+    },
+    {
+     "w": "expanded",
+     "t": 3.92
+    },
+    {
+     "w": "with",
+     "t": 5.009
+    },
+    {
+     "w": "the",
+     "t": 5.614
+    },
+    {
+     "w": "preMO-221",
+     "t": 6.099
+    },
+    {
+     "w": "and",
+     "t": 7.309
+    },
+    {
+     "w": "preMO-222",
+     "t": 7.793
+    },
+    {
+     "w": "Sleek",
+     "t": 9.124
+    },
+    {
+     "w": "tabletop",
+     "t": 9.85
+    },
+    {
+     "w": "announcer",
+     "t": 10.939
+    },
+    {
+     "w": "turrets",
+     "t": 12.149
+    },
+    {
+     "w": "and",
+     "t": 13.117
+    },
+    {
+     "w": "remote",
+     "t": 13.601
+    },
+    {
+     "w": "preamps",
+     "t": 14.448
+    },
+    {
+     "w": "with",
+     "t": 15.417
+    },
+    {
+     "w": "remote",
+     "t": 16.022
+    },
+    {
+     "w": "web",
+     "t": 16.869
+    },
+    {
+     "w": "control",
+     "t": 17.353
+    },
+    {
+     "w": "and",
+     "t": 18.321
+    },
+    {
+     "w": "GPIO",
+     "t": 18.805
+    },
+    {
+     "w": "integration",
+     "t": 19.41
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "From turret to touch switch",
+   "text": "Replacing clunky mechanical pushbuttons with sleek capacitive touch switches and OLED displays. A modern, intuitive interface designed for the next century of broadcasting.",
+   "start": 197.1,
+   "dur": 22.233333333333334,
+   "voice": 15.496,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Replacing",
+     "t": 1.5
+    },
+    {
+     "w": "clunky",
+     "t": 2.401
+    },
+    {
+     "w": "mechanical",
+     "t": 3.032
+    },
+    {
+     "w": "pushbuttons",
+     "t": 4.023
+    },
+    {
+     "w": "with",
+     "t": 5.104
+    },
+    {
+     "w": "sleek",
+     "t": 5.554
+    },
+    {
+     "w": "capacitive",
+     "t": 6.095
+    },
+    {
+     "w": "touch",
+     "t": 7.086
+    },
+    {
+     "w": "switches",
+     "t": 7.626
+    },
+    {
+     "w": "and",
+     "t": 8.437
+    },
+    {
+     "w": "OLED",
+     "t": 8.798
+    },
+    {
+     "w": "displays",
+     "t": 9.248
+    },
+    {
+     "w": "A",
+     "t": 10.149
+    },
+    {
+     "w": "modern",
+     "t": 10.329
+    },
+    {
+     "w": "intuitive",
+     "t": 11.05
+    },
+    {
+     "w": "interface",
+     "t": 11.951
+    },
+    {
+     "w": "designed",
+     "t": 12.852
+    },
+    {
+     "w": "for",
+     "t": 13.663
+    },
+    {
+     "w": "the",
+     "t": 14.023
+    },
+    {
+     "w": "next",
+     "t": 14.383
+    },
+    {
+     "w": "century",
+     "t": 14.834
+    },
+    {
+     "w": "of",
+     "t": 15.555
+    },
+    {
+     "w": "broadcasting",
+     "t": 15.825
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "AMS222: the monitor joins them",
+   "text": "The AMS222 brought AES67 network monitoring into the same sleek form factor. Hear any multicast stream anywhere on your campus with zero latency.",
+   "start": 219.333,
+   "dur": 19.7,
+   "voice": 14.683,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "The",
+     "t": 1.5
+    },
+    {
+     "w": "AMS222",
+     "t": 1.905
+    },
+    {
+     "w": "brought",
+     "t": 2.614
+    },
+    {
+     "w": "AES67",
+     "t": 3.424
+    },
+    {
+     "w": "network",
+     "t": 4.032
+    },
+    {
+     "w": "monitoring",
+     "t": 4.842
+    },
+    {
+     "w": "into",
+     "t": 5.956
+    },
+    {
+     "w": "the",
+     "t": 6.462
+    },
+    {
+     "w": "same",
+     "t": 6.867
+    },
+    {
+     "w": "sleek",
+     "t": 7.373
+    },
+    {
+     "w": "form",
+     "t": 7.981
+    },
+    {
+     "w": "factor",
+     "t": 8.487
+    },
+    {
+     "w": "Hear",
+     "t": 9.297
+    },
+    {
+     "w": "any",
+     "t": 9.804
+    },
+    {
+     "w": "multicast",
+     "t": 10.209
+    },
+    {
+     "w": "stream",
+     "t": 11.221
+    },
+    {
+     "w": "anywhere",
+     "t": 11.93
+    },
+    {
+     "w": "on",
+     "t": 12.842
+    },
+    {
+     "w": "your",
+     "t": 13.145
+    },
+    {
+     "w": "campus",
+     "t": 13.652
+    },
+    {
+     "w": "with",
+     "t": 14.361
+    },
+    {
+     "w": "zero",
+     "t": 14.867
+    },
+    {
+     "w": "latency",
+     "t": 15.373
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The technology: from copper to packets",
+   "text": "From heavy copper transformers to IEEE 1588 Precision Time Protocol network packets. Ward-Beck took fifty years of analog console discipline and translated it into Gigabit IP.",
+   "start": 239.033,
+   "dur": 21.7,
+   "voice": 16.692,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "From",
+     "t": 1.5
+    },
+    {
+     "w": "heavy",
+     "t": 1.977
+    },
+    {
+     "w": "copper",
+     "t": 2.549
+    },
+    {
+     "w": "transformers",
+     "t": 3.217
+    },
+    {
+     "w": "to",
+     "t": 4.457
+    },
+    {
+     "w": "IEEE",
+     "t": 4.743
+    },
+    {
+     "w": "1588",
+     "t": 5.22
+    },
+    {
+     "w": "Precision",
+     "t": 5.697
+    },
+    {
+     "w": "Time",
+     "t": 6.651
+    },
+    {
+     "w": "Protocol",
+     "t": 7.128
+    },
+    {
+     "w": "network",
+     "t": 7.986
+    },
+    {
+     "w": "packets",
+     "t": 8.749
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 9.607
+    },
+    {
+     "w": "took",
+     "t": 10.561
+    },
+    {
+     "w": "fifty",
+     "t": 11.038
+    },
+    {
+     "w": "years",
+     "t": 11.611
+    },
+    {
+     "w": "of",
+     "t": 12.183
+    },
+    {
+     "w": "analog",
+     "t": 12.469
+    },
+    {
+     "w": "console",
+     "t": 13.137
+    },
+    {
+     "w": "discipline",
+     "t": 13.9
+    },
+    {
+     "w": "and",
+     "t": 14.949
+    },
+    {
+     "w": "translated",
+     "t": 15.33
+    },
+    {
+     "w": "it",
+     "t": 16.38
+    },
+    {
+     "w": "into",
+     "t": 16.666
+    },
+    {
+     "w": "Gigabit",
+     "t": 17.143
+    },
+    {
+     "w": "IP",
+     "t": 17.906
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Ten years early",
+   "text": "Ten years early. When the big console conglomerates finally started talking about IP audio in the 2020s, Ward-Beck had already deployed preMO across networks worldwide. That's true innovation.",
+   "start": 260.733,
+   "dur": 24.033333333333335,
+   "voice": 19.018,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ten",
+     "t": 1.5
+    },
+    {
+     "w": "years",
+     "t": 1.896
+    },
+    {
+     "w": "early",
+     "t": 2.491
+    },
+    {
+     "w": "When",
+     "t": 3.184
+    },
+    {
+     "w": "the",
+     "t": 3.679
+    },
+    {
+     "w": "big",
+     "t": 4.075
+    },
+    {
+     "w": "console",
+     "t": 4.472
+    },
+    {
+     "w": "conglomerates",
+     "t": 5.264
+    },
+    {
+     "w": "finally",
+     "t": 6.651
+    },
+    {
+     "w": "started",
+     "t": 7.443
+    },
+    {
+     "w": "talking",
+     "t": 8.236
+    },
+    {
+     "w": "about",
+     "t": 9.028
+    },
+    {
+     "w": "IP",
+     "t": 9.622
+    },
+    {
+     "w": "audio",
+     "t": 9.919
+    },
+    {
+     "w": "in",
+     "t": 10.514
+    },
+    {
+     "w": "the",
+     "t": 10.811
+    },
+    {
+     "w": "2020s",
+     "t": 11.207
+    },
+    {
+     "w": "Ward-Beck",
+     "t": 11.9
+    },
+    {
+     "w": "had",
+     "t": 12.891
+    },
+    {
+     "w": "already",
+     "t": 13.287
+    },
+    {
+     "w": "deployed",
+     "t": 14.08
+    },
+    {
+     "w": "preMO",
+     "t": 14.971
+    },
+    {
+     "w": "across",
+     "t": 15.565
+    },
+    {
+     "w": "networks",
+     "t": 16.259
+    },
+    {
+     "w": "worldwide",
+     "t": 17.15
+    },
+    {
+     "w": "That",
+     "t": 18.24
+    },
+    {
+     "w": "true",
+     "t": 18.933
+    },
+    {
+     "w": "innovation",
+     "t": 19.428
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Legacy: built like tanks",
+   "text": "Even in the packet age, one thing never changed: build quality. Milled aluminum, industrial components, and obsessive craftsmanship that will still be transmitting packets thirty years from now.",
+   "start": 284.767,
+   "dur": 21.833333333333332,
+   "voice": 16.82,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Even",
+     "t": 1.5
+    },
+    {
+     "w": "in",
+     "t": 1.933
+    },
+    {
+     "w": "the",
+     "t": 2.194
+    },
+    {
+     "w": "packet",
+     "t": 2.54
+    },
+    {
+     "w": "age",
+     "t": 3.147
+    },
+    {
+     "w": "one",
+     "t": 3.581
+    },
+    {
+     "w": "thing",
+     "t": 3.928
+    },
+    {
+     "w": "never",
+     "t": 4.448
+    },
+    {
+     "w": "changed",
+     "t": 4.968
+    },
+    {
+     "w": "build",
+     "t": 5.748
+    },
+    {
+     "w": "quality",
+     "t": 6.268
+    },
+    {
+     "w": "Milled",
+     "t": 7.049
+    },
+    {
+     "w": "aluminum",
+     "t": 7.656
+    },
+    {
+     "w": "industrial",
+     "t": 8.523
+    },
+    {
+     "w": "components",
+     "t": 9.476
+    },
+    {
+     "w": "and",
+     "t": 10.517
+    },
+    {
+     "w": "obsessive",
+     "t": 10.863
+    },
+    {
+     "w": "craftsmanship",
+     "t": 11.73
+    },
+    {
+     "w": "that",
+     "t": 12.944
+    },
+    {
+     "w": "will",
+     "t": 13.378
+    },
+    {
+     "w": "still",
+     "t": 13.811
+    },
+    {
+     "w": "be",
+     "t": 14.331
+    },
+    {
+     "w": "transmitting",
+     "t": 14.592
+    },
+    {
+     "w": "packets",
+     "t": 15.719
+    },
+    {
+     "w": "thirty",
+     "t": 16.412
+    },
+    {
+     "w": "years",
+     "t": 17.019
+    },
+    {
+     "w": "from",
+     "t": 17.539
+    },
+    {
+     "w": "now",
+     "t": 17.973
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "End card",
+   "text": "Ward-Beck preMO: the future of broadcast audio, delivered a decade ahead of its time.",
+   "start": 306.6,
+   "dur": 14.0,
+   "voice": 8.166,
+   "lead": 1.5,
+   "words": [
+    {
+     "w": "Ward-Beck",
+     "t": 1.5
+    },
+    {
+     "w": "preMO",
+     "t": 2.461
+    },
+    {
+     "w": "the",
+     "t": 3.133
+    },
+    {
+     "w": "future",
+     "t": 3.517
+    },
+    {
+     "w": "of",
+     "t": 4.19
+    },
+    {
+     "w": "broadcast",
+     "t": 4.478
+    },
+    {
+     "w": "audio",
+     "t": 5.439
+    },
+    {
+     "w": "delivered",
+     "t": 6.111
+    },
+    {
+     "w": "a",
+     "t": 7.072
+    },
+    {
+     "w": "decade",
+     "t": 7.264
+    },
+    {
+     "w": "ahead",
+     "t": 7.937
+    },
+    {
+     "w": "of",
+     "t": 8.513
+    },
+    {
+     "w": "its",
+     "t": 8.801
+    },
+    {
+     "w": "time",
+     "t": 9.186
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Ten Years Early: preMO and the Network",
+   "top": "Unmistakably Ward-Beck \u00b7 Episode 6",
+   "sub": "2013|46 \u2013 2021|54",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.4,
+   "start": 0.0,
+   "id": "card:Ten Years Early: preMO and the Network",
+   "frame": {
+    "view": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-f10ebead3a89a6b7.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.36976337994925357,
+     0.94,
+     0.26047324010149286
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.380942023170276,
+     0.40028333333333327,
+     0.09973954485552997
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 1,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Three Quarter.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/001-5eb69e95247319e7.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "card",
+   "title": "Mic in, multicast out",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 9.4,
+   "start": 9.4,
+   "id": "card:Mic in, multicast out",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 2,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/002-ec33497681ba7d21.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "NAB 2017 rack: AMS2 and PoE switch",
+   "move": "settle_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.482,
+     0.478,
+     0.368
+    ],
+    [
+     1,
+     0.484,
+     0.48,
+     0.381
+    ]
+   ],
+   "dur": 9.4,
+   "start": 18.8,
+   "id": "Github.WardBeckSystems/DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Github.WardBeckSystems/DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-746a75f0d129313a.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.8311166666666665
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 3,
+   "src": "Github.WardBeckSystems/DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/003-7981c6b2fa070488.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 1,
+   "kind": "pic",
+   "caption": "preMO-A1",
+   "move": "reveal",
+   "keys": [
+    [
+     0,
+     0.4,
+     0.35,
+     1.7
+    ],
+    [
+     0.3,
+     0.412,
+     0.362,
+     1.664
+    ],
+    [
+     1,
+     0.424,
+     0.386,
+     1.288
+    ]
+   ],
+   "dur": 9.4,
+   "start": 28.2,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-b5320ebdab42a6a1.jpg",
+    "pic": [
+     0.17792410714285722,
+     0.030000000000000086,
+     0.6441517857142856,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.22569869791666672,
+     0.07034166666666675,
+     0.5284728608630951,
+     0.7516083333333332
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 4,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Issue 1 Three Quarter View.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/004-304ea4d902280326.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "card",
+   "title": "On the network: RAVENNA and AES67",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 13.2,
+   "start": 37.6,
+   "id": "card:On the network: RAVENNA and AES67",
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-765e68377eda67ea.jpg",
+    "pic": [
+     0.030000000000000072,
+     0.29590383182335184,
+     0.9399999999999998,
+     0.40819233635329644
+    ],
+    "ink": [
+     0.12909166666666672,
+     0.31767408976219424,
+     0.673275,
+     0.32638378894248987
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 5,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/005-f1dc99361e7a3a55.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 2,
+   "kind": "pic",
+   "caption": "AMS8-1AN, 2014",
+   "move": "pull",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.35
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 13.233333333333333,
+   "start": 50.8,
+   "id": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-765e68377eda67ea.jpg",
+    "pic": [
+     0.030000000000000072,
+     0.29590383182335184,
+     0.9399999999999998,
+     0.40819233635329644
+    ],
+    "ink": [
+     0.12909166666666672,
+     0.31767408976219424,
+     0.673275,
+     0.32638378894248987
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 6,
+   "src": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - 002 - AMS8-1AN Three Quarter.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/006-e78d7641516d8664.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "card",
+   "title": "The first network products",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 11.066666666666666,
+   "start": 64.033,
+   "id": "card:The first network products",
+   "frame": {
+    "view": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-34c3d804b1cd5580.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.10950833333333335,
+     0.3437175426136363,
+     0.7614
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 7,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/007-30ba73b3d7624559.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 3,
+   "kind": "pic",
+   "caption": "32ME-N information sheet",
+   "move": "settle_top",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.2,
+     1.4
+    ],
+    [
+     0.45,
+     0.5,
+     0.215,
+     1.438
+    ],
+    [
+     1,
+     0.5,
+     0.464,
+     1.249
+    ]
+   ],
+   "dur": 11.066666666666666,
+   "start": 75.1,
+   "id": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-34c3d804b1cd5580.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.10950833333333335,
+     0.3437175426136363,
+     0.7614
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 8,
+   "src": "Products/RAVENNA AES67/32ME-N/2014 - 32ME-N - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/008-f67cd1c9abd5ee2c.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "card",
+   "title": "PreMO-A1: the microphone on the network",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 8.933333333333334,
+   "start": 86.167,
+   "id": "card:PreMO-A1: the microphone on the network",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e7c22d445e70642b.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.12909166666666672,
+     0.35222961647727274,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.06486486486486487,
+     0.31666666666666665,
+     0.6324324324324324,
+     0.22916666666666666
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 9,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/009-8924b85e3d0feec7.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "preMO-A1 information sheet",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.368,
+     0.418,
+     1.088
+    ],
+    [
+     0.18,
+     0.368,
+     0.418,
+     1.088
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 12.0,
+   "start": 95.1,
+   "id": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-e7c22d445e70642b.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3217571732954545,
+     0.12909166666666672,
+     0.35222961647727274,
+     0.732025
+    ],
+    "faces": [],
+    "figure": [
+     0.06486486486486487,
+     0.31666666666666665,
+     0.6324324324324324,
+     0.22916666666666666
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 10,
+   "src": "Products/RAVENNA AES67/preMO-A1/19xx - preMO-A1 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/010-764325cb19255e4f.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 4,
+   "kind": "pic",
+   "caption": "preMO-A1 on the network \u00b7 2021|54",
+   "move": "pan_r",
+   "keys": [
+    [
+     0,
+     0.1,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.46,
+     0.5,
+     1.0
+    ]
+   ],
+   "dur": 8.0,
+   "start": 107.1,
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-a2e89ab48a0154cb.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 11,
+   "src": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/011-b24c135ea6535719.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "card",
+   "title": "Inside the preMO-A1",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 14.233333333333333,
+   "start": 115.1,
+   "id": "card:Inside the preMO-A1",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Front panel screen.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-6caf12e355cbf077.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 12,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Front panel screen.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/012-7224e38eefb8ba47.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 5,
+   "kind": "pic",
+   "caption": "preMO-A1 screen: mic to headphones, input mute, 2021|54",
+   "move": "dive_b",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.047
+    ],
+    [
+     1,
+     0.453,
+     0.556,
+     0.5
+    ]
+   ],
+   "dur": 14.233333333333333,
+   "start": 129.333,
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Front panel screen.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Front panel screen.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-6caf12e355cbf077.jpg",
+    "pic": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "ink": [
+     0.030000000000000013,
+     0.03000000000000003,
+     0.94,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 13,
+   "src": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Front panel screen.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/013-34115ef12e1e8b14.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "card",
+   "title": "Why the preamp belongs at the microphone",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 14.566666666666666,
+   "start": 143.567,
+   "id": "card:Why the preamp belongs at the microphone",
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-29876659a2c657f2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.3309494318181818,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.4875,
+     0.9081081081081082,
+     0.1625
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 14,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/014-7f5114a63bf43284.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 6,
+   "kind": "pic",
+   "caption": "AMS8-1AN \u00b7 Information Sheet \u00b7 2014|47",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.548,
+     0.606,
+     0.713
+    ],
+    [
+     0.18,
+     0.548,
+     0.606,
+     0.713
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 14.6,
+   "start": 158.133,
+   "id": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-29876659a2c657f2.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.3309494318181818,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.4875,
+     0.9081081081081082,
+     0.1625
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 15,
+   "src": "Products/RAVENNA AES67/AMS8-1AN/2014 - AMS8-1AN - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/015-79d3d414c615bbf4.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "card",
+   "title": "PreMO-221 and preMO-222",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 12.166666666666666,
+   "start": 172.733,
+   "id": "card:PreMO-221 and preMO-222",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-911f6b22479dbdcf.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3260132102272727,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.016216216216216217,
+     0.6041666666666666,
+     0.7675675675675676,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 16,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/016-12bd2524b9ba9bf4.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 7,
+   "kind": "pic",
+   "caption": "preMO-221",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 12.2,
+   "start": 184.9,
+   "id": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-911f6b22479dbdcf.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3260132102272727,
+     0.10950833333333335,
+     0.360741690340909,
+     0.849525
+    ],
+    "faces": [],
+    "figure": [
+     0.016216216216216217,
+     0.6041666666666666,
+     0.7675675675675676,
+     0.2833333333333333
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 17,
+   "src": "Products/RAVENNA AES67/preMO-221/19xx - preMO-221 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/017-b05b58bba2ad0c7b.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "card",
+   "title": "From turret to touch switch",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.233333333333333,
+   "start": 197.1,
+   "id": "card:From turret to touch switch",
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-da58722e389099c1.jpg",
+    "pic": [
+     0.0876455427531838,
+     0.030000000000000086,
+     0.8247089144936324,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.1316300181928442,
+     0.5207583333333333,
+     0.7453306814736202,
+     0.43827499999999997
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 18,
+   "src": null,
+   "srcs": [],
+   "under": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/018-e21ca57863123172.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 8,
+   "kind": "pic",
+   "caption": "940449 \u00b7 940449-03-001 \u00b7 Eng Detail Host Turret Front Panel Note Revove \u00b7 1994|27",
+   "move": "lift",
+   "keys": [],
+   "dur": 12.0,
+   "start": 207.333,
+   "id": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-da58722e389099c1.jpg",
+    "pic": [
+     0.0876455427531838,
+     0.030000000000000086,
+     0.8247089144936324,
+     0.9399999999999998
+    ],
+    "ink": [
+     0.1316300181928442,
+     0.5207583333333333,
+     0.7453306814736202,
+     0.43827499999999997
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": true,
+   "named": [],
+   "n": 19,
+   "src": "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-001 - ENG DETAIL HOST TURRET FRONT PANEL NOTE REVOVE.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": "_traces/eef9899b9c9bdfba.svg",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/019-30393251ce711819.mp4",
+   "rendered": false,
+   "lift": true
+  },
+  {
+   "beat": 9,
+   "kind": "card",
+   "title": "AMS222: the monitor joins them",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 219.333,
+   "id": "card:AMS222: the monitor joins them",
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-5d0ccdea2c464bf5.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.11930000000000002,
+     0.33946150568181815,
+     0.8397333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 20,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/020-684661545a3d0933.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 9,
+   "kind": "pic",
+   "caption": "AMS222",
+   "move": "settle_in",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.1
+    ],
+    [
+     0.5,
+     0.478,
+     0.472,
+     0.434
+    ],
+    [
+     1,
+     0.481,
+     0.475,
+     0.451
+    ]
+   ],
+   "dur": 12.7,
+   "start": 226.333,
+   "id": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "cue": 1,
+   "auto": false,
+   "frame": {
+    "view": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-5d0ccdea2c464bf5.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3132450994318182,
+     0.11930000000000002,
+     0.33946150568181815,
+     0.8397333333333333
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [
+    1
+   ],
+   "n": 21,
+   "src": "Products/RAVENNA AES67/AMS222/19xx - AMS222 - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/021-6ff44e86c8e39943.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "card",
+   "title": "The technology: from copper to packets",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.833333333333334,
+   "start": 239.033,
+   "id": "card:The technology: from copper to packets",
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 22,
+   "src": null,
+   "srcs": [],
+   "under": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/022-6b5faceddfc7df9e.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 10,
+   "kind": "pic",
+   "caption": "D6201B AES/EBU DA with SRC",
+   "move": "push",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.45,
+     0.35
+    ]
+   ],
+   "dur": 10.866666666666667,
+   "start": 249.867,
+   "id": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "auto": false,
+   "frame": {
+    "view": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-cee46c6595429069.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.11930000000000002,
+     0.34797357954545455,
+     0.7418166666666666
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 23,
+   "src": "Products/OPENGEAR/D6201B/2015 - D6201B - Information Sheet (openGear Series).jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/023-a70f7c4cd6ef0ceb.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "card",
+   "title": "Ten years early",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 12.0,
+   "start": 260.733,
+   "id": "card:Ten years early",
+   "frame": {
+    "view": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-f167bd0ccc2df0fb.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.34797357954545455,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.17916666666666667,
+     0.918918918918919,
+     0.15416666666666667
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 24,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/024-f61429ca5fdaac54.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 11,
+   "kind": "pic",
+   "caption": "MLC8-N \u00b7 Information Sheet \u00b7 2018|51",
+   "move": "figure",
+   "keys": [
+    [
+     0,
+     0.528,
+     0.215,
+     0.746
+    ],
+    [
+     0.18,
+     0.528,
+     0.215,
+     0.746
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   "dur": 12.033333333333333,
+   "start": 272.733,
+   "id": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-f167bd0ccc2df0fb.jpg",
+    "pic": [
+     0.2957102272727273,
+     0.03000000000000003,
+     0.4085795454545454,
+     0.94
+    ],
+    "ink": [
+     0.3175011363636363,
+     0.10950833333333335,
+     0.34797357954545455,
+     0.7516083333333333
+    ],
+    "faces": [],
+    "figure": [
+     0.043243243243243246,
+     0.17916666666666667,
+     0.918918918918919,
+     0.15416666666666667
+    ],
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 25,
+   "src": "Products/RAVENNA AES67/MLC8-N/2018 - MLC8-N - Information Sheet.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/025-c4c02d39d794e7f3.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "card",
+   "title": "Legacy: built like tanks",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 10.9,
+   "start": 284.767,
+   "id": "card:Legacy: built like tanks",
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-a2e89ab48a0154cb.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 26,
+   "src": null,
+   "srcs": [],
+   "under": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/026-98ea8e220b816863.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 12,
+   "kind": "pic",
+   "caption": "preMO-A1 \u00b7 Running on the bench, September 2021 \u00b7 2021|54",
+   "move": "dive",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     0.35,
+     0.5,
+     0.5,
+     0.04
+    ],
+    [
+     1,
+     0.532,
+     0.473,
+     0.428
+    ]
+   ],
+   "dur": 10.933333333333334,
+   "start": 295.667,
+   "id": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+   "auto": true,
+   "frame": {
+    "view": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+    "thumb": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/cache/thumb-a2e89ab48a0154cb.jpg",
+    "pic": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "ink": [
+     0.14750000000000002,
+     0.03000000000000003,
+     0.705,
+     0.94
+    ],
+    "faces": [],
+    "figure": null,
+    "figure_v": 2
+   },
+   "traceable": false,
+   "named": [],
+   "n": 27,
+   "src": "Products/RAVENNA AES67/preMO-A1/2021 - preMO-A1 - Running on the bench, September 2021.jpg",
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/027-012d14da68cc1103.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "End card",
+   "top": "Episode 6 \u00b7 Ten Years Early: preMO and the Network",
+   "sub": "",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 306.6,
+   "id": "card:End card",
+   "traceable": false,
+   "named": [],
+   "n": 28,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/028-ca6ea25b1358453a.mp4",
+   "rendered": false,
+   "lift": false
+  },
+  {
+   "beat": 13,
+   "kind": "card",
+   "title": "Anthony Peter Kuzub",
+   "top": "Unmistakably Ward-Beck",
+   "sub": "WBSps.ca \u00b7 WBSps.Kuzub.com \u00b7 from the Ward-Beck Systems archive",
+   "move": "card",
+   "keys": [
+    [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 7.0,
+   "start": 313.6,
+   "id": "card:Anthony Peter Kuzub",
+   "traceable": false,
+   "named": [],
+   "n": 29,
+   "src": null,
+   "srcs": [],
+   "under": null,
+   "trace": null,
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/029-7b0f915005b08ae3.mp4",
+   "rendered": false,
+   "lift": false
+  }
+ ],
+ "broll": [
+  {
+   "id": "broll:Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg | Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg",
+   "beat": 1,
+   "start": 0.0,
+   "dur": 41.6,
+   "srcs": [
+    "Products/OPENGEAR/D6201B/2015 - D6201B - +RM.jpg",
+    "Products/OPENGEAR/D6201B/2015 - D6201B - file.jpg"
+   ],
+   "layout": null,
+   "caption": "D6201B",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/broll-ee74725a205b91f8.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg | Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg | Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg",
+   "beat": 2,
+   "start": 37.6,
+   "dur": 30.433,
+   "srcs": [
+    "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-002 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+    "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-03-005 - GRIT AND PAINT TEXTURED GREY TEXCOTE VINYL.jpg",
+    "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-003 - NEWS TALK TEMP CLOCK TIMER TALKBACK MICROPHONE.jpg"
+   ],
+   "layout": null,
+   "caption": "940449 - WBZ Boston Radio Control Turrets Project No",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/broll-bf5b70ed32ed542f.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg | Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg",
+   "beat": 3,
+   "start": 64.033,
+   "dur": 26.133,
+   "srcs": [
+    "Products/RTO/RTO-144/19xx - RTO-144 - ISS1 PCB layout.jpg",
+    "Products/RTO/RTO-144/2020 - RTO-144 - Dual M460A rack.jpg"
+   ],
+   "layout": null,
+   "caption": "RTO-144",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/broll-66b82d139144885b.mp4",
+   "rendered": false
+  },
+  {
+   "id": "broll:Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg | Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg",
+   "beat": 4,
+   "start": 86.167,
+   "dur": 32.933,
+   "srcs": [
+    "Products/OPENGEAR/D6207A/2015 - D6207A - Information Sheet (openGear Series).jpg",
+    "Consoles/1990-1999/940449 - WBZ Boston Radio Control Turrets Project No/1994 - 940449 - DOC - 940449-04-004 - NOTE ALL ESE COMPONENTS ARE SUPPLIED.jpg"
+   ],
+   "layout": null,
+   "caption": "940449 - WBZ Boston Radio Control Turrets Project No \u00b7 D6207A",
+   "shot": "YOU_TUBE/Episode 6 - Ten Years Early- preMO and the Network/video/shots/broll-7f5c8c553d285c20.mp4",
+   "rendered": false
+  }
+ ],
+ "moves": {
+  "push": [
+   [
+    0,
+    0.5,
+    0.45,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.35
+   ]
+  ],
+  "pull": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.35
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "pan_r": [
+   [
+    0,
+    0.1,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.9,
+    0.5,
+    1
+   ]
+  ],
+  "pan_l": [
+   [
+    0,
+    0.9,
+    0.5,
+    1
+   ],
+   [
+    1,
+    0.1,
+    0.5,
+    1
+   ]
+  ],
+  "tilt_d": [
+   [
+    0,
+    0.5,
+    0.1,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "sweep": [
+   [
+    0,
+    0.12,
+    0.12,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.88,
+    1.15
+   ]
+  ],
+  "sweep_up": [
+   [
+    0,
+    0.12,
+    0.88,
+    1.15
+   ],
+   [
+    1,
+    0.88,
+    0.12,
+    1.15
+   ]
+  ],
+  "scroll": [
+   [
+    0,
+    0.5,
+    0.12,
+    1
+   ],
+   [
+    1,
+    0.5,
+    0.62,
+    1
+   ]
+  ],
+  "dive": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.62,
+    0.4,
+    1.6
+   ]
+  ],
+  "dive_b": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    0.35,
+    0.5,
+    0.5,
+    0.15
+   ],
+   [
+    1,
+    0.35,
+    0.68,
+    1.6
+   ]
+  ],
+  "reveal": [
+   [
+    0,
+    0.4,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.45,
+    0.4,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "reveal_b": [
+   [
+    0,
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    0.65,
+    1.55
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0
+   ]
+  ],
+  "console_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "settle": [
+   [
+    0,
+    0.3,
+    0.32,
+    1.5
+   ],
+   [
+    0.45,
+    0.33,
+    0.35,
+    1.55
+   ],
+   [
+    1,
+    0.64,
+    0.6,
+    1.45
+   ]
+  ],
+  "settle_b": [
+   [
+    0,
+    0.7,
+    0.66,
+    1.5
+   ],
+   [
+    0.45,
+    0.67,
+    0.63,
+    1.55
+   ],
+   [
+    1,
+    0.36,
+    0.4,
+    1.45
+   ]
+  ],
+  "settle_up": [
+   [
+    0,
+    0.36,
+    0.72,
+    1.5
+   ],
+   [
+    0.45,
+    0.38,
+    0.69,
+    1.55
+   ],
+   [
+    1,
+    0.62,
+    0.3,
+    1.45
+   ]
+  ],
+  "settle_out": [
+   [
+    0,
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.58,
+    0.42,
+    1.65
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.1
+   ]
+  ],
+  "settle_in": [
+   [
+    0,
+    0.5,
+    0.5,
+    0.1
+   ],
+   [
+    0.5,
+    0.42,
+    0.4,
+    1.3
+   ],
+   [
+    1,
+    0.43,
+    0.41,
+    1.36
+   ]
+  ],
+  "settle_top": [
+   [
+    0,
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.45,
+    0.5,
+    0.22,
+    1.45
+   ],
+   [
+    1,
+    0.5,
+    0.55,
+    1.2
+   ]
+  ],
+  "card": [
+   [
+    0,
+    0.5,
+    0.5,
+    0
+   ],
+   [
+    1,
+    0.5,
+    0.5,
+    0.25
+   ]
+  ],
+  "push_on": [
+   [
+    0,
+    0.5,
+    0.45,
+    0.2
+   ],
+   [
+    1,
+    0.5,
+    0.45,
+    0.55
+   ]
+  ]
+ }
+}

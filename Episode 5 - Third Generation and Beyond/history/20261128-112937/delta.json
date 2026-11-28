@@ -1,0 +1,213 @@
+{
+ "duration": [
+  348.4,
+  348.4
+ ],
+ "added": [
+  {
+   "id": "Github.WardBeckSystems/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PHOTOS/1976 - M460A - IMG_4064.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "M460A, $250 used in 2005",
+   "start": 18.667
+  },
+  {
+   "id": "xfade:Modules/LOGIC/M202/SCHEMATICS/1979 - M202 - 202-02-001 - FTTVLA LOGIC LATCH MODULE SCHEMATIC.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3518.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "M202: from the drawing to the module",
+   "start": 28.0
+  },
+  {
+   "id": "Github.WardBeckSystems/MODULES.AMPLIFIERS.M8200-Microphone-Preamplifier/MANUALS/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "n": 8,
+   "beat": 3,
+   "kind": "pic",
+   "label": "8200 series, continued into the 2000s",
+   "start": 81.633
+  },
+  {
+   "id": "xfade:Modules/METER/M405C/SCHEMATICS/1975 - 5-108-06-001 - PCB 5-108 COMPONENT LAYOUT - DRN REB - ISS 2.jpg | Modules/METER/M405C/PHOTOS/1975 - M405C - $_57-1.jpg",
+   "n": 12,
+   "beat": 5,
+   "kind": "xfade",
+   "label": "M405C: from the drawing to the module",
+   "start": 132.067
+  },
+  {
+   "id": "Github.WardBeckSystems/PHOTOS/Drawings/2012 - Wilma.png",
+   "n": 28,
+   "beat": 13,
+   "kind": "pic",
+   "label": "Project WILMA, 2012",
+   "start": 329.233
+  }
+ ],
+ "removed": [
+  {
+   "id": "Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4064.jpg",
+   "n": 3,
+   "beat": 1,
+   "kind": "pic",
+   "label": "M460A, $250 used in 2005"
+  },
+  {
+   "id": "xfade:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - REV 12 Input Module Schematic.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4066.jpg",
+   "n": 4,
+   "beat": 1,
+   "kind": "xfade",
+   "label": "M460A: from the drawing to the module"
+  },
+  {
+   "id": "Modules/AMPLIFIERS/M8200/1989 - M8200 - DOC - 8200 brochure 1989 a.jpg",
+   "n": 8,
+   "beat": 3,
+   "kind": "pic",
+   "label": "8200 series, continued into the 2000s"
+  },
+  {
+   "id": "Modules/METER/M405C/1975 - M405C - P3.jpg",
+   "n": 12,
+   "beat": 5,
+   "kind": "pic",
+   "label": "M405C circuit description page"
+  },
+  {
+   "id": "PHOTOS/Drawings/2012 - Wilma.png",
+   "n": 28,
+   "beat": 13,
+   "kind": "pic",
+   "label": "Project WILMA, 2012"
+  }
+ ],
+ "changed": [],
+ "moved": [],
+ "beats": [],
+ "broll": {
+  "added": [
+   {
+    "id": "broll:Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3519.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3521.jpg",
+    "beat": 1,
+    "start": 0.0,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Products/8200 SERIES/D8212/1986 - D8212 - 001 - Picture 001.jpg | Products/8200 SERIES/D8212/1986 - D8212 - 001 - Pictures 002.jpg | Products/8200 SERIES/D8212/1986 - D8212 - 001 - Pictures.jpg | Products/8200 SERIES/D8201/2015 - D8201 - file.jpg",
+    "beat": 3,
+    "start": 68.633,
+    "label": "D8201 · D8212"
+   },
+   {
+    "id": "broll:Products/METERING/32ME/2014 - 32ME - MADI Front Three Quarter.jpg | Products/METERING/AMS8-1CA/2014 - AMS8-1CA - Series Front.jpg",
+    "beat": 4,
+    "start": 94.6,
+    "label": "32ME · AMS8-1CA"
+   },
+   {
+    "id": "broll:Products/PODS/POD13A/2014 - POD13A - Front.jpg | Products/PODS/POD14A/2014 - POD14A - Front.jpg | Products/PODS/POD15A/2014 - POD15A - Front.jpg",
+    "beat": 6,
+    "start": 143.1,
+    "label": "POD13A · POD14A · POD15A"
+   },
+   {
+    "id": "broll:Products/PODS/POD16/2014 - POD16 - Front.jpg | Products/PODS/POD17/2014 - POD17 - Front.jpg",
+    "beat": 7,
+    "start": 164.533,
+    "label": "POD16 · POD17"
+   },
+   {
+    "id": "broll:Products/PODS/POD18/2014 - POD18 - Front.jpg | Products/PODS/POD2/1997 - POD2 - Front.jpg | Products/PODS/POD24/2014 - POD24 - Front.jpg",
+    "beat": 8,
+    "start": 183.967,
+    "label": "POD18 · POD2 · POD24"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3523.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3525.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3526.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3528.jpg",
+    "beat": 9,
+    "start": 219.1,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3529.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3533.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3534.jpg | Modules/LOGIC/M202/PHOTOS/1979 - M202 - IMG_3537.jpg",
+    "beat": 11,
+    "start": 278.367,
+    "label": "PHOTOS"
+   },
+   {
+    "id": "broll:Products/OPENGEAR/AV6202A/2015 - AV6202A - +RM resize.jpg | Products/OPENGEAR/AV6202A/2015 - AV6202A - file.jpg | Products/OPENGEAR/D6201A/2015 - D6201A - +RM.jpg",
+    "beat": 12,
+    "start": 300.333,
+    "label": "AV6202A · D6201A"
+   },
+   {
+    "id": "broll:Products/PODS/POD25/2014 - POD25 - Front.jpg | Products/PODS/POD26/2014 - POD26 - Front.jpg",
+    "beat": 13,
+    "start": 322.233,
+    "label": "POD25 · POD26"
+   }
+  ],
+  "removed": [
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4068.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4069.jpg",
+    "beat": 1,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4070.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4071.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4072.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4073.jpg",
+    "beat": 3,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4074.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4075.jpg",
+    "beat": 4,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/METER/M405C/1975 - M405C - $_57-1.jpg | Modules/METER/M405C/1975 - M405C - $_57-2.jpg | Modules/METER/M405C/1975 - M405C - $_57-3.jpg | Modules/METER/M405C/1975 - M405C - $_57-4.jpg",
+    "beat": 5,
+    "label": "M405C"
+   },
+   {
+    "id": "broll:Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4078.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4079.jpg | Modules/INPUT-PRE-AMPS/M460A/1976 - M460A - IMG_4081.jpg",
+    "beat": 6,
+    "label": "M460A"
+   },
+   {
+    "id": "broll:Modules/METER/M405/1975 - M405 - 011 - Picture.jpg | Modules/METER/M405/1975 - M405 - wbsps - module - m405 - test meter.jpg",
+    "beat": 7,
+    "label": "M405"
+   },
+   {
+    "id": "broll:Modules/METER/M405C/1975 - M405C - $_57-5.jpg | Modules/METER/M405C/1975 - M405C - $_57-6.jpg | Modules/METER/M405C/1975 - M405C - $_57-7.jpg",
+    "beat": 8,
+    "label": "M405C"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3518.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3519.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3521.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3523.jpg",
+    "beat": 9,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3525.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3526.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3528.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3529.jpg",
+    "beat": 11,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Modules/LOGIC/M202/1979 - M202 - IMG_3533.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3534.jpg | Modules/LOGIC/M202/1979 - M202 - IMG_3537.jpg",
+    "beat": 12,
+    "label": "M202"
+   },
+   {
+    "id": "broll:Modules/AMPLIFIERS/M8200/1993 - M8200 - Remote Sesitivity - transformerless Mic Pre 001.jpg | Modules/AMPLIFIERS/M8200/19xx - M8200 - AD - Screen Shot 2016-03-06 at 12.54.58 AM.png",
+    "beat": 13,
+    "label": "M8200"
+   }
+  ],
+  "changed": []
+ },
+ "summary": "5:48.4 → 5:48.4; 5 added, 5 removed, 0 changed, 0 moved, 0 chapters rewritten, V2 21 changes",
+ "at": "2026-11-28 11:29:37",
+ "stamp": "20261128-112937"
+}

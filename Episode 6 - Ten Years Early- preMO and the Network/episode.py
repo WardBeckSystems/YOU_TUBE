@@ -29,7 +29,7 @@ EPISODE = {
             2017,
             ('NAB 2017: preMO-A1 remote microphone preamp for RAVENNA / AES67 networks, powered over Ethernet. '
              'Rack built with an AMS2 and a PoE switch.'),
-            'DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg',
+            'Github.WardBeckSystems/DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg',
         ),
         (
             2017,
@@ -60,7 +60,7 @@ EPISODE = {
             "Look at the way broadcast audio had been done for fifty years: miles of thick, heavy copper snake cables, point-to-point hum, ground loops. It was slow. It was heavy. It was completely outdated. We asked a simple question: what if the microphone plugged directly into the network? Mic in, multicast out. Boom.",
             [
                 (
-                    'DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg',
+                    'Github.WardBeckSystems/DOCUMENTS/WBS.NAB - 2017 - Rack layout images/Merchandise 1 - PREmo/19xx - DOC - IMG_9780.jpg',
                     'NAB 2017 rack: AMS2 and PoE switch',
                 ),
                 (
